@@ -27,14 +27,14 @@ export const CONTENT: Record<Locale, Content> = {
       "about-us": {
         title: "Giới thiệu",
         sections: [
-          { p: "DooriDoori tổng hợp và so sánh ưu đãi thẻ crypto, sàn giao dịch và ví dành cho người dùng tại Việt Nam, Nhật Bản và Đài Loan." },
+          { p: "DooriNews tổng hợp và so sánh ưu đãi thẻ crypto, sàn giao dịch và ví dành cho người dùng tại Việt Nam, Nhật Bản và Đài Loan." },
           { p: "Chúng tôi nhận hoa hồng từ một số đối tác khi bạn đăng ký qua liên kết trên trang. Điều này không làm thay đổi chi phí của bạn." },
         ],
       },
       "contact-us": {
         title: "Liên hệ",
         sections: [
-          { h: "Hợp tác và quảng cáo", p: "Nếu bạn muốn đăng ưu đãi, hợp tác tiếp thị liên kết hoặc quảng cáo trên DooriDoori, vui lòng liên hệ qua {email}." },
+          { h: "Hợp tác và quảng cáo", p: "Nếu bạn muốn đăng ưu đãi, hợp tác tiếp thị liên kết hoặc quảng cáo trên DooriNews, vui lòng liên hệ qua {email}." },
           { h: "Báo lỗi thông tin", p: "Điều kiện ưu đãi có thể thay đổi. Nếu bạn thấy thông tin chưa chính xác hoặc đã hết hạn, hãy cho chúng tôi biết qua cùng địa chỉ email." },
           { h: "Bản quyền", p: "Nếu bạn là chủ sở hữu bản quyền và cho rằng nội dung trên trang vi phạm quyền của mình, vui lòng liên hệ để chúng tôi xử lý." },
         ],
@@ -42,7 +42,7 @@ export const CONTENT: Record<Locale, Content> = {
       disclaimer: {
         title: "Miễn trừ trách nhiệm",
         sections: [
-          { p: "Nội dung trên DooriDoori chỉ nhằm mục đích cung cấp thông tin và không phải là lời khuyên đầu tư, tài chính hay pháp lý." },
+          { p: "Nội dung trên DooriNews chỉ nhằm mục đích cung cấp thông tin và không phải là lời khuyên đầu tư, tài chính hay pháp lý." },
           { p: "Tài sản mã hóa có rủi ro cao. Hãy tự tìm hiểu và kiểm tra điều kiện trên trang chính thức của nhà cung cấp trước khi đăng ký." },
           { p: "Trang này có chứa liên kết tiếp thị. Chúng tôi có thể nhận hoa hồng khi bạn đăng ký qua các liên kết đó." },
         ],
@@ -50,7 +50,7 @@ export const CONTENT: Record<Locale, Content> = {
     },
     footer: {
       aboutH: "Về chúng tôi",
-      about: "DooriDoori tổng hợp và so sánh ưu đãi thẻ crypto, sàn giao dịch và ví dành cho người dùng tại Việt Nam, Nhật Bản và Đài Loan.",
+      about: "DooriNews tổng hợp và so sánh ưu đãi thẻ crypto, sàn giao dịch và ví dành cho người dùng tại Việt Nam, Nhật Bản và Đài Loan.",
       catsH: "Danh mục",
       companyH: "Công ty",
       contact: "Liên hệ:",
@@ -66,7 +66,7 @@ export const CONTENT: Record<Locale, Content> = {
       "about-us": {
         title: "運営者情報",
         sections: [
-          { p: "DooriDooriは、ベトナム・日本・台湾のユーザー向けに、暗号資産カード・取引所・ウォレットのキャンペーンを比較・紹介するサイトです。" },
+          { p: "DooriNewsは、ベトナム・日本・台湾のユーザー向けに、暗号資産カード・取引所・ウォレットのキャンペーンを比較・紹介するサイトです。" },
           { p: "当サイトは、掲載リンク経由でお申し込みがあった場合に、提携先から報酬を受け取ることがあります。これによりお客様の費用が変わることはありません。" },
         ],
       },
@@ -89,7 +89,7 @@ export const CONTENT: Record<Locale, Content> = {
     },
     footer: {
       aboutH: "当サイトについて",
-      about: "DooriDooriは、ベトナム・日本・台湾のユーザー向けに、暗号資産カード・取引所・ウォレットのキャンペーンを比較・紹介するサイトです。",
+      about: "DooriNewsは、ベトナム・日本・台湾のユーザー向けに、暗号資産カード・取引所・ウォレットのキャンペーンを比較・紹介するサイトです。",
       catsH: "カテゴリ",
       companyH: "サイト情報",
       contact: "お問い合わせ:",
@@ -105,7 +105,7 @@ export const CONTENT: Record<Locale, Content> = {
       "about-us": {
         title: "關於我們",
         sections: [
-          { p: "DooriDoori 為越南、日本與台灣的用戶整理並比較加密貨幣卡片、交易所與錢包的優惠活動。" },
+          { p: "DooriNews 為越南、日本與台灣的用戶整理並比較加密貨幣卡片、交易所與錢包的優惠活動。" },
           { p: "當您透過本站連結完成申請時，我們可能會從合作夥伴獲得佣金，這不會增加您的費用。" },
         ],
       },
@@ -128,7 +128,7 @@ export const CONTENT: Record<Locale, Content> = {
     },
     footer: {
       aboutH: "關於我們",
-      about: "DooriDoori 為越南、日本與台灣的用戶整理並比較加密貨幣卡片、交易所與錢包的優惠活動。",
+      about: "DooriNews 為越南、日本與台灣的用戶整理並比較加密貨幣卡片、交易所與錢包的優惠活動。",
       catsH: "分類",
       companyH: "網站資訊",
       contact: "聯絡信箱：",
