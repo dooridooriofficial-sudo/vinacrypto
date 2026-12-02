@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { CATEGORIES, LOCALES, TEXT, isCategory, isLocale } from "@/lib/regions";
+import { CATEGORIES, DEFAULT_LOCALE, LOCALES, TEXT, isCategory, isLocale } from "@/lib/regions";
 import { offersFor } from "@/lib/offers";
 import { CONTENT } from "@/lib/content";
 import { SITE_NAME } from "@/lib/site";
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // 검색엔진에 "같은 페이지의 나라별 버전"임을 알려 줍니다.
     alternates: {
       canonical: `/${locale}/offers`,
-      languages: Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/offers`])),
+      languages: { ...Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/offers`])), "x-default": `/${DEFAULT_LOCALE}/offers` },
     },
   };
 }

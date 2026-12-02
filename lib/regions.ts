@@ -5,6 +5,9 @@ export type Category = "card" | "exchange" | "wallet" | "bonus";
 export const CATEGORIES: Category[] = ["card", "exchange", "wallet", "bonus"];
 export const LOCALES: Locale[] = ["vi", "ja", "zh-tw"];
 
+// 세 나라 밖에서 접속했을 때 보여줄 기본 페이지
+export const DEFAULT_LOCALE: Locale = "vi";
+
 // 접속 국가 코드(IP 기준) → 보여줄 페이지
 export const COUNTRY_TO_LOCALE: Record<string, Locale> = { VN: "vi", JP: "ja", TW: "zh-tw" };
 

@@ -1,8 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { COUNTRY_TO_LOCALE, isLocale } from "./lib/regions";
+import { COUNTRY_TO_LOCALE, DEFAULT_LOCALE, isLocale } from "./lib/regions";
 
 // 첫 화면("/")에 들어온 방문자를 나라별 페이지로 보냅니다.
-// 순서: ① 방문자가 전에 직접 고른 지역(쿠키) → ② 접속 국가(IP) → ③ 둘 다 없으면 지역 선택 화면.
+// 순서: ① 방문자가 전에 직접 고른 지역(쿠키) → ② 접속 국가(IP) → ③ 둘 다 없으면 기본인 베트남어 페이지.
 // 나라별 주소(/vi/, /ja/, /zh-tw/)로 직접 들어온 경우에는 절대 다른 나라로 돌려보내지 않습니다.
 // (검색 로봇은 주로 미국 IP로 들어오므로, 강제로 돌리면 나라별 페이지가 검색에 잡히지 않습니다.)
 
@@ -16,8 +16,7 @@ export function middleware(req: NextRequest) {
     const saved = req.cookies.get(COOKIE)?.value ?? "";
     // 호스팅이 붙여 주는 접속 국가 코드 (Vercel / Cloudflare)
     const country = req.headers.get("x-vercel-ip-country") ?? req.headers.get("cf-ipcountry") ?? "";
-    const locale = isLocale(saved) ? saved : COUNTRY_TO_LOCALE[country.toUpperCase()];
-    if (!locale) return NextResponse.next();
+    const locale = isLocale(saved) ? saved : COUNTRY_TO_LOCALE[country.toUpperCase()] ?? DEFAULT_LOCALE;
     return NextResponse.redirect(new URL(`/${locale}/offers`, req.url));
   }
 

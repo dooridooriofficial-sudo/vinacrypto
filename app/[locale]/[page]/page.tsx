@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { LOCALES, TEXT, isLocale } from "@/lib/regions";
+import { DEFAULT_LOCALE, LOCALES, TEXT, isLocale } from "@/lib/regions";
 import { CONTENT, INFO_PAGES, isInfoPage } from "@/lib/content";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site";
 
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${CONTENT[locale].pages[page].title} - ${SITE_NAME}`,
     alternates: {
       canonical: `/${locale}/${page}`,
-      languages: Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/${page}`])),
+      languages: { ...Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/${page}`])), "x-default": `/${DEFAULT_LOCALE}/${page}` },
     },
   };
 }
