@@ -7,7 +7,7 @@ import Nav, { type NavItem } from "./Nav";
 import Today from "./Today";
 
 export function Logo({ href, tagline }: { href: string; tagline: string }) {
-  const cut = SITE_NAME.length > 4 ? 4 : SITE_NAME.length; // "Vina" + "Crypto"
+  const cut = SITE_NAME.length > 4 ? 4 : SITE_NAME.length; // "Coin" + "Chingu"
   return (
     <Link href={href} className="logo-mark">
       <span className="logo-word">{SITE_NAME.slice(0, cut)}<em>{SITE_NAME.slice(cut)}</em></span>
