@@ -9,6 +9,7 @@
 - 방문자가 직접 지역을 바꾸면 그 선택이 IP보다 우선하고 1년간 기억됩니다.
 - 3개국 밖에서 접속하면 지역 선택 화면이 나옵니다. (`/?choose` 로 언제든 열 수 있음)
 - 카테고리 필터: `/vi/offers?category=card`
+- 안내 페이지: `/vi/about-us`, `/vi/contact-us`, `/vi/disclaimer` (나라마다 동일하게 있음)
 
 접속 국가는 호스팅(Vercel 또는 Cloudflare)이 자동으로 알려 주는 값을 씁니다. 내 컴퓨터에서 실행하면 이 값이 없으므로 항상 지역 선택 화면이 나옵니다.
 
@@ -18,6 +19,9 @@
 |---|---|
 | 오퍼 추가·수정·삭제, 제휴 링크 교체 | `lib/offers.ts` |
 | 화면 문구 번역, 나라 추가 | `lib/regions.ts` |
+| 사이트 이름, 연락처 이메일 | `lib/site.ts` |
+| 소개·문의·면책 페이지 내용, 꼬리말 문구 | `lib/content.ts` |
+| 머리말·메뉴·꼬리말 구조 | `components/` |
 | IP 이동 규칙 | `middleware.ts` |
 | 색상·디자인 | `app/globals.css` |
 

@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CATEGORIES, LOCALES, TEXT, isCategory, isLocale } from "@/lib/regions";
 import { offersFor } from "@/lib/offers";
+import { CONTENT } from "@/lib/content";
+import { SITE_NAME } from "@/lib/site";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -14,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!isLocale(locale)) return {};
   const t = TEXT[locale];
   return {
-    title: t.title,
+    title: `${t.title} - ${SITE_NAME}`,
     description: t.sub,
     // 검색엔진에 "같은 페이지의 나라별 버전"임을 알려 줍니다.
     alternates: {
@@ -37,11 +39,11 @@ export default async function OffersPage({ params, searchParams }: Props) {
   const n = (c: string) => (c === "all" ? all.length : all.filter((o) => o.category === c).length);
 
   return (
-    <main className="shell">
-      <div>
-        <h1>{t.title}</h1>
-        <p className="sub">{t.sub}</p>
-      </div>
+    <main className="shell page">
+      <h1>{t.title}</h1>
+      <p className="lead">{t.sub}</p>
+
+      <div className="section-title"><span>{active === "all" ? CONTENT[locale].latest : t.cats[active]}</span></div>
 
       <nav className="cats" aria-label={t.all}>
         {(["all", ...CATEGORIES] as const).map((c) => {
@@ -70,12 +72,12 @@ export default async function OffersPage({ params, searchParams }: Props) {
           {shown.map((o) => (
             <article key={o.id} className="offer">
               <div className="offer-top">
-                <div className="logo" aria-hidden="true">{o.name.slice(0, 1)}</div>
+                <div className="logo" aria-hidden="true">{o.name.slice(-1)}</div>
                 <div>
                   <div className="name">{o.name}</div>
                   <div className="tags">
                     <span className="tag">{t.cats[o.category]}</span>
-                    <span className="tag">{t.ad}</span>
+                    <span className="tag ad">{t.ad}</span>
                     {o.registered && t.registered ? <span className="tag ok">{t.registered}</span> : null}
                   </div>
                 </div>
@@ -88,6 +90,8 @@ export default async function OffersPage({ params, searchParams }: Props) {
           ))}
         </div>
       )}
+
+      <p className="notice">{t.notice}</p>
     </main>
   );
 }

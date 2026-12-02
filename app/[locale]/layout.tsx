@@ -1,7 +1,8 @@
 import "../globals.css";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LOCALES, TEXT, isLocale } from "@/lib/regions";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -16,25 +17,15 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  const t = TEXT[locale];
   return (
-    <html lang={t.htmlLang}>
+    <html lang={TEXT[locale].htmlLang}>
+      <head>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@400;500;700&display=swap" />
+      </head>
       <body>
-        <header className="site-head">
-          <div className="shell">
-            <Link href={`/${locale}/offers`} className="brand">Offers<span>.</span></Link>
-            <nav className="regions" aria-label="Region">
-              {LOCALES.map((l) => (
-                <Link key={l} href={`/${l}/offers`} className="region" aria-current={l === locale ? "true" : undefined}>
-                  {TEXT[l].label}
-                </Link>
-              ))}
-            </nav>
-          </div>
-        </header>
-        <div className="notice"><div className="shell">{t.notice}</div></div>
+        <SiteHeader locale={locale} />
         {children}
-        <footer className="foot"><div className="shell">{t.foot}</div></footer>
+        <SiteFooter locale={locale} />
       </body>
     </html>
   );
