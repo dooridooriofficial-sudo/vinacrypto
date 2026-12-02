@@ -2,12 +2,12 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { CATEGORIES, LOCALES, TEXT, type Locale } from "@/lib/regions";
 import { CONTENT } from "@/lib/content";
-import { SITE_NAME } from "@/lib/site";
+import { LOGO_SPLIT, SITE_NAME } from "@/lib/site";
 import Nav, { type NavItem } from "./Nav";
 import Today from "./Today";
 
 export function Logo({ href, tagline }: { href: string; tagline: string }) {
-  const cut = SITE_NAME.length > 4 ? 4 : SITE_NAME.length; // "Coin" + "Chingu"
+  const cut = Math.min(LOGO_SPLIT, SITE_NAME.length);
   return (
     <Link href={href} className="logo-mark">
       <span className="logo-word">{SITE_NAME.slice(0, cut)}<em>{SITE_NAME.slice(cut)}</em></span>
