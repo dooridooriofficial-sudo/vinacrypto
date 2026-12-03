@@ -373,7 +373,7 @@ const SPOTS=[
  {id:'hall',x:.5,y:.4,label:'대법당',act:'들어가기',go:()=>tab('hall')},
  {id:'tower',x:.17,y:.5,label:'석탑',act:'탑돌이 한 바퀴',go:()=>{S.laps=(S.laps||0)+1;save();toast(`탑돌이 ${S.laps}바퀴째예요.`)}},
  {id:'pond',x:.8,y:.66,label:'연꽃 연못',act:'물고기 먹이 주기',go:()=>{ripple=performance.now();toast('잉어들이 모여들었어요.')}},
- {id:'bench',x:.2,y:.8,label:'쉼터 의자',act:'앉아서 쉬기',go:()=>{if(Y3.on&&!Y3.seated()){Y3.sit();toast('의자에 앉았어요. 걷기 시작하면 일어나요.');return}tab('med');toast('잠시 앉아 숨을 고르며 명상해 보세요.')}},
+ {id:'bench',x:.2,y:.8,label:'쉼터 의자',act:'앉아서 쉬기',go:()=>{if(Y3.on){if(Y3.seated()){Y3.standUp();toast('의자에서 일어났어요.')}else{Y3.sit();toast('의자에 앉았어요. 잠시 숨을 고르며 쉬어 가세요.')}return}tab('med');toast('잠시 앉아 숨을 고르며 명상해 보세요.')}},
  {id:'gate',x:.5,y:.93,label:'일주문',act:'캐릭터 바꾸기',go:()=>$('change').click()}
 ];
 let pos={x:.5,y:.88},goal=null,ripple=0,ymode='auto',near=null;
@@ -930,7 +930,7 @@ function loop(){
   labels.forEach(o=>{const q=pj(o.v);o.e.style.display=q.ok?'':'none';o.e.style.left=q.x+'px';o.e.style.top=q.y+'px'});
   // near spot
   let n=null;for(const s of SPOTS){const c=SP[s.id];if(c&&Math.hypot(st.x-c[0],st.z-c[1])<c[2]){n=s;break}}
-  const nk=n?n.id+(st.seat?'s':''):'';if(n!==near||nk!==st.nk){near=n;st.nk=nk;$('yact').hidden=!n;if(n){$('yactT').textContent=n.label;$('yactB').textContent=n.id==='bench'&&st.seat?'명상하기':n.act}}
+  const nk=n?n.id+(st.seat?'s':''):'';if(n!==near||nk!==st.nk){near=n;st.nk=nk;$('yact').hidden=!n;if(n){$('yactT').textContent=n.label;$('yactB').textContent=n.id==='bench'&&st.seat?'일어나기':n.act}}
   raf=requestAnimationFrame(loop);
 }
 const kick=()=>{if(!raf&&R)raf=requestAnimationFrame(loop)};
@@ -939,7 +939,7 @@ Y.sync=sync;
 Y.atHall=()=>{st.x=0;st.z=-6.8;st.goal=null;circle=null;st.rot=0;yaw=0;st.camX=0;st.camZ=st.z+8;if(me)me.rotation.y=0;kick()};
 Y.spawn=()=>{st.x=0;st.z=8.5;st.goal=null;circle=null;st.rot=Math.PI;yaw=0;st.camX=0;st.camZ=16.5;if(me)me.rotation.y=Math.PI;kick()};
 Y.setMe=id=>{if(!R)return;const p=me.position.clone(),r=me.rotation.y;scene.remove(me);me=H3.lib.CH3(id);me.position.copy(p);me.rotation.y=r;scene.add(me);meTag.innerHTML=`<i>나</i>${esc(C(id).name)}`;kick()};
-Y.seated=()=>!!st.seat;Y.state=()=>R?{x:st.x,z:st.z,r:me.rotation.y,bench:!!st.seat}:null;Y.sit=()=>{circle=null;st.goal=null;st.seat=true;kick()};
+Y.seated=()=>!!st.seat;Y.state=()=>R?{x:st.x,z:st.z,r:me.rotation.y,bench:!!st.seat}:null;Y.sit=()=>{circle=null;st.goal=null;st.seat=true;kick()};Y.standUp=()=>{if(!st.seat)return;st.seat=false;st.x=-8;st.z=10.9;st.rot=0;kick()};
 Y.spot=id=>{if(id==='tower'){const a=Math.atan2(st.z+4,st.x+9);circle={a,a0:a};kick()}};
 const start=()=>{build(H3.lib);Y.on=true;host.classList.add('y3');Y.setMe(S.char||'monk');Y.spawn();sync();new MutationObserver(kick).observe(host,{attributes:true,attributeFilter:['hidden']});new MutationObserver(kick).observe($('hall'),{attributes:true,attributeFilter:['hidden']});setInterval(()=>{if(!host.hidden)sync()},30000)};
 if(H3.lib)start();else (H3.onReady=H3.onReady||[]).push(start);
