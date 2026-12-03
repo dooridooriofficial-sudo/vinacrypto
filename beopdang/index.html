@@ -70,6 +70,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .chip[aria-pressed="true"]{background:#1f5e4a;color:#fff;border-color:#1f5e4a}
 .bset input[type=range]{flex:1;min-width:140px;accent-color:#1f5e4a}
 .hroom{position:absolute;left:max(5vw,16px);top:calc(12% + 52px);z-index:3;background:rgba(20,14,10,.72);color:#f3ece1;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px}
+.roomN.solo{background:rgba(120,60,30,.8)}
 .ptag{background:rgba(255,253,248,.8);font-weight:600;padding:4px 10px}
 .others div{position:absolute;aspect-ratio:120/140;transform:translateX(-50%);opacity:.92}
 .others svg{width:100%;height:100%;display:block;filter:brightness(.82) drop-shadow(0 4px 6px rgba(0,0,0,.3))}
@@ -526,8 +527,9 @@ const renderRoom=()=>{const c=C(S.char);const items=[`<div><div class="av" style
 if(S.char)enterHall();else showPick(cur);
 (async()=>{try{const db=await claude.use('db'),user=await claude.use('user');if(!db||!user)return;const uid=await user.id();if(!uid)return;cloud=db.doc('data/users/'+uid+'/beopdang');const snap=await cloud.get();if(snap.exists){const d=snap.data();let r=null;try{r=JSON.parse(d.s)}catch(e){}if(r&&(r.at||0)>=(S.at||0)){S=Object.assign(S,r);try{localStorage.setItem('beopdang',JSON.stringify(S))}catch(e){}if(S.char){enterHall()}else showPick(S.char||'monk')}setSync('내 계정에 저장돼요. 다른 컴퓨터나 휴대폰에서도 이어져요.')}else{setSync('내 계정에 저장돼요. 다른 컴퓨터나 휴대폰에서도 이어져요.');pushCloud()}}catch(e){setSync('기록은 이 기기에 저장돼요.')}})();
 if(!S.nick){const A=['느긋한','다정한','맑은','고요한','포근한','환한','잔잔한','따뜻한','조용한','밝은'],N=['구름','바람','연꽃','이슬','달빛','솔잎','물결','별빛','풍경','등불'];S.nick=A[Math.floor(Math.random()*A.length)]+' '+N[Math.floor(Math.random()*N.length)];save()}
-const roomCount=()=>{const n=ROOM.peers.filter(p=>!p.sameTab&&p.kind==='viewer').length;document.querySelectorAll('.roomN').forEach(el=>{el.hidden=!n;el.textContent=`지금 함께 ${n}명`})};
-(async()=>{try{const room=await claude.use('room');if(!room)return;ROOM.on=true;room.onPeers(ch=>{ROOM.peers=ch.peers;roomCount()},()=>{});let last='';
+const roomCount=()=>{const n=ROOM.peers.filter(p=>!p.sameTab&&p.kind==='viewer').length;document.querySelectorAll('.roomN').forEach(el=>{el.hidden=false;el.textContent=ROOM.on?`지금 접속 ${n+1}명 (나 포함)`:'나 혼자 보기 · 초대된 사람끼리만 서로 보여요';el.classList.toggle('solo',!ROOM.on)})};
+setTimeout(roomCount,12000);
+(async()=>{try{const room=await claude.use('room');if(!room){roomCount();return}ROOM.on=true;roomCount();room.onPeers(ch=>{ROOM.peers=ch.peers;roomCount()},()=>{});let last='';
 setInterval(()=>{if($('hall').hidden)return;const loc=!$('yard').hidden?'yard':'hall';const f=loc==='yard'?Y3.state:H3.state;const s=f?f():null;const o={char:S.char||'monk',nick:S.nick||'',loc:s?loc:'none',bow:ROOM.bow||0};if(s){o.x=+s.x.toFixed(2);o.z=+s.z.toFixed(2);o.r=+s.r.toFixed(2);o.seat=s.seat?1:0;o.bench=s.bench?1:0}const j=JSON.stringify(o);if(j!==last){last=j;room.presence(o).catch(()=>{})}},150)}catch(e){}})();
 var ROOM={on:false,peers:[],bow:0};
 var makePeerSync=function(scene,host,loc,CH3){const m=new Map();const slots=[[-1.9,5.6],[1.9,5.6],[-3.8,5.6],[3.8,5.6],[-5.7,5.6],[5.7,5.6],[-1.4,8.2],[1.4,8.2],[-3.3,8.2],[3.3,8.2]];
