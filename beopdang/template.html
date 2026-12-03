@@ -369,7 +369,7 @@ const SPOTS=[
  {id:'hall',x:.5,y:.4,label:'대법당',act:'들어가기',go:()=>tab('hall')},
  {id:'tower',x:.17,y:.5,label:'석탑',act:'탑돌이 한 바퀴',go:()=>{S.laps=(S.laps||0)+1;save();toast(`탑돌이 ${S.laps}바퀴째예요.`)}},
  {id:'pond',x:.8,y:.66,label:'연꽃 연못',act:'물고기 먹이 주기',go:()=>{ripple=performance.now();toast('잉어들이 모여들었어요.')}},
- {id:'bench',x:.2,y:.8,label:'쉼터 의자',act:'앉아서 쉬기',go:()=>{tab('med');toast('잠시 앉아 숨을 고르며 명상해 보세요.')}},
+ {id:'bench',x:.2,y:.8,label:'쉼터 의자',act:'앉아서 쉬기',go:()=>{if(Y3.on&&!Y3.seated()){Y3.sit();toast('의자에 앉았어요. 걷기 시작하면 일어나요.');return}tab('med');toast('잠시 앉아 숨을 고르며 명상해 보세요.')}},
  {id:'gate',x:.5,y:.93,label:'일주문',act:'캐릭터 바꾸기',go:()=>$('change').click()}
 ];
 let pos={x:.5,y:.88},goal=null,ripple=0,ymode='auto',near=null;
@@ -872,12 +872,13 @@ function loop(){
   // move
   let mv={x:0,z:0};const f=fwd(),rt={x:-f.z,z:f.x};
   if(keys.f){mv.x+=f.x;mv.z+=f.z}if(keys.b){mv.x-=f.x;mv.z-=f.z}if(keys.r){mv.x+=rt.x;mv.z+=rt.z}if(keys.l){mv.x-=rt.x;mv.z-=rt.z}
+  if(st.seat&&(mv.x||mv.z||st.goal)){st.seat=false;st.x=-8;st.z=10.9}
   if(circle){circle.a+=dt*.55;const tx=-9+Math.cos(circle.a)*2.7,tz=-4+Math.sin(circle.a)*2.7;mv={x:tx-st.x,z:tz-st.z};if(circle.a-circle.a0>Math.PI*2){circle=null;mv={x:0,z:0};toast('탑을 한 바퀴 돌았어요.')}}
   else if(!mv.x&&!mv.z&&st.goal){const dx=st.goal.x-st.x,dz=st.goal.z-st.z,d=Math.hypot(dx,dz);if(d<.06)st.goal=null;else mv={x:dx/d,z:dz/d}}
   const ml=Math.hypot(mv.x,mv.z);st.moving=ml>.001;
   if(st.moving){const sp=(circle?Math.min(ml/dt,3.4):3.6)*dt;const n=circle?{x:st.x+mv.x/ml*sp,z:st.z+mv.z/ml*sp}:clampPos(st.x+mv.x/ml*sp,st.z+mv.z/ml*sp);st.x=n.x;st.z=n.z;st.rot=Math.atan2(mv.x,mv.z)}
   let dr=st.rot-me.rotation.y;dr=Math.atan2(Math.sin(dr),Math.cos(dr));me.rotation.y+=dr*Math.min(1,dt*10);
-  const my=st.moving?Math.abs(Math.sin(t*11))*.08:0;me.position.set(st.x,my,st.z);me.userData.inner.rotation.set(0,0,st.moving?Math.sin(t*11)*.12:0);
+  const my=st.seat?.42:st.moving?Math.abs(Math.sin(t*11))*.08:0;if(st.seat){st.x=-8;st.z=9.62;st.rot=0;me.rotation.y=0}me.position.set(st.x,my,st.z);me.userData.inner.rotation.set(st.seat?-.08:0,0,st.moving?Math.sin(t*11)*.12:0);
   // lamp in hand
   const hx=st.x+Math.sin(me.rotation.y+.9)*.55,hz=st.z+Math.cos(me.rotation.y+.9)*.55;lampMesh.position.set(hx,.95+Math.sin(t*3)*.03,hz);lamp.position.set(hx,1.5,hz);
   // camera
@@ -891,7 +892,7 @@ function loop(){
   labels.forEach(o=>{const q=pj(o.v);o.e.style.display=q.ok?'':'none';o.e.style.left=q.x+'px';o.e.style.top=q.y+'px'});
   // near spot
   let n=null;for(const s of SPOTS){const c=SP[s.id];if(c&&Math.hypot(st.x-c[0],st.z-c[1])<c[2]){n=s;break}}
-  if(n!==near){near=n;$('yact').hidden=!n;if(n){$('yactT').textContent=n.label;$('yactB').textContent=n.act}}
+  const nk=n?n.id+(st.seat?'s':''):'';if(n!==near||nk!==st.nk){near=n;st.nk=nk;$('yact').hidden=!n;if(n){$('yactT').textContent=n.label;$('yactB').textContent=n.id==='bench'&&st.seat?'명상하기':n.act}}
   raf=requestAnimationFrame(loop);
 }
 const kick=()=>{if(!raf&&R)raf=requestAnimationFrame(loop)};
@@ -900,6 +901,7 @@ Y.sync=sync;
 Y.atHall=()=>{st.x=0;st.z=-6.8;st.goal=null;circle=null;st.rot=0;yaw=0;st.camX=0;st.camZ=st.z+8;if(me)me.rotation.y=0;kick()};
 Y.spawn=()=>{st.x=0;st.z=8.5;st.goal=null;circle=null;st.rot=Math.PI;yaw=0;st.camX=0;st.camZ=16.5;if(me)me.rotation.y=Math.PI;kick()};
 Y.setMe=id=>{if(!R)return;const p=me.position.clone(),r=me.rotation.y;scene.remove(me);me=H3.lib.CH3(id);me.position.copy(p);me.rotation.y=r;scene.add(me);meTag.innerHTML=`<i>나</i>${esc(C(id).name)}`;kick()};
+Y.seated=()=>!!st.seat;Y.sit=()=>{circle=null;st.goal=null;st.seat=true;kick()};
 Y.spot=id=>{if(id==='tower'){const a=Math.atan2(st.z+4,st.x+9);circle={a,a0:a};kick()}};
 const start=()=>{build(H3.lib);Y.on=true;host.classList.add('y3');Y.setMe(S.char||'monk');Y.spawn();sync();new MutationObserver(kick).observe(host,{attributes:true,attributeFilter:['hidden']});new MutationObserver(kick).observe($('hall'),{attributes:true,attributeFilter:['hidden']});setInterval(()=>{if(!host.hidden)sync()},30000)};
 if(H3.lib)start();else (H3.onReady=H3.onReady||[]).push(start);
