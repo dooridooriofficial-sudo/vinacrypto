@@ -186,7 +186,7 @@ input,textarea,select{font:16px "Noto Sans KR",sans-serif;padding:10px 12px;bord
     <button class="sexit" id="exitHall" type="button">← 법당 나가기</button>
     <button class="sstand" id="stand3" type="button">일어서서 걷기</button>
     <span class="roomN hroom" hidden></span>
-    <span class="hint3" id="hint3" hidden>바닥을 누르거나 방향키로 걸어요 · 화면을 끌면 둘러봐요</span>
+    <span class="hint3" id="hint3" hidden>바닥을 누르면 걷고, 빈 방석을 누르면 그 자리에 앉아요</span>
   </div>
   <div class="pad"><div class="in">
     <div class="bar">
@@ -530,7 +530,7 @@ if(!S.nick){const A=['느긋한','다정한','맑은','고요한','포근한','�
 const roomCount=()=>{const n=ROOM.peers.filter(p=>!p.sameTab&&p.kind==='viewer').length;document.querySelectorAll('.roomN').forEach(el=>{el.hidden=false;el.textContent=ROOM.on?`지금 접속 ${n+1}명 (나 포함)`:'나 혼자 보기 · 초대된 사람끼리만 서로 보여요';el.classList.toggle('solo',!ROOM.on)})};
 setTimeout(roomCount,12000);
 (async()=>{try{const room=await claude.use('room');if(!room){roomCount();return}ROOM.on=true;roomCount();room.onPeers(ch=>{ROOM.peers=ch.peers;roomCount()},()=>{});let last='';
-setInterval(()=>{if($('hall').hidden)return;const loc=!$('yard').hidden?'yard':'hall';const f=loc==='yard'?Y3.state:H3.state;const s=f?f():null;const o={char:S.char||'monk',nick:S.nick||'',loc:s?loc:'none',bow:ROOM.bow||0};if(s){o.x=+s.x.toFixed(2);o.z=+s.z.toFixed(2);o.r=+s.r.toFixed(2);o.seat=s.seat?1:0;o.bench=s.bench?1:0}const j=JSON.stringify(o);if(j!==last){last=j;room.presence(o).catch(()=>{})}},150)}catch(e){}})();
+setInterval(()=>{if($('hall').hidden)return;const loc=!$('yard').hidden?'yard':'hall';const f=loc==='yard'?Y3.state:H3.state;const s=f?f():null;const o={char:S.char||'monk',nick:S.nick||'',loc:s?loc:'none',bow:ROOM.bow||0};if(s){o.x=+s.x.toFixed(2);o.z=+s.z.toFixed(2);o.r=+s.r.toFixed(2);o.seat=s.seat?1:0;o.si=s.seat&&typeof s.si==='number'?s.si:-1;o.bench=s.bench?1:0}const j=JSON.stringify(o);if(j!==last){last=j;room.presence(o).catch(()=>{})}},150)}catch(e){}})();
 var ROOM={on:false,peers:[],bow:0};
 var makePeerSync=function(scene,host,loc,CH3){const m=new Map();const slots=[[-1.9,5.6],[1.9,5.6],[-3.8,5.6],[3.8,5.6],[-5.7,5.6],[5.7,5.6],[-1.4,8.2],[1.4,8.2],[-3.3,8.2],[3.3,8.2]];
  return (cam,dt,t)=>{const seen=new Set();let k=0;
@@ -539,7 +539,7 @@ var makePeerSync=function(scene,host,loc,CH3){const m=new Map();const slots=[[-1
    if(!e||e.ch!==ch){if(e){scene.remove(e.o);e.tag.remove()}const o=CH3(ch);o.position.set(s.x,0,s.z);scene.add(o);const tag=document.createElement('span');tag.className='mtag t3 ptag';host.appendChild(tag);e={o,tag,ch,bow:s.bow,bowT:-1,nick:''};m.set(p.peer,e)}
    const nick=(typeof s.nick==='string'?s.nick:'').replace(/[^\p{L}\p{N} ]/gu,'').slice(0,10)||'도반';const lab=nick+' · '+C(ch).name;if(lab!==e.nick){e.nick=lab;e.tag.textContent=lab}
    let tx=s.x,tz=s.z,tr=typeof s.r==='number'?s.r:Math.PI,ty=0;
-   if(loc==='hall'&&s.seat){const sl=slots[k++%slots.length];tx=sl[0];tz=sl[1];tr=Math.PI;ty=.14}
+   if(loc==='hall'&&s.seat){const sp=Number.isInteger(s.si)&&H3.seats&&H3.seats[s.si];const sl=sp||slots[k++%slots.length];tx=sl[0];tz=sl[1];tr=Math.PI;ty=.14}
    if(loc==='yard'&&s.bench){ty=.42}
    const o=e.o,dx=tx-o.position.x,dz=tz-o.position.z,d=Math.hypot(dx,dz);
    if(d>6){o.position.x=tx;o.position.z=tz}else{const f=Math.min(1,dt*8);o.position.x+=dx*f;o.position.z+=dz*f}
@@ -587,7 +587,7 @@ const rnd=(a,b)=>a+Math.random()*(b-a);
 
 let R,scene,cam,clock,me,meTag,crowd=[],flames=[],lanternMeshes=[],winMat,raf=0,meId='monk';
 let yaw=0,pitch=0,dragging=null,walkT=-1,bowT=-1,meBase={x:0,z:5.6};
-const st={x:0,z:5.6,stand:false,goal:null,sitAfter:false,face:'back',moving:false,lt:0,camX:0,camZ:12};
+const st={si:31,want:-1,x:0,z:5.6,stand:false,goal:null,sitAfter:false,face:'back',moving:false,lt:0,camX:0,camZ:12};
 const keys={};const PILLARS=[];[-7,7].forEach(x=>[-10,-4,2,8,13].forEach(z=>PILLARS.push([x,z])));
 const frontCache={};
 const frontTex=id=>{if(frontCache[id])return frontCache[id];const t=new THREE.Texture();const img=new Image();img.onload=()=>{const w=img.naturalWidth||240,h=img.naturalHeight||240,c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');g.drawImage(img,0,0,w,h);const d=g.getImageData(0,0,w,h),p=d.data;const ref=[p[0],p[1],p[2]];const seen=new Uint8Array(w*h),q=[];const near=i=>Math.abs(p[i*4]-ref[0])+Math.abs(p[i*4+1]-ref[1])+Math.abs(p[i*4+2]-ref[2])<48;for(let x=0;x<w;x++){q.push(x,(h-1)*w+x)}for(let y=0;y<h;y++){q.push(y*w,y*w+w-1)}while(q.length){const i=q.pop();if(seen[i]||!near(i))continue;seen[i]=1;p[i*4+3]=0;const x=i%w,y=(i-x)/w;if(x>0)q.push(i-1);if(x<w-1)q.push(i+1);if(y>0)q.push(i-w);if(y<h-1)q.push(i+w)}g.putImageData(d,0,0);t.image=c;t.userData={ar:w/h};t.needsUpdate=true};img.src=id==='monk'?'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(MONK):IMG[id];frontCache[id]=t;return t};
@@ -693,9 +693,9 @@ function build(){
   [-4.5,4.5].forEach(x=>[-10,-7,-4,-1].forEach(z=>{const m=new THREE.Mesh(lg,new THREE.MeshStandardMaterial({color:0xe9d6b0,emissive:0x2a1c0a,roughness:.6}));m.scale.y=1.2;m.position.set(x,6.6+rnd(-.3,.3),z);scene.add(m);const cord=new THREE.Mesh(new THREE.CylinderGeometry(.01,.01,2.6,4),new THREE.MeshBasicMaterial({color:0xd9a441}));cord.position.set(x,m.position.y+1.8,z);scene.add(cord);lanternMeshes.push(m)}));
   // cushions
   const cm=new THREE.MeshStandardMaterial({color:0x3d3a38,roughness:.9}),cg=new THREE.BoxGeometry(1.1,.14,.95);
-  const seats=[];for(let r=0;r<4;r++)for(let c=-3;c<=3;c++){const x=c*1.9+(r%2?.5:0),z=-5.5+r*2.6;seats.push([x,z])}
+  const seats=[];for(let r=0;r<4;r++)for(let c=-3;c<=3;c++){const x=c*1.9+(r%2?.5:0),z=-5.5+r*2.6;seats.push([x,z])}for(let c=-3;c<=3;c++)seats.push([c*1.9,5.6]);
   seats.forEach(([x,z])=>{const m=new THREE.Mesh(cg,cm);m.position.set(x,.07,z);m.receiveShadow=true;m.castShadow=true;scene.add(m)});
-  const mine=new THREE.Mesh(new THREE.BoxGeometry(1.3,.16,1.1),new THREE.MeshStandardMaterial({color:0xa8322a,roughness:.8}));mine.position.set(meBase.x,.08,meBase.z);mine.receiveShadow=true;scene.add(mine);
+  const mine=new THREE.Mesh(new THREE.BoxGeometry(1.3,.16,1.1),new THREE.MeshStandardMaterial({color:0xa8322a,roughness:.8}));mine.position.set(meBase.x,.08,meBase.z);mine.receiveShadow=true;scene.add(mine);H3.mine=mine;
   H3.seats=seats;H3.peerSync=makePeerSync(scene,host,'hall',CH3);
   // lights
   scene.add(new THREE.HemisphereLight(0xfff1dc,0x3a2416,.55));
@@ -711,7 +711,7 @@ function build(){
   el.addEventListener('pointerdown',e=>{dragging={x:e.clientX,y:e.clientY,yaw,pitch,t:performance.now(),moved:false};el.setPointerCapture(e.pointerId)});
   el.addEventListener('pointermove',e=>{if(!dragging)return;yaw=st.stand?dragging.yaw-(e.clientX-dragging.x)*.006:Math.max(-.6,Math.min(.6,dragging.yaw-(e.clientX-dragging.x)*.004));pitch=Math.max(-.15,Math.min(.25,dragging.pitch+(e.clientY-dragging.y)*.003))});
   const ray=new THREE.Raycaster(),plane=new THREE.Plane(new THREE.Vector3(0,1,0),0),hit=new THREE.Vector3();
-  el.addEventListener('pointerup',e=>{const d=dragging;dragging=null;if(!d)return;if(Math.hypot(e.clientX-d.x,e.clientY-d.y)>8||performance.now()-d.t>450)return;const r=el.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);if(ray.ray.intersectPlane(plane,hit)){standUp();st.goal=clampPos(hit.x,hit.z);st.sitAfter=false;kick()}});
+  el.addEventListener('pointerup',e=>{const d=dragging;dragging=null;if(!d)return;if(Math.hypot(e.clientX-d.x,e.clientY-d.y)>8||performance.now()-d.t>450)return;const r=el.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:-(e.clientY-r.top)/r.height*2+1},cam);if(ray.ray.intersectPlane(plane,hit)){const si=seatAt(hit.x,hit.z);if(si>=0){if(si===st.si&&!st.stand)return;if(seatTaken(si)){toast('다른 분이 앉아 계신 자리예요. 빈 방석을 골라 주세요.');return}standUp();goSeat(si);return}standUp();st.goal=clampPos(hit.x,hit.z);st.sitAfter=false;kick()}});
   addEventListener('keydown',e=>{if(host.hidden||$('hall').hidden||['INPUT','TEXTAREA'].includes(document.activeElement.tagName))return;const k={ArrowUp:'f',KeyW:'f',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r'}[e.code];if(!k)return;e.preventDefault();keys[k]=1;standUp();st.goal=null;kick()});
   addEventListener('keyup',e=>{const k={ArrowUp:'f',KeyW:'f',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r'}[e.code];if(k)keys[k]=0});
   addEventListener('blur',()=>{for(const k in keys)keys[k]=0});el.addEventListener('pointercancel',()=>dragging=null);
@@ -722,7 +722,7 @@ function size(){if(!R)return;const w=host.clientWidth,h=host.clientHeight;if(!w|
 function populate(){
   crowd.forEach(o=>scene.remove(o));crowd=[];
   const ids=Object.keys(BACK).filter(k=>k!==meId);
-  H3.seats.forEach(([x,z])=>{if(Math.abs(x-meBase.x)<1.2&&Math.abs(z-meBase.z)<1.5)return;if(Math.random()<.38)return;const o=CH3(ids[Math.floor(Math.random()*ids.length)]);o.position.set(x,.14,z);o.rotation.y=Math.PI+rnd(-.15,.15);o.scale.setScalar(.92);o.userData.ph=Math.random()*6;o.traverse(m=>{if(m.isMesh)m.castShadow=false});scene.add(o);crowd.push(o)});
+  H3.npc=new Set();H3.seats.forEach(([x,z],i)=>{if(i>=28||(i*37+5)%11>=4)return;H3.npc.add(i);const o=CH3(ids[Math.floor(Math.random()*ids.length)]);o.position.set(x,.14,z);o.rotation.y=Math.PI+rnd(-.15,.15);o.scale.setScalar(.92);o.userData.ph=Math.random()*6;o.traverse(m=>{if(m.isMesh)m.castShadow=false});scene.add(o);crowd.push(o)});
 }
 function sync(){
   if(!R)return;
@@ -743,7 +743,7 @@ function loop(){
   let mv={x:0,z:0};
   const f=fwd(),rt={x:-f.z,z:f.x};
   if(keys.f){mv.x+=f.x;mv.z+=f.z}if(keys.b){mv.x-=f.x;mv.z-=f.z}if(keys.r){mv.x+=rt.x;mv.z+=rt.z}if(keys.l){mv.x-=rt.x;mv.z-=rt.z}
-  if(!mv.x&&!mv.z&&st.goal){const dx=st.goal.x-st.x,dz=st.goal.z-st.z,d=Math.hypot(dx,dz);if(d<.06){st.x=st.goal.x;st.z=st.goal.z;st.goal=null;if(st.sitAfter){st.sitAfter=false;st.stand=false;setStandBtn()}}else{mv={x:dx/d,z:dz/d}}}
+  if(!mv.x&&!mv.z&&st.goal){const dx=st.goal.x-st.x,dz=st.goal.z-st.z,d=Math.hypot(dx,dz);if(d<.06){st.x=st.goal.x;st.z=st.goal.z;st.goal=null;if(st.sitAfter){st.sitAfter=false;if(seatTaken(st.want)){toast('방금 다른 분이 앉으셨어요. 다른 방석을 골라 주세요.')}else{takeSeat(st.want)}}}else{mv={x:dx/d,z:dz/d}}}
   const ml=Math.hypot(mv.x,mv.z);st.moving=ml>0;
   if(ml){const sp=3.4*dt;const n=clampPos(st.x+mv.x/ml*sp,st.z+mv.z/ml*sp);st.x=n.x;st.z=n.z;st.rot=Math.atan2(mv.x,mv.z)}
   else if(!st.stand)st.rot=Math.PI;
@@ -769,14 +769,20 @@ function loop(){
   raf=requestAnimationFrame(loop);
 }
 const setStandBtn=()=>{const b=$('stand3');if(b)b.textContent=st.stand?'방석에 앉기':'일어서서 걷기';const h=$('hint3');if(h)h.hidden=!st.stand};
-const standUp=()=>{if(st.stand)return;st.stand=true;walkT=-1;setStandBtn()};
-const sitDown=()=>{st.goal={x:meBase.x,z:meBase.z};st.sitAfter=true;kick()};
+const standUp=()=>{if(st.stand)return;st.stand=true;st.si=-1;walkT=-1;setStandBtn()};
+const seatAt=(x,z)=>{let b=-1,bd=.8;(H3.seats||[]).forEach(([sx,sz],i)=>{const d=Math.hypot(x-sx,z-sz);if(d<bd){bd=d;b=i}});return b};
+const seatTaken=i=>{if(i<0)return true;if(H3.npc&&H3.npc.has(i))return true;return ROOM.peers.some(p=>!p.sameTab&&p.kind==='viewer'&&p.presence&&p.presence.loc==='hall'&&p.presence.seat&&p.presence.si===i)};
+const freeSeat=(x,z)=>{let b=-1,bd=1e9;(H3.seats||[]).forEach(([sx,sz],i)=>{if(seatTaken(i))return;const d=Math.hypot(x-sx,z-sz)+(i>=28?0:.01);if(d<bd){bd=d;b=i}});return b};
+const takeSeat=i=>{const [x,z]=H3.seats[i];st.si=i;meBase={x,z};st.x=x;st.z=z;st.stand=false;if(H3.mine)H3.mine.position.set(x,.08,z);setStandBtn()};
+const goSeat=i=>{const [x,z]=H3.seats[i];st.want=i;st.goal={x,z};st.sitAfter=true;kick()};
+const sitDown=()=>{const i=freeSeat(st.x,st.z);if(i<0){toast('빈 방석이 없어요.');return}goSeat(i)};
 const kick=()=>{if(!raf&&R)raf=requestAnimationFrame(loop)};
 
 const H3o=window.H3;
 H3o.setMe=id=>{meId=id;if(!R)return;const p=me.position.clone(),r=me.rotation.y;scene.remove(me);me=CH3(id);me.position.copy(p);me.rotation.y=r;scene.add(me);meTag.innerHTML=`<i>나</i>${esc(C(id).name)}`;populate();sync();kick()};
-H3o.walk=()=>{if(!R)return;st.stand=false;st.goal=null;st.x=meBase.x;st.z=meBase.z;yaw=0;setStandBtn();walkT=clock.getElapsedTime();kick()};
-H3o.state=()=>R?{x:st.x,z:st.z,r:me.rotation.y,seat:!st.stand}:null;
+H3o.walk=()=>{if(!R)return;st.goal=null;{const i=freeSeat(0,5.6);if(i>=0)takeSeat(i)}st.stand=false;st.x=meBase.x;st.z=meBase.z;yaw=0;setStandBtn();walkT=clock.getElapsedTime();kick()};
+H3o.state=()=>R?{x:st.x,z:st.z,r:me.rotation.y,seat:!st.stand,si:st.stand?-1:st.si}:null;
+H3o.seatLost=()=>{if(!R||st.stand)return;st.stand=true;st.si=-1;setStandBtn();const i=freeSeat(st.x,st.z);if(i>=0)goSeat(i);toast('그 자리는 다른 분이 먼저 앉으셨어요. 옆 빈 방석으로 옮겨요.')};
 H3o.toggleStand=()=>{if(!R)return;if(st.stand)sitDown();else{standUp();kick()}};
 H3o.bow=()=>{if(!R)return;bowT=clock.getElapsedTime();kick()};
 H3o.sync=()=>{sync();size();kick()};
