@@ -7,6 +7,7 @@ export default function NewsCard({ a, big = false }: { a: Article; big?: boolean
   return (
     <article className={big ? "story big" : "story"}>
       <Link href={`/${a.locale}/news/${a.slug}`} className="story-link">
+        {a.image ? <img className="story-thumb" src={a.image} alt="" loading={big ? "eager" : "lazy"} /> : null}
         <div className="story-meta">
           <span className={`kind ${a.kind}`}>{n.kinds[a.kind]}</span>
           <time dateTime={a.date}>{formatDate(a.locale, a.date)}</time>

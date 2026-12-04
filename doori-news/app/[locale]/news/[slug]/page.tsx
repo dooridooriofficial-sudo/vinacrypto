@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${a.title} - ${SITE_NAME}`,
     description: a.excerpt,
     alternates: { canonical: `/${locale}/news/${slug}` },
-    openGraph: { type: "article", title: a.title, description: a.excerpt, publishedTime: a.date },
+    openGraph: { type: "article", title: a.title, description: a.excerpt, publishedTime: a.date, images: a.image ? [a.image] : undefined },
   };
 }
 
@@ -48,6 +48,7 @@ export default async function ArticlePage({ params }: Props) {
         </div>
         <h1>{a.title}</h1>
         <p className="article-lead">{a.excerpt}</p>
+        {a.image ? <img className="article-hero" src={a.image} alt="" /> : null}
         <div className="prose">
           {a.body.map((s, i) => (
             <section key={i}>

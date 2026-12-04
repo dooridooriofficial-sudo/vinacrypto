@@ -2,7 +2,7 @@ import Link from "next/link";
 import { TEXT, type Locale } from "@/lib/regions";
 import { KINDS, NEWS_TEXT } from "@/lib/news";
 import { CONTENT, INFO_PAGES } from "@/lib/content";
-import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site";
+import { AD_EMAIL, CONTACT_EMAIL, SITE_NAME, TELEGRAM_URL, X_URL } from "@/lib/site";
 import { Logo } from "./SiteHeader";
 
 export default function SiteFooter({ locale }: { locale?: Locale }) {
@@ -24,6 +24,14 @@ export default function SiteFooter({ locale }: { locale?: Locale }) {
           <h2>{c.footer.aboutH}</h2>
           <p>{c.footer.about}</p>
           <p>{c.footer.contact} <span className="email">{CONTACT_EMAIL}</span></p>
+          {AD_EMAIL ? <p>Ads: <span className="email">{AD_EMAIL}</span></p> : null}
+          {TELEGRAM_URL || X_URL ? (
+            <p className="social">
+              {TELEGRAM_URL ? <a href={TELEGRAM_URL} target="_blank" rel="noopener">Telegram</a> : null}
+              {TELEGRAM_URL && X_URL ? " · " : null}
+              {X_URL ? <a href={X_URL} target="_blank" rel="noopener">X</a> : null}
+            </p>
+          ) : null}
           <p className="legal">{t.foot}</p>
         </div>
         <div>

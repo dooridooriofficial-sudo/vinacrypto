@@ -14,6 +14,7 @@ export type Article = {
   excerpt: string; // 목록에 보이는 한두 줄 요약
   body: { h?: string; p: string[] }[];
   source?: { name: string; url: string }; // 뉴스 기사의 원문 출처
+  image?: string; // 썸네일 (16:9). public/thumbs/<slug>.jpg 에 넣고 "/thumbs/<slug>.jpg" 로 적는다. 만드는 법은 운영/썸네일가이드.md
 };
 
 type NewsText = {
