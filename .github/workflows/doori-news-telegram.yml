@@ -1,0 +1,32 @@
+# 도리 뉴스 → 텔레그램 알림
+# 상황실(발행인 전용 방): 모든 가지의 직원 업무 기록과 새 기사.
+# 공개 채널(베트남 독자): main 에 올라간 새 기사만.
+# 필요한 Secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_ROOM_CHAT_ID, TELEGRAM_PUBLIC_CHAT_ID (없으면 그쪽은 조용히 건너뜀)
+name: doori-news-telegram
+
+on:
+  push:
+    paths:
+      - "doori-news/lib/news.ts"
+      - "doori-news/운영/기록.md"
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 새 기사·업무 기록 보내기
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ROOM_CHAT_ID: ${{ secrets.TELEGRAM_ROOM_CHAT_ID }}
+          TELEGRAM_PUBLIC_CHAT_ID: ${{ github.ref == 'refs/heads/main' && secrets.TELEGRAM_PUBLIC_CHAT_ID || '' }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          DOORI_NEWS_URL: ${{ vars.DOORI_NEWS_URL }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then echo "TELEGRAM_BOT_TOKEN 없음 — 건너뜀"; exit 0; fi
+          # 새 가지의 첫 push 면 before 가 0000… 이라 main 과 비교한다
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then BEFORE=$(git merge-base origin/main "$AFTER" || git rev-list --max-parents=0 "$AFTER" | tail -1); fi
+          python3 doori-news/운영/telegram_notify.py "$BEFORE" "$AFTER"
