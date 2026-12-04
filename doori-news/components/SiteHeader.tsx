@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { CATEGORIES, LOCALES, TEXT, type Locale } from "@/lib/regions";
 import { CONTENT } from "@/lib/content";
 import { LOGO_SPLIT, SITE_NAME } from "@/lib/site";
+import { NEWS_TEXT } from "@/lib/news";
 import Nav, { type NavItem } from "./Nav";
 import Today from "./Today";
 
@@ -22,6 +23,7 @@ export default function SiteHeader({ locale }: { locale?: Locale }) {
   const t = locale ? TEXT[locale] : null;
   const items: NavItem[] = locale && c && t
     ? [
+        { href: `/${locale}/news`, label: NEWS_TEXT[locale].nav },
         { href: `/${locale}/offers`, label: c.navOffers },
         ...CATEGORIES.map((cat) => ({ href: `/${locale}/offers?category=${cat}`, label: t.cats[cat] })),
         { href: `/${locale}/about-us`, label: c.pages["about-us"].title },

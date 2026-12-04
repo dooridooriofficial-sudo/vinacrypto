@@ -5,6 +5,8 @@ import { CATEGORIES, DEFAULT_LOCALE, LOCALES, TEXT, isCategory, isLocale } from 
 import { offersFor } from "@/lib/offers";
 import { CONTENT } from "@/lib/content";
 import { SITE_NAME } from "@/lib/site";
+import { NEWS_TEXT, articlesFor } from "@/lib/news";
+import NewsCard from "@/components/NewsCard";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -92,6 +94,14 @@ export default async function OffersPage({ params, searchParams }: Props) {
       )}
 
       <p className="notice">{t.notice}</p>
+
+      {articlesFor(locale).length > 0 && (
+        <section className="home-news">
+          <div className="section-title"><span>{NEWS_TEXT[locale].latest}</span></div>
+          <div className="stories">{articlesFor(locale).slice(0, 3).map((a) => <NewsCard key={a.slug} a={a} />)}</div>
+          <p className="notice"><Link href={`/${locale}/news`}>{NEWS_TEXT[locale].more} ›</Link></p>
+        </section>
+      )}
     </main>
   );
 }
