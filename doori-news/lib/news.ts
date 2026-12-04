@@ -76,6 +76,8 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
   },
 };
 
+export const KINDS: Kind[] = ["news", "guide"];
+
 export const ARTICLES: Article[] = [
   {
     slug: "bitcoin-giam-duoi-53000-usd-lo-ngai-luong-tu",
@@ -264,7 +266,7 @@ export const ARTICLES: Article[] = [
       {
         h: "Trước khi đăng ký",
         p: [
-          "Kiểm tra thẻ có hỗ trợ người dùng ở Việt Nam hay không, cần xác minh danh tính (KYC) những gì, và tổng chi phí thực tế cho một lần mua hàng điển hình của bạn. So sánh các ưu đãi đang có tại mục Thẻ của DooriNews.",
+          "Kiểm tra thẻ có hỗ trợ người dùng ở Việt Nam hay không, cần xác minh danh tính (KYC) những gì, và tổng chi phí thực tế cho một lần mua hàng điển hình của bạn.",
         ],
       },
     ],

@@ -10,10 +10,10 @@ export default function ChooseRegion() {
       <SiteHeader />
       <main className="shell page">
         <h1>Choose your region</h1>
-        <p className="lead">Offers differ by country. Pick the page for where you live.</p>
+        <p className="lead">News differs by country. Pick the page for where you live.</p>
         <div className="choices">
           {LOCALES.map((l) => (
-            <Link key={l} href={`/${l}/offers`} className="choice">
+            <Link key={l} href={`/${l}/news`} className="choice">
               <strong>{TEXT[l].label}</strong>
               <small>/{l}/</small>
             </Link>

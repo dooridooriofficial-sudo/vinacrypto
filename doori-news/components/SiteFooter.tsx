@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { CATEGORIES, TEXT, type Locale } from "@/lib/regions";
+import { TEXT, type Locale } from "@/lib/regions";
+import { KINDS, NEWS_TEXT } from "@/lib/news";
 import { CONTENT, INFO_PAGES } from "@/lib/content";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site";
 import { Logo } from "./SiteHeader";
@@ -19,7 +20,7 @@ export default function SiteFooter({ locale }: { locale?: Locale }) {
     <footer className="footer">
       <div className="shell footer-cols">
         <div className="footer-about">
-          <Logo href={`/${locale}/offers`} tagline={c.tagline} />
+          <Logo href={`/${locale}/news`} tagline={c.tagline} />
           <h2>{c.footer.aboutH}</h2>
           <p>{c.footer.about}</p>
           <p>{c.footer.contact} <span className="email">{CONTACT_EMAIL}</span></p>
@@ -28,8 +29,8 @@ export default function SiteFooter({ locale }: { locale?: Locale }) {
         <div>
           <h2>{c.footer.catsH}</h2>
           <ul>
-            {CATEGORIES.map((cat) => (
-              <li key={cat}><Link href={`/${locale}/offers?category=${cat}`}>{t.cats[cat]}</Link></li>
+            {KINDS.map((k) => (
+              <li key={k}><Link href={`/${locale}/news?kind=${k}`}>{NEWS_TEXT[locale].kinds[k]}</Link></li>
             ))}
           </ul>
         </div>

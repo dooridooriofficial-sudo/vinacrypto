@@ -11,31 +11,27 @@ type Section = { h?: string; p: string };
 type Content = {
   tagline: string;
   home: string;
-  navOffers: string;
-  latest: string;
   pages: Record<InfoPage, { title: string; sections: Section[] }>;
   footer: { aboutH: string; about: string; catsH: string; companyH: string; contact: string; rights: string };
 };
 
 export const CONTENT: Record<Locale, Content> = {
   vi: {
-    tagline: "Ưu đãi crypto cho châu Á",
+    tagline: "Tin crypto cho châu Á",
     home: "Trang chủ",
-    navOffers: "Ưu đãi",
-    latest: "Ưu đãi mới nhất",
     pages: {
       "about-us": {
         title: "Giới thiệu",
         sections: [
-          { p: "DooriNews tổng hợp và so sánh ưu đãi thẻ crypto, sàn giao dịch và ví dành cho người dùng tại Việt Nam, Nhật Bản và Đài Loan." },
-          { p: "Chúng tôi nhận hoa hồng từ một số đối tác khi bạn đăng ký qua liên kết trên trang. Điều này không làm thay đổi chi phí của bạn." },
+          { p: "DooriNews là trang tin crypto dành cho người đọc tại Việt Nam, Nhật Bản và Đài Loan. Chúng tôi đưa tin thị trường, chính sách và công nghệ blockchain, kèm hướng dẫn dễ hiểu cho người mới." },
+          { p: "Mỗi bài tin đều ghi rõ nguồn. Phần \"Góc nhìn DooriNews\" là ý kiến của ban biên tập và được tách riêng khỏi phần tin." },
         ],
       },
       "contact-us": {
         title: "Liên hệ",
         sections: [
-          { h: "Hợp tác và quảng cáo", p: "Nếu bạn muốn đăng ưu đãi, hợp tác tiếp thị liên kết hoặc quảng cáo trên DooriNews, vui lòng liên hệ qua {email}." },
-          { h: "Báo lỗi thông tin", p: "Điều kiện ưu đãi có thể thay đổi. Nếu bạn thấy thông tin chưa chính xác hoặc đã hết hạn, hãy cho chúng tôi biết qua cùng địa chỉ email." },
+          { h: "Gửi tin và hợp tác", p: "Nếu bạn có tin muốn chia sẻ, muốn hợp tác nội dung hoặc quảng cáo trên DooriNews, vui lòng liên hệ qua {email}." },
+          { h: "Báo lỗi thông tin", p: "Nếu bạn thấy thông tin trong bài chưa chính xác, hãy cho chúng tôi biết qua cùng địa chỉ email. Chúng tôi sẽ kiểm tra và cập nhật." },
           { h: "Bản quyền", p: "Nếu bạn là chủ sở hữu bản quyền và cho rằng nội dung trên trang vi phạm quyền của mình, vui lòng liên hệ để chúng tôi xử lý." },
         ],
       },
@@ -43,38 +39,36 @@ export const CONTENT: Record<Locale, Content> = {
         title: "Miễn trừ trách nhiệm",
         sections: [
           { p: "Nội dung trên DooriNews chỉ nhằm mục đích cung cấp thông tin và không phải là lời khuyên đầu tư, tài chính hay pháp lý." },
-          { p: "Tài sản mã hóa có rủi ro cao. Hãy tự tìm hiểu và kiểm tra điều kiện trên trang chính thức của nhà cung cấp trước khi đăng ký." },
-          { p: "Trang này có chứa liên kết tiếp thị. Chúng tôi có thể nhận hoa hồng khi bạn đăng ký qua các liên kết đó." },
+          { p: "Tài sản mã hóa có rủi ro cao. Hãy tự tìm hiểu kỹ và chỉ sử dụng dịch vụ hợp pháp tại nơi bạn sinh sống." },
+          { p: "Phần \"Góc nhìn DooriNews\" là ý kiến riêng của ban biên tập, không phải khuyến nghị mua hay bán bất kỳ tài sản nào." },
         ],
       },
     },
     footer: {
       aboutH: "Về chúng tôi",
-      about: "DooriNews tổng hợp và so sánh ưu đãi thẻ crypto, sàn giao dịch và ví dành cho người dùng tại Việt Nam, Nhật Bản và Đài Loan.",
-      catsH: "Danh mục",
-      companyH: "Công ty",
+      about: "DooriNews đưa tin crypto, chính sách và hướng dẫn dễ hiểu cho người đọc tại Việt Nam, Nhật Bản và Đài Loan.",
+      catsH: "Chuyên mục",
+      companyH: "Thông tin",
       contact: "Liên hệ:",
       rights: "Bảo lưu mọi quyền.",
     },
   },
   ja: {
-    tagline: "アジア向け暗号資産オファー",
+    tagline: "アジアの暗号資産ニュース",
     home: "ホーム",
-    navOffers: "オファー",
-    latest: "最新のオファー",
     pages: {
       "about-us": {
         title: "運営者情報",
         sections: [
-          { p: "DooriNewsは、ベトナム・日本・台湾のユーザー向けに、暗号資産カード・取引所・ウォレットのキャンペーンを比較・紹介するサイトです。" },
-          { p: "当サイトは、掲載リンク経由でお申し込みがあった場合に、提携先から報酬を受け取ることがあります。これによりお客様の費用が変わることはありません。" },
+          { p: "DooriNewsは、ベトナム・日本・台湾の読者向けに、暗号資産の市場・政策・技術ニュースとわかりやすいガイドを届けるサイトです。" },
+          { p: "ニュース記事には必ず出典を記載します。「DooriNewsの視点」は編集部の意見であり、ニュース本文とは分けて掲載しています。" },
         ],
       },
       "contact-us": {
         title: "お問い合わせ",
         sections: [
-          { h: "提携・広告掲載について", p: "オファーの掲載、アフィリエイト提携、広告掲載をご希望の方は {email} までご連絡ください。" },
-          { h: "掲載情報の誤りについて", p: "キャンペーンの条件は変更される場合があります。情報に誤りや期限切れがありましたら、同じメールアドレスまでお知らせください。" },
+          { h: "情報提供・提携について", p: "ニュースのご提供、コンテンツ提携、広告掲載をご希望の方は {email} までご連絡ください。" },
+          { h: "掲載情報の誤りについて", p: "記事の内容に誤りがありましたら、同じメールアドレスまでお知らせください。確認のうえ更新いたします。" },
           { h: "著作権について", p: "著作権者の方で、当サイトの内容が権利を侵害しているとお考えの場合は、ご連絡いただければ速やかに対応いたします。" },
         ],
       },
@@ -82,14 +76,14 @@ export const CONTENT: Record<Locale, Content> = {
         title: "免責事項",
         sections: [
           { p: "当サイトの内容は情報提供のみを目的としており、投資・金融・法律に関する助言ではありません。" },
-          { p: "暗号資産は価格変動リスクの高い資産です。お申し込みの前に、必ず各事業者の公式サイトで最新の条件をご確認ください。" },
-          { p: "当サイトにはアフィリエイト広告が含まれます。リンク経由のお申し込みにより、当サイトが報酬を受け取る場合があります。" },
+          { p: "暗号資産は価格変動リスクの高い資産です。ご自身で十分に調べたうえでご判断ください。" },
+          { p: "「DooriNewsの視点」は編集部の意見であり、特定の資産の売買を推奨するものではありません。" },
         ],
       },
     },
     footer: {
       aboutH: "当サイトについて",
-      about: "DooriNewsは、ベトナム・日本・台湾のユーザー向けに、暗号資産カード・取引所・ウォレットのキャンペーンを比較・紹介するサイトです。",
+      about: "DooriNewsは、ベトナム・日本・台湾の読者向けに暗号資産ニュースとガイドを届けるサイトです。",
       catsH: "カテゴリ",
       companyH: "サイト情報",
       contact: "お問い合わせ:",
@@ -97,23 +91,21 @@ export const CONTENT: Record<Locale, Content> = {
     },
   },
   "zh-tw": {
-    tagline: "亞洲加密貨幣優惠",
+    tagline: "亞洲加密貨幣新聞",
     home: "首頁",
-    navOffers: "優惠",
-    latest: "最新優惠",
     pages: {
       "about-us": {
         title: "關於我們",
         sections: [
-          { p: "DooriNews 為越南、日本與台灣的用戶整理並比較加密貨幣卡片、交易所與錢包的優惠活動。" },
-          { p: "當您透過本站連結完成申請時，我們可能會從合作夥伴獲得佣金，這不會增加您的費用。" },
+          { p: "DooriNews 為越南、日本與台灣的讀者提供加密貨幣市場、政策與技術新聞，以及易懂的入門指南。" },
+          { p: "每則新聞都會註明來源。「DooriNews 觀點」為編輯部意見，與新聞內容分開呈現。" },
         ],
       },
       "contact-us": {
         title: "聯絡我們",
         sections: [
-          { h: "合作與廣告", p: "如需刊登優惠、洽談聯盟行銷合作或廣告，請來信 {email}。" },
-          { h: "資訊更正", p: "優惠條件可能隨時變動。若您發現資訊有誤或已過期，請透過同一信箱告訴我們。" },
+          { h: "爆料與合作", p: "如需提供新聞、洽談內容合作或廣告，請來信 {email}。" },
+          { h: "資訊更正", p: "若您發現文章資訊有誤，請透過同一信箱告訴我們，我們會查證並更新。" },
           { h: "著作權", p: "若您是著作權人，並認為本站內容侵害您的權利，請與我們聯絡，我們將儘速處理。" },
         ],
       },
@@ -121,14 +113,14 @@ export const CONTENT: Record<Locale, Content> = {
         title: "免責聲明",
         sections: [
           { p: "本站內容僅供資訊參考，不構成投資、財務或法律建議。" },
-          { p: "加密資產風險較高。申請前請務必至各業者官方網站確認最新條件。" },
-          { p: "本站包含合作連結。當您透過這些連結申請時，我們可能會獲得佣金。" },
+          { p: "加密資產風險較高，請自行充分研究後再做決定。" },
+          { p: "「DooriNews 觀點」為編輯部個人意見，並非買賣任何資產的建議。" },
         ],
       },
     },
     footer: {
       aboutH: "關於我們",
-      about: "DooriNews 為越南、日本與台灣的用戶整理並比較加密貨幣卡片、交易所與錢包的優惠活動。",
+      about: "DooriNews 為越南、日本與台灣的讀者提供加密貨幣新聞與入門指南。",
       catsH: "分類",
       companyH: "網站資訊",
       contact: "聯絡信箱：",

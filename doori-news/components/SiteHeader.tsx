@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Suspense } from "react";
-import { CATEGORIES, LOCALES, TEXT, type Locale } from "@/lib/regions";
+import { LOCALES, TEXT, type Locale } from "@/lib/regions";
 import { CONTENT } from "@/lib/content";
 import { LOGO_SPLIT, SITE_NAME } from "@/lib/site";
-import { NEWS_TEXT } from "@/lib/news";
+import { KINDS, NEWS_TEXT } from "@/lib/news";
 import Nav, { type NavItem } from "./Nav";
 import Today from "./Today";
 
@@ -21,11 +21,11 @@ export function Logo({ href, tagline }: { href: string; tagline: string }) {
 export default function SiteHeader({ locale }: { locale?: Locale }) {
   const c = locale ? CONTENT[locale] : null;
   const t = locale ? TEXT[locale] : null;
-  const items: NavItem[] = locale && c && t
+  const n = locale ? NEWS_TEXT[locale] : null;
+  const items: NavItem[] = locale && c && n
     ? [
-        { href: `/${locale}/news`, label: NEWS_TEXT[locale].nav },
-        { href: `/${locale}/offers`, label: c.navOffers },
-        ...CATEGORIES.map((cat) => ({ href: `/${locale}/offers?category=${cat}`, label: t.cats[cat] })),
+        { href: `/${locale}/news`, label: c.home },
+        ...KINDS.map((k) => ({ href: `/${locale}/news?kind=${k}`, label: n.kinds[k] })),
         { href: `/${locale}/about-us`, label: c.pages["about-us"].title },
         { href: `/${locale}/contact-us`, label: c.pages["contact-us"].title },
       ]
@@ -37,7 +37,7 @@ export default function SiteHeader({ locale }: { locale?: Locale }) {
           <Today lang={t?.htmlLang ?? "en"} />
           <div className="regions">
             {LOCALES.map((l) => (
-              <Link key={l} href={`/${l}/offers`} aria-current={l === locale ? "true" : undefined}>
+              <Link key={l} href={`/${l}/news`} aria-current={l === locale ? "true" : undefined}>
                 {TEXT[l].label}
               </Link>
             ))}
@@ -45,7 +45,7 @@ export default function SiteHeader({ locale }: { locale?: Locale }) {
         </div>
       </div>
       <div className="shell masthead">
-        <Logo href={locale ? `/${locale}/offers` : "/?choose"} tagline={c?.tagline ?? "Crypto offers for Asia"} />
+        <Logo href={locale ? `/${locale}/news` : "/?choose"} tagline={c?.tagline ?? "Crypto news for Asia"} />
       </div>
       {items.length > 0 && (
         <div className="navbar">

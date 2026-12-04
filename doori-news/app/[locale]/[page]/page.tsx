@@ -34,7 +34,7 @@ export default async function InfoPageView({ params }: Props) {
   return (
     <main className="shell page">
       <div className="crumbs">
-        <Link href={`/${locale}/offers`}>{c.home}</Link> › <span>{doc.title}</span>
+        <Link href={`/${locale}/news`}>{c.home}</Link> › <span>{doc.title}</span>
       </div>
       <h1>{doc.title}</h1>
       <div className="prose">

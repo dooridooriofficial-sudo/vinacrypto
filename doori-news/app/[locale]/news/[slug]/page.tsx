@@ -38,7 +38,7 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <main className="shell page">
       <div className="crumbs">
-        <Link href={`/${locale}/offers`}>{CONTENT[locale].home}</Link> › <Link href={`/${locale}/news`}>{n.nav}</Link> › <span>{n.kinds[a.kind]}</span>
+        <Link href={`/${locale}/news`}>{CONTENT[locale].home}</Link> › <Link href={`/${locale}/news?kind=${a.kind}`}>{n.kinds[a.kind]}</Link>
       </div>
       <article className="article">
         <div className="story-meta">

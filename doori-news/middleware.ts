@@ -17,7 +17,7 @@ export function middleware(req: NextRequest) {
     // 호스팅이 붙여 주는 접속 국가 코드 (Vercel / Cloudflare)
     const country = req.headers.get("x-vercel-ip-country") ?? req.headers.get("cf-ipcountry") ?? "";
     const locale = isLocale(saved) ? saved : COUNTRY_TO_LOCALE[country.toUpperCase()] ?? DEFAULT_LOCALE;
-    return NextResponse.redirect(new URL(`/${locale}/offers`, req.url));
+    return NextResponse.redirect(new URL(`/${locale}/news`, req.url));
   }
 
   // 나라별 페이지를 열면 그 지역을 기억해 둡니다.
