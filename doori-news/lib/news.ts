@@ -78,6 +78,121 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "bitcoin-giam-duoi-53000-usd-lo-ngai-luong-tu",
+    locale: "vi",
+    date: "2026-12-04",
+    kind: "news",
+    title: "Bitcoin rơi dưới 53.000 USD: lo ngại máy tính lượng tử, dòng tiền rút khỏi ETF và áp lực lãi suất",
+    excerpt: "Ngày 3/12, Bitcoin giảm hơn 10% trong một phiên, xuống vùng thấp nhất khoảng hai năm. Ba lực kéo giá xuống cùng lúc.",
+    body: [
+      {
+        p: [
+          "Ngày 3/12/2026, giá Bitcoin giảm hơn 10% trong một phiên và có lúc xuống dưới 53.000 USD. Một số nguồn dữ liệu ghi nhận mức đáy trong phiên gần 51.000 USD. Đây là vùng giá thấp nhất trong khoảng hai năm, và Bitcoin hiện thấp hơn hơn một nửa so với đỉnh khoảng 126.000 USD hồi tháng 10/2025.",
+        ],
+      },
+      {
+        h: "Lực kéo thứ nhất: lo ngại máy tính lượng tử",
+        p: [
+          "Cơ quan An ninh Quốc gia Mỹ (NSA) phát hành khuyến cáo an ninh mạng, kêu gọi các tổ chức sớm chuyển sang mật mã hậu lượng tử, tức loại mã hóa chống được máy tính lượng tử trong tương lai. Thị trường lo rằng chữ ký giao dịch của Bitcoin cũng sẽ phải nâng cấp.",
+          "Tuy vậy, các cơ quan Mỹ không hề nói chữ ký của Bitcoin đã bị phá. Một số sàn lớn cũng cho biết chưa có bằng chứng mật mã của Bitcoin bị bẻ khóa. Theo CoinDesk, các nhà phát triển Bitcoin Core cam kết sớm đưa ra đề xuất xử lý vấn đề lượng tử, và giá đã hồi lên khỏi vùng đáy sau thông tin này.",
+        ],
+      },
+      {
+        h: "Lực kéo thứ hai: tiền rút khỏi quỹ ETF",
+        p: [
+          "Các quỹ ETF Bitcoin giao ngay tại Mỹ vừa trải qua tháng 11 tệ nhất từ trước đến nay, với khoảng 6,2 tỷ USD bị rút ròng. Dòng tiền rút ra vẫn tiếp tục trong những ngày đầu tháng 12.",
+        ],
+      },
+      {
+        h: "Lực kéo thứ ba: kỳ vọng tăng lãi suất",
+        p: [
+          "Giới giao dịch ngày càng tin rằng Cục Dự trữ Liên bang Mỹ (Fed) có thể tăng lãi suất trong cuộc họp tới. Lãi suất cao thường khiến dòng tiền rời khỏi tài sản rủi ro như crypto. Cú giảm còn kích hoạt khoảng 1,8 tỷ USD lệnh bị thanh lý trên toàn thị trường.",
+        ],
+      },
+      {
+        h: "Góc nhìn DooriNews",
+        p: [
+          "Ba lực trên có bản chất khác nhau. Lãi suất và dòng tiền ETF là chuyện chu kỳ, sẽ đổi chiều khi chính sách đổi. Lượng tử là chuyện công nghệ, và câu hỏi thật sự không phải \"Bitcoin có bị phá không\" mà là \"mạng lưới nâng cấp nhanh đến đâu\". Phản ứng của các nhà phát triển trong vài tháng tới sẽ đáng theo dõi hơn giá trong vài ngày tới.",
+          "Với người dùng tại Việt Nam: khi thị trường biến động mạnh, tránh dùng đòn bẩy, và kiểm tra lại tài sản đang nằm ở đâu (trên sàn hay trong ví của chính mình).",
+        ],
+      },
+    ],
+    source: { name: "FXStreet, CoinDesk, IG (3/12/2026)", url: "https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-breaks-below-55-000-amid-rate-hike-and-quantum-jitters-202612030939" },
+  },
+  {
+    slug: "tu-1-12-dich-vu-tai-san-ma-hoa-vao-dien-phong-chong-rua-tien",
+    locale: "vi",
+    date: "2026-12-04",
+    kind: "news",
+    title: "Từ 1/12, dịch vụ tài sản mã hóa phải báo cáo giao dịch đáng ngờ: những hành vi nào dễ bị chú ý",
+    excerpt: "Luật Phòng, chống rửa tiền sửa đổi có hiệu lực từ 1/12/2026, lần đầu đưa dịch vụ tài sản mã hóa vào diện phải báo cáo, kèm 15 dấu hiệu đáng ngờ.",
+    body: [
+      {
+        p: [
+          "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống rửa tiền được Quốc hội thông qua ngày 24/8 và có hiệu lực từ 1/12/2026. Điểm mới đáng chú ý là \"dịch vụ tài sản mã hóa\" được đưa vào nhóm đối tượng phải báo cáo giao dịch đáng ngờ, cùng với 15 dấu hiệu nhận diện dành riêng cho lĩnh vực này.",
+        ],
+      },
+      {
+        h: "Những nhóm dấu hiệu chính",
+        p: [
+          "Chia nhỏ giao dịch: tách một khoản lớn thành nhiều khoản nhỏ để thấp hơn ngưỡng phải xác minh khách hàng hoặc ngưỡng báo cáo.",
+          "Nạp rồi rút ngay: nạp, giao dịch và rút tài sản liên tục trong thời gian ngắn, không khớp với hồ sơ của khách hàng.",
+          "Che giấu nguồn gốc: dùng đồng coin tăng cường ẩn danh hoặc dịch vụ trộn giao dịch (mixer).",
+          "Đối tác rủi ro: chuyển tài sản đến nhà cung cấp ở nơi rủi ro cao, hoặc qua nhà cung cấp chưa được đăng ký, cấp phép.",
+          "Liên quan lừa đảo: giao dịch với ví hoặc nhà cung cấp từng bị cảnh báo liên quan lừa đảo, cờ bạc trực tuyến, tống tiền hoặc tài sản bị đánh cắp.",
+        ],
+      },
+      {
+        h: "Có dấu hiệu chưa phải là phạm tội",
+        p: [
+          "Các bài phân tích đều nhấn mạnh: một giao dịch có dấu hiệu đáng ngờ không có nghĩa là đã rửa tiền. Đây là tín hiệu để nhà cung cấp dịch vụ xem xét và báo cáo, không phải kết luận.",
+        ],
+      },
+      {
+        h: "Góc nhìn DooriNews",
+        p: [
+          "Việt Nam đang đi đúng trình tự của các thị trường crypto đã trưởng thành: cấp phép sàn trước, rồi siết dòng tiền. Với người dùng bình thường, thay đổi lớn nhất là thói quen: chia nhỏ lệnh để \"né\" hay gửi tiền qua nền tảng không phép giờ đây chính là thứ dễ bị chú ý nhất.",
+          "Cách an toàn: giao dịch qua nơi hợp pháp, giữ lịch sử nạp rút rõ ràng, và tránh nhận coin từ ví lạ.",
+        ],
+      },
+    ],
+    source: { name: "VnExpress", url: "https://vnexpress.net/nhung-dau-hieu-nao-bi-coi-la-dang-ngo-trong-giao-dich-tai-san-ma-hoa-5112657.html" },
+  },
+  {
+    slug: "thong-tu-165-cong-bo-thong-tin-tai-san-ma-hoa-tu-18-12",
+    locale: "vi",
+    date: "2026-12-04",
+    kind: "news",
+    title: "Từ 18/12, sàn tài sản mã hóa phải công bố trước 7 ngày khi đưa coin mới vào giao dịch",
+    excerpt: "Thông tư 165/2026/TT-BTC quy định chế độ báo cáo và công bố thông tin trên thị trường tài sản mã hóa thí điểm: song ngữ, dữ liệu giao dịch hằng ngày, báo cáo sự cố trong 24 giờ.",
+    body: [
+      {
+        p: [
+          "Bộ Tài chính ban hành Thông tư 165/2026/TT-BTC ngày 31/10/2026, có hiệu lực từ 18/12/2026. Thông tư hướng dẫn việc báo cáo và công bố thông tin trên thị trường tài sản mã hóa thí điểm theo Nghị quyết 05/2025/NQ-CP.",
+        ],
+      },
+      {
+        h: "Những điểm chính",
+        p: [
+          "Công bố trước 7 ngày: trước khi đưa một tài sản mã hóa vào giao dịch, tổ chức cung cấp dịch vụ phải công bố trên trang web ít nhất 7 ngày.",
+          "Song ngữ: thông tin công bố phải bằng tiếng Việt và tiếng Anh, chính xác, kịp thời và không gây hiểu nhầm.",
+          "Dữ liệu giao dịch: công bố số loại tài sản được giao dịch, biến động giá, số lệnh và khối lượng mua bán của ngày giao dịch trước.",
+          "Sự cố công nghệ: sự cố ảnh hưởng đến khách hàng phải báo cáo trong 24 giờ.",
+          "Lưu trữ: báo cáo và tài liệu công bố phải lưu ít nhất 10 năm.",
+          "Với tổ chức phát hành: sách trắng (white paper) phải công bố trước khi chào bán, và mọi thay đổi phải công bố trong 24 giờ.",
+        ],
+      },
+      {
+        h: "Góc nhìn DooriNews",
+        p: [
+          "Quy tắc 7 ngày đáng chú ý nhất. Ở nhiều sàn quốc tế, coin mới được niêm yết gần như bất ngờ, tạo ra những cú tăng giá chớp nhoáng mà người dùng nhỏ thường mua ở đỉnh. Thông báo trước một tuần giúp mọi người có thời gian đọc sách trắng trước khi bỏ tiền.",
+          "Khi các sàn được cấp phép bắt đầu hoạt động, người dùng nên tập thói quen đọc mục công bố thông tin của sàn trước khi mua một đồng coin mới.",
+        ],
+      },
+    ],
+    source: { name: "LuatVietnam", url: "https://luatvietnam.vn/tin-van-ban-moi/thong-tu-165-2026-tt-btc-tu-18-12-2026-dua-tai-san-ma-hoa-vao-giao-dich-phai-cong-bo-thong-tin-truoc-it-nhat-7-ngay-186-115055-article.html" },
+  },
+  {
     slug: "vi-nong-va-vi-lanh",
     locale: "vi",
     date: "2026-12-04",

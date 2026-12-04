@@ -50,7 +50,7 @@ export default function SiteHeader({ locale }: { locale?: Locale }) {
       {items.length > 0 && (
         <div className="navbar">
           <div className="shell">
-            <Suspense fallback={<nav className="nav" />}>
+            <Suspense fallback={<nav className="nav" aria-label="Main">{items.map((it) => <Link key={it.href} href={it.href}>{it.label}</Link>)}</nav>}>
               <Nav items={items} />
             </Suspense>
           </div>
