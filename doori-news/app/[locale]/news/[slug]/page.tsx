@@ -6,6 +6,7 @@ import { ARTICLES, NEWS_TEXT, articlesFor, findArticle, formatDate } from "@/lib
 import { CONTENT } from "@/lib/content";
 import { SITE_NAME } from "@/lib/site";
 import NewsCard from "@/components/NewsCard";
+import AdSlot from "@/components/AdSlot";
 
 // 기사 한 편: /vi/news/<slug>. 내용은 lib/news.ts 에 있습니다.
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -49,9 +50,11 @@ export default async function ArticlePage({ params }: Props) {
         <h1>{a.title}</h1>
         <p className="article-lead">{a.excerpt}</p>
         {a.image ? <img className="article-hero" src={a.image} alt="" /> : null}
+        <AdSlot place="article-top" locale={locale} />
         <div className="prose">
           {a.body.map((s, i) => (
             <section key={i}>
+              {i === 2 ? <AdSlot place="article-inline" locale={locale} /> : null}
               {s.h ? <h2>{s.h}</h2> : null}
               {s.p.map((p, j) => <p key={j}>{p}</p>)}
             </section>

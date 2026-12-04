@@ -5,6 +5,7 @@ import { DEFAULT_LOCALE, LOCALES, TEXT, isLocale } from "@/lib/regions";
 import { KINDS, NEWS_TEXT, articlesFor, type Kind } from "@/lib/news";
 import { SITE_NAME } from "@/lib/site";
 import NewsCard from "@/components/NewsCard";
+import AdSlot from "@/components/AdSlot";
 
 // 기사 목록: /vi/news, 종류별 /vi/news?kind=guide
 type Props = { params: Promise<{ locale: string }>; searchParams: Promise<{ kind?: string }> };
@@ -56,6 +57,7 @@ export default async function NewsPage({ params, searchParams }: Props) {
       ) : (
         <>
           <NewsCard a={first} big />
+          <AdSlot place="list-inline" locale={locale} />
           {rest.length > 0 && (
             <>
               <div className="section-title"><span>{n.latest}</span></div>
