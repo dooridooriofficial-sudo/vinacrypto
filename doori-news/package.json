@@ -1,5 +1,5 @@
 {
-  "name": "crypto-offers",
+  "name": "doori-news",
   "private": true,
   "scripts": {
     "dev": "next dev",
