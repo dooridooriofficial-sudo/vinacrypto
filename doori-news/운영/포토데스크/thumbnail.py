@@ -44,13 +44,13 @@ NAVY = (8, 14, 32)
 MOOD_COL = {"up": (46, 204, 113), "down": (231, 76, 60), "flat": GOLD}
 
 GPT_PROMPT = (
-    "Premium editorial background image for a crypto news thumbnail, 16:9.\n"
+    "Thumbnail background illustration for a Vietnamese crypto news video, 16:9.\n"
     "Scene: {scene}.\n"
-    "Style: cinematic lighting, deep black and navy tones, gold and emerald green accents, "
-    "high-end 3D render or photoreal, glossy metal and glass reflections, shallow depth of field.\n"
-    "Composition: main subject on the RIGHT half of the frame; the LEFT half must be dark, calm and empty "
-    "(a headline will be placed there).\n"
-    "No text, no letters, no numbers, no real people's faces, no real company logos."
+    "Style: vibrant, slightly cartoonish high-detail digital illustration (semi-3D, glossy), dense dramatic collage: "
+    "shiny crypto coins, gold, glowing charts, flags or city skyline as fits the scene, strong rim lighting, saturated colors.\n"
+    "Composition: all important elements in the TOP 55% and on the RIGHT side; the bottom 40% fades to dark/black "
+    "(three lines of headline text will be placed there).\n"
+    "No text, no letters, no numbers, no real people, no real company logos."
 )
 
 
@@ -94,7 +94,7 @@ def gpt_background(scene: str):
     return img.crop((x, y, x + W, y + H))
 
 
-def default_background(ticker: str, mood: str):
+def default_background(ticker: str, mood: str, person: bool = False):
     """GPT 가 없을 때: 남색 바탕 + 빛망울 + 오른쪽 캔들 차트 + 큰 코인 실루엣."""
     rnd = random.Random(ticker + mood)
     col = MOOD_COL.get(mood, GOLD)
@@ -134,7 +134,7 @@ def default_background(ticker: str, mood: str):
         price = max(120, min(H - 120, c))
     img.paste(chart.filter(ImageFilter.GaussianBlur(1.2)), (0, 0), chart)
 
-    if not ticker:  # 코인 기사가 아니면 코인 없이 차트·빛망울만
+    if not ticker or person:  # 코인 기사가 아니거나 인물이 오른쪽에 서면 큰 코인은 빼고(작은 코인 배지는 compose 에서)
         return img
     # 큰 금빛 코인 (오른쪽, 빛나는 3D 느낌)
     cx, cy, r = 1250, 430, 250
@@ -202,7 +202,7 @@ def pill(d, x, y, text, f, fill, fg, outline=None):
     return box[2]
 
 
-def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
+def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str, person=None):
     img = bg.convert("RGB")
     # 왼쪽 어둡게 (글자 자리)
     shade = Image.new("L", (W, 1))
@@ -217,6 +217,8 @@ def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
         vig.putpixel((0, y), int(170 * max(0.0, (y / H - 0.62) / 0.38)))
     img = Image.composite(Image.new("RGB", (W, H), (2, 4, 10)), img, vig.resize((W, H)))
 
+    if person is not None:
+        img = place_person(img, person, ticker, mood)
     d = ImageDraw.Draw(img)
     X = 88
     # 분류 띠 + 코인 띠
@@ -236,8 +238,8 @@ def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
 
     # 제목: 굵은 압축 글꼴(Anton) 대문자, 검은 테두리, 최대 3줄 (베트남 유튜브식 크게)
     title = title.upper()
-    maxw = 900
-    for size in (150, 136, 122, 110, 98, 88):
+    maxw = 860
+    for size in (175, 160, 146, 132, 118, 104, 92):
         ft = font("anton", size)
         lines = wrap_title(d, title, ft, maxw)
         if len(lines) <= 3 and len(lines) * size * 1.12 <= 520:
@@ -245,15 +247,30 @@ def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
     lh = int(size * 1.12)
     y0 = 165 + (H - 130 - 165 - lh * len(lines)) // 2  # 띠와 DooriNews 사이 가운데
     d.rectangle([X - 30, y0 + 10, X - 22, y0 + lh * len(lines) - 14], fill=GOLD)
+    box_col = {"up": (22, 150, 60), "down": (214, 32, 39)}.get(mood)  # 강조어 띠 색 (평이면 노란 글자만)
     for i, line in enumerate(lines):
+        # 1) 강조 띠: 오름=초록, 내림=빨강 기울어진 띠 위에 흰 글자 (베트남 인기 썸네일 방식)
+        if box_col:
+            x = X
+            for j, word in enumerate(line):
+                for k, (text, hl) in enumerate(word):
+                    seg = text + (" " if k == len(word) - 1 and j < len(line) - 1 else "")
+                    tw = d.textlength(text, font=ft)
+                    if hl:
+                        cap = d.textbbox((0, 0), "H", font=ft)  # 대문자 높이에 맞춤
+                        top, bot = y0 + i * lh + cap[1] - size * 0.07, y0 + i * lh + cap[3] + size * 0.07
+                        sl = size * 0.12
+                        d.polygon([(x - 16 + sl, top), (x + tw + 16 + sl, top), (x + tw + 16, bot), (x - 16, bot)], fill=box_col)
+                    x += d.textlength(seg, font=ft)
+        # 2) 글자
         x = X
         for j, word in enumerate(line):
             for k, (text, hl) in enumerate(word):
                 if k == len(word) - 1 and j < len(line) - 1:
                     text += " "
+                col = WHITE if (box_col or not hl) else (255, 214, 10)
                 d.text((x + 6, y0 + i * lh + 8), text, font=ft, fill=(0, 0, 0))  # 그림자
-                d.text((x, y0 + i * lh), text, font=ft, fill=(255, 214, 10) if hl else WHITE,
-                       stroke_width=max(4, size // 28), stroke_fill=(0, 0, 0))
+                d.text((x, y0 + i * lh), text, font=ft, fill=col, stroke_width=max(4, size // 28), stroke_fill=(0, 0, 0))
                 x += d.textlength(text, font=ft)
 
     # DooriNews 표시 + 날짜
@@ -264,6 +281,94 @@ def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
     # 바닥 초록 줄
     d.rectangle([0, H - 12, W, H], fill=GREEN)
     d.rectangle([0, H - 12, 360, H], fill=GOLD)
+    return img
+
+
+POSE_FOR_MOOD = {"down": ["soc", "lo"], "up": ["vui", "soc"], "flat": ["nghi", "vui"]}
+
+
+def pick_person(arg: str, mood: str, slug: str):
+    """--person: none | auto | 파일 경로. auto 는 인물/<자세>.png 중 방향에 맞는 것 (없으면 인물 없이)."""
+    if arg == "none":
+        return None
+    if arg != "auto":
+        return Image.open(arg).convert("RGBA")
+    folder = os.path.join(HERE, "인물")
+    poses = [p for p in POSE_FOR_MOOD.get(mood, ["nghi"]) if os.path.exists(os.path.join(folder, f"{p}.png"))]
+    if not poses:
+        return None
+    pose = poses[sum(map(ord, slug)) % len(poses)]  # 같은 방향이어도 기사마다 번갈아
+    return Image.open(os.path.join(folder, f"{pose}.png")).convert("RGBA")
+
+
+def place_person(img, person, ticker: str, mood: str):
+    """오른쪽에 인물(배경 없는 PNG)을 세우고, 뒤에 빛 테두리, 어깨 옆에 작은 코인 배지."""
+    ph = 860
+    person = person.resize((round(person.width * ph / person.height), ph), Image.LANCZOS)
+    px = min(W - person.width + 40, 1290 - person.width // 2)
+    py = H - 12 - ph
+    rim = Image.new("RGB", (W, H), MOOD_COL.get(mood, GOLD))
+    a = Image.new("L", (W, H), 0)
+    a.paste(person.getchannel("A"), (px, py))
+    img = Image.composite(rim, img, a.filter(ImageFilter.GaussianBlur(22)).point(lambda v: min(255, int(v * 1.4))))
+    if ticker:  # 작은 코인 배지
+        d = ImageDraw.Draw(img)
+        cx, cy, r = px - 30, 260, 105  # 인물 왼쪽 위 (제목과 안 겹치게)
+        d.ellipse([cx - r + 6, cy - r + 10, cx + r + 6, cy + r + 10], fill=(90, 60, 8))
+        for k in range(r, 0, -2):
+            t = k / r
+            d.ellipse([cx - k, cy - k - int((1 - t) * 20), cx + k, cy + k - int((1 - t) * 20)],
+                      fill=(int(255 - 60 * t), int(222 - 75 * t), int(110 - 80 * t)))
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 240, 170), width=5)
+        f = font("anton", 72 if len(ticker) <= 3 else 52)
+        tw = d.textlength(ticker, font=f)
+        d.text((cx - tw / 2, cy - 52), ticker, font=f, fill=(255, 248, 215), stroke_width=2, stroke_fill=(120, 80, 10))
+    img.paste(person, (px, py), person)
+    return img
+
+
+ARK_COLORS = [(255, 255, 255), (57, 230, 80), (255, 214, 10)]  # 1줄 흰색, 2줄 초록, 3줄 노랑 (도리아크 방식)
+
+
+def compose_ark(bg, lines3, tag: str, ticker: str, mood: str, date: str, person=None):
+    """도리아크 채널식: 위는 그림, 아래 절반은 검정, 굵은 3줄 제목(흰·초록·노랑), 오른쪽 인물/마스코트."""
+    img = bg.convert("RGB")
+    # 아래쪽 검정 그라데이션 (글자 자리)
+    g = Image.new("L", (1, H))
+    for y in range(H):
+        g.putpixel((0, y), int(255 * min(1.0, max(0.0, (y / H - 0.28) / 0.30)) ** 0.9))
+    img = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), img, g.resize((W, H)))
+    if person is not None:
+        img = place_person(img, person, ticker, mood)
+    d = ImageDraw.Draw(img)
+
+    # 왼쪽 위: DooriNews 표시 + 분류 띠
+    fp = font(800, 30)
+    d.rounded_rectangle([40, 34, 40 + d.textlength("DooriNews", font=fp) + 64, 88], radius=12, fill=(0, 0, 0))
+    d.ellipse([56, 49, 80, 73], fill=GREEN)
+    d.text((92, 40), "DooriNews", font=fp, fill=WHITE)
+    tx = 40 + d.textlength("DooriNews", font=fp) + 80
+    pill(d, tx, 36, tag.upper(), font(700, 28), GREEN, WHITE)
+
+    # 3줄 제목: 줄마다 따로 크기 맞춤 (최대 폭 안에서 가장 크게)
+    maxw = 1080 if person is not None else 1480
+    y = H - 60
+    sizes = []
+    for line in lines3:
+        for size in (150, 138, 126, 116, 106, 96, 88, 80, 72):
+            if d.textlength(line, font=font(800, size)) <= maxw:
+                break
+        sizes.append(size)
+    common = min(sizes)  # 세 줄 크기를 비슷하게
+    sizes = [min(s_, int(common * 1.15)) for s_ in sizes]
+    heights = [int(s_ * 1.22) for s_ in sizes]
+    y = H - 40 - sum(heights)
+    for i, line in enumerate(lines3):
+        ft = font(800, sizes[i])
+        col = ARK_COLORS[i % 3]
+        d.text((58 + 6, y + 8), line, font=ft, fill=(0, 0, 0), stroke_width=sizes[i] // 12, stroke_fill=(0, 0, 0))
+        d.text((58, y), line, font=ft, fill=col, stroke_width=sizes[i] // 14, stroke_fill=(0, 0, 0))
+        y += heights[i]
     return img
 
 
@@ -283,23 +388,28 @@ def save(img, slug: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
-    ap.add_argument("--title", required=True)
+    ap.add_argument("--title", default="", help="v3 틀: 한 줄 제목, [강조]")
+    ap.add_argument("--lines", default="", help="도리아크 틀(기본): '1줄|2줄|3줄' 흰·초록·노랑")
+    ap.add_argument("--style", choices=["ark", "v3"], default="ark")
     ap.add_argument("--tag", default="TIN NÓNG")
     ap.add_argument("--ticker", default="")
     ap.add_argument("--mood", choices=["up", "down", "flat"], default="flat")
     ap.add_argument("--scene", default="")
     ap.add_argument("--date", default=datetime.date.today().strftime("%d.%m.%Y"))
     ap.add_argument("--no-gpt", action="store_true")
+    ap.add_argument("--person", default="auto", help="none | auto (인물/<자세>.png) | PNG 경로")
     a = ap.parse_args()
 
+    person = pick_person(a.person, a.mood, a.slug)
     bg, code = None, 3
     if a.scene and not a.no_gpt:
         bg = gpt_background(a.scene)
         code = 0 if bg is not None else 3
     if bg is None:
-        bg = default_background(a.ticker, a.mood)
+        bg = default_background(a.ticker, a.mood, person is not None)
     try:
-        print(("GPT 배경: " if code == 0 else "기본 배경: ") + save(compose(bg, a.title, a.tag, a.ticker, a.mood, a.date), a.slug))
+        print(("GPT 배경: " if code == 0 else "기본 배경: ") + save(compose_ark(bg, [x.strip().upper() for x in a.lines.split("|") if x.strip()][:3], a.tag, a.ticker, a.mood, a.date, person)
+               if a.style == "ark" else compose(bg, a.title, a.tag, a.ticker, a.mood, a.date, person), a.slug))
         return code
     except Exception as e:
         print(f"썸네일 실패: {e}")
