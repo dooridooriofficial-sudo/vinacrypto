@@ -18,9 +18,17 @@ export type Article = {
   coins?: string[]; // 기사 끝 코인 티커 칩
   author?: keyof typeof DESKS; // 기자 데스크 (기사 끝 기자 상자)
   breaking?: boolean; // 속보 표시
+  tier?: "main" | "sub"; // 비우면 자동: 다루는 코인(MAIN_COINS)이 coins 에 있으면 메인, 아니면 서브
   source?: { name: string; url: string }; // 뉴스 기사의 원문 출처
   image?: string; // 썸네일 (16:9). public/thumbs/<slug>.jpg 에 넣고 "/thumbs/<slug>.jpg" 로 적는다. 만드는 법은 운영/썸네일가이드.md
 };
+
+// 메인 기사 = 도리 뉴스가 다루는 코인 기사 (발행인 2026-12-06). 나머지 일반 기사는 서브.
+export const MAIN_COINS = ["XRP", "XLM", "HBAR", "SHIB", "BTC", "BCH", "TRX", "BNB", "ETC"];
+export function isMain(a: Article): boolean {
+  if (a.tier) return a.tier === "main";
+  return a.kind === "news" && (a.coins ?? []).some((c) => MAIN_COINS.includes(c));
+}
 
 // 기사 끝 기자 상자 (블루밍비트식). 사람 이름 대신 데스크 이름.
 export const DESKS = {
@@ -42,6 +50,8 @@ type NewsText = {
   byline: string;
   note: string; // 기사 끝 안내
   summary: string; // 맨 위 요약 상자 제목
+  mainNews: string; // 메인 기사 칸
+  subNews: string; // 서브(일반) 기사 칸
   breaking: string; // 속보
 };
 
@@ -49,6 +59,8 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
   vi: {
     nav: "Tin tức",
     summary: "Tóm tắt nhanh",
+    mainNews: "Tin coin chính",
+    subNews: "Tin khác",
     breaking: "Tin nhanh",
     title: "Tin tức và hướng dẫn crypto",
     sub: "Tin crypto quan trọng và hướng dẫn dễ hiểu cho người dùng tại Việt Nam.",
@@ -65,6 +77,8 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
   ja: {
     nav: "ニュース",
     summary: "かんたん要約",
+    mainNews: "主要コインニュース",
+    subNews: "その他のニュース",
     breaking: "速報",
     title: "暗号資産ニュースとガイド",
     sub: "日本の利用者向けの暗号資産ニュースとわかりやすいガイド。",
@@ -81,6 +95,8 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
   "zh-tw": {
     nav: "新聞",
     summary: "快速摘要",
+    mainNews: "主要幣種新聞",
+    subNews: "其他新聞",
     breaking: "快訊",
     title: "加密貨幣新聞與指南",
     sub: "給台灣用戶的加密貨幣新聞與易懂指南。",

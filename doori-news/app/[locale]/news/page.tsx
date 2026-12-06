@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { DEFAULT_LOCALE, LOCALES, TEXT, isLocale } from "@/lib/regions";
-import { KINDS, NEWS_TEXT, articlesFor, type Kind } from "@/lib/news";
+import { KINDS, NEWS_TEXT, articlesFor, formatDate, isMain, type Kind } from "@/lib/news";
 import { SITE_NAME } from "@/lib/site";
 import NewsCard from "@/components/NewsCard";
 import AdSlot from "@/components/AdSlot";
@@ -33,7 +33,11 @@ export default async function NewsPage({ params, searchParams }: Props) {
   const all = articlesFor(locale);
   const shown = active === "all" ? all : all.filter((a) => a.kind === active);
   const count = (k: string) => (k === "all" ? all.length : all.filter((a) => a.kind === k).length);
-  const [first, ...rest] = shown;
+  // 메인 = 다루는 코인 기사, 서브 = 일반 기사 (발행인 2026-12-06)
+  const main = shown.filter(isMain);
+  const sub = shown.filter((a) => !isMain(a));
+  const [first, ...rest] = main.length ? main : sub;
+  const subList = main.length ? sub : [];
 
   return (
     <main className="shell page">
@@ -60,8 +64,24 @@ export default async function NewsPage({ params, searchParams }: Props) {
           <AdSlot place="list-inline" locale={locale} />
           {rest.length > 0 && (
             <>
-              <div className="section-title"><span>{n.latest}</span></div>
+              <div className="section-title"><span>{main.length ? n.mainNews : n.latest}</span></div>
               <div className="stories">{rest.map((a) => <NewsCard key={a.slug} a={a} />)}</div>
+            </>
+          )}
+          {subList.length > 0 && (
+            <>
+              <div className="section-title sub"><span>{n.subNews}</span></div>
+              <ul className="sub-list">
+                {subList.map((a) => (
+                  <li key={a.slug}>
+                    <Link href={`/${locale}/news/${a.slug}`}>
+                      <span className={`kind ${a.kind}`}>{n.kinds[a.kind]}</span>
+                      <span className="sub-title">{a.title}</span>
+                      <time dateTime={a.date}>{formatDate(locale, a.date)}</time>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </>
           )}
         </>
