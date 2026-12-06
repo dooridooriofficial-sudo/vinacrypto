@@ -135,62 +135,65 @@ def default_background(ticker: str, mood: str, person: bool = False):
         price = max(120, min(H - 120, c))
     img.paste(chart.filter(ImageFilter.GaussianBlur(1.2)), (0, 0), chart)
 
-    if not ticker or person:  # 코인 기사가 아니거나 인물이 오른쪽에 서면 큰 코인은 빼고(작은 코인 배지는 compose 에서)
+    if not ticker or person:  # 코인 기사가 아니거나 인물 사진이 오른쪽에 서면 큰 로고는 빼고
         return img
-    # 큰 코인: 진짜 로고(코인게코)가 있으면 로고 메달, 없으면 금빛 코인에 기호
-    cx, cy, r = 1260, 320, 215  # 제목(아래)과 안 겹치게 위쪽
-    logo_medal(img, ticker, cx, cy, r)
-    d = ImageDraw.Draw(img)
-    if mood == "down":  # 빨간 하락 화살표
-        d.polygon([(1490, 420), (1580, 420), (1535, 540)], fill=MOOD_COL["down"])
-        d.rectangle([1518, 320, 1552, 425], fill=MOOD_COL["down"])
-    elif mood == "up":
-        d.polygon([(1490, 260), (1580, 260), (1535, 140)], fill=MOOD_COL["up"])
-        d.rectangle([1518, 255, 1552, 360], fill=MOOD_COL["up"])
-    return img
+    return img  # 큰 로고는 compose_ark 에서 어둠 위에 얹는다 (가려지지 않게)
 
 
-def logo_medal(img, ticker: str, cx: int, cy: int, r: int):
-    """빛나는 메달 위에 진짜 코인 로고. 로고를 못 받으면 금빛 코인에 기호 글자."""
+def big_logo(img, ticker: str, cx: int, cy: int, size: int):
+    """오른쪽 큰 로고: 메달 틀 없이 로고 자체 + 뒤쪽 부드러운 빛 + 아래 그림자 (자연스럽게 떠 있는 느낌)."""
+    logo = _logo(ticker)
+    if logo is None:
+        logo = _ticker_coin(ticker, size)
+    lg = logo.resize((size, size), Image.LANCZOS)
+    a = lg.getchannel("A")
+    glow = Image.new("L", (W, H), 0)
+    glow.paste(a.resize((int(size * 1.5),) * 2), (cx - int(size * 0.75), cy - int(size * 0.75)))
+    img.paste(_avg_color(lg), (0, 0), glow.filter(ImageFilter.GaussianBlur(90)).point(lambda v: int(v * 0.55)))
+    sh = Image.new("L", (W, H), 0)
+    sh.paste(a, (cx - size // 2 + 14, cy - size // 2 + 22))
+    img.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(18)).point(lambda v: int(v * 0.6)))
+    img.paste(lg, (cx - size // 2, cy - size // 2), lg)
+
+
+def _logo(ticker: str):
     try:
         from sources import coin_logo
-        logo = coin_logo(ticker)
+        return coin_logo(ticker)
     except Exception:
-        logo = None
-    glow = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(glow).ellipse([cx - r - 90, cy - r - 90, cx + r + 90, cy + r + 90], fill=200)
-    img.paste((150, 110, 20), (0, 0), glow.filter(ImageFilter.GaussianBlur(70)))
-    d = ImageDraw.Draw(img)
-    d.ellipse([cx - r + 12, cy - r + 20, cx + r + 12, cy + r + 20], fill=(70, 48, 6))  # 두께
-    for k in range(r, 0, -2):  # 금빛 테두리 → 안쪽은 진한 남색 유리
-        t = k / r
-        if t > 0.86:
-            col = (int(255 - 40 * (1 - t) * 6), int(220 - 50 * (1 - t) * 6), int(110 - 60 * (1 - t) * 6))
-        else:
-            col = (int(14 + 30 * t), int(22 + 34 * t), int(48 + 60 * t))
-        d.ellipse([cx - k, cy - k, cx + k, cy + k], fill=col)
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 240, 170), width=6)
-    # 유리 반사
-    hl = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(hl).ellipse([cx - r * 0.7, cy - r * 0.8, cx + r * 0.5, cy - r * 0.1], fill=60)
-    img.paste((255, 255, 255), (0, 0), hl.filter(ImageFilter.GaussianBlur(30)))
-    if logo is not None:
-        size = int(r * 1.25)
-        lg = logo.resize((size, size), Image.LANCZOS)
-        shadow = Image.new("L", (W, H), 0)
-        shadow.paste(lg.getchannel("A"), (cx - size // 2 + 8, cy - size // 2 + 10))
-        img.paste((0, 0, 0), (0, 0), shadow.filter(ImageFilter.GaussianBlur(8)))
-        img.paste(lg, (cx - size // 2, cy - size // 2), lg)
-    else:
-        f = font("anton", int(r * 0.68) if len(ticker) <= 3 else int(r * 0.48))
-        tw = d.textlength(ticker, font=f)
-        d.text((cx - tw / 2, cy - r * 0.5), ticker, font=f, fill=(255, 220, 90), stroke_width=4, stroke_fill=(60, 40, 5))
+        return None
+
+
+def _ticker_coin(ticker: str, size: int):
+    """로고를 못 받았을 때: 금빛 원에 기호 글자."""
+    c = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    d = ImageDraw.Draw(c)
+    d.ellipse([0, 0, size - 1, size - 1], fill=(240, 190, 60, 255))
+    f = font("anton", int(size * (0.34 if len(ticker) <= 3 else 0.24)))
+    tw = d.textlength(ticker, font=f)
+    d.text(((size - tw) / 2, size * 0.27), ticker, font=f, fill=(70, 45, 5))
+    return c
+
+
+def _avg_color(lg):
+    px = [(r, g, b) for r, g, b, a in [lg.resize((40, 40)).getpixel((i % 40, i // 40)) for i in range(1600)] if a > 128]
+    if not px:
+        return GOLD
+    c = tuple(sum(p[i] for p in px) // len(px) for i in range(3))
+    if max(c) < 90:  # 검은·회색 로고면 은은한 흰빛
+        return (200, 210, 230)
+    return c
+
+
+def _smooth(t: float) -> float:
+    t = min(1.0, max(0.0, t))
+    return t * t * (3 - 2 * t)
 
 
 def place_photo(img, photo, credit: str, mood: str):
-    """기사 속 인물의 실제 사진을 오른쪽에: 얼굴 찾아 세로로 자르고, 왼쪽·아래를 어둠으로 녹임, 출처 표시."""
-    pw, ph = 760, H
-    fx, fy, fw, fh = None, None, None, None
+    """기사 속 인물의 실제 사진: 같은 사진을 흐리게 깔아 화면 전체를 채우고, 오른쪽에 선명한 얼굴을
+    넓고 부드러운 녹임으로 얹는다 (중간에 툭 끊기는 경계 없음). 출처는 오른쪽 아래."""
+    fx = None
     try:
         import cv2
         import numpy as np
@@ -204,30 +207,85 @@ def place_photo(img, photo, credit: str, mood: str):
     if fx is None:  # 얼굴을 못 찾으면 가운데 위쪽
         fw = fh = int(min(photo.size) * 0.35)
         fx, fy = (photo.width - fw) // 2, int(photo.height * 0.18)
-    # 얼굴이 세로 자르기의 위 35% 쯤, 얼굴 폭이 자르기 폭의 40% 쯤
-    cw = min(photo.width, int(fw / 0.40))
+
+    # (1) 바탕: 같은 사진을 화면 가득 → 크게 흐리고 어둡게 (색감만 남김)
+    sc = max(W / photo.width, H / photo.height)
+    full = photo.resize((int(photo.width * sc) + 1, int(photo.height * sc) + 1), Image.LANCZOS)
+    cx = int((fx + fw / 2) * sc)
+    x0 = max(0, min(full.width - W, cx - int(W * 0.72)))
+    back = full.crop((x0, 0, x0 + W, H)).filter(ImageFilter.GaussianBlur(28))
+    back = Image.blend(back, Image.new("RGB", (W, H), (6, 10, 24)), 0.55)
+    img = Image.blend(img, back, 0.85)
+
+    # (2) 선명한 인물: 얼굴이 위 38% 쯤, 얼굴 폭이 자르기 폭의 30% 쯤
+    pw, ph = 1000, H
+    cw = min(photo.width, int(fw / 0.30))
     ch = min(photo.height, int(cw * ph / pw))
     cw = int(ch * pw / ph)
     x0 = max(0, min(photo.width - cw, fx + fw // 2 - cw // 2))
-    y0 = max(0, min(photo.height - ch, fy + fh // 2 - int(ch * 0.33)))
+    y0 = max(0, min(photo.height - ch, fy + fh // 2 - int(ch * 0.36)))
     crop = photo.crop((x0, y0, x0 + cw, y0 + ch)).resize((pw, ph), Image.LANCZOS)
-    mask = Image.new("L", (pw, ph), 255)
-    md = ImageDraw.Draw(mask)
-    for x in range(260):  # 왼쪽 녹임
-        md.line([(x, 0), (x, ph)], fill=int(255 * (x / 260) ** 1.6))
-    m2 = Image.new("L", (pw, ph), 255)
-    m2d = ImageDraw.Draw(m2)
-    for y in range(ph - 260, ph):  # 아래 녹임
-        m2d.line([(0, y), (pw, y)], fill=int(255 * ((ph - y) / 260) ** 1.2))
-    from PIL import ImageChops
-    mask = ImageChops.multiply(mask, m2)
-    img.paste(crop, (W - pw, 0), mask)
-    # 방향 색 빛줄 (사진 왼쪽 가장자리)
+    col = Image.new("L", (pw, 1))
+    for x in range(pw):  # 왼쪽 45% 에 걸쳐 천천히 녹임
+        col.putpixel((x, 0), int(255 * _smooth(x / (pw * 0.45))))
+    img.paste(crop, (W - pw, 0), col.resize((pw, ph)))
+
+    return img
+
+
+def draw_credit(img, credit: str):
     d = ImageDraw.Draw(img)
-    if credit:
-        fc = font(500, 18)
-        tw = d.textlength(credit, font=fc)
-        d.text((W - tw - 18, H - 34), credit, font=fc, fill=(220, 220, 220), stroke_width=2, stroke_fill=(0, 0, 0))
+    fc = font(500, 18)
+    tw = d.textlength(credit, font=fc)
+    d.text((W - tw - 18, H - 34), credit, font=fc, fill=(210, 210, 210), stroke_width=2, stroke_fill=(0, 0, 0))
+
+
+def shade(img):
+    """글자 자리 어둡게: 아래는 천천히 짙어지고, 왼쪽도 살짝. 딱 끊기는 선 없이."""
+    v = Image.new("L", (1, H))
+    for y in range(H):
+        v.putpixel((0, y), int(235 * _smooth((y / H - 0.30) / 0.55)))
+    h = Image.new("L", (W, 1))
+    for x in range(W):
+        h.putpixel((x, 0), int(150 * (1 - _smooth(x / (W * 0.62)))))
+    from PIL import ImageChops
+    m = ImageChops.lighter(v.resize((W, H)), h.resize((W, H)))
+    return Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), img, m)
+
+
+def top_cluster(img, tag: str, ticker: str, mood: str, small_logo: bool = True):
+    """왼쪽 위 묶음: 1줄 DooriNews + 분류 / 2줄 진짜 로고 + 큰 기호 + 방향 칩. 빈 곳 없이 자연스럽게."""
+    d = ImageDraw.Draw(img)
+    fp = font(800, 30)
+    d.rounded_rectangle([40, 34, 40 + d.textlength("DooriNews", font=fp) + 64, 88], radius=12, fill=(0, 0, 0))
+    d.ellipse([56, 49, 80, 73], fill=GREEN)
+    d.text((92, 40), "DooriNews", font=fp, fill=WHITE)
+    pill(d, 40 + d.textlength("DooriNews", font=fp) + 80, 36, tag.upper(), font(700, 28), GREEN, WHITE)
+    if not ticker:
+        return img
+    x, y, s = 44, 116, 118
+    tx = x
+    if small_logo:  # 오른쪽에 큰 로고가 없을 때만 (사진 기사)
+        logo = _logo(ticker) or _ticker_coin(ticker, s)
+        lg = logo.resize((s, s), Image.LANCZOS)
+        sh = Image.new("L", (W, H), 0)
+        sh.paste(lg.getchannel("A"), (x + 6, y + 8))
+        img.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.7)))
+        img.paste(lg, (x, y), lg)
+        tx = x + s + 26
+    d = ImageDraw.Draw(img)
+    ft = font("anton", 112)
+    d.text((tx + 4, y - 8 + 6), ticker.upper(), font=ft, fill=(0, 0, 0))
+    d.text((tx, y - 8), ticker.upper(), font=ft, fill=WHITE)
+    tx += d.textlength(ticker.upper(), font=ft) + 26
+    if mood in ("up", "down"):
+        mc = MOOD_COL[mood]
+        cy = y + s // 2
+        d.rounded_rectangle([tx, cy - 40, tx + 80, cy + 40], radius=16, fill=mc)
+        if mood == "up":
+            d.polygon([(tx + 18, cy + 16), (tx + 62, cy + 16), (tx + 40, cy - 20)], fill=WHITE)
+        else:
+            d.polygon([(tx + 18, cy - 16), (tx + 62, cy - 16), (tx + 40, cy + 20)], fill=WHITE)
     return img
 
 
@@ -396,33 +454,23 @@ def place_person(img, person, ticker: str, mood: str):
 ARK_COLORS = [(255, 255, 255), (57, 230, 80), (255, 214, 10)]  # 1줄 흰색, 2줄 초록, 3줄 노랑 (도리아크 방식)
 
 
-def compose_ark(bg, lines3, tag: str, ticker: str, mood: str, date: str, person=None, photo=None):
-    """도리아크 채널식: 위는 그림, 아래 절반은 검정, 굵은 3줄 제목(흰·초록·노랑), 오른쪽 인물/마스코트."""
+def compose_ark(bg, lines3, tag: str, ticker: str, mood: str, date: str, person=None, photo=None, logo_in_bg=False):
+    """도리아크 채널식: 그림 위에 부드러운 어둠(아래·왼쪽), 왼쪽 위 로고·기호 묶음, 굵은 3줄 제목(흰·초록·노랑), 오른쪽 인물/마스코트."""
     img = bg.convert("RGB")
-    # 아래쪽 검정 그라데이션 (글자 자리)
-    g = Image.new("L", (1, H))
-    for y in range(H):
-        g.putpixel((0, y), int(255 * min(1.0, max(0.0, (y / H - 0.28) / 0.30)) ** 0.9))
-    img = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), img, g.resize((W, H)))
+    side = person is not None or photo is not None  # 오른쪽에 사람이 서는가
     if photo is not None:
         img = place_photo(img, photo[0], photo[1], mood)
-        if ticker:  # 인물 사진 왼쪽 위에 작은 로고 메달
-            logo_medal(img, ticker, 880, 250, 110)
         person = None
     elif person is not None:
         img = place_person(img, person, ticker, mood)
+    img = shade(img)
+    if logo_in_bg and not side:  # 오른쪽 큰 진짜 로고 (어둠 위에 얹어 또렷하게)
+        big_logo(img, ticker, 1290, 380, 440)
+    img = top_cluster(img, tag, ticker, mood, small_logo=side or not logo_in_bg)
     d = ImageDraw.Draw(img)
 
-    # 왼쪽 위: DooriNews 표시 + 분류 띠
-    fp = font(800, 30)
-    d.rounded_rectangle([40, 34, 40 + d.textlength("DooriNews", font=fp) + 64, 88], radius=12, fill=(0, 0, 0))
-    d.ellipse([56, 49, 80, 73], fill=GREEN)
-    d.text((92, 40), "DooriNews", font=fp, fill=WHITE)
-    tx = 40 + d.textlength("DooriNews", font=fp) + 80
-    pill(d, tx, 36, tag.upper(), font(700, 28), GREEN, WHITE)
-
     # 3줄 제목: 줄마다 따로 크기 맞춤 (최대 폭 안에서 가장 크게)
-    maxw = 1000 if (person is not None or photo is not None) else 1480
+    maxw = 1000 if side else (1060 if logo_in_bg else 1480)  # 큰 로고가 있으면 그 자리 비움
     y = H - 60
     sizes = []
     for line in lines3:
@@ -440,6 +488,8 @@ def compose_ark(bg, lines3, tag: str, ticker: str, mood: str, date: str, person=
         d.text((58 + 6, y + 8), line, font=ft, fill=(0, 0, 0), stroke_width=sizes[i] // 12, stroke_fill=(0, 0, 0))
         d.text((58, y), line, font=ft, fill=col, stroke_width=sizes[i] // 14, stroke_fill=(0, 0, 0))
         y += heights[i]
+    if photo is not None and photo[1]:
+        draw_credit(img, photo[1])
     return img
 
 
@@ -478,14 +528,15 @@ def main() -> int:
         sys.path.insert(0, HERE)
         from sources import person_photo
         photo = person_photo(a.person_name)  # (사진, 출처) 또는 None → 없으면 코인 로고로
-    bg, code = None, 3
+    bg, code, logo_in_bg = None, 3, False
     if a.scene and not a.no_gpt:
         bg = gpt_background(a.scene)
         code = 0 if bg is not None else 3
     if bg is None:
         bg = default_background(a.ticker, a.mood, person is not None or photo is not None)
+        logo_in_bg = bool(a.ticker) and person is None and photo is None
     try:
-        print(("GPT 배경: " if code == 0 else "기본 배경: ") + save(compose_ark(bg, [x.strip().upper() for x in a.lines.split("|") if x.strip()][:3], a.tag, a.ticker, a.mood, a.date, person, photo)
+        print(("GPT 배경: " if code == 0 else "기본 배경: ") + save(compose_ark(bg, [x.strip().upper() for x in a.lines.split("|") if x.strip()][:3], a.tag, a.ticker, a.mood, a.date, person, photo, logo_in_bg)
                if a.style == "ark" else compose(bg, a.title, a.tag, a.ticker, a.mood, a.date, person), a.slug))
         return code
     except Exception as e:
