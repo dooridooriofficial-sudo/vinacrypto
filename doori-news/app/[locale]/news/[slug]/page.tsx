@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { isLocale } from "@/lib/regions";
-import { ARTICLES, NEWS_TEXT, articlesFor, findArticle, formatDate } from "@/lib/news";
+import { ARTICLES, DESKS, NEWS_TEXT, articlesFor, findArticle, formatDate } from "@/lib/news";
 import { CONTENT } from "@/lib/content";
 import { SITE_NAME } from "@/lib/site";
 import NewsCard from "@/components/NewsCard";
@@ -45,10 +45,18 @@ export default async function ArticlePage({ params }: Props) {
         <div className="story-meta">
           <span className={`kind ${a.kind}`}>{n.kinds[a.kind]}</span>
           <time dateTime={a.date}>{formatDate(locale, a.date)}</time>
-          <span>· {n.byline}</span>
+          <span>· {a.author ? DESKS[a.author].name : n.byline}</span>
         </div>
+        {a.breaking ? <span className="breaking">{n.breaking}</span> : null}
         <h1>{a.title}</h1>
-        <p className="article-lead">{a.excerpt}</p>
+        {a.summary ? (
+          <div className="summary-box">
+            <div className="summary-title">{n.summary}</div>
+            <ul>{a.summary.map((x, i) => <li key={i}>{x}</li>)}</ul>
+          </div>
+        ) : (
+          <p className="article-lead">{a.excerpt}</p>
+        )}
         {a.image ? <img className="article-hero" src={a.image} alt="" /> : null}
         <AdSlot place="article-top" locale={locale} />
         <div className="prose">
@@ -60,6 +68,18 @@ export default async function ArticlePage({ params }: Props) {
             </section>
           ))}
           {/* 출처는 화면에 안 보임 (발행인 2026-12-06 "출처는 다 빼"). a.source 는 내부 기록으로만 남김 */}
+          {a.tags?.length || a.coins?.length ? (
+            <div className="article-tags">
+              {a.tags?.map((t) => <span key={t} className="hashtag">#{t}</span>)}
+              {a.coins?.map((c) => <span key={c} className="coin-chip">{c}</span>)}
+            </div>
+          ) : null}
+          {a.author ? (
+            <div className="desk-box">
+              <strong>{DESKS[a.author].name}</strong>
+              <p>{DESKS[a.author].intro}</p>
+            </div>
+          ) : null}
           <p className="article-note">{n.note}</p>
         </div>
       </article>

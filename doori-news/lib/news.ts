@@ -12,10 +12,21 @@ export type Article = {
   kind: Kind;
   title: string;
   excerpt: string; // 목록에 보이는 한두 줄 요약
+  summary?: string[]; // 맨 위 "Tóm tắt nhanh" 상자 3줄 (블루밍비트 "간단 요약" 방식)
   body: { h?: string; p: string[] }[];
+  tags?: string[]; // 기사 끝 해시태그 (# 없이)
+  coins?: string[]; // 기사 끝 코인 티커 칩
+  author?: keyof typeof DESKS; // 기자 데스크 (기사 끝 기자 상자)
+  breaking?: boolean; // 속보 표시
   source?: { name: string; url: string }; // 뉴스 기사의 원문 출처
   image?: string; // 썸네일 (16:9). public/thumbs/<slug>.jpg 에 넣고 "/thumbs/<slug>.jpg" 로 적는다. 만드는 법은 운영/썸네일가이드.md
 };
+
+// 기사 끝 기자 상자 (블루밍비트식). 사람 이름 대신 데스크 이름.
+export const DESKS = {
+  market: { name: "Ban Thị trường DooriNews", intro: "Theo dõi giá, dòng tiền và những người đang làm thị trường crypto chuyển động." },
+  vn: { name: "Ban Việt Nam DooriNews", intro: "Chính sách, pháp lý và các sàn crypto tại Việt Nam, viết cho người dùng trong nước." },
+} as const;
 
 type NewsText = {
   nav: string;
@@ -30,11 +41,15 @@ type NewsText = {
   source: string;
   byline: string;
   note: string; // 기사 끝 안내
+  summary: string; // 맨 위 요약 상자 제목
+  breaking: string; // 속보
 };
 
 export const NEWS_TEXT: Record<Locale, NewsText> = {
   vi: {
     nav: "Tin tức",
+    summary: "Tóm tắt nhanh",
+    breaking: "Tin nhanh",
     title: "Tin tức và hướng dẫn crypto",
     sub: "Tin crypto quan trọng và hướng dẫn dễ hiểu cho người dùng tại Việt Nam.",
     kinds: { news: "Tin tức", guide: "Hướng dẫn" },
@@ -49,6 +64,8 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
   },
   ja: {
     nav: "ニュース",
+    summary: "かんたん要約",
+    breaking: "速報",
     title: "暗号資産ニュースとガイド",
     sub: "日本の利用者向けの暗号資産ニュースとわかりやすいガイド。",
     kinds: { news: "ニュース", guide: "ガイド" },
@@ -63,6 +80,8 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
   },
   "zh-tw": {
     nav: "新聞",
+    summary: "快速摘要",
+    breaking: "快訊",
     title: "加密貨幣新聞與指南",
     sub: "給台灣用戶的加密貨幣新聞與易懂指南。",
     kinds: { news: "新聞", guide: "指南" },
@@ -86,53 +105,24 @@ export const ARTICLES: Article[] = [
     "locale": "vi",
     "date": "2026-12-06",
     "kind": "news",
-    "title": "XRP 0,775 USD: quay lại đúng mốc của đợt thanh lý 10/10 — lần này trên cả Binance lẫn Coinbase",
-    "excerpt": "XRP thủng 0,8 USD, chạm 0,775 USD. Năm ngoái chỉ Binance từng xuống mức này. Zach Rector hỏi \"đáy chưa?\" — và chính anh đang gom.",
+    "title": "XRP thủng 0,8 USD…chạm lại mốc thanh lý 0,775 USD",
+    "excerpt": "XRP rơi xuống 0,775 USD trên Binance và Coinbase, trùng đáy của đợt thanh lý 10/10/2025. Zach Rector cho biết đang chuẩn bị tiền để mua thêm.",
+    "summary": ["XRP rơi xuống 0,775 USD trên Binance và Coinbase, thủng mốc 0,8 USD.", "Mức này trùng với đáy của đợt thanh lý ngày 10/10/2025, khi đó chỉ Binance chạm tới.", "Nhà bình luận Zach Rector cho biết đang tìm thêm tiền để mua khi giá còn dưới 0,8 USD."],
     "body": [
       {
         "p": [
-          "XRP rơi xuống 0,775 USD, thủng mốc 0,8 USD. Mức giá này trùng với đáy của đợt thanh lý hàng loạt ngày 10/10/2025. Khác biệt: năm ngoái chỉ Binance chạm tới, lần này là cả Binance lẫn Coinbase."
-        ]
-      },
-      {
-        "h": "Mốc 0,77 USD đến từ đâu",
-        "p": [
-          "• 10/10/2025: thanh lý hàng loạt, XRP cắm râu nến xuống khoảng 0,77 USD trên Binance",
-          "• Cùng ngày trên Coinbase và nhiều sàn khác: giá không xuống dưới 1 USD",
-          "• Tháng 12/2026: 0,775 USD xuất hiện trên cả hai sàn",
-          "• Nói dễ hiểu: thanh lý là khi sàn tự đóng lệnh của người chơi đòn bẩy vì lỗ quá mức ký quỹ. Nhiều lệnh bị đóng cùng lúc kéo giá rơi sâu trong vài phút, để lại một \"cây râu\" trên biểu đồ.",
-          "→ Mức giá từng chỉ là cây râu của một sàn giờ thành giá giao dịch thật trên hai sàn lớn. Giữ được vùng này thì nó thành đáy; thủng nó thì thị trường phải tìm mốc mới."
-        ]
-      },
-      {
-        "h": "Zach Rector: hỏi \"đáy chưa\" và chuẩn bị tiền mua",
-        "p": [
-          "• Ngày 4/12, nhà bình luận crypto Zach Rector (@ZachRector7) đăng lên X: \"Is this the XRP bottom? 👀📈\", kèm video giải thích",
-          "• Lập luận: Binance là sàn lớn nhất, nên mức đáy cũ trên Binance là mốc tham chiếu. Anh nhắc đến các nhà tạo lập thị trường phía sau sàn để giải thích vì sao cú giảm không làm anh bất ngờ",
-          "• Hành động: đang tìm thêm tiền mặt để mua XRP khi giá còn dưới 0,8 USD",
-          "• Giới hạn tự đặt: XRP có thể còn giảm, và anh không muốn tham khi cố bắt đúng đáy",
-          "→ Người đặt câu hỏi cũng là người đang mua. Cách anh vừa gom vừa giữ tiền dự phòng cho thấy anh chưa coi 0,775 USD là đáy chắc chắn."
-        ]
-      },
-      {
-        "h": "Dưới bài đăng: ba hướng",
-        "p": [
-          "• Gom thêm: Jake và Double A cùng mua ở 0,77 USD, kế hoạch dài hạn không đổi dù giá có rơi tiếp",
-          "• Hoài nghi: Joe chán những lời dự đoán đáy, đỉnh lặp đi lặp lại, và đặt câu hỏi về quan hệ giữa Ripple với người giữ XRP",
-          "• Kịch bản luật: Brian cho rằng sau khi Đạo luật CLARITY được thông qua, thị trường có thể bị bán thêm một nhịp rồi mới tăng mạnh (anh nói rõ là ý kiến cá nhân)",
-          "• Nói dễ hiểu: CLARITY là dự luật cấu trúc thị trường tài sản số của Mỹ, phân định quyền quản lý giữa SEC (Ủy ban Chứng khoán) và CFTC (Ủy ban Giao dịch hàng hóa tương lai)",
-          "→ Ở vùng 0,77 USD, chuyện không còn chỉ là giá. Quan hệ Ripple – holder và tiến độ luật CLARITY tại Mỹ đang quay lại trong cùng một luồng bình luận."
-        ]
-      },
-      {
-        "h": "Mốc cần theo dõi",
-        "p": [
-          "• Giá đóng nến ngày quanh 0,77 USD trên Binance và Coinbase",
-          "• Tiến độ Đạo luật CLARITY tại Quốc hội Mỹ",
-          "→ Thị trường đang chia phe rõ ràng. Mở lệnh đòn bẩy ở vùng này là đặt cược hẳn vào một phe, và chính cú thanh lý năm ngoái đã tạo ra mốc giá này."
+          "Giá XRP rơi xuống 0,775 USD trên cả Binance lẫn Coinbase, thủng mốc 0,8 USD.",
+          "Ngày 4/12, nhà bình luận crypto Zach Rector (@ZachRector7) đăng lên X: \"Is this the XRP bottom?\" (Đây có phải đáy của XRP?), kèm một video phân tích mức giá này.",
+          "Mức 0,775 USD trùng với đáy của đợt thanh lý hàng loạt ngày 10/10/2025. Khi đó XRP cắm râu nến xuống khoảng 0,77 USD, nhưng trong các sàn lớn chỉ Binance ghi nhận mức này. Trên Coinbase và nhiều sàn khác, giá không xuống dưới 1 USD.",
+          "Rector cho rằng Binance là sàn lớn nhất nên mức đáy cũ trên Binance là mốc tham chiếu đáng theo dõi. Anh cũng nhắc đến các nhà tạo lập thị trường phía sau sàn khi giải thích vì sao cú giảm không làm anh bất ngờ. Rector nói đang tìm thêm tiền mặt để mua XRP khi giá còn dưới 0,8 USD, nhưng thừa nhận giá có thể giảm tiếp và anh không muốn quá tham khi cố bắt đúng đáy.",
+          "Bình luận dưới bài đăng chia thành nhiều hướng. Jake và Double A cho biết đã mua thêm ở 0,77 USD. Joe tỏ ra chán những dự đoán đáy, đỉnh lặp đi lặp lại và đặt câu hỏi về quan hệ giữa Ripple với người giữ XRP. Brian đưa ra kịch bản thị trường bị bán thêm một nhịp sau khi Đạo luật CLARITY, dự luật cấu trúc thị trường tài sản số của Mỹ, được thông qua, rồi mới tăng mạnh.",
+          "Khác với năm ngoái, mốc 0,77 USD lần này là giá giao dịch thật trên hai sàn lớn, không chỉ là một cây râu nến trên một sàn. Giá đóng nến ngày trên hay dưới vùng này sẽ cho biết đây là đáy hay chỉ là điểm dừng."
         ]
       }
     ],
+    "tags": ["thanh lý", "CLARITY"],
+    "coins": ["XRP"],
+    "author": "market",
     "source": {
       "name": "Times Tabloid (6/12/2026)",
       "url": "https://timestabloid.com/is-this-the-xrp-bottom-expert-explains/"
@@ -143,50 +133,24 @@ export const ARTICLES: Article[] = [
     locale: "vi",
     date: "2026-12-04",
     kind: "news",
-    "title": "Bitcoin dưới 53.000 USD: ba lực kéo cùng lúc — lượng tử, ETF và lãi suất",
-    "excerpt": "Ngày 3/12, Bitcoin mất hơn 10% trong một phiên, về vùng thấp nhất khoảng hai năm. Một khuyến cáo của NSA, 6,2 tỷ USD rút khỏi ETF và kỳ vọng Fed tăng lãi suất cùng tác động.",
+    "title": "Bitcoin rơi dưới 53.000 USD…thấp nhất khoảng hai năm",
+    "excerpt": "Ngày 3/12, Bitcoin giảm hơn 10% trong một phiên. Khuyến cáo lượng tử của NSA, 6,2 tỷ USD rút khỏi ETF và kỳ vọng Fed tăng lãi suất cùng tác động.",
+    "summary": ["Ngày 3/12, Bitcoin giảm hơn 10% trong một phiên, có lúc xuống dưới 53.000 USD.", "Khuyến cáo mật mã hậu lượng tử của NSA, dòng tiền rút khỏi ETF và kỳ vọng Fed tăng lãi suất cùng tác động.", "Khoảng 1,8 tỷ USD lệnh bị thanh lý trên toàn thị trường."],
     "body": [
       {
         "p": [
-          "Ngày 3/12/2026, Bitcoin giảm hơn 10% trong một phiên, có lúc xuống dưới 53.000 USD. Một số nguồn dữ liệu ghi nhận đáy phiên gần 51.000 USD. Đây là vùng giá thấp nhất khoảng hai năm, thấp hơn một nửa so với đỉnh khoảng 126.000 USD tháng 10/2025."
-        ]
-      },
-      {
-        "h": "Lượng tử: khuyến cáo của NSA",
-        "p": [
-          "• Cơ quan An ninh Quốc gia Mỹ (NSA) phát hành khuyến cáo an ninh mạng, kêu gọi các tổ chức sớm chuyển sang mật mã hậu lượng tử",
-          "• Nói dễ hiểu: mật mã hậu lượng tử là loại mã hóa được thiết kế để máy tính lượng tử trong tương lai không phá được",
-          "• Thị trường lo chữ ký giao dịch của Bitcoin cũng sẽ phải nâng cấp",
-          "• Các cơ quan Mỹ không nói chữ ký của Bitcoin đã bị phá. Một số sàn lớn cho biết chưa có bằng chứng mật mã Bitcoin bị bẻ khóa",
-          "• Theo CoinDesk, các nhà phát triển Bitcoin Core cam kết sớm đưa ra đề xuất xử lý vấn đề lượng tử; giá hồi lên khỏi đáy sau thông tin này",
-          "→ Cú bán đến từ một văn bản không nhắc tên Bitcoin. Giá hồi khi nhà phát triển lên tiếng, nên tốc độ ra đề xuất nâng cấp sẽ ảnh hưởng đến giá nhiều hơn chính khuyến cáo."
-        ]
-      },
-      {
-        "h": "ETF: tháng 11 tệ nhất từ trước đến nay",
-        "p": [
-          "• Các quỹ ETF Bitcoin giao ngay tại Mỹ bị rút ròng khoảng 6,2 tỷ USD trong tháng 11",
-          "• Dòng tiền rút ra vẫn tiếp tục trong những ngày đầu tháng 12",
-          "→ ETF từng là kênh đưa tiền tổ chức vào Bitcoin. Khi kênh này chảy ngược hai tháng liền, áp lực bán không còn chỉ đến từ nhà đầu tư nhỏ."
-        ]
-      },
-      {
-        "h": "Lãi suất: Fed có thể tăng",
-        "p": [
-          "• Giới giao dịch ngày càng tin Cục Dự trữ Liên bang Mỹ (Fed) có thể tăng lãi suất ở cuộc họp tới",
-          "• Lãi suất cao thường kéo tiền rời khỏi tài sản rủi ro như crypto",
-          "• Cú giảm kích hoạt khoảng 1,8 tỷ USD lệnh bị thanh lý trên toàn thị trường",
-          "→ Lãi suất và dòng tiền ETF đổi chiều khi chính sách đổi. Cuộc họp tới của Fed là mốc gần nhất để biết hai lực này còn kéo bao lâu."
-        ]
-      },
-      {
-        "h": "Với người dùng tại Việt Nam",
-        "p": [
-          "• Thị trường biến động mạnh: tránh đòn bẩy",
-          "• Kiểm tra tài sản đang nằm ở đâu — trên sàn hay trong ví do chính mình giữ khóa"
+          "Bitcoin (BTC) giảm hơn 10% trong một phiên, về vùng giá thấp nhất khoảng hai năm.",
+          "Ngày 3/12/2026, giá Bitcoin có lúc xuống dưới 53.000 USD. Một số nguồn dữ liệu ghi nhận đáy phiên gần 51.000 USD, thấp hơn một nửa so với đỉnh khoảng 126.000 USD hồi tháng 10/2025. Cú giảm kích hoạt khoảng 1,8 tỷ USD lệnh bị thanh lý trên toàn thị trường.",
+          "Lực bán đầu tiên đến từ khuyến cáo an ninh mạng của Cơ quan An ninh Quốc gia Mỹ (NSA), kêu gọi các tổ chức sớm chuyển sang mật mã hậu lượng tử, loại mã hóa được thiết kế để máy tính lượng tử không phá được. Thị trường lo chữ ký giao dịch của Bitcoin cũng sẽ phải nâng cấp. Các cơ quan Mỹ không nói chữ ký của Bitcoin đã bị phá, và một số sàn lớn cho biết chưa có bằng chứng mật mã Bitcoin bị bẻ khóa.",
+          "Theo CoinDesk, các nhà phát triển Bitcoin Core cam kết sớm đưa ra đề xuất xử lý vấn đề lượng tử. Giá hồi lên khỏi vùng đáy sau thông tin này.",
+          "Dòng tiền tổ chức cũng đang rút ra. Các quỹ ETF Bitcoin giao ngay tại Mỹ bị rút ròng khoảng 6,2 tỷ USD trong tháng 11, mức tệ nhất từ trước đến nay, và dòng rút vẫn tiếp tục trong những ngày đầu tháng 12. Cùng lúc, giới giao dịch ngày càng tin Cục Dự trữ Liên bang Mỹ (Fed) có thể tăng lãi suất ở cuộc họp tới.",
+          "Lãi suất và dòng tiền ETF thường đổi chiều theo chính sách, còn vấn đề lượng tử phụ thuộc vào tốc độ nâng cấp của mạng lưới. Cuộc họp tới của Fed và đề xuất của các nhà phát triển Bitcoin Core là hai mốc gần nhất cho thấy các lực kéo này còn kéo dài bao lâu."
         ]
       }
     ],
+    "tags": ["lượng tử", "ETF", "Fed"],
+    "coins": ["BTC"],
+    "author": "market",
     source: { name: "FXStreet, CoinDesk, IG (3/12/2026)", url: "https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-breaks-below-55-000-amid-rate-hike-and-quantum-jitters-202612030939" },
   },
   {
@@ -194,41 +158,24 @@ export const ARTICLES: Article[] = [
     locale: "vi",
     date: "2026-12-04",
     kind: "news",
-    "title": "Từ 1/12, dịch vụ tài sản mã hóa phải báo cáo giao dịch đáng ngờ: 15 dấu hiệu bị chú ý",
-    "excerpt": "Luật Phòng, chống rửa tiền sửa đổi có hiệu lực từ 1/12/2026. Lần đầu dịch vụ tài sản mã hóa vào diện phải báo cáo, kèm 15 dấu hiệu đáng ngờ riêng cho lĩnh vực này.",
+    "title": "Dịch vụ tài sản mã hóa phải báo cáo giao dịch đáng ngờ từ 1/12…15 dấu hiệu nhận diện",
+    "excerpt": "Luật Phòng, chống rửa tiền sửa đổi có hiệu lực từ 1/12/2026, lần đầu đưa dịch vụ tài sản mã hóa vào diện phải báo cáo, kèm 15 dấu hiệu đáng ngờ.",
+    "summary": ["Luật Phòng, chống rửa tiền sửa đổi có hiệu lực từ 1/12/2026.", "Dịch vụ tài sản mã hóa lần đầu thuộc nhóm phải báo cáo giao dịch đáng ngờ.", "Luật nêu 15 dấu hiệu riêng, từ chia nhỏ giao dịch đến dùng dịch vụ trộn coin."],
     "body": [
       {
         "p": [
-          "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống rửa tiền được Quốc hội thông qua ngày 24/8 và có hiệu lực từ 1/12/2026. \"Dịch vụ tài sản mã hóa\" lần đầu vào nhóm phải báo cáo giao dịch đáng ngờ, kèm 15 dấu hiệu nhận diện riêng cho lĩnh vực này."
-        ]
-      },
-      {
-        "h": "Các nhóm dấu hiệu",
-        "p": [
-          "• 1) Chia nhỏ giao dịch: tách khoản lớn thành nhiều khoản nhỏ để thấp hơn ngưỡng xác minh khách hàng hoặc ngưỡng báo cáo",
-          "• 2) Nạp rồi rút ngay: nạp, giao dịch, rút liên tục trong thời gian ngắn, không khớp với hồ sơ khách hàng",
-          "• 3) Che giấu nguồn gốc: dùng coin tăng cường ẩn danh hoặc dịch vụ trộn giao dịch (mixer)",
-          "• 4) Đối tác rủi ro: chuyển tài sản đến nhà cung cấp ở nơi rủi ro cao, hoặc chưa được đăng ký, cấp phép",
-          "• 5) Liên quan lừa đảo: giao dịch với ví hoặc nhà cung cấp từng bị cảnh báo về lừa đảo, cờ bạc trực tuyến, tống tiền, tài sản bị đánh cắp",
-          "→ Các nhóm này nhắm vào thói quen hơn là số tiền. Chia nhỏ lệnh để \"né\" và chuyển qua nền tảng không phép giờ là hai việc dễ bị chú ý nhất."
-        ]
-      },
-      {
-        "h": "Có dấu hiệu chưa phải là phạm tội",
-        "p": [
-          "• Một giao dịch có dấu hiệu đáng ngờ không có nghĩa là đã rửa tiền",
-          "• Đó là tín hiệu để nhà cung cấp dịch vụ xem xét và báo cáo, không phải kết luận"
-        ]
-      },
-      {
-        "h": "Trình tự đang diễn ra",
-        "p": [
-          "• Cấp phép sàn thí điểm trước, rồi đưa dòng tiền vào khung phòng, chống rửa tiền",
-          "• Các thị trường crypto đã trưởng thành cũng đi theo thứ tự này",
-          "→ Khi sàn được cấp phép bắt đầu hoạt động, họ sẽ là bên phải báo cáo. Lịch sử nạp rút rõ ràng và không nhận coin từ ví lạ là cách giữ tài khoản sạch."
+          "Dịch vụ tài sản mã hóa tại Việt Nam phải báo cáo giao dịch đáng ngờ từ ngày 1/12/2026.",
+          "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống rửa tiền được Quốc hội thông qua ngày 24/8 và có hiệu lực từ 1/12. \"Dịch vụ tài sản mã hóa\" lần đầu được đưa vào nhóm đối tượng phải báo cáo, kèm 15 dấu hiệu nhận diện riêng cho lĩnh vực này.",
+          "Các dấu hiệu tập trung vào cách giao dịch. Chia một khoản lớn thành nhiều khoản nhỏ để thấp hơn ngưỡng xác minh khách hàng hoặc ngưỡng báo cáo là một dấu hiệu. Nạp, giao dịch rồi rút liên tục trong thời gian ngắn, không khớp với hồ sơ khách hàng, cũng nằm trong danh sách.",
+          "Luật còn nêu việc dùng coin tăng cường ẩn danh hoặc dịch vụ trộn giao dịch (mixer), chuyển tài sản đến nhà cung cấp ở nơi rủi ro cao hoặc chưa được đăng ký, cấp phép, và giao dịch với ví hay nhà cung cấp từng bị cảnh báo liên quan lừa đảo, cờ bạc trực tuyến, tống tiền hoặc tài sản bị đánh cắp.",
+          "Một giao dịch có dấu hiệu đáng ngờ không có nghĩa là đã rửa tiền. Đây là tín hiệu để nhà cung cấp dịch vụ xem xét và báo cáo, không phải kết luận vi phạm.",
+          "Việt Nam đang cấp phép sàn thí điểm trước rồi đưa dòng tiền vào khung phòng, chống rửa tiền, theo trình tự các thị trường crypto lớn đã đi qua. Khi các sàn được cấp phép bắt đầu hoạt động, họ sẽ là bên phải báo cáo, và lịch sử nạp rút của người dùng là thứ được xem xét đầu tiên."
         ]
       }
     ],
+    "tags": ["phòng chống rửa tiền", "pháp lý"],
+    "coins": [],
+    "author": "vn",
     source: { name: "VnExpress", url: "https://vnexpress.net/nhung-dau-hieu-nao-bi-coi-la-dang-ngo-trong-giao-dich-tai-san-ma-hoa-5112657.html" },
   },
   {
@@ -236,41 +183,23 @@ export const ARTICLES: Article[] = [
     locale: "vi",
     date: "2026-12-04",
     kind: "news",
-    "title": "Từ 18/12, sàn tài sản mã hóa phải công bố trước 7 ngày khi đưa coin mới vào giao dịch",
+    "title": "Sàn tài sản mã hóa phải báo trước 7 ngày khi niêm yết coin mới…Thông tư 165 có hiệu lực từ 18/12",
     "excerpt": "Thông tư 165/2026/TT-BTC: công bố song ngữ, dữ liệu giao dịch hằng ngày, báo cáo sự cố trong 24 giờ, và quy tắc 7 ngày trước khi niêm yết coin mới.",
+    "summary": ["Bộ Tài chính ban hành Thông tư 165/2026/TT-BTC, hiệu lực từ 18/12/2026.", "Sàn phải công bố ít nhất 7 ngày trước khi đưa tài sản mã hóa mới vào giao dịch.", "Thông tin công bố phải song ngữ Việt – Anh; sự cố công nghệ phải báo cáo trong 24 giờ."],
     "body": [
       {
         "p": [
-          "Bộ Tài chính ban hành Thông tư 165/2026/TT-BTC ngày 31/10/2026, hiệu lực từ 18/12/2026. Thông tư hướng dẫn báo cáo và công bố thông tin trên thị trường tài sản mã hóa thí điểm theo Nghị quyết 05/2025/NQ-CP."
-        ]
-      },
-      {
-        "h": "Sàn phải làm gì",
-        "p": [
-          "• 1) Trước khi đưa một tài sản mã hóa vào giao dịch: công bố trên trang web ít nhất 7 ngày",
-          "• 2) Ngôn ngữ: tiếng Việt và tiếng Anh, chính xác, kịp thời, không gây hiểu nhầm",
-          "• 3) Mỗi ngày: số loại tài sản được giao dịch, biến động giá, số lệnh và khối lượng mua bán của ngày trước",
-          "• 4) Sự cố công nghệ ảnh hưởng đến khách hàng: báo cáo trong 24 giờ",
-          "• 5) Lưu trữ báo cáo và tài liệu công bố: ít nhất 10 năm"
-        ]
-      },
-      {
-        "h": "Tổ chức phát hành",
-        "p": [
-          "• Sách trắng (white paper) phải công bố trước khi chào bán",
-          "• Mọi thay đổi phải công bố trong 24 giờ",
-          "• Nói dễ hiểu: sách trắng là tài liệu dự án tự viết, nói coin dùng để làm gì, ai nắm bao nhiêu, tiền huy động dùng vào đâu"
-        ]
-      },
-      {
-        "h": "Quy tắc 7 ngày",
-        "p": [
-          "• Ở nhiều sàn quốc tế, coin mới được niêm yết gần như bất ngờ, giá tăng chớp nhoáng trong vài giờ đầu, người mua sau thường mua ở đỉnh",
-          "• Thông báo trước một tuần cho người dùng thời gian đọc sách trắng trước khi bỏ tiền",
-          "→ Khi các sàn được cấp phép hoạt động, mục công bố thông tin của sàn sẽ là nơi đầu tiên cho biết coin nào sắp lên sàn và dự án đó là gì."
+          "Các sàn tài sản mã hóa thí điểm tại Việt Nam phải công bố thông tin ít nhất 7 ngày trước khi đưa một đồng coin mới vào giao dịch.",
+          "Bộ Tài chính ban hành Thông tư 165/2026/TT-BTC ngày 31/10/2026, có hiệu lực từ 18/12/2026. Thông tư hướng dẫn việc báo cáo và công bố thông tin trên thị trường tài sản mã hóa thí điểm theo Nghị quyết 05/2025/NQ-CP.",
+          "Theo thông tư, thông tin công bố phải bằng tiếng Việt và tiếng Anh, chính xác, kịp thời và không gây hiểu nhầm. Mỗi ngày, sàn phải công bố số loại tài sản được giao dịch, biến động giá, số lệnh và khối lượng mua bán của ngày trước đó. Sự cố công nghệ ảnh hưởng đến khách hàng phải được báo cáo trong 24 giờ, còn báo cáo và tài liệu công bố phải lưu ít nhất 10 năm.",
+          "Tổ chức phát hành phải công bố sách trắng (white paper), tài liệu mô tả dự án và token, trước khi chào bán. Mọi thay đổi sau đó phải được công bố trong 24 giờ.",
+          "Quy tắc 7 ngày khác với cách nhiều sàn quốc tế đang làm. Ở đó, coin mới thường được niêm yết gần như bất ngờ, giá tăng mạnh trong thời gian ngắn và người mua sau dễ mua ở vùng đỉnh. Thời gian báo trước một tuần cho người dùng cơ hội đọc sách trắng trước khi quyết định."
         ]
       }
     ],
+    "tags": ["Thông tư 165", "pháp lý", "niêm yết"],
+    "coins": [],
+    "author": "vn",
     source: { name: "LuatVietnam", url: "https://luatvietnam.vn/tin-van-ban-moi/thong-tu-165-2026-tt-btc-tu-18-12-2026-dua-tai-san-ma-hoa-vao-giao-dich-phai-cong-bo-thong-tin-truoc-it-nhat-7-ngay-186-115055-article.html" },
   },
   {
