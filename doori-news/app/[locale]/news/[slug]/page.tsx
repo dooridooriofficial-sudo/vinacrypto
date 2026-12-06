@@ -56,7 +56,7 @@ export default async function ArticlePage({ params }: Props) {
             <section key={i}>
               {i === 2 ? <AdSlot place="article-inline" locale={locale} /> : null}
               {s.h ? <h2>{s.h}</h2> : null}
-              {s.p.map((p, j) => <p key={j}>{p}</p>)}
+              {s.p.map((p, j) => <p key={j} className={p.startsWith("•") ? "pt" : p.startsWith("→") ? "arrow" : undefined}>{p}</p>)}
             </section>
           ))}
           {/* 출처는 화면에 안 보임 (발행인 2026-12-06 "출처는 다 빼"). a.source 는 내부 기록으로만 남김 */}

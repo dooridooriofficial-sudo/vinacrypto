@@ -122,6 +122,8 @@ h1 { font-family: var(--font-head); font-weight: 400; font-size: 30px; line-heig
 .article h1 { font-size: clamp(26px, 3.6vw, 36px); }
 .article-lead { font-family: var(--font-head); font-size: 18px; line-height: 1.6; color: var(--muted); margin: 0 0 28px; }
 .article .prose h2 { font-size: 22px; }
+.prose p.pt { margin: 0 0 6px; padding-left: 4px; }
+.prose p.arrow { margin-top: 12px; font-weight: 600; border-left: 3px solid var(--blue); padding-left: 12px; }
 .source { font-size: 14px; }
 .source a { color: var(--blue); }
 .article-note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
