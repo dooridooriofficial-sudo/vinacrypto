@@ -81,6 +81,75 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "xrp-0-775-usd-vung-thanh-ly-day-that-hay-con-giam",
+    "locale": "vi",
+    "date": "2026-12-06",
+    "kind": "news",
+    "title": "0,775 USD: XRP quay về đúng vùng thanh lý năm ngoái — đáy thật hay còn giảm?",
+    "excerpt": "XRP thủng mốc 0,8 USD, chạm 0,775 USD trên Binance và Coinbase. Zach Rector hỏi thẳng trên X: đây có phải đáy? Cộng đồng chia làm hai phe.",
+    "body": [
+      {
+        "h": "Tóm tắt 3 dòng",
+        "p": [
+          "• XRP rơi dưới 0,8 USD, chạm 0,775 USD trên Binance và Coinbase.",
+          "• Nhà bình luận Zach Rector (@ZachRector7) hỏi trên X: \"Is this the XRP bottom?\" và nói anh đang tìm thêm tiền để mua khi giá còn dưới 0,8 USD.",
+          "• Mức khoảng 0,77 USD từng là đáy của XRP trên Binance trong đợt thanh lý ngày 10/10/2025."
+        ]
+      },
+      {
+        "p": [
+          "0,775 USD. Thủng mốc 0,8 USD. Và một câu hỏi vừa được đặt ra trên X.",
+          "Ngày 4/12, Zach Rector — một nhà bình luận crypto — đăng lên X đúng một dòng: \"Is this the XRP bottom? 👀📈\" (Đây có phải đáy của XRP?), kèm một video giải thích vì sao mức giá này đáng chú ý."
+        ]
+      },
+      {
+        "h": "Vì sao lại là 0,77 USD?",
+        "p": [
+          "Theo Rector, đây không phải con số ngẫu nhiên. Trong đợt thanh lý hàng loạt ngày 10/10/2025, XRP từng cắm một cây râu nến xuống khoảng 0,77 USD, nhưng trong các sàn lớn thì chỉ có Binance. Ở nhiều sàn khác, trong đó có Coinbase, giá khi đó không xuống dưới 1 USD.",
+          "Lần này, 0,775 USD xuất hiện trên cả Binance lẫn Coinbase. Rector cho rằng vì Binance là sàn lớn nhất, mức giá cũ trên Binance là mốc tham chiếu đáng chú ý. Anh cũng nhắc đến các nhà tạo lập thị trường phía sau sàn khi giải thích vì sao cú giảm này không làm anh bất ngờ."
+        ]
+      },
+      {
+        "h": "Giải thích thuật ngữ",
+        "p": [
+          "Thanh lý (liquidation): khi khoản lỗ khiến tiền ký quỹ của người chơi đòn bẩy tụt dưới mức yêu cầu, sàn tự động đóng vị thế của họ. Nhiều lệnh bị thanh lý cùng lúc có thể đẩy giá rơi rất sâu chỉ trong vài phút.",
+          "Râu nến (wick): phần nét mảnh của cây nến, cho thấy mức giá từng chạm tới trong phiên rồi bật lại. Khi giá quay lại đúng vùng của cây râu cũ, dân trade hay gọi là \"lấp râu\"."
+        ]
+      },
+      {
+        "h": "Phe lạc quan: gom thêm",
+        "p": [
+          "Rector nói anh đang tìm thêm tiền mặt để mua XRP khi giá còn dưới 0,8 USD. Ngay dưới bài đăng, Jake khoe vừa gom thêm ở 0,77 USD — với anh, đây là cơ hội hiếm có. Double A cũng vừa gom thêm ở 0,77 USD. Với anh, giá rơi tiếp cũng chẳng làm lung lay kế hoạch dài hạn."
+        ]
+      },
+      {
+        "h": "Phe thận trọng và những tiếng nói khác",
+        "p": [
+          "Chính Rector cũng thừa nhận XRP có thể còn giảm tiếp, và anh không muốn quá tham khi cố bắt đúng đáy.",
+          "Ở một góc khác, Joe tỏ ra chán những dự đoán đáy, đỉnh lặp đi lặp lại, và đặt câu hỏi về mối quan hệ giữa Ripple với người giữ XRP. Brian đưa ra kịch bản riêng: sau khi Đạo luật CLARITY được thông qua, thị trường có thể bị bán thêm một nhịp rồi mới tăng mạnh. Anh nói rõ đây là ý kiến cá nhân."
+        ]
+      },
+      {
+        "h": "Câu hỏi cho bạn",
+        "p": [
+          "Bạn đang gom XRP ở vùng 0,77 USD, hay chờ thêm một nhịp giảm nữa?"
+        ]
+      },
+      {
+        "h": "Góc nhìn DooriNews",
+        "p": [
+          "🔥 Độ nóng: ●●●●○",
+          "0,77 USD là mốc mà nhiều holder XRP còn nhớ. Giữ được vùng này thì phe gom có lý; thủng nó thì câu hỏi \"đáy ở đâu\" sẽ còn quay lại.",
+          "Đây là quan điểm cá nhân của Zach Rector và những người bình luận được nhắc đến, không phải lời khuyên đầu tư. Tránh dùng đòn bẩy khi thị trường đang biến động mạnh."
+        ]
+      }
+    ],
+    "source": {
+      "name": "Times Tabloid (6/12/2026)",
+      "url": "https://timestabloid.com/is-this-the-xrp-bottom-expert-explains/"
+    }
+  },
+  {
     slug: "bitcoin-giam-duoi-53000-usd-lo-ngai-luong-tu",
     locale: "vi",
     date: "2026-12-04",
