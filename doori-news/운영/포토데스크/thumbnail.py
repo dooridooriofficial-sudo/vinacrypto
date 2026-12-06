@@ -521,7 +521,7 @@ def main() -> int:
     ap.add_argument("--person", default="none", help="마스코트: none | auto (인물/<자세>.png) | PNG 경로")
     ap.add_argument("--person-name", default="", help="기사 속 실존 인물 영어 이름 (위키백과 표제어). 자유 이용 사진이 있으면 오른쪽에")
     ap.add_argument("--from-article", default="", help="원문 기사 주소: 그 기사의 대표 이미지(og:image)를 16:9로 잘라 출처만 달아 그대로 씀")
-    ap.add_argument("--credit", default="", help="--from-article 출처 표기 (예: Times Tabloid)")
+    ap.add_argument("--credit", default="", help="--from-article 이미지에 출처 글자를 넣고 싶을 때만 (기본: 안 넣음)")
     a = ap.parse_args()
     if a.from_article:
         sys.path.insert(0, HERE)
@@ -534,7 +534,8 @@ def main() -> int:
         im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
         x0, y0 = (im.width - W) // 2, (im.height - H) // 2
         im = im.crop((x0, y0, x0 + W, y0 + H))
-        draw_credit(im, "Ảnh: " + (a.credit or a.from_article.split("/")[2]))
+        if a.credit:  # 발행인 지시(2026-12-06): 기본은 출처 글자 없이
+            draw_credit(im, "Ảnh: " + a.credit)
         print("원문 이미지: " + save(im, a.slug))
         return 0
 
