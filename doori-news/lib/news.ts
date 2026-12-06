@@ -116,6 +116,111 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "xrpl-alphanet-chu-ky-chong-luong-tu-giao-dich-dau-tien",
+    "image": "/thumbs/xrpl-alphanet-chu-ky-chong-luong-tu-giao-dich-dau-tien.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "XRP Ledger thử chữ ký chống lượng tử…ví Dilithium gửi giao dịch đầu tiên",
+    "excerpt": "Mạng thử nghiệm AlphaNet chuyển cả 21 khóa sang chữ ký ML-DSA-44 rồi gửi thanh toán đầu tiên bằng ví Dilithium. Chưa có ngày cho mạng chính.",
+    "summary": ["Mạng thử nghiệm AlphaNet của XRP Ledger chuyển cả 21 khóa sang chữ ký chống lượng tử ML-DSA-44 (Dilithium).", "Sau đó một ví Dilithium gửi thành công giao dịch thanh toán, mạng không dừng lần nào.", "Thử nghiệm chỉ trên AlphaNet, chưa có ngày áp dụng cho mạng chính."],
+    "body": [
+      {
+        "p": [
+          "Mạng thử nghiệm AlphaNet của XRP Ledger vừa chuyển toàn bộ khóa sang chữ ký chống lượng tử và gửi giao dịch thanh toán đầu tiên bằng loại chữ ký này.",
+          "Cả 21 khóa vận hành mạng giờ dùng ML-DSA-44, thuật toán chữ ký Dilithium do Viện Tiêu chuẩn và Công nghệ Mỹ (NIST) chuẩn hóa, theo Denis Angell, giám đốc công nghệ (CTO) của Quỹ XRP Ledger. Các validator được chuyển lần lượt, và mỗi bước chỉ tiếp tục khi mạng còn đồng thuận, với sổ cái mới nhất chưa quá 10 giây tuổi.",
+          "Khi tất cả khóa đã chuyển xong, một ví Dilithium gửi giao dịch thanh toán thành công. Theo Angell, mạng không dừng lần nào trong suốt quá trình. Ngày 4/12, nhà bình luận Archie (@Archie_XRPL) chia sẻ tin này trên X với dòng chữ \"Quantum safe XRP just sent its first payment\".",
+          "Bài thử tiếp theo là UOV, một thuật toán ứng viên của NIST. Trước đó các khóa sẽ quay về secp256k1, loại chữ ký mạng chính đang dùng, theo Angell. Điểm khác của UOV nằm ở kích thước: chữ ký chỉ 135 byte so với 2.420 byte của ML-DSA-44, đổi lại khóa công khai nặng 46.591 byte. Khóa này chỉ cần gửi một lần; về sau mỗi giao dịch dẫn chiếu đến nó bằng mã nhận diện 21 hoặc 33 byte.",
+          "Thử nghiệm diễn ra sau khi CEO Ripple Brad Garlinghouse đưa mục tiêu sẵn sàng trước máy tính lượng tử lên năm 2027, sớm hơn mục tiêu 2028 trước đó, và gọi đây là yêu cầu tối thiểu với mọi bên trong crypto. Khuyến cáo gần đây của NSA về mật mã hậu lượng tử từng kéo XRP xuống dưới 0,85 USD.",
+          "Angell xác nhận thử nghiệm chỉ giới hạn trong AlphaNet và chưa có ngày đưa lên mạng chính. Sự đánh đổi giữa các loại chữ ký này đang được cộng đồng validator xem xét kỹ hơn."
+        ]
+      }
+    ],
+    "tags": ["lượng tử", "XRPL"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (6/12/2026)", "url": "https://timestabloid.com/quantum-safe-xrp-just-sent-its-first-payment-you-need-to-see-this/" }
+  },
+  {
+    "slug": "bank-of-america-bang-sang-che-co-xrp-ledger",
+    "image": "/thumbs/bank-of-america-bang-sang-che-co-xrp-ledger.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Bank of America được cấp bằng sáng chế có XRP Ledger…ghi thẳng trong yêu cầu bảo hộ",
+    "excerpt": "Bằng sáng chế US 12,818,334 B1 của Bank of America nêu XRP Ledger trong yêu cầu bảo hộ chính; theo người phát hiện, tài liệu còn nhắc thuật toán đồng thuận RPCA. Không có dấu hiệu về sản phẩm hay việc mua XRP.",
+    "summary": ["Bank of America được cấp bằng sáng chế Mỹ US 12,818,334 B1 ngày 1/12/2026.", "XRP Ledger được nêu trong yêu cầu bảo hộ số 1; theo Moonstrong, yêu cầu số 9 nhắc thuật toán RPCA.", "Tài liệu không cho thấy ngân hàng đã triển khai sản phẩm, hợp tác với Ripple hay mua XRP."],
+    "body": [
+      {
+        "p": [
+          "Bank of America vừa được cấp một bằng sáng chế tại Mỹ có ghi tên XRP Ledger trong phần yêu cầu bảo hộ chính.",
+          "Bằng sáng chế số US 12,818,334 B1 được nộp ngày 2/12/2025 và cấp ngày 1/12/2026, với Bank of America Corporation là bên nộp đơn và chủ sở hữu. Ngày 5/12, người dùng X Neil Moonstrong (@NeilMoonstrong) đưa tài liệu này ra cộng đồng XRP và nhấn mạnh XRP Ledger không chỉ xuất hiện như một ví dụ về blockchain.",
+          "Bằng sáng chế mô tả hệ thống phân bổ tài nguyên dùng trí tuệ nhân tạo trong môi trường thực tế hỗn hợp (mixed reality), được bảo mật bằng blockchain. Yêu cầu bảo hộ số 1 nêu XRP Ledger là một thành phần của hệ thống, cùng một NFT ghi trên XRPL làm lớp xác thực thứ hai. Tài liệu cũng quy định XRPL chuyển tài sản số giữa hai bên trong chưa đầy 30 giây.",
+          "Theo Moonstrong, yêu cầu bảo hộ số 9 còn nêu Ripple Protocol Consensus Algorithm (RPCA), thuật toán đồng thuận của XRP Ledger, là cơ chế để sổ cái thống nhất dữ liệu.",
+          "Bình luận dưới bài đăng chia hai hướng. Một người dùng tên Donna cho biết tin này giúp yên tâm hơn khi mua XRP lúc giá giảm. Người dùng badbagel thừa nhận bằng sáng chế là thật nhưng lưu ý tài liệu không nhắc đến token XRP hay sản phẩm nào cho khách hàng, và ngân hàng có thể giữ bằng sáng chế để bảo vệ sở hữu trí tuệ.",
+          "Việc sở hữu bằng sáng chế khác với việc đưa vào sử dụng: tài liệu không cho thấy Bank of America hợp tác với Ripple, mua XRP hay sắp ra dịch vụ thanh toán. Điểm mới là một ngân hàng lớn của Mỹ đã gọi đích danh XRP Ledger trong công nghệ được bảo hộ của mình."
+        ]
+      }
+    ],
+    "tags": ["bằng sáng chế", "ngân hàng"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (6/12/2026)", "url": "https://timestabloid.com/bank-of-americas-newly-filed-patent-mentions-xrp-ledger-find-out-why/" }
+  },
+  {
+    "slug": "9-nha-phat-trien-bitcoin-core-chu-ky-chong-luong-tu-du-thao-thang-1",
+    "image": "/thumbs/9-nha-phat-trien-bitcoin-core-chu-ky-chong-luong-tu-du-thao-thang-1.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "9 nhà phát triển Bitcoin Core đặt chữ ký chống lượng tử lên hàng đầu…dự thảo trước cuối tháng 1",
+    "excerpt": "Ngày 3/12, 9 nhà phát triển Bitcoin Core ra tuyên bố chung về chữ ký chống lượng tử, dự kiến có dự thảo trước cuối tháng 1/2027. Chưa có cuộc tấn công cụ thể nào được ghi nhận.",
+    "summary": ["Ngày 3/12, 9 nhà phát triển Bitcoin Core ra tuyên bố chung đặt chữ ký chống lượng tử thành ưu tiên hàng đầu.", "Dự thảo đề xuất dự kiến xong trước cuối tháng 1/2027 rồi đưa ra xem xét công khai.", "Họ nhấn mạnh chưa có cuộc tấn công cụ thể nào đe dọa Bitcoin."],
+    "body": [
+      {
+        "p": [
+          "Các nhà phát triển Bitcoin Core bắt đầu xây dựng hệ chữ ký mới để đối phó nguy cơ từ máy tính lượng tử.",
+          "Ngày 3/12, 9 nhà phát triển cốt lõi của Bitcoin Core ra tuyên bố chung, xác định việc đưa chữ ký chống lượng tử vào giao thức là ưu tiên hàng đầu. Danh sách có Pieter Wuille, Matt Corallo, Antoine Poinsot, Jonas Nick và Tim Ruffing. Họ nói rõ tham gia với tư cách cá nhân, không đại diện cho toàn bộ Bitcoin Core.",
+          "Tuyên bố đưa ra một ngày sau khi Văn phòng Giám đốc An ninh mạng Quốc gia (ONCD), Cơ quan An ninh Quốc gia (NSA) và Cơ quan An ninh mạng và Cơ sở hạ tầng (CISA) của Mỹ cảnh báo rủi ro với các hệ mật mã hiện nay khi công nghệ AI phát triển.",
+          "Kế hoạch là thêm một loại chữ ký chống lượng tử vào Bitcoin Script, phần mã quy định điều kiện chi tiêu bitcoin, cùng ít nhất một kiểu đầu ra giao dịch mới. Công việc dựa trên các đề xuất đã có: BIP-360 đưa ra kiểu đầu ra P2MR (Pay-to-Merkle-Root), BIP-361 bàn về việc loại bỏ dần chữ ký cũ.",
+        "Các nhà phát triển nhấn mạnh đến nay chưa ghi nhận cuộc tấn công cụ thể nào đe dọa Bitcoin hay hệ mật mã nền tảng; mục tiêu là chuẩn bị trước khi mối đe dọa thành hiện thực.",
+          "Nếu nâng cấp được áp dụng, người nắm giữ có thể phải chuyển bitcoin sang địa chỉ kiểu mới, còn sàn và ví phải cập nhật hệ thống. Điểm dễ gây tranh cãi là số bitcoin bị mất khóa hoặc lâu năm không di chuyển: khi chữ ký cũ bị loại bỏ dần, số coin chưa chuyển có thể bị hạn chế sử dụng.",
+          "Hạn chót cho dự thảo là cuối tháng 1/2027. Bitcoin không có bên nào đơn phương sửa được luật mạng, nên dự thảo còn phải qua xem xét công khai và được cộng đồng chấp nhận. Loại chữ ký và hạn chót chuyển coin cũ đều chưa có."
+        ]
+      }
+    ],
+    "tags": ["lượng tử", "Bitcoin Core"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175376" }
+  },
+  {
+    "slug": "chi-so-so-hai-tham-lam-crypto-xuong-8-thap-hon-thoi-ftx",
+    "image": "/thumbs/chi-so-so-hai-tham-lam-crypto-xuong-8-thap-hon-thoi-ftx.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Chỉ số sợ hãi crypto xuống 8…thấp hơn cả thời FTX sụp đổ",
+    "excerpt": "Chỉ số Sợ hãi & Tham lam ở mức 8/100, thấp hơn đáy 20 thời FTX phá sản. Willy Woo bán 80% bitcoin, Robert Kiyosaki được cho là đã bán hết.",
+    "summary": ["Ngày 6/12, chỉ số Sợ hãi & Tham lam của thị trường crypto ở mức 8/100.", "Mức này thấp hơn nhiều so với đáy 20 khi FTX phá sản tháng 11/2022.", "Willy Woo đã bán 80% bitcoin; Robert Kiyosaki được cho là đã bán hết tài sản số."],
+    "body": [
+      {
+        "p": [
+          "Tâm lý nhà đầu tư Bitcoin (BTC) đang tệ hơn cả thời điểm sàn FTX phá sản năm 2022.",
+          "Ngày 6/12, chỉ số Sợ hãi & Tham lam của thị trường crypto ở mức 8 trên thang 100. Khi FTX phá sản tháng 11/2022, mức thấp nhất của chỉ số này là 20. Chỉ số đã nằm trong vùng sợ hãi cực độ, dưới 25 điểm, từ ngày 13/11, tức hơn ba tuần liên tiếp.",
+          "Chỉ số tổng hợp biến động giá, khối lượng giao dịch, hoạt động mạng xã hội và lượng tìm kiếm Google; càng gần 0, nỗi sợ càng lớn. Darkfost, chuyên gia phân tích của CryptoQuant, cho rằng hiếm có lúc nào trong lịch sử Bitcoin mà tâm lý bi quan lan rộng như hiện nay.",
+          "Bitcoin đã giảm 23% trong tháng 11. Đầu tháng 12, khuyến cáo của NSA về mật mã chống lượng tử làm dấy lên lo ngại về an toàn của Bitcoin. Khi Bitcoin mất mốc 50.000 USD ngày 4/12, chỉ số rơi từ 13 xuống 6 chỉ trong một ngày.",
+          "Một số người từng ủng hộ Bitcoin lâu năm cũng đã bán. Nhà phân tích on-chain Willy Woo đã bán 80% số bitcoin đang giữ, còn Robert Kiyosaki, tác giả cuốn \"Cha giàu, cha nghèo\", được cho là đã bán toàn bộ tài sản số.",
+          "Lịch sử cho hai kết quả khác nhau. Cuối tháng 11/2022, ngay sau vụ FTX, Bitcoin ở quanh 16.300 USD và một năm sau lên 37.500 USD, tăng khoảng 130%. Nhưng tháng 2 năm nay, khi chỉ số xuống mức thấp kỷ lục 5, Bitcoin ở quanh 65.000 USD và sau đó vẫn giảm tiếp, đến tháng 12 thủng cả mốc 42.000 USD. Tâm lý chạm đáy chưa đủ để kết luận giá đã chạm đáy."
+        ]
+      }
+    ],
+    "tags": ["tâm lý thị trường", "Fear & Greed"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175373" }
+  },
+  {
     "slug": "xrp-0-775-usd-vung-thanh-ly-day-that-hay-con-giam",
     "image": "/thumbs/xrp-0-775-usd-vung-thanh-ly-day-that-hay-con-giam.jpg",
     "locale": "vi",
