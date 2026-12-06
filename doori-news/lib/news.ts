@@ -82,6 +82,7 @@ export const KINDS: Kind[] = ["news", "guide"];
 export const ARTICLES: Article[] = [
   {
     "slug": "xrp-0-775-usd-vung-thanh-ly-day-that-hay-con-giam",
+    "image": "/thumbs/xrp-0-775-usd-vung-thanh-ly-day-that-hay-con-giam.jpg",
     "locale": "vi",
     "date": "2026-12-06",
     "kind": "news",

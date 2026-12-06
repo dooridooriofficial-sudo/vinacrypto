@@ -31,13 +31,13 @@ def articles(src: str) -> dict:
     """lib/news.ts 에서 slug → {title, excerpt, kind, locale} 를 뽑는다."""
     out = {}
     for block in re.split(r"\n  \{\n", src):
-        slug = re.search(r'slug: "([^"]+)"', block)
-        title = re.search(r'title: "((?:[^"\\]|\\.)*)"', block)
+        slug = re.search(r'"?slug"?: "([^"]+)"', block)
+        title = re.search(r'"?title"?: "((?:[^"\\]|\\.)*)"', block)
         if not (slug and title):
             continue
-        excerpt = re.search(r'excerpt: "((?:[^"\\]|\\.)*)"', block)
-        kind = re.search(r'kind: "(\w+)"', block)
-        locale = re.search(r'locale: "([\w-]+)"', block)
+        excerpt = re.search(r'"?excerpt"?: "((?:[^"\\]|\\.)*)"', block)
+        kind = re.search(r'"?kind"?: "(\w+)"', block)
+        locale = re.search(r'"?locale"?: "([\w-]+)"', block)
         out[slug.group(1)] = {
             "title": json.loads(f'"{title.group(1)}"'),
             "excerpt": json.loads(f'"{excerpt.group(1)}"') if excerpt else "",
