@@ -59,9 +59,7 @@ export default async function ArticlePage({ params }: Props) {
               {s.p.map((p, j) => <p key={j}>{p}</p>)}
             </section>
           ))}
-          {a.source ? (
-            <p className="source">{n.source}: <a href={a.source.url} target="_blank" rel="noopener">{a.source.name}</a></p>
-          ) : null}
+          {/* 출처는 화면에 안 보임 (발행인 2026-12-06 "출처는 다 빼"). a.source 는 내부 기록으로만 남김 */}
           <p className="article-note">{n.note}</p>
         </div>
       </article>
