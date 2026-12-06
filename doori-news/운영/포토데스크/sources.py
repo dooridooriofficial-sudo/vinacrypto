@@ -113,6 +113,19 @@ def coin_logo(symbol: str):
     return img
 
 
+def article_image(url: str):
+    """원문 기사의 대표 이미지(og:image). 출처 표기는 thumbnail.py 가 붙인다."""
+    page = _get(url)
+    if not page:
+        return None
+    m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', page)
+    if not m:
+        return None
+    data = _get(html.unescape(m.group(1)), binary=True)
+    return Image.open(io.BytesIO(data)).convert("RGB") if data else None
+
+
 def clean_logo(img):
     """네모 바탕이 있는 로고(예: 흰 바탕에 검은 XRP)는 바탕을 지우고, 어두운 글리프는 흰색으로 바꿔 남색 메달 위에서 보이게."""
     px = img.load()

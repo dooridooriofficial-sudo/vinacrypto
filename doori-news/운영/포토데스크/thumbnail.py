@@ -520,7 +520,23 @@ def main() -> int:
     ap.add_argument("--no-gpt", action="store_true")
     ap.add_argument("--person", default="none", help="마스코트: none | auto (인물/<자세>.png) | PNG 경로")
     ap.add_argument("--person-name", default="", help="기사 속 실존 인물 영어 이름 (위키백과 표제어). 자유 이용 사진이 있으면 오른쪽에")
+    ap.add_argument("--from-article", default="", help="원문 기사 주소: 그 기사의 대표 이미지(og:image)를 16:9로 잘라 출처만 달아 그대로 씀")
+    ap.add_argument("--credit", default="", help="--from-article 출처 표기 (예: Times Tabloid)")
     a = ap.parse_args()
+    if a.from_article:
+        sys.path.insert(0, HERE)
+        from sources import article_image
+        im = article_image(a.from_article)
+        if im is None:
+            print("원문 대표 이미지 없음")
+            return 2
+        sc = max(W / im.width, H / im.height)
+        im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
+        x0, y0 = (im.width - W) // 2, (im.height - H) // 2
+        im = im.crop((x0, y0, x0 + W, y0 + H))
+        draw_credit(im, "Ảnh: " + (a.credit or a.from_article.split("/")[2]))
+        print("원문 이미지: " + save(im, a.slug))
+        return 0
 
     person = pick_person(a.person, a.mood, a.slug)
     photo = None
