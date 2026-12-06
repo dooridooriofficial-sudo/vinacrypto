@@ -4,11 +4,14 @@
 > 발행인의 유튜브 채널 도리아크(DooriArk)와 같은 방식:
 > - 위 55%: 화려한 약간 카툰풍 그림 (코인·금·차트·국기·도시, GPT 배경) / 아래: 검정
 > - **굵은 제목 3줄: 1줄 흰색 · 2줄 초록 · 3줄 노랑**, 두꺼운 검은 테두리 (Be Vietnam Pro ExtraBold)
-> - 오른쪽: 인물·마스코트 (`인물/<자세>.png`, 배경 없는 PNG. 자세: soc 놀람 · vui 기쁨 · lo 걱정 · nghi 생각). 파일이 없으면 큰 코인
+> - **오른쪽 (2026-12-06 발행인: "그 기사에 인물이 있으면 그 인물, 없으면 로고")**
+>   1. 기사에 나오는 실존 인물(Garlinghouse, Saylor, CZ, 트럼프 등)이 있으면 `--person-name "영어 이름"` → 위키미디어 공용의 **실제 사진**(자유 이용 허락만: CC BY·CC BY-SA·CC0·퍼블릭 도메인)을 얼굴 기준으로 잘라 오른쪽에. 오른쪽 아래에 사진 출처 자동 표시. 사진 왼쪽 위에 작은 코인 로고 메달.
+>   2. 인물이 없거나 자유 이용 사진이 없으면 → 코인게코 **공식 코인 로고**를 큰 메달로.
+>   3. AI로 실존 인물 얼굴을 만들지 않는다. 로고도 AI가 그리지 않는다 (모양이 틀어짐). GPT는 배경 그림만.
+>   - 받은 사진·로고는 `인물/사진/`, `로고/` 에 저장돼 다음부터 다시 쓴다. 얼굴 찾기: `models/` (OpenCV, `pip install opencv-python-headless==4.10.0.84`, 없으면 가운데 위로 자름)
 > - 왼쪽 위: ● DooriNews + 분류 띠
 > - 제목 3줄 쓰는 법: 1줄 = 무엇(코인·숫자), 2줄 = 질문·충격 한 마디, 3줄 = 덧붙이는 정보. 줄마다 2~5단어. 기사 내용과 맞아야 한다 (낚시 금지)
-> - 만드는 법: `thumbnail.py <slug> --lines "XRP về 0,775$|Đáy thật hay bẫy?|Phe gom vs phe chờ" --tag "THỊ TRƯỜNG" --ticker XRP --mood down --scene "..."`
-> - 실존 인물 얼굴은 만들지 않는다 (가짜 사진처럼 보일 위험). 사람 자리는 마스코트가 맡는다.
+> - 만드는 법: `thumbnail.py <slug> --lines "Garlinghouse lên tiếng|XRP về 0,775$?|Cá voi đang gom" --tag "THỊ TRƯỜNG" --ticker XRP --mood down --person-name "Brad Garlinghouse" --scene "..."`
 >
 > 아래는 이전 틀(v3, `--style v3`)과 공통 규칙이다.
 
