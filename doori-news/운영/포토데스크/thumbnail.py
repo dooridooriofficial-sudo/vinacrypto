@@ -54,8 +54,9 @@ GPT_PROMPT = (
 )
 
 
-def font(weight: int, size: int):
-    return ImageFont.truetype(os.path.join(HERE, "fonts", f"BeVietnamPro-{weight}.ttf"), size)
+def font(weight, size: int):
+    name = "Anton-400.ttf" if weight == "anton" else f"BeVietnamPro-{weight}.ttf"
+    return ImageFont.truetype(os.path.join(HERE, "fonts", name), size)
 
 
 # ---------- 배경 ----------
@@ -135,16 +136,32 @@ def default_background(ticker: str, mood: str):
 
     if not ticker:  # 코인 기사가 아니면 코인 없이 차트·빛망울만
         return img
-    # 큰 코인 실루엣 (오른쪽 위, 반투명 금색)
-    coin = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    cc = ImageDraw.Draw(coin)
-    cx, cy, r = 1270, 330, 230
-    cc.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GOLD + (60,), outline=GOLD + (170,), width=6)
-    cc.ellipse([cx - r + 30, cy - r + 30, cx + r - 30, cy + r - 30], outline=GOLD + (110,), width=3)
-    f = font(800, 150 if len(ticker) <= 3 else 105)
-    tw = cc.textlength(ticker, font=f)
-    cc.text((cx - tw / 2, cy - 100), ticker, font=f, fill=GOLD + (150,))
-    img.paste(coin, (0, 0), coin)
+    # 큰 금빛 코인 (오른쪽, 빛나는 3D 느낌)
+    cx, cy, r = 1250, 430, 250
+    glow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(glow).ellipse([cx - r - 90, cy - r - 90, cx + r + 90, cy + r + 90], fill=200)
+    img.paste((150, 110, 20), (0, 0), glow.filter(ImageFilter.GaussianBlur(70)))
+    d = ImageDraw.Draw(img)
+    d.ellipse([cx - r + 14, cy - r + 22, cx + r + 14, cy + r + 22], fill=(90, 60, 8))  # 두께
+    for k in range(r, 0, -2):
+        t = k / r
+        off = int((1 - t) * 50)
+        d.ellipse([cx - k - off // 2, cy - k - off, cx + k - off // 2, cy + k - off],
+                  fill=(int(255 - 60 * t), int(222 - 75 * t), int(110 - 80 * t)))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 240, 170), width=8)
+    d.ellipse([cx - r + 32, cy - r + 32, cx + r - 32, cy + r - 32], outline=(170, 120, 25), width=6)
+    f = font("anton", 170 if len(ticker) <= 3 else 120)
+    tw = d.textlength(ticker, font=f)
+    d.text((cx - tw / 2 + 5, cy - 120), ticker, font=f, fill=(120, 80, 10))
+    d.text((cx - tw / 2, cy - 126), ticker, font=f, fill=(255, 248, 215))
+    if mood == "down":  # 금 간 코인 + 빨간 화살표
+        d.line([(cx + 150, cy - r + 50), (cx + 120, cy - 150), (cx + 170, cy - 110), (cx + 135, cy - 60)], fill=(60, 25, 5), width=8)
+        d.line([(cx - 120, cy + r - 40), (cx - 90, cy + 140), (cx - 140, cy + 110)], fill=(60, 25, 5), width=7)
+        d.polygon([(1440, 600), (1560, 600), (1500, 760)], fill=MOOD_COL["down"])
+        d.rectangle([1478, 470, 1522, 605], fill=MOOD_COL["down"])
+    elif mood == "up":
+        d.polygon([(1440, 300), (1560, 300), (1500, 140)], fill=MOOD_COL["up"])
+        d.rectangle([1478, 295, 1522, 430], fill=MOOD_COL["up"])
     return img
 
 
@@ -217,15 +234,16 @@ def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
             tri = [(cx - 9, cy - 6), (cx + 9, cy - 6), (cx, cy + 8)] if mood == "down" else [(cx - 9, cy + 6), (cx + 9, cy + 6), (cx, cy - 8)]
             d.polygon(tri, fill=mc)
 
-    # 제목 (최대 4줄, 넘치면 글자 줄임)
-    maxw = 860
-    for size in (92, 84, 76, 68, 62):
-        ft = font(800, size)
+    # 제목: 굵은 압축 글꼴(Anton) 대문자, 검은 테두리, 최대 3줄 (베트남 유튜브식 크게)
+    title = title.upper()
+    maxw = 900
+    for size in (150, 136, 122, 110, 98, 88):
+        ft = font("anton", size)
         lines = wrap_title(d, title, ft, maxw)
-        if len(lines) <= 4:
+        if len(lines) <= 3 and len(lines) * size * 1.12 <= 520:
             break
-    lh = int(size * 1.18)
-    y0 = 170 + (H - 130 - 170 - lh * len(lines)) // 2  # 띠와 DooriNews 사이 가운데
+    lh = int(size * 1.12)
+    y0 = 165 + (H - 130 - 165 - lh * len(lines)) // 2  # 띠와 DooriNews 사이 가운데
     d.rectangle([X - 30, y0 + 10, X - 22, y0 + lh * len(lines) - 14], fill=GOLD)
     for i, line in enumerate(lines):
         x = X
@@ -233,8 +251,9 @@ def compose(bg, title: str, tag: str, ticker: str, mood: str, date: str):
             for k, (text, hl) in enumerate(word):
                 if k == len(word) - 1 and j < len(line) - 1:
                     text += " "
-                d.text((x + 3, y0 + i * lh + 4), text, font=ft, fill=(0, 0, 0))  # 그림자
-                d.text((x, y0 + i * lh), text, font=ft, fill=GOLD if hl else WHITE)
+                d.text((x + 6, y0 + i * lh + 8), text, font=ft, fill=(0, 0, 0))  # 그림자
+                d.text((x, y0 + i * lh), text, font=ft, fill=(255, 214, 10) if hl else WHITE,
+                       stroke_width=max(4, size // 28), stroke_fill=(0, 0, 0))
                 x += d.textlength(text, font=ft)
 
     # DooriNews 표시 + 날짜
