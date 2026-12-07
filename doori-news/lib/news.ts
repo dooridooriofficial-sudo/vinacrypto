@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "strategy-mua-them-500-bitcoin-nam-giu-853000-btc",
+    "image": "/thumbs/strategy-mua-them-500-bitcoin-nam-giu-853000-btc.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "Strategy mua thêm 500 Bitcoin giữa lúc lỗ chưa thực hiện 24,4 tỷ USD…nắm 853.000 BTC",
+    "excerpt": "Strategy mua 500 BTC với 24,1 triệu USD trong tuần 30/11–6/12, giá bình quân 48.270 USD, nâng tổng lượng nắm giữ lên 853.000 BTC.",
+    "summary": ["Strategy mua 500 BTC với 24,1 triệu USD từ 30/11 đến 6/12, giá bình quân 48.270 USD.", "Tổng nắm giữ lên 853.000 BTC; công ty bán cổ phiếu phổ thông thu 319,7 triệu USD và mua lại cổ phiếu ưu đãi STRC.", "Michael Saylor nói \"Bitcoin hiện an toàn\", không có bằng chứng công khai AI hay máy tính lượng tử phá được mã hóa của Bitcoin."],
+    "body": [
+      {
+        "p": [
+          "Strategy (MSTR) tiếp tục mua Bitcoin (BTC) dù đang chịu khoản lỗ chưa thực hiện khoảng 24,4 tỷ USD.",
+          "Theo hồ sơ nộp Ủy ban Chứng khoán Mỹ (SEC), từ 30/11 đến 6/12, công ty mua 500 BTC với tổng 24,1 triệu USD, giá bình quân 48.270 USD. Lượng nắm giữ tăng lên 853.000 BTC, tổng chi phí mua khoảng 64,3 tỷ USD, giá bình quân 75.409 USD mỗi BTC.",
+          "Tiền mua đến từ cổ phiếu. Qua chương trình bán cổ phiếu theo giá thị trường (ATM), Strategy bán 4.371.371 cổ phiếu phổ thông, thu 319,7 triệu USD; chương trình này còn dư địa 17,57 tỷ USD. Công ty dùng khoảng 292,7 triệu USD mua lại 3.033.157 cổ phiếu ưu đãi STRC và rút 17,2 triệu USD từ quỹ dự trữ đô la để trả cổ tức ưu đãi. Trên X, Strategy cho biết tài sản bằng đô la hiện là 4,5 tỷ USD.",
+          "Tuần trước, Bitcoin giảm 22,6%, tuần giảm thứ 9 liên tiếp, có lúc xuống dưới 41.000 USD vì lo ngại AI phá mã. Theo Blockmetric, ít nhất 4,3 tỷ USD vị thế phái sinh Bitcoin bị thanh lý trong quá trình này. Cổ phiếu MSTR giảm 9,2% trong tuần, đóng cửa ở 64,40 USD; từ đầu năm, cổ phiếu mất hơn 58%, nhiều hơn mức giảm 41% của Bitcoin.",
+          "Michael Saylor, đồng sáng lập kiêm chủ tịch Strategy, nói một ngày trước đó rằng \"Bitcoin hiện an toàn\" và chưa có bằng chứng công khai nào cho thấy AI hay máy tính lượng tử phá được công nghệ mã hóa dùng để duyệt giao dịch Bitcoin. Ông ủng hộ phát triển bảo mật chống lượng tử, nhưng không đồng ý với một số thay đổi giao thức cụ thể hay việc đóng băng Bitcoin hiện có. Nhóm phân tích của Bernstein cũng đánh giá một cuộc tấn công quy mô lớn bằng AI khó xảy ra trên thực tế, xét về chi phí và điều kiện thực hiện."
+        ]
+      }
+    ],
+    "tags": ["Strategy", "Michael Saylor"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (8/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175792" }
+  },
+  {
+    "slug": "fed-gan-chac-tang-lai-suat-ngay-9-12-xac-suat-94-6",
+    "image": "/thumbs/fed-gan-chac-tang-lai-suat-ngay-9-12-xac-suat-94-6.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "Xác suất Fed tăng lãi suất ngày 9/12 ở mức 94,6%…thị trường lo chủ tịch Warsh im lặng",
+    "excerpt": "Theo CME FedWatch, xác suất Fed tăng lãi suất 0,25 điểm phần trăm lên 4,00–4,25% ngày 9/12 là 94,6%. Chủ tịch Kevin Warsh ngừng đưa tín hiệu chính sách.",
+    "summary": ["Theo CME FedWatch, xác suất Fed tăng lãi suất 0,25 điểm phần trăm lên 4,00–4,25% ngày 9/12 là 94,6%; tăng 0,5 điểm là 5,4%.", "Chủ tịch Fed Kevin Warsh ngừng định hướng chính sách trước (forward guidance), các thành viên Fed bất đồng về các lần tăng tiếp theo.", "Mỹ công bố chỉ số giá tiêu dùng (CPI) tháng 11 vào ngày 10/12."],
+    "body": [
+      {
+        "p": [
+          "Thị trường gần như chắc chắn Cục Dự trữ Liên bang Mỹ (Fed) sẽ tăng lãi suất trong tháng 12. Sự chú ý của nhà đầu tư chuyển sang Chủ tịch Kevin Warsh, người đang hạn chế đưa tín hiệu về bước tiếp theo.",
+          "Theo công cụ CME FedWatch, xác suất Fed tăng lãi suất 0,25 điểm phần trăm, lên 4,00–4,25%/năm, tại cuộc họp ngày 9/12 là 94,6%. Xác suất tăng 0,5 điểm là 5,4%. Với cuộc họp ngày 27/1 năm sau, xác suất tăng tiếp là 64,8%, giữ nguyên là 31,8%.",
+          "Warsh đã ngừng định hướng chính sách trước (forward guidance) và không đưa dự báo của mình vào biểu đồ chấm (dot plot) của các thành viên Fed. Bất đồng trong Fed vì thế lộ rõ: Chủ tịch Fed chi nhánh Dallas Lorie Logan cho rằng cần thêm ít nhất hai lần tăng 0,25 điểm; Thống đốc Christopher Waller muốn tăng 0,5 điểm ngay kỳ này nếu không có tín hiệu rõ cho tháng 1. Sau cuộc họp đầu tiên của Warsh hồi tháng 6, xác suất tăng lãi suất tháng 9 đã nhảy từ khoảng 30% lên hơn 50% chỉ trong một ngày.",
+          "Một số ngân hàng lớn cho rằng áp lực đang dịu bớt. Nhóm chiến lược của Morgan Stanley do Michael Wilson dẫn dắt coi kỳ họp này là sự kiện cuối cùng giúp gỡ bỏ bất định cho thị trường cổ phiếu năm nay. Theo nhóm này, Mỹ mất 6.000 việc làm trong tháng 11 và lợi suất trái phiếu 10 năm vượt 5% ba phiên liền tuần trước, nên thị trường đã phản ánh tác động của thắt chặt. Goldman Sachs cũng dự báo lạm phát năm sau giảm mạnh khi áp lực từ thuế quan, cú sốc năng lượng và AI dịu bớt, dù chỉ số giá Fed ưa dùng tháng 10 vẫn tăng 3,8%, cao hơn nhiều mục tiêu 2%.",
+          "Bitcoin (BTC) giao dịch quanh 47.400 USD, giảm 19,59% trong 7 ngày. Thắt chặt thêm có thể làm tăng chi phí cơ hội của việc giữ những tài sản không sinh lãi như Bitcoin và vàng. Mỹ sẽ công bố chỉ số giá tiêu dùng (CPI) tháng 11 vào ngày 10/12; J.P. Morgan Wealth Management cho rằng khi Warsh không đưa tín hiệu rõ ràng, biểu đồ chấm sẽ là căn cứ chính để đoán hướng chính sách tháng 1."
+        ]
+      }
+    ],
+    "tags": ["Fed", "lãi suất", "FOMC"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia (8/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175900" }
+  },
+  {
     "slug": "xrpl-thu-chu-ky-uov-ripple-dua-muc-tieu-luong-tu-len-2027",
     "image": "/thumbs/xrpl-thu-chu-ky-uov-ripple-dua-muc-tieu-luong-tu-len-2027.jpg",
     "locale": "vi",
