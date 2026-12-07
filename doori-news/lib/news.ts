@@ -116,6 +116,108 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "etf-bitcoin-giao-ngay-my-rut-rong-1-8-ty-usd-mot-tuan",
+    "image": "/thumbs/etf-bitcoin-giao-ngay-my-rut-rong-1-8-ty-usd-mot-tuan.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "ETF Bitcoin giao ngay tại Mỹ bị rút ròng 1,8 tỷ USD trong một tuần…lớn thứ hai từ khi ra mắt",
+    "excerpt": "Từ 30/11 đến 4/12, các quỹ ETF Bitcoin giao ngay tại Mỹ bị rút ròng 1,799 tỷ USD. ETF Ethereum giao ngay bị rút ròng tuần thứ 10 liên tiếp.",
+    "summary": ["Các quỹ ETF Bitcoin giao ngay tại Mỹ bị rút ròng 1,799 tỷ USD trong tuần 30/11–4/12, mức tuần lớn thứ hai từ khi ra mắt.", "ETF Ethereum giao ngay bị rút ròng 365 triệu USD, tuần thứ 10 liên tiếp.", "Thị trường chờ cuộc họp FOMC của Fed ngày 8–9/12."],
+    "body": [
+      {
+        "p": [
+          "Dòng tiền rời các quỹ ETF Bitcoin giao ngay tại Mỹ trong tuần qua đạt mức lớn thứ hai kể từ khi loại quỹ này ra mắt.",
+          "Theo SoSoValue và một số nguồn dữ liệu khác, từ 30/11 đến 4/12 (giờ Mỹ), các quỹ ETF Bitcoin giao ngay bị rút ròng tổng cộng 1,799 tỷ USD. Đây là tuần rút ròng lớn thứ hai trong lịch sử của nhóm quỹ này.",
+          "Ethereum cũng không khá hơn. Cùng kỳ, ETF Ethereum giao ngay tại Mỹ bị rút ròng 365 triệu USD, kéo dài chuỗi rút ròng lên 10 tuần liên tiếp. Cộng cả hai, khoảng 2,164 tỷ USD đã rời các quỹ ETF Bitcoin và Ethereum chỉ trong một tuần.",
+          "Đợt rút vốn diễn ra khi giá Bitcoin giảm mạnh. Lo ngại AI có thể phá mã cùng bất ổn kinh tế vĩ mô được cho là đã khiến nhà đầu tư tránh tài sản rủi ro. Kênh từng đưa vốn từ Phố Wall vào crypto giờ chạy theo chiều ngược lại: tiền rút khỏi quỹ biến thành lệnh bán Bitcoin, Ethereum trên thị trường.",
+          "Cuộc họp của Ủy ban Thị trường Mở Liên bang (FOMC) ngày 8–9/12 đang được theo dõi sát. Theo một số chuyên gia, dòng tiền có thể tiếp tục rời ETF nếu Fed giữ giọng điệu thắt chặt trong khi lo ngại về bảo mật tài sản số chưa lắng xuống."
+        ]
+      }
+    ],
+    "tags": ["ETF", "FOMC"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175588" }
+  },
+  {
+    "slug": "elon-musk-bitcoin-tang-so-bit-ma-hoa-khong-can-so",
+    "image": "/thumbs/elon-musk-bitcoin-tang-so-bit-ma-hoa-khong-can-so.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Elon Musk: \"Bitcoin vẫn còn đủ thời gian\"…tăng số bit mã hóa thì siêu trí tuệ cũng khó phá",
+    "excerpt": "Elon Musk nói không cần lo về bảo mật Bitcoin: nâng hệ mã hóa từ 256 bit lên 448 bit là đủ để AI siêu trí tuệ không phá được trong thời gian rất dài.",
+    "summary": ["Elon Musk nói trên Tim Pool Show rằng \"Bitcoin vẫn còn đủ thời gian\" trước lo ngại AI phá mã.", "Ông thừa nhận mã hóa dựa trên phân tích thừa số và đường cong elliptic đã yếu hơn trước, nhưng cho rằng tăng số bit là cách khắc phục.", "Theo Musk, nâng từ 256 bit lên 448 bit đủ để siêu trí tuệ AI không giải được trong thời gian rất dài."],
+    "body": [
+      {
+        "p": [
+          "Elon Musk tiếp tục nói rằng không cần lo lắng về bảo mật của Bitcoin (BTC), giữa lúc thị trường lo AI có thể phá mã.",
+          "Trong tập Tim Pool Show phát trên YouTube ngày 7/12, khi người dẫn chương trình nhắc đến tin đồn đã phát hiện lỗ hổng mã hóa giữa lúc giá Bitcoin giảm và cho rằng tin này không chính xác, Musk trả lời: \"Bitcoin vẫn còn đủ thời gian.\"",
+          "Musk thừa nhận các phương pháp mã hóa dựa trên phân tích thừa số hoặc đường cong elliptic (elliptic curve) nay đã dễ tổn thương hơn trước. Nhưng theo ông, có thể xử lý bất cứ lúc nào bằng một cách đơn giản là tăng số bit mã hóa. Ông nêu ví dụ: chỉ cần nâng hệ 256 bit lên 448 bit thì ngay cả siêu trí tuệ AI cũng không giải được trong thời gian rất dài.",
+          "Ông cho rằng khó khăn thực sự của mật mã học không nằm ở việc phá mã, mà ở chi phí đi kèm: dữ liệu truyền tải nặng hơn, băng thông tăng và lượng tính toán để mã hóa, giải mã lớn hơn. Musk nói mình lên tiếng không phải vì ủng hộ Bitcoin, mà vì thật sự không có lý do để lo, và mọi người không cần hoảng sợ quá mức.",
+          "Ở phần khác của cuộc trò chuyện, Musk nói siêu trí tuệ AI đã xuất hiện. Ông dẫn khả năng giải toán của AI, cho rằng AI đã đạt đến mức giải được những bài toán khó như giả thuyết Riemann, và tập hợp bài toán AI chưa giải được nay nhỏ hơn nhiều so với tập AI giải được."
+        ]
+      }
+    ],
+    "tags": ["Elon Musk", "bảo mật", "lượng tử"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175597" }
+  },
+  {
+    "slug": "saylor-strategy-co-the-ban-bitcoin-quan-ly-von-thuc-dung",
+    "image": "/thumbs/saylor-strategy-co-the-ban-bitcoin-quan-ly-von-thuc-dung.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Saylor: Strategy có thể bán Bitcoin…đã bán 6.948 BTC trong năm nay",
+    "excerpt": "Michael Saylor nói Strategy sẵn sàng bán Bitcoin khi cần, chuyển sang quản lý vốn thực dụng. Từ cuối tháng 5 đến đầu tháng 8, công ty đã bán 6.948 BTC.",
+    "summary": ["Michael Saylor nói thị trường cần thấy Strategy sẵn sàng bán Bitcoin, không chỉ giữ mãi.", "Từ cuối tháng 5 đến đầu tháng 8, Strategy đã bán 6.948 BTC, thu khoảng 431,8 triệu USD để trả cổ tức cổ phiếu ưu đãi và mua lại STRC.", "Strategy hiện nắm 852.500 BTC, giá mua bình quân 75.424 USD."],
+    "body": [
+      {
+        "p": [
+          "Strategy, công ty từ lâu coi Bitcoin (BTC) gần như tài sản giữ vĩnh viễn, nói rõ lại rằng có thể bán Bitcoin tùy tình hình thị trường.",
+          "Trong cuộc phỏng vấn với Risk Reversal Media ngày 6/12 (giờ Mỹ), chủ tịch Michael Saylor nêu một bài học từ đợt thị trường giá xuống: \"Thị trường cần thấy chúng tôi sẵn sàng chuyển Bitcoin thành tiền mặt, không chỉ giữ mãi.\" Ông nói tháng 7/2025, công ty còn theo đường lối tối đa hóa Bitcoin, chưa có quỹ tiền mặt, chưa trả cổ tức hằng ngày, chưa có chương trình mua lại. \"Giờ chúng tôi thực dụng hơn nhiều. Chúng tôi có thể mua bán đô la, mua bán Bitcoin, mua bán cổ phiếu và sản phẩm tín dụng\", Saylor nói.",
+          "Phát biểu được đưa ra sau hai cú sốc. MSCI đã loại cổ phiếu Strategy khỏi chỉ số MSCI ACWI IMI, hiệu lực từ 1/12, khi lần đầu áp dụng tiêu chí \"công ty không hoạt động kinh doanh\" (non-operating company); Metaplanet cũng bị loại. Cuối tuần qua, Bitcoin xuống quanh 40.000 USD. Cổ phiếu MSTR đóng cửa ở 64,40 USD, thấp nhất khoảng ba năm, và khoản lỗ chưa thực hiện trên Bitcoin của công ty lúc đó lên khoảng 23 tỷ USD.",
+          "Strategy hiện nắm 852.500 BTC, tổng chi phí mua khoảng 64,299 tỷ USD, giá bình quân 75.424 USD mỗi BTC.",
+          "Việc bán đã diễn ra từ trước. Từ cuối tháng 5 đến đầu tháng 8 năm nay, công ty bán tổng cộng 6.948 BTC, thu khoảng 431,8 triệu USD, dùng để trả cổ tức cổ phiếu ưu đãi và mua lại STRC. Lần bán đầu tiên vào 26–31/5 chỉ gồm 32 BTC, giá bình quân 77.135 USD. Các đợt lớn hơn theo sau: 1.363 BTC cuối tháng 6, 2.225 BTC đầu tháng 7, 1.638 BTC cuối tháng 7 và 1.690 BTC đầu tháng 8.",
+          "Phát biểu của Saylor có thể được hiểu là thông điệp rằng Strategy vẫn trả được cổ tức, lãi và mua lại chứng khoán của mình ngay cả khi giá Bitcoin và cổ phiếu MSTR cùng giảm mạnh."
+        ]
+      }
+    ],
+    "tags": ["Strategy", "Michael Saylor", "MSCI"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175566" }
+  },
+  {
+    "slug": "von-chu-so-huu-tether-co-the-giam-75-galaxy-khong-thay-ban-btc",
+    "image": "/thumbs/von-chu-so-huu-tether-co-the-giam-75-galaxy-khong-thay-ban-btc.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Vốn chủ sở hữu của Tether ước giảm tới 75%…Galaxy: không thấy dấu hiệu bán BTC",
+    "excerpt": "Galaxy Research ước tính vốn chủ sở hữu của Tether có thể giảm từ 7,95 tỷ USD xuống 2–3 tỷ USD sau đợt giảm giá Bitcoin, nhưng ví Bitcoin của Tether không có dấu hiệu bán ra.",
+    "summary": ["Galaxy Research ước tính vốn chủ sở hữu của Tether giảm từ 7,95 tỷ USD xuống 2–3 tỷ USD, tức khoảng 62–75%.", "Các ví được xác định của Tether vẫn giữ 96.932 BTC, không đổi từ 22/10.", "Lượng USDT lưu hành chỉ giảm 270 triệu USD từ 1/12 đến 4/12, chưa có dấu hiệu rút tiền ồ ạt."],
+    "body": [
+      {
+        "p": [
+          "Đà giảm của Bitcoin (BTC) làm dấy lên lo ngại về sức khỏe tài chính của Tether, nhà phát hành stablecoin lớn nhất thế giới. Dữ liệu on-chain chưa cho thấy Tether bán Bitcoin.",
+          "Ngày 5/12 (giờ Mỹ), giữa lo ngại AI và máy tính lượng tử đe dọa hệ mã hóa, Bitcoin có lúc xuống dưới 41.000 USD, thấp nhất kể từ tháng 1/2024. Matt Dines, giám đốc đầu tư của Build Markets, cho rằng Tether có thể đã bán lượng lớn Bitcoin để giảm áp lực tài chính, góp phần đẩy giá xuống.",
+          "Alex Thorn, trưởng bộ phận nghiên cứu của Galaxy, phản bác trên X. Theo phân tích của ông, các ví được xác định thuộc Tether giữ 96.932 BTC, khoảng 97% trong tổng 100.060 BTC mà Tether công bố cuối tháng 9. Số dư này không đổi kể từ đợt chuyển ví định kỳ ngày 22/10.",
+          "Thorn vẫn đồng ý rằng tài chính của Tether có thể đã yếu đi. Vốn chủ sở hữu 7,95 tỷ USD cuối tháng 9 có thể chỉ còn 2–3 tỷ USD nếu tính theo giá tài sản hiện nay, giảm khoảng 62–75%. Tuần trước, giá Bitcoin giảm làm giá trị dự trữ của Tether mất khoảng 1,7 tỷ USD, nhưng giá vàng hồi phục bù lại khoảng 700 triệu USD.",
+          "Theo Thorn, Tether ít có lý do bán Bitcoin để đáp ứng yêu cầu rút tiền vì đang nắm khoảng 140 tỷ USD trái phiếu ngắn hạn Mỹ và hợp đồng mua lại đảo ngược (reverse repo). Từ 1/12 đến 4/12, lượng USDT lưu hành chỉ giảm 270 triệu USD, và mức chiết khấu của USDT so với đô la vẫn trong biên độ thường thấy.",
+          "Thorn không loại trừ khả năng Tether đã phòng hộ trên thị trường phái sinh, hoặc giao dịch khoảng 3.000 BTC nằm ở các địa chỉ chưa được xác định thuộc Tether."
+        ]
+      }
+    ],
+    "tags": ["Tether", "USDT", "Galaxy"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175551" }
+  },
+  {
     "slug": "bitcoin-hoi-46000-usd-openai-anthropic-noi-lo-hong-khong-moi",
     "image": "/thumbs/bitcoin-hoi-46000-usd-openai-anthropic-noi-lo-hong-khong-moi.jpg",
     "locale": "vi",
