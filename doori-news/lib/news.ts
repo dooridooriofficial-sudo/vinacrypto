@@ -116,6 +116,58 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "bitcoin-hoi-46000-usd-openai-anthropic-noi-lo-hong-khong-moi",
+    "image": "/thumbs/bitcoin-hoi-46000-usd-openai-anthropic-noi-lo-hong-khong-moi.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Bitcoin hồi lên 46.000 USD…OpenAI và Anthropic nói lỗ hổng mật mã không phải mối đe dọa mới",
+    "excerpt": "Bitcoin tăng 7,53% lên 46.228 USD sau tuyên bố chung của OpenAI và Anthropic. Standard Chartered hạ mục tiêu cuối năm từ 100.000 xuống 60.000 USD.",
+    "summary": ["Bitcoin tăng 7,53% trong 24 giờ, lên 46.228 USD trên Binance sáng 7/12 (giờ Hàn Quốc).", "OpenAI và Anthropic ra tuyên bố chung: lỗ hổng toán học được phát hiện không phải mối đe dọa mới, không ảnh hưởng tiêu chuẩn mật mã hậu lượng tử của NIST.", "Standard Chartered hạ mục tiêu giá Bitcoin cuối năm từ 100.000 USD xuống 60.000 USD."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin (BTC) bật tăng trở lại sau đợt giảm vì lo ngại hệ mật mã bị phá.",
+          "Lúc 8 giờ 7 phút sáng 7/12 (giờ Hàn Quốc), Bitcoin giao dịch ở 46.228 USD trên Binance, tăng 7,53% so với 24 giờ trước. Cùng lúc, Ethereum (ETH) tăng 8,62% lên 1.436 USD và XRP tăng 5,34% lên 0,77 USD. Tổng vốn hóa thị trường crypto tăng 2,25%, lên khoảng 1.720,5 tỷ USD.",
+          "Trong 24 giờ, khoảng 308,75 triệu USD vị thế Bitcoin bị thanh lý, trong đó gần 65% là lệnh bán khống (short). Toàn thị trường có khoảng 516,9 triệu USD bị thanh lý.",
+          "Đà hồi phục diễn ra sau tuyên bố chung của OpenAI và Anthropic ngày 6/12 (giờ Mỹ). Hai công ty cho biết lỗ hổng toán học mới được phát hiện trong một số hệ mật mã dùng cho bảo mật internet đã tồn tại từ trước, không ảnh hưởng đến tiêu chuẩn mật mã hậu lượng tử của Viện Tiêu chuẩn và Công nghệ Mỹ (NIST) và không phải mối đe dọa tức thời. Nhóm nghiên cứu của OpenAI cũng bác bỏ tin đồn máy tính thường đã giải được một số bài toán với hiệu quả ngang máy tính lượng tử. Dù vậy, hai công ty vẫn có kế hoạch đẩy nhanh việc chuyển sang chuẩn mật mã hậu lượng tử đến giữa năm sau.",
+          "Trước đó, Bitcoin đã mất khoảng 30% trong bốn ngày kể từ khi lo ngại về bảo mật lan rộng, xuống gần mức thấp nhất trong ba năm.",
+          "Triển vọng trung hạn vẫn bị hạ. Standard Chartered giảm mục tiêu giá Bitcoin cuối năm từ 100.000 USD xuống 60.000 USD, với lý do rủi ro bảo mật của các ví Bitcoin hiện có trước tiến bộ của AI và điện toán lượng tử. Geoffrey Kendrick, trưởng bộ phận nghiên cứu tài sản số của ngân hàng, ước tính khoảng 2 triệu bitcoin đang nằm trong các ví tự lưu ký đã lộ khóa công khai, và có thể bị đánh cắp nếu công nghệ tính toán đủ mạnh để suy ra khóa riêng. Theo ông, rủi ro này có thể vượt qua, nhưng cấu trúc phi tập trung của Bitcoin khiến việc phối hợp ứng phó trở nên khó khăn, vì từng người nắm giữ phải tự chuyển coin sang ví an toàn hơn."
+        ]
+      }
+    ],
+    "tags": ["lượng tử", "thị trường"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175415" }
+  },
+  {
+    "slug": "quy-etf-xrp-tai-my-8-ngay-khong-rut-rong",
+    "image": "/thumbs/quy-etf-xrp-tai-my-8-ngay-khong-rut-rong.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Quỹ ETF XRP tại Mỹ 8 ngày liền không bị rút ròng…trong khi ETF Bitcoin, Ethereum bị rút vốn mạnh",
+    "excerpt": "Theo Levi Rietveld, các quỹ ETF XRP niêm yết tại Mỹ không bị rút ròng 8 ngày liên tiếp. Vị thế mở hợp đồng XRP trên CME giảm 14,3%, XRPL ra phiên bản 3.5.",
+    "summary": ["Các quỹ ETF XRP tại Mỹ ghi nhận 8 ngày liên tiếp không bị rút ròng, theo nhà phân tích Levi Rietveld.", "Vị thế mở hợp đồng tương lai XRP trên CME giảm 14,3% trong một tuần, theo dữ liệu CFTC.", "XRP Ledger phát hành phiên bản 3.5, tăng bảo mật và xử lý tình trạng đóng sổ cái chậm."],
+    "body": [
+      {
+        "p": [
+          "Các quỹ ETF XRP niêm yết tại Mỹ ghi nhận 8 ngày liên tiếp không bị rút ròng, theo nhà phân tích Levi Rietveld, giữa lúc quỹ ETF Bitcoin và Ethereum bị rút mạnh.",
+          "Ngày 5/12, nhà phân tích Levi Rietveld (@LeviCryptoGuy) của kênh Crypto Crusaders đăng video trên X, so sánh biểu đồ giá với số liệu từ hồ sơ công bố của các tổ chức. Theo anh, ngoài chuỗi 8 ngày không rút ròng, các quỹ ETF XRP còn hút 2,83 tỷ USD vốn mới và giữ lại gần 1 tỷ USD. Rietveld gọi đây là dòng vốn \"bám trụ\", không rời đi khi thị trường bán tháo.",
+          "Dữ liệu của Ủy ban Giao dịch hàng hóa tương lai Mỹ (CFTC) tuần qua cho thấy vị thế mở hợp đồng tương lai XRP trên CME giảm 14,3%. Trong khi các quỹ đòn bẩy không rời vị thế mua ròng, nhóm quản lý tài sản đang bán khống lượng tương đương 50,2 triệu XRP.",
+          "Cùng thời gian, XRP Ledger phát hành phiên bản 3.5, tăng cường bảo mật mạng và xử lý tình trạng đóng sổ cái chậm.",
+          "Rietveld chốt lại bằng ba yếu tố: vốn ETF bám trụ, áp lực bán khống hạ nhiệt và sổ cái lõi vững. Anh kết thúc video bằng câu hỏi người xem đang mua khi giá giảm hay hoảng loạn trước biểu đồ.",
+          "Giá XRP gần đây đã xuống dưới 0,85 USD. Theo một số nhận định trên thị trường, số liệu ETF cho thấy dòng tiền tổ chức chưa đi theo đà bán của thị trường; dữ liệu dòng vốn ETF trong các phiên tới sẽ cho biết xu hướng này có giữ được không."
+        ]
+      }
+    ],
+    "tags": ["ETF", "CME"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (6/12/2026)", "url": "https://timestabloid.com/xrp-just-defied-the-market-heres-what-happened/" }
+  },
+  {
     "slug": "xrpl-alphanet-chu-ky-chong-luong-tu-giao-dich-dau-tien",
     "image": "/thumbs/xrpl-alphanet-chu-ky-chong-luong-tu-giao-dich-dau-tien.jpg",
     "locale": "vi",
