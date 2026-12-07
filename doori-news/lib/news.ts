@@ -116,6 +116,106 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "xrpl-thu-chu-ky-uov-ripple-dua-muc-tieu-luong-tu-len-2027",
+    "image": "/thumbs/xrpl-thu-chu-ky-uov-ripple-dua-muc-tieu-luong-tu-len-2027.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "XRP Ledger thử thêm chữ ký chống lượng tử UOV không dừng mạng…Ripple kéo mục tiêu lên 2027",
+    "excerpt": "Quỹ XRP Ledger thay khóa ký của 6 validator trên AlphaNet sang thuật toán UOV trong khi mạng vẫn chạy liên tục. Ripple đưa mục tiêu sẵn sàng trước máy tính lượng tử từ 2028 lên 2027.",
+    "summary": ["Ngày 5/12, Quỹ XRP Ledger thay khóa ký của 6 validator trên mạng thử nghiệm AlphaNet sang thuật toán UOV, sổ cái vẫn chạy liên tục.", "Chữ ký UOV chỉ 135 byte, khoảng 1/18 so với ML-DSA-44, nhưng khóa công khai lên tới 46.591 byte.", "Brad Garlinghouse đưa mục tiêu bảo mật lượng tử của Ripple từ 2028 lên 2027; thuật toán cho mạng chính chưa được chọn."],
+    "body": [
+      {
+        "p": [
+          "XRP Ledger (XRPL) hoàn tất thử nghiệm thứ hai về chữ ký chống lượng tử mà không phải dừng mạng.",
+          "Ngày 5/12, Quỹ XRP Ledger lần lượt thay khóa ký của 6 nút xác thực (validator) trên mạng thử nghiệm AlphaNet sang thuật toán UOV (Unbalanced Oil and Vinegar), một loại chữ ký dựa trên đa thức nhiều biến. Sổ cái không ngừng hoạt động trong suốt quá trình, và giao dịch chuyển XRP thử nghiệm từ tài khoản dùng chữ ký mới được xử lý bình thường. Trước đó, ngày 3/12, quỹ đã thử chuyển sang ML-DSA-44, thuật toán dựa trên Dilithium do NIST chuẩn hóa.",
+          "Điểm mạnh của UOV là chữ ký nhỏ: 135 byte, chỉ khoảng 1/18 so với 2.420 byte của ML-DSA-44, giúp giảm dữ liệu phải truyền khi xử lý giao dịch. Đổi lại, khóa công khai UOV dài 46.591 byte, gấp khoảng 35,5 lần ML-DSA-44 (1.312 byte). Quỹ đề xuất đăng ký khóa công khai lên sổ cái một lần rồi các giao dịch sau chỉ dẫn chiếu bằng một mã định danh ngắn. Thuật toán được thử tiếp theo là Falcon-512, vốn cân bằng hơn giữa kích thước khóa và chữ ký. Mã nguồn liên quan đã được công bố.",
+          "Phía Ripple cũng tăng tốc. CEO Brad Garlinghouse đưa mục tiêu sẵn sàng trước máy tính lượng tử từ năm 2028 lên năm 2027, sau khuyến nghị mới của NSA về việc chuyển đổi hệ mật mã. Ông cho biết tài khoản XRPL hiện đã có thể đổi khóa ký mà vẫn giữ nguyên địa chỉ ví, và Ripple sẽ công bố lộ trình trước cuối năm 2026.",
+          "Để lên mạng chính, công nghệ này còn phải qua thêm kiểm chứng và bỏ phiếu: mọi sửa đổi giao thức XRPL cần hơn 80% validator tin cậy ủng hộ, duy trì liên tục 2 tuần. Theo tài liệu kỹ thuật của Quỹ XRP Ledger, các thuật toán đang thử vẫn ở giai đoạn thí nghiệm và chưa có lựa chọn nào cho XRPL."
+        ]
+      }
+    ],
+    "tags": ["lượng tử", "XRPL", "Ripple"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175628" }
+  },
+  {
+    "slug": "giao-dich-trung-binh-tren-xrp-ledger-tang-len-35-xrp",
+    "image": "/thumbs/giao-dich-trung-binh-tren-xrp-ledger-tang-len-35-xrp.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Giao dịch trung bình trên XRP Ledger tăng gần 6 lần trong một năm…từ 6 lên 35 XRP",
+    "excerpt": "Theo số liệu của Evernorth, quy mô giao dịch trung bình trên XRP Ledger quý 3/2026 khoảng 35 XRP, so với 6 XRP cùng kỳ năm 2025.",
+    "summary": ["Quy mô giao dịch trung bình trên XRP Ledger quý 3/2026 khoảng 35 XRP, tăng gần 6 lần so với 6 XRP quý 3/2025.", "Số liệu đến từ Evernorth, công ty nắm giữ XRP làm tài sản dự trữ, được BSCN chia sẻ trên X ngày 5/12.", "Con số trung bình chưa cho biết ai đứng sau mức tăng; câu hỏi về vai trò của tổ chức vẫn còn mở."],
+    "body": [
+      {
+        "p": [
+          "Mỗi giao dịch trên XRP Ledger (XRPL) đang chuyển lượng XRP lớn hơn nhiều so với một năm trước.",
+          "Ngày 5/12, trang tin BSCN (@BSCNews) đăng trên X số liệu của Evernorth, một công ty nắm giữ XRP làm tài sản dự trữ (XRP treasury). Theo đó, quy mô giao dịch trung bình trên XRPL trong quý 3/2026 vào khoảng 35 XRP, trong khi cùng kỳ năm 2025 chỉ là 6 XRP. Mức tăng gần 6 lần trong một năm.",
+          "BSCN đặt câu hỏi liệu các tổ chức tài chính có đang chiếm phần lớn hơn trong hoạt động của mạng hay không. Tổ chức thường chuyển lượng tiền lớn hơn nhiều so với nhà đầu tư cá nhân, nên sự tham gia của họ có thể kéo quy mô giao dịch trung bình lên.",
+          "Dù vậy, mức trung bình chỉ phản ánh mỗi giao dịch chuyển bao nhiêu XRP chứ không nói ai đứng sau. Để kết luận tổ chức là động lực chính, cần đối chiếu thêm khối lượng giao dịch, cơ cấu ví và số người dùng hoạt động.",
+          "Trong cộng đồng XRP, tài khoản Carola Boys cho rằng các tổ chức trước đây ngần ngại vì vụ kiện giữa Ripple và Ủy ban Chứng khoán Mỹ (SEC) làm tình trạng pháp lý của XRP chưa rõ. Người này cho rằng nhà đầu tư cá nhân đã vào trước, và một số có thể bán XRP trước khi các tổ chức lớn tăng vị thế."
+        ]
+      }
+    ],
+    "tags": ["XRPL", "on-chain", "Evernorth"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (7/12/2026)", "url": "https://timestabloid.com/xrp-ledger-transactions-are-getting-bigger-heres-what-is-happening/" }
+  },
+  {
+    "slug": "bitcoin-lo-thuc-hien-18-ty-usd-trong-3-ngay-lon-nhat-lich-su",
+    "image": "/thumbs/bitcoin-lo-thuc-hien-18-ty-usd-trong-3-ngay-lon-nhat-lich-su.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "Bitcoin ghi nhận khoản lỗ thực hiện ròng 18 tỷ USD trong 3 ngày…lớn nhất lịch sử",
+    "excerpt": "Theo CryptoQuant, lỗ thực hiện ròng của Bitcoin trong 3 ngày lên 18 tỷ USD, cao nhất từ trước đến nay. 61,16% nguồn cung đang ở vùng lỗ, mức cao nhất kể từ tháng 8/2015.",
+    "summary": ["Lỗ thực hiện ròng của Bitcoin trong 3 ngày gần nhất đạt 18 tỷ USD, lớn nhất trong lịch sử, theo CryptoQuant.", "Ngày 5/12, người nắm giữ dài hạn chiếm khoảng 30% trong 7,08 tỷ USD lỗ thực hiện; 61,16% nguồn cung nằm trong vùng lỗ.", "Nhu cầu Bitcoin 30 ngày ước tính âm 331.000 BTC; lượng BTC trong ETF giao ngay Mỹ giảm 89.700 BTC từ đầu năm."],
+    "body": [
+      {
+        "p": [
+          "Đợt Bitcoin (BTC) rơi xuống mức thấp của vùng 40.000 USD đã tạo ra khoản lỗ thực hiện lớn nhất trong lịch sử của đồng tiền này.",
+          "Theo công ty phân tích on-chain CryptoQuant ngày 7/12, lỗ thực hiện ròng của Bitcoin trong 3 ngày gần nhất lên tới 18 tỷ USD. Chỉ số lãi/lỗ thực hiện ròng (NRPL) tính chênh lệch giữa giá lúc coin được chuyển trên chuỗi và giá lần chuyển trước đó. Chỉ số này phản ánh lượng coin thực sự di chuyển, nhưng có thể gồm cả việc chuyển tài sản giữa các ví, nên không phải toàn bộ là lỗ do bán.",
+          "Người nắm giữ dài hạn cũng chốt lỗ. Theo Glassnode, ngày 5/12, tổng lỗ thực hiện của Bitcoin là 7,08 tỷ USD, trong đó khoảng 2,12 tỷ USD (30%) đến từ nhóm nắm giữ dài hạn. Cũng ngày này, theo CryptoQuant, 61,16% tổng nguồn cung Bitcoin ở trong vùng lỗ, mức cao nhất kể từ tháng 8/2015, vượt cả các đợt thị trường giá xuống năm 2018 và 2022.",
+          "Lực mua mới lại yếu. Báo cáo tuần của CryptoQuant ước tính nhu cầu Bitcoin tính theo 30 ngày ở mức âm 331.000 BTC. Lượng Bitcoin trong các quỹ ETF giao ngay tại Mỹ đã giảm 89.700 BTC từ đầu năm.",
+          "Một số ý kiến coi đây là giai đoạn đầu hàng (capitulation); trong các đợt giá xuống trước, đã có trường hợp đáy hình thành sau khi lực bán cạn kiệt qua những đợt chốt lỗ cực lớn. Nhưng cũng có nhận định rằng chỉ lực bán giảm thì chưa đủ cho một đợt hồi bền vững, khi lo ngại về an toàn kỹ thuật của Bitcoin chưa được giải tỏa và lượng BTC trong ETF giao ngay vẫn giảm. Glassnode cho biết trong đợt hồi gần đây, nhà đầu tư giao ngay mua ở vùng thấp trước và bên phái sinh theo sau, và để hồi phục bền vững thì thị trường giao ngay phải dẫn dắt lực mua."
+        ]
+      }
+    ],
+    "tags": ["on-chain", "CryptoQuant", "Glassnode"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175621" }
+  },
+  {
+    "slug": "17950-bitcoin-dao-dau-lan-dau-di-chuyen-sau-16-nam",
+    "image": "/thumbs/17950-bitcoin-dao-dau-lan-dau-di-chuyen-sau-16-nam.jpg",
+    "locale": "vi",
+    "date": "2026-12-07",
+    "kind": "news",
+    "title": "17.950 Bitcoin đào từ thời đầu lần đầu di chuyển trong năm nay…một thợ đào chuyển 14.650 BTC",
+    "excerpt": "Theo Strive, 17.950 BTC đào trong giai đoạn mẫu Patoshi và cuối năm 2010 đã di chuyển lần đầu trong năm nay, 15.100 BTC trong số đó chỉ trong một tuần qua.",
+    "summary": ["Strive cho biết 17.950 BTC đào thời đầu đã di chuyển lần đầu trong năm nay; 15.100 BTC (84%) trong tuần qua, 4.100 BTC trong 24 giờ.", "Một thợ đào hoạt động từ cuối 2009 đến đầu 2010 đã chuyển tổng cộng 14.650 BTC, khoảng 681 triệu USD.", "Trong 38.955 BTC 'ngủ' trên 7 năm di chuyển tuần qua, chỉ 2% vào sàn, theo CryptoQuant."],
+    "body": [
+      {
+        "p": [
+          "Lượng Bitcoin (BTC) đào từ những năm đầu tiên đang lần lượt di chuyển sau khoảng 16 năm nằm yên.",
+          "Ngày 7/12, Strive, công ty dùng Bitcoin làm tài sản dự trữ, cho biết 17.950 BTC đào trong giai đoạn có mẫu Patoshi và cuối năm 2010 đã di chuyển lần đầu trong năm nay. Trong đó, 15.100 BTC (84%) di chuyển trong một tuần qua, riêng 24 giờ gần nhất là 4.100 BTC. Patoshi là mẫu đào thời đầu được cho là của Satoshi Nakamoto, nhưng việc coin từ giai đoạn này di chuyển không có nghĩa là Satoshi chuyển tài sản.",
+          "Theo nhà phân tích on-chain Ember, một thợ đào hoạt động từ cuối 2009 đến đầu 2010 đến nay đã chuyển tổng cộng 14.650 BTC, khoảng 681 triệu USD, gấp hơn 4 lần con số 3.250 BTC ghi nhận ngày 4/12.",
+          "Thị trường chú ý nhiều hơn đến khả năng đây là chuyển ví để tăng bảo mật, thay vì bán ra. Theo CryptoQuant, tuần qua 11.485 BTC đào từ hơn 15 năm trước đã di chuyển; tổng lượng coin 'ngủ' trên 7 năm di chuyển là 38.955 BTC, nhưng chỉ 2% vào sàn giao dịch. Theo Galaxy Research, Binance gần đây cũng chuyển khoảng 340.000 BTC, trị giá khoảng 15 tỷ USD, sang địa chỉ SegWit mới chưa lộ khóa công khai.",
+          "Lý do được nhắc đến là máy tính lượng tử. Phần thưởng đào thời đầu chủ yếu nằm ở dạng địa chỉ P2PK, để lộ khóa công khai trực tiếp trên blockchain; về lý thuyết, máy tính lượng tử đủ mạnh có thể suy ra khóa riêng từ khóa công khai. Strive cho rằng coin lâu không giao dịch không có nghĩa là đã mất vĩnh viễn, và dự báo khi nâng cấp chống lượng tử tiến triển, sẽ có thêm coin thời đầu di chuyển."
+        ]
+      }
+    ],
+    "tags": ["on-chain", "lượng tử", "Patoshi"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (7/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1175492" }
+  },
+  {
     "slug": "etf-bitcoin-giao-ngay-my-rut-rong-1-8-ty-usd-mot-tuan",
     "image": "/thumbs/etf-bitcoin-giao-ngay-my-rut-rong-1-8-ty-usd-mot-tuan.jpg",
     "locale": "vi",
