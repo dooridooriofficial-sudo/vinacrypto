@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "swift-va-stablecoin-euro-eur-cv-tren-xrp-ledger-stellar",
+    "image": "/thumbs/swift-va-stablecoin-euro-eur-cv-tren-xrp-ledger-stellar.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Nhà nghiên cứu crypto: SWIFT đang tích hợp stablecoin euro EUR-CV…đồng tiền phát hành trên cả XRP Ledger và Stellar",
+    "excerpt": "Stablecoin euro EUR CoinVertible của Société Générale – FORGE, phát hành trên XRP Ledger, Stellar, Ethereum và Solana, từng được dùng trong một dự án thí điểm thanh toán blockchain của SWIFT.",
+    "summary": ["Nhà nghiên cứu SMQKE cho biết SWIFT đang tích hợp EUR CoinVertible (EUR-CV), stablecoin euro phát hành trên XRP Ledger và Stellar.", "EUR-CV do Société Générale – FORGE phát hành trên 4 mạng: Ethereum, Solana, Stellar và XRP Ledger; tuân thủ quy định MiCA của châu Âu.", "EUR-CV từng được dùng làm đồng tiền thanh toán cho giao dịch trái phiếu token hóa trong một dự án thí điểm của SWIFT."],
+    "body": [
+      {
+        "p": [
+          "Một nhà nghiên cứu crypto cho rằng SWIFT, mạng nhắn tin tài chính mà hàng nghìn tổ chức trên thế giới đang dùng, đang tích hợp một stablecoin euro phát hành trên XRP Ledger (XRPL) và Stellar (XLM). SWIFT chưa đưa ra xác nhận chính thức.",
+          "Ngày 7/12, nhà nghiên cứu crypto SMQKE (@SMQKEDQG) đăng trên X rằng SWIFT đang tích hợp một stablecoin euro phát hành trên XRPL và Stellar, kèm dữ liệu on-chain cho thấy đồng tiền này có mặt trên cả hai mạng. Đồng tiền đó là EUR CoinVertible (EUR-CV) của Société Générale – FORGE, công ty con chuyên tài sản số của tập đoàn ngân hàng Pháp Société Générale. Mỗi token tương ứng 1 euro và được phát hành trên 4 blockchain: Ethereum, Solana, Stellar và XRPL.",
+          "Địa chỉ phát hành EUR-CV trên XRPL và trên Stellar đều công khai, ai cũng có thể tự kiểm tra. Đồng tiền tuân thủ Quy định thị trường tài sản mã hóa (MiCA) của châu Âu; cư dân Khu vực Kinh tế châu Âu đủ điều kiện có quyền đổi lại theo mệnh giá, 1 token lấy 1 euro, qua Société Générale – FORGE.",
+          "Trong các dự án thí điểm thanh toán blockchain của SWIFT với ngân hàng thương mại, EUR-CV từng đóng vai trò đồng tiền thanh toán cho giao dịch trái phiếu token hóa, để các tổ chức tham gia thử thanh toán theo thời gian thực. SWIFT cũng đã nêu kế hoạch hỗ trợ tiền gửi ngân hàng token hóa cho thanh toán quốc tế.",
+          "Các tổ chức tài chính lớn khác cũng đang thử blockchain công khai: JPMorgan đưa đồng tiền số của mình lên Base, mạng lớp 2 của Ethereum do Coinbase phát triển; UBS tham gia mạng thử nghiệm Tempo để thử thanh toán và đối soát. Với XRPL và Stellar, việc EUR-CV có mặt trên cả hai mạng đặt chúng cạnh nhau trong cùng một hướng đi: nối blockchain công khai với nghiệp vụ ngân hàng truyền thống. SWIFT chưa công bố chi tiết hay lịch triển khai cụ thể với EUR-CV."
+        ]
+      }
+    ],
+    "tags": ["SWIFT", "stablecoin", "Société Générale"],
+    "coins": ["XRP", "XLM"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (8/12/2026)", "url": "https://timestabloid.com/major-swift-news-for-xrp-and-stellar-xlm/" }
+  },
+  {
+    "slug": "luong-bitcoin-tren-san-tang-ve-muc-2024-truoc-quyet-dinh-cua-fed",
+    "image": "/thumbs/luong-bitcoin-tren-san-tang-ve-muc-2024-truoc-quyet-dinh-cua-fed.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Lượng Bitcoin trên Binance lên 697.600 BTC, gần mức ngày 14/8/2024…Coinbase thì xuống thấp nhất từ tháng 3/2024",
+    "excerpt": "Trước quyết định lãi suất của Fed, lượng Bitcoin trên Binance, Bitfinex, OKX và Kraken tăng lên mức của năm 2024; riêng Coinbase giảm xuống thấp nhất từ tháng 3/2024.",
+    "summary": ["Lượng Bitcoin trên Binance lên 697.600 BTC, gần mức 704.144 BTC ngày 14/8/2024.", "Bitfinex (442.183 BTC) và OKX (185.761 BTC) cao nhất từ tháng 3/2024; Kraken (201.913 BTC) cao nhất từ tháng 7/2024.", "Coinbase giảm xuống 824.388 BTC, thấp nhất từ tháng 3/2024."],
+    "body": [
+      {
+        "p": [
+          "Lượng Bitcoin (BTC) trên nhiều sàn giao dịch lớn đã tăng lên mức của năm 2024, ngay trước quyết định lãi suất của Fed.",
+          "Theo dữ liệu on-chain của Amr Taha, cây bút trên nền tảng CryptoQuant, được công bố ngày 8/12, lượng Bitcoin trên Binance là 697.600 BTC, sát mức 704.144 BTC ghi nhận ngày 14/8/2024.",
+          "Không chỉ Binance. Tính đến 7/12, Bitfinex giữ 442.183 BTC và OKX 185.761 BTC, cả hai cao nhất kể từ tháng 3/2024; Kraken giữ 201.913 BTC, cao nhất từ tháng 7/2024. Coinbase đi ngược lại: 824.388 BTC, thấp nhất từ tháng 3/2024. Lượng Ethereum (ETH) trên Binance cũng tăng từ 3,653 triệu ETH ngày 19/9 lên 3,665 triệu ETH.",
+          "\"Trước đây, lượng coin trên sàn tăng đôi khi đi cùng áp lực bán lớn hơn và giá giảm\", Taha nói. Nếu số coin này thực sự được bán ra và lấn át nhu cầu, rủi ro giảm giá có thể tăng.",
+          "Bitcoin đã hồi lên quanh 47.000 USD sau khi xuống gần 40.000 USD cuối tuần, nhưng theo CoinGecko vẫn giảm 21% trong một tuần và khoảng 38% trong một tháng. Thị trường dự kiến Fed tăng lãi suất 0,25 điểm phần trăm lên 4,00–4,25% ngày 9/12; chỉ số giá tiêu dùng (CPI) của Mỹ công bố ngày 10/12 cũng là biến số được theo dõi."
+        ]
+      }
+    ],
+    "tags": ["on-chain", "sàn giao dịch", "Fed"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (9/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176434" }
+  },
+  {
     "slug": "bny-huong-toi-dung-xrp-ledger-cho-dich-vu-dai-ly-chuyen-nhuong-so",
     "image": "/thumbs/bny-huong-toi-dung-xrp-ledger-cho-dich-vu-dai-ly-chuyen-nhuong-so.jpg",
     "locale": "vi",
