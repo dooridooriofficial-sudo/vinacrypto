@@ -116,6 +116,55 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "bny-huong-toi-dung-xrp-ledger-cho-dich-vu-dai-ly-chuyen-nhuong-so",
+    "image": "/thumbs/bny-huong-toi-dung-xrp-ledger-cho-dich-vu-dai-ly-chuyen-nhuong-so.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "BNY hướng tới dùng XRP Ledger cho dịch vụ đại lý chuyển nhượng số…gồm cả quỹ thị trường tiền tệ",
+    "excerpt": "Tại hội nghị dịch vụ tài chính của Goldman Sachs, Carolyn Weinberg của BNY cho biết ngân hàng 242 năm tuổi đang hướng tới dùng XRP Ledger cho dịch vụ đại lý chuyển nhượng số, bao gồm quỹ thị trường tiền tệ.",
+    "summary": ["Carolyn Weinberg của BNY nói ngân hàng đang hướng tới dùng XRP Ledger cho dịch vụ đại lý chuyển nhượng số (digital transfer agency), gồm cả quỹ thị trường tiền tệ.", "Phát biểu được đưa ra tại phiên thảo luận có đại diện BNY, Ripple và Zerohash ở hội nghị dịch vụ tài chính của Goldman Sachs.", "Phát biểu chưa nêu thời điểm hay quy mô triển khai."],
+    "body": [
+      {
+        "p": [
+          "BNY, ngân hàng 242 năm tuổi của Mỹ, đang hướng tới dùng XRP Ledger (XRPL) cho một phần dịch vụ ngân hàng.",
+          "Theo nhà báo Eleanor Terrett, người đưa tin về phiên thảo luận \"Institutionalizing Digital Assets\" tại hội nghị dịch vụ tài chính của Goldman Sachs, Carolyn Weinberg của BNY cho biết ngân hàng đang làm việc để dùng XRPL cho dịch vụ đại lý chuyển nhượng số (digital transfer agency), bao gồm cả quỹ thị trường tiền tệ. Phiên thảo luận có lãnh đạo của BNY, Ripple và Zerohash cùng tham gia.",
+          "Đại lý chuyển nhượng là đơn vị ghi chép ai đang sở hữu bao nhiêu chứng chỉ quỹ hay cổ phần và xử lý việc đăng ký mua, mua lại và chuyển nhượng. Khi phần việc này được đưa lên blockchain, việc ghi nhận và cập nhật quyền sở hữu chứng chỉ quỹ có thể được thực hiện trên sổ cái; BNY chưa nêu chi tiết cách triển khai.",
+          "Ngày 7/12, Vet (@Vet_X0), một người vận hành validator XRPL, bình luận trên X rằng khi tích hợp XRPL, BNY cũng chấp nhận vai trò đặc biệt của XRP trên sổ cái này với tư cách một loại hàng hóa (commodity). Ông liệt kê các lý do: truy cập toàn cầu 24/7, mã nguồn mở, chống kiểm duyệt, chi phí thấp, tốc độ nhanh và khả năng thanh toán chống lượng tử sắp tới. Đây là nhận định riêng của Vet. Thông tin được đưa ra chưa nêu thời điểm, quy mô triển khai, cũng như việc ngân hàng có dùng XRP hay không."
+        ]
+      }
+    ],
+    "tags": ["BNY", "XRPL", "token hóa"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (8/12/2026)", "url": "https://timestabloid.com/this-242-year-old-bank-of-new-york-is-integrating-xrp-ledger/" }
+  },
+  {
+    "slug": "vi-lon-giam-220000-btc-trong-5-tuan-bitfinex-canh-bao-36000-usd",
+    "image": "/thumbs/vi-lon-giam-220000-btc-trong-5-tuan-bitfinex-canh-bao-36000-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "Ví lớn giảm khoảng 220.000 BTC trong 5 tuần…Bitfinex nêu vùng 36.000–40.000 USD",
+    "excerpt": "Theo Santiment, các ví giữ 10–10.000 BTC đã giảm khoảng 220.000 BTC trong 5 tuần. Bitfinex nêu vùng giảm tiếp có thể là 36.000–40.000 USD.",
+    "summary": ["Ví giữ 10–10.000 BTC giảm khoảng 220.000 BTC (khoảng 10,4 tỷ USD) trong 5 tuần, theo Santiment.", "Bitfinex nêu vùng giảm tiếp có thể là 36.000–40.000 USD; vị thế mở hợp đồng tương lai tăng lên 803.000 BTC, cao nhất một năm.", "Wintermute muốn thấy giá đóng cửa trên 50.000 USD và dòng tiền ETF hằng tuần chuyển sang vào ròng trước khi bớt thận trọng."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin (BTC) đã hồi lên quanh 47.000 USD, nhưng một số phân tích mới vẫn nghiêng về khả năng giảm tiếp.",
+          "Dữ liệu của công ty phân tích on-chain Santiment cho thấy trong 5 tuần qua, khi giá Bitcoin mất khoảng 38%, nhóm ví nắm từ 10 đến 10.000 BTC đã bớt khoảng 220.000 BTC (khoảng 10,4 tỷ USD theo giá hiện tại). Phần nguồn cung do nhóm này nắm giữ vì thế lùi từ 68,29% xuống 67,17%.",
+          "Sàn Bitfinex, trong báo cáo thị trường ngày 8/12, nêu vùng giảm tiếp có thể là 36.000–40.000 USD; mức đáy vùng này thấp hơn giá hiện tại khoảng 47.300 USD chừng 24%. Bitfinex ước tính thị trường quyền chọn đáo hạn ngày 11/12 đang định giá biên độ 38.000–50.000 USD và cho rằng rủi ro giảm lớn hơn rủi ro tăng. Theo Bitfinex, hợp đồng tương lai Bitcoin còn mở (tính bằng BTC) tăng từ 713.000 BTC ngày 2/12 lên 803.000 BTC ngày 6/12, cao nhất trong một năm. Vị thế mở tăng dù giá giảm mạnh có thể là dấu hiệu thị trường vẫn còn nhiều đòn bẩy.",
+          "Đợt hồi gần đây cũng được cho là đến chủ yếu từ việc đóng lệnh bán khống. Theo nhà tạo lập thị trường Wintermute, trong 592 triệu USD bị thanh lý trong 24 giờ khi giá hồi ngày 7/12, 64% là vị thế bán khống. Quỹ ETF Bitcoin giao ngay ở Mỹ có phiên hút ròng 214 triệu USD, nhưng 30 phiên gần nhất vẫn bị rút ròng tổng cộng 7,57 tỷ USD, theo Coin365.",
+          "Wintermute cho rằng cần thận trọng cho đến khi Bitcoin đóng cửa trên 50.000 USD và dòng tiền ETF hằng tuần chuyển sang vào ròng; nếu giá đóng cửa dưới đáy gần nhất quanh 41.000 USD, đà giảm có thể kéo dài. Quyết định lãi suất của FOMC ngày 9/12 và chỉ số CPI ngày 10/12 cũng có thể làm biến động mạnh hơn trong ngắn hạn."
+        ]
+      }
+    ],
+    "tags": ["on-chain", "Santiment", "Bitfinex"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (8/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176247" }
+  },
+  {
     "slug": "coinbase-tai-tro-1-trieu-usd-nghien-cuu-bitcoin-chong-luong-tu",
     "image": "/thumbs/coinbase-tai-tro-1-trieu-usd-nghien-cuu-bitcoin-chong-luong-tu.jpg",
     "locale": "vi",
