@@ -116,6 +116,80 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "coinbase-tai-tro-1-trieu-usd-nghien-cuu-bitcoin-chong-luong-tu",
+    "image": "/thumbs/coinbase-tai-tro-1-trieu-usd-nghien-cuu-bitcoin-chong-luong-tu.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "Coinbase tài trợ 1 triệu USD cho nghiên cứu Bitcoin chống lượng tử…BlackRock, Fidelity cũng ủng hộ",
+    "excerpt": "Coinbase tặng 1 triệu USD cho Localhost Research và cử kỹ sư hỗ trợ chuyển Bitcoin sang chữ ký chống lượng tử. Liên minh Bitcoin Security Consortium gồm 9 công ty chính thức ủng hộ kế hoạch của các nhà phát triển.",
+    "summary": ["Coinbase tặng 1 triệu USD cho tổ chức phi lợi nhuận Localhost Research và cử kỹ sư, chuyên gia mật mã hỗ trợ.", "Bitcoin Security Consortium (9 công ty, gồm BlackRock, Fidelity Digital Assets, Strategy) chính thức ủng hộ kế hoạch chữ ký chống lượng tử của các nhà phát triển.", "Khoản hỗ trợ không có nghĩa là đóng băng hay ép chuyển Bitcoin hiện có; thời điểm áp dụng chưa được xác định."],
+    "body": [
+      {
+        "p": [
+          "Coinbase, sàn tài sản số lớn nhất nước Mỹ, góp tiền và nhân lực để giúp Bitcoin (BTC) chuyển sang mật mã chống lượng tử (PQC).",
+          "Ngày 7/12 (giờ Mỹ), Coinbase cho biết sẽ tặng 1 triệu USD cho Localhost Research, tổ chức nghiên cứu Bitcoin phi lợi nhuận ở Thung lũng Silicon ra đời tháng 10/2024. Công ty cũng cử kỹ sư và chuyên gia mật mã của mình, đồng thời hỗ trợ dò lỗ hổng liên tục bằng các mô hình bảo mật AI mới nhất.",
+          "\"Tương lai chống lượng tử của Bitcoin sẽ được xây bằng mã nguồn mở, do chính những người tin vào nó viết ra\", Jeff Lunglhofer, giám đốc bảo mật (CSO) của Coinbase, viết trên X. Ông cho biết chuyên gia mật mã Yehuda Lindell cùng nhân sự Coinbase sẽ trực tiếp tham gia, và phần lớn công việc đã bắt đầu từ nhiều tháng trước khi các cảnh báo xuất hiện. Localhost Research đã lập nhóm nghiên cứu mật mã chống lượng tử với giáo sư Dan Boneh của Đại học Stanford hồi tháng 4, công bố kỹ thuật chữ ký ngưỡng dựa trên hàm băm PRAWNS hồi tháng 9 và đề xuất phương thức chữ ký NAEST hồi tháng trước.",
+          "Cùng ngày, Bitcoin Security Consortium, liên minh mà Coinbase là thành viên sáng lập, chính thức ủng hộ kế hoạch của các nhà phát triển Bitcoin, vốn đặt việc áp dụng chữ ký chống lượng tử làm ưu tiên hàng đầu. Liên minh ra đời tháng 7, gồm 9 công ty: Coinbase, BlackRock, ARK Invest, Fidelity Digital Assets, Strategy, Galaxy, Block, Blockstream và Anchorage Digital, đã cam kết chi tổng cộng 15 triệu USD cho nghiên cứu bảo mật Bitcoin trong 3 năm. Liên minh sẽ tài trợ, rà soát kỹ thuật và thử nghiệm các đề xuất, đồng thời tôn trọng tính độc lập của nhà phát triển.",
+          "Ngày 3/12, 9 nhà phát triển Bitcoin đã đặt chữ ký chống lượng tử làm ưu tiên số một và hẹn có bản dự thảo đề xuất trước cuối tháng 1. Khoản hỗ trợ lần này chỉ nhằm phát triển và áp dụng chữ ký mới, không có nghĩa là đóng băng hay ép chuyển Bitcoin hiện có, kể cả lượng coin được cho là của Satoshi Nakamoto. Hệ mật mã cụ thể và thời điểm áp dụng lên mạng vẫn chưa được xác định."
+        ]
+      }
+    ],
+    "tags": ["Coinbase", "lượng tử", "Bitcoin Core"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (8/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176187" }
+  },
+  {
+    "slug": "etf-bitcoin-giao-ngay-hut-rong-214-trieu-usd-fidelity-dan-dau",
+    "image": "/thumbs/etf-bitcoin-giao-ngay-hut-rong-214-trieu-usd-fidelity-dan-dau.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "ETF Bitcoin giao ngay hút ròng 214 triệu USD sau 2 phiên rút…Fidelity dẫn đầu, IBIT của BlackRock vẫn bị rút vốn",
+    "excerpt": "Nhóm ETF Bitcoin giao ngay niêm yết ở Mỹ hút ròng 214 triệu USD ngày 7/12, chấm dứt hai phiên rút vốn. FBTC của Fidelity nhận 340,4 triệu USD, IBIT của BlackRock bị rút 119,6 triệu USD.",
+    "summary": ["Nhóm ETF Bitcoin giao ngay ở Mỹ hút ròng 214 triệu USD ngày 7/12 (số liệu tạm tính), sau hai phiên 3–4/12 bị rút tổng cộng 1,2513 tỷ USD.", "FBTC của Fidelity nhận 340,4 triệu USD; IBIT của BlackRock bị rút 119,6 triệu USD, tổng 1,0684 tỷ USD trong 3 phiên gần nhất.", "ETF Ethereum giao ngay tiếp tục bị rút ròng 33,6 triệu USD."],
+    "body": [
+      {
+        "p": [
+          "Nhóm quỹ ETF Bitcoin (BTC) giao ngay niêm yết ở Mỹ có dòng tiền vào trở lại sau hai phiên bị rút mạnh.",
+          "Theo số liệu tạm tính của Farside Investors, phiên 7/12 (giờ Mỹ), nhóm quỹ này hút ròng 214 triệu USD. Hai phiên 3/12 và 4/12 trước đó lần lượt bị rút ròng 715,6 triệu USD và 535,7 triệu USD, tổng cộng 1,2513 tỷ USD. Có phân tích cho rằng một phần dòng tiền có thể đến từ lực mua giá thấp sau đợt rút mạnh, nhưng lượng tiền vào phiên này chỉ bằng khoảng 17% số đã rút trong hai phiên trước.",
+          "Fidelity chiếm phần lớn dòng tiền vào. FBTC của Fidelity nhận 340,4 triệu USD, chiếm 91,1% tổng tiền vào của các quỹ có dòng vào trong ngày và là phiên hút ròng lớn thứ 10 của quỹ này từ khi ra mắt, theo Coin365. ARKB của ARK Invest và 21Shares nhận 30 triệu USD, HODL của VanEck nhận 3,4 triệu USD.",
+          "Chiều ngược lại, IBIT của BlackRock bị rút 119,6 triệu USD. Cộng với 420,4 triệu USD ngày 3/12 và 528,4 triệu USD ngày 4/12, quỹ này mất 1,0684 tỷ USD trong 3 phiên. MSBT của Morgan Stanley bị rút 40,2 triệu USD, mức rút trong ngày lớn nhất từ khi ra mắt hồi tháng 4.",
+          "ETF Ethereum (ETH) giao ngay vẫn chưa thoát cảnh rút vốn: phiên này bị rút ròng 33,6 triệu USD, ít hơn khoảng 52% so với 70 triệu USD phiên 4/12. Tổng tiền vào các quỹ có dòng vào là 48,6 triệu USD, trong khi tổng tiền ra ở các quỹ bị rút là 82,2 triệu USD."
+        ]
+      }
+    ],
+    "tags": ["ETF", "Fidelity", "BlackRock"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (8/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176188" }
+  },
+  {
+    "slug": "adam-back-bitcoin-co-the-dung-chu-ky-chong-luong-tu-nam-2028",
+    "image": "/thumbs/adam-back-bitcoin-co-the-dung-chu-ky-chong-luong-tu-nam-2028.jpg",
+    "locale": "vi",
+    "date": "2026-12-08",
+    "kind": "news",
+    "title": "Adam Back: Bitcoin có thể dùng chữ ký chống lượng tử từ 2028 qua Taproot v2…chỉ trích việc dùng nỗi sợ lượng tử để bán altcoin",
+    "excerpt": "CEO Blockstream Adam Back nêu ý tưởng đưa chữ ký dựa trên hàm băm SHRINCS vào Bitcoin qua nâng cấp Taproot v2, có thể từ năm 2028. Ông cũng chỉ trích các dự án altcoin lấy mối đe dọa lượng tử để tiếp thị.",
+    "summary": ["Adam Back cho rằng Bitcoin có thể áp dụng chữ ký chống lượng tử SHRINCS qua nâng cấp Taproot v2 vào năm 2028.", "Chuyển đổi theo kiểu tự chọn (opt-in): người dùng muốn bảo mật hơn thì chuyển coin sang địa chỉ mới; năm 2028 chưa phải lịch đã chốt.", "Trên X, ông chỉ trích các dự án altcoin dùng rủi ro lượng tử và AI để kêu gọi mua coin của mình."],
+    "body": [
+      {
+        "p": [
+          "Adam Back, CEO Blockstream, đưa ra ý tưởng áp dụng chữ ký điện tử chống lượng tử cho Bitcoin (BTC) vào năm 2028.",
+          "Theo Back, chữ ký chống lượng tử SHRINCS có thể được đưa vào qua nâng cấp thế hệ tiếp theo mang tên Taproot v2. Chữ ký Bitcoin hiện dựa trên mật mã đường cong elliptic (ECC); SHRINCS tạo chữ ký bằng hàm băm, nhằm có sẵn phương án bảo vệ tài sản nếu ECC bị máy tính lượng tử vô hiệu hóa. Ông đặt Taproot v2 nối tiếp ba lần nâng cấp lớn trước đó của Bitcoin: P2SH năm 2012, SegWit năm 2017, chữ ký Schnorr và Taproot năm 2021. Nghiên cứu được đẩy mạnh từ mùa hè năm ngoái, và đội ngũ Blockstream đã thử giao dịch dùng SHRINCS trên Liquid, sidechain của Bitcoin.",
+          "Người nắm giữ sẽ không bị buộc chuyển tài sản. Back đề xuất chuyển đổi theo kiểu tự chọn (opt-in): ai muốn giữ địa chỉ cũ vẫn giữ, ai muốn bảo mật hơn thì chuyển Bitcoin sang địa chỉ mới hỗ trợ chữ ký chống lượng tử. Ông dự đoán nếu chữ ký mới được áp dụng, các tổ chức lưu ký toàn cầu và nhà phát hành ETF giao ngay sẽ chủ động chuyển tài sản sang địa chỉ chống lượng tử. Năm 2028 chỉ là đề xuất của Back, chưa phải lịch đã chốt cho mạng chính; việc áp dụng còn cần kiểm chứng kỹ thuật và sự đồng thuận của mạng lưới.",
+          "Ngày 7/12 (giờ Mỹ), Back cũng lên tiếng trên X về các dự án khác. \"Làm ơn đừng làm trò ngớ ngẩn 'rủi ro lượng tử/AI, hãy mua shitcoin của tôi'\", ông viết, cho rằng Bitcoin đang xử lý theo cách thận trọng và đúng lúc, và thật ngớ ngẩn khi công kích cách làm đó trong lúc bản thân lại ở trong một altcoin đầy rủi ro mật mã khó hiểu. Back không nêu tên dự án nào. Gần đây, Starknet (STRK), mạng lớp 2 của Ethereum, công bố kế hoạch lập blockchain lớp 1 riêng dùng chữ ký dựa trên hàm băm, nhắm ra mạng chính trong quý 1 năm sau; Algorand (ALGO) đã đưa chữ ký Falcon-1024 lên mạng chính hồi tháng 8, nhưng tài khoản cũ không tự chuyển sang chữ ký mới."
+        ]
+      }
+    ],
+    "tags": ["Adam Back", "lượng tử", "Taproot"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (8/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176121" }
+  },
+  {
     "slug": "strategy-mua-them-500-bitcoin-nam-giu-853000-btc",
     "image": "/thumbs/strategy-mua-them-500-bitcoin-nam-giu-853000-btc.jpg",
     "locale": "vi",
