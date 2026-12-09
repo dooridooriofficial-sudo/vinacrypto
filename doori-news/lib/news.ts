@@ -116,6 +116,54 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "ripple-du-kien-doanh-thu-san-pham-900-trieu-usd-nam-2026",
+    "image": "/thumbs/ripple-du-kien-doanh-thu-san-pham-900-trieu-usd-nam-2026.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Chủ tịch Ripple: doanh thu sản phẩm quy năm dự kiến khoảng 900 triệu USD cuối 2026…khách dùng nhiều sản phẩm tăng gấp 3",
+    "excerpt": "Trong podcast ICE House, được Sở Giao dịch Chứng khoán New York (NYSE) giới thiệu trên X, Chủ tịch (President) Ripple Monica Long cho biết công ty dự kiến khép lại năm 2026 với doanh thu sản phẩm quy năm khoảng 900 triệu USD.",
+    "summary": ["Monica Long, Chủ tịch Ripple, cho biết công ty dự kiến kết thúc 2026 với doanh thu sản phẩm quy năm khoảng 900 triệu USD.", "Số khách hàng dùng nhiều sản phẩm Ripple cùng lúc đã tăng gấp 3 trong một năm.", "Quan hệ với BNY mở rộng từ lưu ký dự trữ RLUSD sang lưu ký XRP, RLUSD và cho khách hàng BNY tiếp cận trực tiếp RLUSD."],
+    "body": [
+      {
+        "p": [
+          "Ripple dự kiến khép lại năm 2026 với doanh thu sản phẩm quy năm (annualized run rate) khoảng 900 triệu USD, theo Chủ tịch Monica Long.",
+          "Long chia sẻ con số này trong tập podcast ICE House được ghi tại hội nghị Swell của Ripple; Sở Giao dịch Chứng khoán New York (NYSE) giới thiệu tập podcast trên X ngày 7/12. Sau 5 thương vụ mua lại, trong đó G Treasury và Hidden Road nay hoạt động dưới tên Ripple Treasury và Ripple Prime, Ripple tập trung nối các dịch vụ mới với sản phẩm sẵn có. Khách hàng Ripple Prime có thể dùng stablecoin RLUSD làm tài sản đảm bảo thay cho đô la Mỹ; khách doanh nghiệp của Ripple Treasury có thể dùng RLUSD cho nghiệp vụ ngân quỹ. Theo Long, số khách dùng nhiều sản phẩm Ripple cùng lúc đã tăng gấp 3 trong một năm.",
+          "Quan hệ với BNY là ví dụ được Long nhắc đến. Quan hệ bắt đầu khi BNY làm đơn vị lưu ký dự trữ cho RLUSD; nay hợp tác mở rộng sang lưu ký tài sản số cho XRP và RLUSD, và cho khách hàng BNY tiếp cận trực tiếp RLUSD. Một dự án chung giữa BNY và C2FO kết hợp token hóa bằng RLUSD với dịch vụ thanh toán tiền mặt của BNY để doanh nghiệp nhận tiền nhanh hơn. Long cho rằng sức hút của RLUSD với tổ chức đến từ mạng lưới phân phối, vị thế pháp lý và uy tín của đơn vị phát hành; stablecoin này chịu giám sát của Sở Dịch vụ Tài chính New York (NYDFS) và Văn phòng Kiểm soát Tiền tệ Mỹ (OCC).",
+          "Long nhớ lại Ripple lập ra hội nghị Swell năm 2017 vì không thuê được gian hàng ở Sibos, hội nghị lớn của ngành ngân hàng. Theo bà, giới ngân hàng nay đã qua giai đoạn tìm hiểu, và các mảng được tổ chức quan tâm thật sự là thanh toán bằng stablecoin, quỹ thị trường tiền tệ token hóa và cổ phiếu token hóa. Bà coi hạ tầng tài chính chạy 24/7 là mục tiêu quan trọng của ngành, giúp tài sản đảm bảo, giao dịch và thanh toán trên thị trường vốn luân chuyển tốt hơn; Ripple đặt tham vọng trở thành nhà cung cấp hạ tầng tài sản số trọn gói cho doanh nghiệp và tổ chức tài chính."
+        ]
+      }
+    ],
+    "tags": ["Ripple", "RLUSD", "BNY"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (9/12/2026)", "url": "https://timestabloid.com/nyse-drops-bombshell-on-banks-building-on-ripple-xrp/" }
+  },
+  {
+    "slug": "rothschild-investment-nam-6300-co-phieu-etf-xrp-cua-bitwise",
+    "image": "/thumbs/rothschild-investment-nam-6300-co-phieu-etf-xrp-cua-bitwise.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Rothschild Investment công bố nắm 6.300 cổ phiếu ETF XRP của Bitwise…khoảng 105.000 USD trong danh mục 2,69 tỷ USD",
+    "excerpt": "Theo hồ sơ 13F nộp SEC ngày 10/11, Rothschild Investment LLC nắm 6.300 cổ phiếu Bitwise XRP ETF, trị giá 104.769 USD tại ngày 30/9. Khoản này rất nhỏ so với danh mục 2,69 tỷ USD.",
+    "summary": ["Hồ sơ 13F-HR nộp SEC ngày 10/11 cho thấy Rothschild Investment LLC nắm 6.300 cổ phiếu Bitwise XRP ETF, trị giá 104.769 USD tại 30/9.", "Vị thế này chưa có trong hồ sơ quý trước, nghĩa là được mua trong quý 3/2026.", "So với danh mục 2,69 tỷ USD gồm 3.644 khoản đầu tư, đây là phần rất nhỏ; vị thế Bitcoin và Ethereum của công ty lớn hơn nhiều."],
+    "body": [
+      {
+        "p": [
+          "Thêm một tổ chức đầu tư xuất hiện trong danh sách nắm giữ quỹ ETF XRP, dù với quy mô rất nhỏ.",
+          "Theo hồ sơ 13F-HR mà Rothschild Investment LLC gửi SEC ngày 10/11 cho quý kết thúc 30/9, công ty nắm 6.300 cổ phiếu Bitwise XRP ETF, trị giá 104.769 USD tại ngày 30/9. Khoản này không có trong hồ sơ quý trước, nghĩa là được mua trong quý 3/2026. Thông tin này lan nhanh trên mạng xã hội crypto; ngày 8/12, nhà phân tích Steph Is Crypto đăng trên X rằng công ty đã công bố một vị thế XRP \"lớn\".",
+          "Thực tế con số khá khiêm tốn. Danh mục của Rothschild Investment trị giá 2,69 tỷ USD, gồm 3.644 khoản đầu tư; phần ETF XRP chỉ là một mảnh rất nhỏ, và vị thế Bitcoin, Ethereum của công ty lớn hơn nhiều. Dưới bài đăng, một số người dùng tỏ ra hoài nghi, có người cho rằng việc thổi phồng liên tục gây hại nhiều hơn lợi.",
+          "Rothschild Investment không phải trường hợp duy nhất. Đầu năm nay, Wells Fargo công bố khoảng 9,18 triệu USD vị thế ETF XRP. Jane Street cũng có tên trong danh sách nắm giữ; vì đây là nhà tạo lập thị trường chứ không phải nhà đầu tư phân bổ vốn thông thường, vị thế của họ chủ yếu phản ánh vai trò hỗ trợ thanh khoản cho các quỹ này. Goldman Sachs hiện có vị thế được công bố lớn nhất, chia ra ở ETF XRP của 5 đơn vị phát hành khác nhau."
+        ]
+      }
+    ],
+    "tags": ["ETF", "13F", "Bitwise"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (9/12/2026)", "url": "https://timestabloid.com/rothschild-investment-huge-xrp-disclosure-stuns-xrp-army/" }
+  },
+  {
     "slug": "strategy-dong-thuan-chong-luong-tu-vai-tuan-chuyen-doi-den-quy-2-2027",
     "image": "/thumbs/strategy-dong-thuan-chong-luong-tu-vai-tuan-chuyen-doi-den-quy-2-2027.jpg",
     "locale": "vi",
