@@ -116,6 +116,31 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "tai-san-gia-dinh-trump-giam-700-trieu-usd-trump-media-the-chap-bitcoin",
+    "image": "/thumbs/tai-san-gia-dinh-trump-giam-700-trieu-usd-trump-media-the-chap-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Tài sản gia đình Trump giảm khoảng 700 triệu USD từ đầu năm…Trump Media được ước tính đã thế chấp khoảng 80% lượng Bitcoin",
+    "excerpt": "Theo Bloomberg Billionaires Index, tài sản ròng của gia đình Tổng thống Donald Trump còn 6,1 tỷ USD. Cổ phiếu Trump Media xuống thấp kỷ lục, token WLFI giảm 98% từ đỉnh.",
+    "summary": ["Theo Bloomberg Billionaires Index, tài sản ròng gia đình Trump còn 6,1 tỷ USD ngày 8/12, giảm hơn 100 triệu USD trong ngày và khoảng 700 triệu USD so với đầu năm.", "Nhà nghiên cứu Molly White ước tính Trump Media đã thế chấp hơn 12.300 BTC cho hai khoản vay, tương đương khoảng 80% lượng Bitcoin công ty nắm giữ cuối tháng 9.", "Token WLFI giao dịch ở 0,0072 USD, giảm 98% từ đỉnh; lượng stablecoin USD1 lưu hành còn khoảng 2,1 tỷ USD."],
+    "body": [
+      {
+        "p": [
+          "Đà giảm của thị trường tài sản số và cổ phiếu liên quan đã kéo tài sản của gia đình Tổng thống Mỹ Donald Trump xuống mức thấp nhất năm nay.",
+          "Theo Bloomberg Billionaires Index, ngày 8/12 (giờ Mỹ), tài sản ròng của gia đình Trump là 6,1 tỷ USD, giảm hơn 100 triệu USD chỉ trong một ngày và khoảng 700 triệu USD so với đầu năm. Nguyên nhân lớn nhất là cổ phiếu Trump Media & Technology Group, công ty vận hành mạng xã hội Truth Social, xuống mức thấp kỷ lục. Phần 41% cổ phần của ông Trump hiện trị giá chưa tới 400 triệu USD, giảm hơn 93% so với mức trên 6 tỷ USD hồi tháng 5/2024.",
+          "Khoản vay thế chấp Bitcoin (BTC) cũng thành gánh nặng. Tuần trước, Trump Media ký hai hợp đồng vay thế chấp tài sản số với Coinbase và Blockchain.com, tổng 450 triệu USD. Khi giá Bitcoin lao dốc do lo ngại về lỗ hổng bảo mật của các hệ mật mã hiện hành, giá trị tài sản thế chấp giảm theo và công ty phải bổ sung thêm Bitcoin làm tài sản thế chấp. Theo phân tích của nhà nghiên cứu tài sản số Molly White, Trump Media đã chuyển thêm 1.774 BTC, khoảng 84 triệu USD, để bổ sung thế chấp cho khoản vay ở Blockchain.com. Tính cả khoản vay ở Coinbase, White ước tính công ty đã thế chấp hơn 12.300 BTC, khoảng 80% lượng Bitcoin nắm giữ tính đến cuối tháng 9.",
+          "Các dự án tài sản số khác gắn với gia đình Trump cũng đi xuống. Token của World Liberty Financial (WLFI), dự án do gia đình Trump và gia đình Witkoff tham gia sáng lập, giao dịch ở 0,0072 USD, sát mức thấp kỷ lục 0,0069 USD ngày 5/12 và thấp hơn 98% so với đỉnh. Memecoin Official Trump (TRUMP) cũng quanh mức thấp nhất mọi thời đại. Lượng stablecoin USD1 do World Liberty phát hành đang lưu hành còn khoảng 2,1 tỷ USD, giảm hơn 60% so với đỉnh tháng 2.",
+          "Ước tính của Bloomberg không tính các khoản lãi hay tiền bán tài sản mà ông Trump thu được từ mảng tài sản số trong năm nay. Ông Trump từng khai báo đã thu ít nhất 1,4 tỷ USD từ các hoạt động kinh doanh liên quan tài sản số trong năm ngoái. Trump Organization không trả lời đề nghị bình luận của Bloomberg."
+        ]
+      }
+    ],
+    "tags": ["Donald Trump", "Trump Media", "WLFI"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia (9/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176575" }
+  },
+  {
     "slug": "swift-va-stablecoin-euro-eur-cv-tren-xrp-ledger-stellar",
     "image": "/thumbs/swift-va-stablecoin-euro-eur-cv-tren-xrp-ledger-stellar.jpg",
     "locale": "vi",
