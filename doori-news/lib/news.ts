@@ -116,6 +116,80 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "bitcoin-tang-gan-9-phan-tram-lay-lai-moc-50000-usd-truoc-quyet-dinh-lai-suat",
+    "image": "/thumbs/bitcoin-tang-gan-9-phan-tram-lay-lai-moc-50000-usd-truoc-quyet-dinh-lai-suat.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Bitcoin bật gần 9%, lấy lại mốc 50.000 USD ngay trước quyết định lãi suất của Fed…hơn 290 triệu USD lệnh bán khống bị thanh lý",
+    "excerpt": "Bitcoin tăng 8,93% lên khoảng 50.781 USD ngày 9/12 (giờ Mỹ), nhờ làn sóng thanh lý vị thế bán khống và dòng tiền quay lại ETF. Giới phân tích vẫn chưa coi đây là đảo chiều xu hướng.",
+    "summary": ["Bitcoin tăng 8,93% trong 24 giờ lên khoảng 50.781 USD; tổng vốn hóa crypto lên 1.810 tỷ USD.", "Thanh lý phái sinh 24 giờ khoảng 522 triệu USD, trong đó vị thế bán khống chiếm khoảng 290 triệu USD; ETF Bitcoin hút ròng 632 triệu USD trong ngày 7–8/12.", "Thị trường gần như chắc chắn Fed tăng 0,25 điểm phần trăm; theo giới phân tích, rủi ro lớn hơn nằm ở lộ trình lãi suất năm sau."],
+    "body": [
+      {
+        "p": [
+          "Theo dữ liệu CoinMarketCap, ngày 9/12 (giờ Mỹ) BTC tăng 8,93% trong 24 giờ lên khoảng 50.781 USD, trở lại trên mốc 50.000 USD. Tuần trước, nỗi lo máy tính lượng tử phá mật mã từng gây ra làn sóng bán tháo mạnh.",
+          "Cả thị trường đi lên theo. Tổng vốn hóa crypto tăng 5,98% lên 1.810 tỷ USD. ETH tăng 7,13% lên khoảng 1.509 USD, BNB tăng 5,37% lên khoảng 462 USD, XRP tăng 3,84% lên khoảng 0,813 USD, TRX tăng 2,10%. Lượng thanh lý phái sinh trong 24 giờ vào khoảng 522 triệu USD, trong đó khoảng 290 triệu USD là vị thế bán khống, tức phe đặt cược giá giảm bị ép đóng lệnh khi giá vọt lên.",
+          "Dòng tiền ETF là lực đẩy thứ hai. Theo SoSoValue, các quỹ ETF Bitcoin spot ở Mỹ hút ròng 632 triệu USD trong hai ngày 7–8/12; Glassnode cho biết đây là lần đầu có hai ngày vào ròng liên tiếp kể từ cuối tháng 10. Tuy vậy, riêng quỹ của Fidelity đã nhận khoảng 639 triệu USD, còn các quỹ còn lại cộng lại vẫn bị rút. Một số ý kiến cho rằng đây có thể là giao dịch hoán đổi quỹ cuối năm để tối ưu thuế hơn là nhu cầu mới.",
+          "Về lãi suất, công cụ FedWatch của CME cho thấy khả năng Fed nâng lãi suất thêm 0,25 điểm (về vùng 4,00–4,25%) vào khoảng 95%. Gideon Hyams, đồng sáng lập kiêm chủ tịch STS Digital, nhận định việc tăng lãi suất đã nằm trong giá; rủi ro thật nằm ở định hướng lãi suất năm sau và cuộc họp báo của Chủ tịch Fed Kevin Warsh. Theo ông, nỗi sợ lượng tử tuần trước là quá mức. Biến động kỳ vọng trên thị trường quyền chọn đã giảm từ khoảng 140% cuối tuần xuống quanh 70%, và ông cho rằng biến động ngắn hạn sẽ còn dịu thêm nếu không có thay đổi chính sách bất ngờ.",
+          "Chưa ai vội gọi đây là đảo chiều. Nhà giao dịch Killa (@KillaXBT) cảnh báo nếu BTC đóng cửa dưới 48.800 USD, giá có thể lùi về vùng 44.000–46.000 USD, dù anh cũng không khuyến khích mở vị thế bán khống quá mạnh. Một phân tích đặt mốc 51.120 USD là ngưỡng then chốt để xác nhận xu hướng. Chỉ số sợ hãi và tham lam của CoinMarketCap vẫn ở mức 5, tức \"sợ hãi tột độ\", dù giá đã bật mạnh."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Fed", "ETF"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (9/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177059" }
+  },
+  {
+    "slug": "gamestop-ban-sach-bitcoin-lo-khoang-20-phan-tram",
+    "image": "/thumbs/gamestop-ban-sach-bitcoin-lo-khoang-20-phan-tram.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "GameStop rút hẳn khỏi Bitcoin…bán 3.858 BTC thấp hơn giá mua khoảng 20%",
+    "excerpt": "GameStop cho biết đã rút khỏi khoản đầu tư Bitcoin khoảng 500 triệu USD với mức lỗ đáng kể. Bảng cân đối của công ty không còn BTC nào.",
+    "summary": ["Trong quý kết thúc 31/10, GameStop bán 3.858 BTC thu về 328,7 triệu USD, giá bán bình quân thấp hơn giá mua khoảng 20%.", "864 BTC còn lại được dùng để thanh toán hợp đồng covered call (bán quyền chọn mua trên BTC đang nắm giữ); công ty không còn nắm Bitcoin.", "Ionic Digital, Empery Digital, Smarter Web cũng bán BTC trong vài tuần gần đây; 10 công ty dự trữ crypto lớn nhất lỗ chưa thực hiện khoảng 36 tỷ USD."],
+    "body": [
+      {
+        "p": [
+          "Thêm một doanh nghiệp từng gom Bitcoin vào bảng cân đối đã quay đầu, và lần này là một cái tên quen thuộc với giới đầu tư nhỏ lẻ.",
+          "GameStop, cổ phiếu \"meme\" nổi tiếng, cho biết ngày 8/12 rằng đã rút khỏi khoản đầu tư Bitcoin khoảng 500 triệu USD với mức lỗ đáng kể. Số liệu công ty đưa ra cho thấy trong quý kết thúc 31/10, GameStop đã bán 3.858 BTC lấy 328,7 triệu USD, với giá bình quân thấp hơn giá vốn khoảng 20%. Phần còn lại, 864 BTC, được dùng để tất toán các hợp đồng covered call (bán quyền chọn mua trên tài sản đang nắm), nên bảng cân đối của GameStop giờ không còn Bitcoin.",
+          "GameStop không đơn độc. Ionic Digital, Empery Digital và Smarter Web cũng đã bán Bitcoin trong vài tuần gần đây, tổng cộng vài trăm triệu USD. Theo Bloomberg, khi giá giảm kéo dài, các công ty mua BTC làm tài sản dự trữ đang bị dồn vào thế phải bán. Theo Glassnode, tính đến 28/11, 10 công ty dự trữ tài sản số (DAT) lớn nhất đang lỗ chưa thực hiện khoảng 36 tỷ USD.",
+          "Áp lực bán từ doanh nghiệp xuất hiện đúng lúc Bitcoin hồi lại. Ngày 9/12 giá có lúc tăng 5,2% lên trên 49.800 USD, sau khi tuần trước rơi dưới 41.000 USD, thấp nhất khoảng 3 năm. Alex Kuptsikevich, chuyên gia phân tích thị trường cấp cao của FxPro, cho rằng nhịp tăng này giống việc phe bán khống dần đóng lệnh hơn là phục hồi thật; theo ông, giá có thể đi ngang quanh vùng đáy nhiều tuần như nửa cuối 2022, hoặc lập đáy mới."
+        ]
+      }
+    ],
+    "tags": ["GameStop", "Bitcoin", "Doanh nghiệp"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (9/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176973" }
+  },
+  {
+    "slug": "anh-cong-bo-lo-trinh-token-hoa-18-cam-ket-fca-ngan-hang-trung-uong-anh",
+    "image": "/thumbs/anh-cong-bo-lo-trinh-token-hoa-18-cam-ket-fca-ngan-hang-trung-uong-anh.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Anh công bố lộ trình token hóa 18 cam kết…chứng khoán token hóa dự kiến có khung pháp lý cố định vào giữa 2028",
+    "excerpt": "Cơ quan Quản lý Tài chính Anh (FCA) và Ngân hàng Trung ương Anh công bố lộ trình chung gồm 18 cam kết, nhằm đưa nước này dẫn đầu thị trường tài chính bán buôn token hóa.",
+    "summary": ["FCA và Ngân hàng Trung ương Anh đưa ra lộ trình 18 cam kết, bao trùm phát hành, sử dụng, thanh toán và quyết toán tài sản token hóa.", "Khung pháp lý cố định cho phát hành và quyết toán chứng khoán token hóa dự kiến có vào giữa 2028; kết nối đầy đủ với tiền ngân hàng trung ương cũng nhắm năm 2028.", "Một tài khoản trong cộng đồng XRP gọi đây là tín hiệu cho XRP tại London; đó là nhận định riêng, không phải nội dung chính thức của lộ trình."],
+    "body": [
+      {
+        "p": [
+          "Anh vừa đưa ra mốc thời gian cụ thể cho thị trường tài sản token hóa.",
+          "Cơ quan Quản lý Tài chính Anh (FCA) và Ngân hàng Trung ương Anh (BoE) đã công bố lộ trình chung gồm 18 cam kết, bao trùm toàn bộ vòng đời giao dịch: phát hành, sử dụng, thanh toán và quyết toán. Mục tiêu là đưa Anh lên hàng đầu thị trường tài chính bán buôn toàn cầu nhờ token hóa. Lộ trình tiếp nối định hướng mà hai cơ quan đưa ra hồi tháng 5/2026 và 123 ý kiến phản hồi được tổng hợp trong Báo cáo phản hồi (Feedback Statement) công bố tháng 9/2026.",
+          "Mốc quan trọng nhất là giữa năm 2028: khi đó chứng khoán token hóa dự kiến có khung pháp lý cố định cho khâu phát hành và quyết toán. Cùng năm, BoE dự kiến nối hoàn toàn hoạt động token hóa với tiền ngân hàng trung ương qua Dịch vụ đồng bộ hóa (Synchronisation Service). Doanh nghiệp không phải chờ đến lúc đó: cơ chế thử nghiệm Digital Securities Sandbox vẫn cho phép phát hành, giao dịch và quyết toán chứng khoán số ngay bây giờ.",
+          "\"Token hóa có thể giúp việc phát hành, giao dịch và quyết toán chứng khoán, tài sản nhanh hơn và rẻ hơn\", Tổng giám đốc FCA Nikhil Rathi nói. Thống đốc BoE Andrew Bailey thì cho rằng lộ trình cho thấy nhà chức trách sẽ làm việc với ngành để đổi mới có thể mở rộng an toàn, dựa trên quy định chặt chẽ và quyết toán an toàn. Một báo cáo của PwC và Barclays ước tính token hóa có thể đóng góp khoảng 33 tỷ bảng mỗi năm vào GDP Anh vào năm 2035, hai phần ba trong đó nằm ngoài ngành tài chính.",
+          "Trong cộng đồng XRP, tài khoản Wave of Innovation (@wave_of_innov) ngày 7/12 gom ba tin liên tiếp: Lloyds vào danh sách đăng ký tài sản mã hóa của FCA, Lloyds ra mắt ví tài sản số, và lộ trình token hóa nói trên, rồi viết: \"London, hãy sẵn sàng. XRP đang đến.\" Đây là kỳ vọng của người hâm mộ XRP, không phải nội dung của lộ trình do FCA và BoE công bố."
+        ]
+      }
+    ],
+    "tags": ["Token hóa", "Anh", "FCA"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Times Tabloid (9/12/2026)", "url": "https://timestabloid.com/london-get-ready-xrp-is-coming-heres-the-latest/" }
+  },
+  {
     "slug": "ripple-du-kien-doanh-thu-san-pham-900-trieu-usd-nam-2026",
     "image": "/thumbs/ripple-du-kien-doanh-thu-san-pham-900-trieu-usd-nam-2026.jpg",
     "locale": "vi",
