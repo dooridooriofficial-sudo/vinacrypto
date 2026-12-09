@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "strategy-dong-thuan-chong-luong-tu-vai-tuan-chuyen-doi-den-quy-2-2027",
+    "image": "/thumbs/strategy-dong-thuan-chong-luong-tu-vai-tuan-chuyen-doi-den-quy-2-2027.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Strategy: nếu mối đe dọa lượng tử trở nên cấp bách, đồng thuận cho Bitcoin có thể đạt trong vài tuần…chuyển đổi toàn hệ sinh thái cần tới quý 2/2027",
+    "excerpt": "Theo báo cáo của Mizuho dựa trên cuộc gọi với ban lãnh đạo Strategy, nhà phát triển Bitcoin có thể đồng thuận trong vài tuần nếu mối đe dọa lượng tử trở nên cấp bách, nhưng sàn, ví và phần cứng cần ít nhất tới cuối quý 2/2027.",
+    "summary": ["Theo báo cáo của Mizuho, Strategy cho rằng nhà phát triển Bitcoin có thể đồng thuận về bảo mật chống lượng tử trong vài tuần nếu mối đe dọa trở nên cấp bách.", "Chuyển đổi toàn hệ sinh thái gồm sàn, ví và phần cứng được dự báo cần ít nhất tới cuối quý 2/2027, kể cả trong kịch bản lạc quan nhất.", "Theo Mizuho, CEO Phong Le nói đại ý rằng điều đáng lo là câu chuyện thị trường kể về mối đe dọa lượng tử, hơn là rủi ro của chính các địa chỉ."],
+    "body": [
+      {
+        "p": [
+          "Strategy, công ty nắm giữ nhiều Bitcoin (BTC) nhất thế giới, cho rằng việc các nhà phát triển thống nhất phương án chống lượng tử có thể diễn ra nhanh nếu cần, nhưng cả hệ sinh thái chuyển đổi xong thì cần lâu hơn nhiều.",
+          "Mizuho Securities công bố báo cáo ngày 8/12 (giờ địa phương) sau cuộc gọi với ban lãnh đạo Strategy. Theo đó, Strategy tin rằng khi mối đe dọa lượng tử trở nên cấp bách, giới phát triển Bitcoin chỉ cần vài tuần để chốt phương thức bảo mật mới. Phần chậm nằm ở bên ngoài: CEO Phong Le cho rằng việc buộc sàn, ví phần mềm, ví phần cứng và hãng làm mô-đun bảo mật phần cứng (HSM) cùng hỗ trợ chữ ký mới sẽ là nút thắt lớn nhất. Mizuho gọi mốc hoàn tất di chuyển trong 3 tháng là đầy tham vọng và dự báo, ngay cả khi mọi việc suôn sẻ nhất, toàn hệ sinh thái cũng phải tới cuối quý 2/2027 mới chuyển xong.",
+          "Strategy không coi máy tính lượng tử là rủi ro vận hành tức thời với lượng Bitcoin của mình. Theo Mizuho, Le nói đại ý rằng ban lãnh đạo không mất ngủ vì rủi ro của bản thân các địa chỉ, nhưng câu chuyện thị trường kể về mối đe dọa đó mới là vấn đề. Công ty cho biết Bitcoin được lưu ký phân tán tại nhiều đơn vị như Fidelity, Coinbase và Anchorage, không dùng lại địa chỉ và không công khai địa chỉ của mình.",
+          "Bài toán khó hơn là những đồng Bitcoin lâu không di chuyển. Strategy nghiêng về cách đưa tùy chọn bảo mật chống lượng tử lên mạng trước, rồi mới chuyển coin, nhưng coin bị mất khóa riêng hoặc nằm yên nhiều năm khó tự chuyển sang địa chỉ mới. Mizuho nêu một kịch bản: sau soft fork, các sàn như Coinbase hay Binance có thể hạn chế nhận Bitcoin từ địa chỉ cũ chưa chuyển đổi. Đây chỉ là dự đoán của Mizuho; chưa sàn nào công bố chính sách như vậy.",
+          "Về phía kỹ thuật, nhóm 9 nhà phát triển gồm Antoine Poinsot, Matt Corallo, Pieter Wuille và những người khác cho biết sẽ ưu tiên hàng đầu cho chữ ký chống lượng tử, với bản dự thảo trước cuối tháng 1/2027 bao gồm phương thức chữ ký, cách đưa vào Bitcoin Script và một kiểu đầu ra (output type) mới. Đây mới là đề xuất; muốn áp dụng còn phải qua rà soát công khai và được người dùng Bitcoin chấp nhận."
+        ]
+      }
+    ],
+    "tags": ["Strategy", "lượng tử", "Mizuho"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (9/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176710" }
+  },
+  {
+    "slug": "bitgo-treo-thuong-100-btc-ai-luong-tu-van-chua-lay-duoc",
+    "image": "/thumbs/bitgo-treo-thuong-100-btc-ai-luong-tu-van-chua-lay-duoc.jpg",
+    "locale": "vi",
+    "date": "2026-12-09",
+    "kind": "news",
+    "title": "Ví treo thưởng 100 BTC của CEO BitGo vẫn nguyên…\"AI và máy tính lượng tử chưa thể di chuyển Bitcoin của bạn\"",
+    "excerpt": "CEO BitGo Mike Belshe vẫn giữ lời thách: ai dùng AI hoặc máy tính lượng tử lấy được Bitcoin trong ví công khai của ông thì được giữ 100 BTC. Ví chưa có giao dịch rút nào.",
+    "summary": ["Ví công khai của CEO BitGo Mike Belshe vẫn giữ khoảng 100,0002 BTC tính đến 7/12, chưa có giao dịch rút nào.", "Ví dùng định dạng P2WSH, có thể che khóa công khai bằng hàm băm, nên việc chưa bị lấy không chứng minh được toàn bộ hệ mật mã Bitcoin an toàn.", "Theo ChainQuery, khoảng 7.185.508 BTC, 35,7% lượng lưu hành, đã lộ khóa công khai."],
+    "body": [
+      {
+        "p": [
+          "Lời treo thưởng 100 Bitcoin (BTC) của CEO công ty lưu ký BitGo Mike Belshe được nhắc lại giữa lúc thị trường lo AI và máy tính lượng tử có thể phá mã Bitcoin.",
+          "Ai dùng AI hay máy tính lượng tử lấy được Bitcoin trong ví mà Belshe công khai thì được giữ số coin đó, và theo Bitcoin Magazine ngày 9/12, lời thách vẫn còn hiệu lực. \"Máy tính lượng tử và AI vẫn chưa thể di chuyển Bitcoin của bạn. 100 Bitcoin vẫn nằm nguyên ở địa chỉ công khai đó\", BitGo cho biết. Belshe công bố địa chỉ ví ngày 1/8, khi đặt câu hỏi về khả năng tấn công của một mô hình AI do Anthropic giới thiệu, với ý mời chứng minh thực tế thay vì chỉ quảng bá.",
+          "Theo dữ liệu on-chain, tính đến 7/12, ví vẫn giữ khoảng 100,0002 BTC, trị giá khoảng 4,76 triệu USD theo giá lúc đó, chưa có giao dịch rút nào. Hiện chưa xác nhận được Anthropic có thực sự thử tấn công ví này hay không.",
+          "Kết quả này cũng có giới hạn. Ví của Belshe dùng định dạng P2WSH, ra đời cùng nâng cấp SegWit năm 2017, cho phép che điều kiện chi tiêu, kể cả khóa công khai, bằng giá trị băm. Vì vậy nó chống chịu tương đối tốt hơn trước kiểu tấn công giải khóa công khai về lâu dài so với P2PK, định dạng thường thấy ở phần thưởng đào thời đầu, hay Taproot (P2TR), vốn để lộ khóa công khai. Việc ví này chưa bị lấy không đủ để kết luận toàn bộ hệ mật mã Bitcoin an toàn. Theo nền tảng phân tích ChainQuery, tính đến 6/12, khoảng 7.185.508 BTC, tương đương 35,7% lượng lưu hành, đã lộ khóa công khai.",
+          "Bản thân BitGo cũng phòng xa dù khẳng định chưa có bằng chứng công khai nào về việc mã hóa Bitcoin bị phá: từ tháng 7, khách hàng tổ chức của công ty đã có công cụ đo mức lộ khóa công khai, và BitGo đang nghiên cứu cả hai hướng mật mã chống lượng tử là lưới (lattice) và hàm băm."
+        ]
+      }
+    ],
+    "tags": ["BitGo", "lượng tử", "bảo mật"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (9/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1176773" }
+  },
+  {
     "slug": "tai-san-gia-dinh-trump-giam-700-trieu-usd-trump-media-the-chap-bitcoin",
     "image": "/thumbs/tai-san-gia-dinh-trump-giam-700-trieu-usd-trump-media-the-chap-bitcoin.jpg",
     "locale": "vi",
