@@ -116,6 +116,81 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "lummis-de-xuat-hold-act-bao-ve-nha-dau-tu-etf-khi-bitcoin-hard-fork",
+    "image": "/thumbs/lummis-de-xuat-hold-act-bao-ve-nha-dau-tu-etf-khi-bitcoin-hard-fork.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Thượng nghị sĩ Lummis đề xuất \"HOLD Act\"…ETF Bitcoin không được tự ý bỏ coin mới nếu mạng hard fork",
+    "excerpt": "Dự luật mới của Thượng nghị sĩ Cynthia Lummis buộc quỹ ETF crypto giao ngay công bố trước chuỗi nào được coi là chuẩn khi mạng tách đôi, và giữ coin sinh ra từ hard fork ít nhất 180 ngày.",
+    "summary": ["Ngày 9/12 (giờ Mỹ), Thượng nghị sĩ Cynthia Lummis đề xuất Hard Fork Oversight and Limited Disposition Act (HOLD Act).", "Đơn vị quản lý ETF phải công bố trước tiêu chí chọn chuỗi chuẩn, giữ tài sản mới từ hard fork 180 ngày và không được bán khi chưa có SEC chấp thuận.", "Lummis nêu khả năng Bitcoin tách mạng trong quá trình chuyển sang mật mã kháng lượng tử làm lý do đưa ra dự luật."],
+    "body": [
+      {
+        "p": [
+          "Nếu Bitcoin tách đôi vì cuộc chuyển đổi sang mật mã kháng lượng tử, ai quyết định nhà đầu tư ETF được gì? Một dự luật mới ở Thượng viện Mỹ muốn trả lời trước câu hỏi đó.",
+          "Ngày 9/12 (giờ Mỹ), Thượng nghị sĩ Cộng hòa Cynthia Lummis đề xuất Hard Fork Oversight and Limited Disposition Act, gọi tắt là HOLD Act. Dự luật sửa Luật Chứng khoán 1933 để đặt chuẩn xử lý hard fork cho các sản phẩm giao dịch trên sàn (ETP) nắm giữ trực tiếp tài sản số. Hard fork là nâng cấp làm thay đổi luật chơi của blockchain theo cách không tương thích với phiên bản cũ; nếu cộng đồng không thống nhất, mạng có thể tách thành hai chuỗi chung lịch sử giao dịch với hai đồng coin riêng, như Bitcoin Cash (BCH) tách khỏi Bitcoin năm 2017.",
+          "Theo dự luật, đơn vị quản lý ETF phải đặt sẵn tiêu chí khách quan, đo đếm được để chọn chuỗi nào làm chuẩn khi mạng tách, và ghi rõ trong bản đăng ký chứng khoán lẫn báo cáo thường niên. Coin và quyền lợi mới từ hard fork phải được giữ 180 ngày kể từ khi tách; muốn bán hay từ bỏ trong thời gian này, quỹ cần SEC chấp thuận rõ ràng. Nếu vốn hóa của coin mới duy trì từ 10% vốn hóa chuỗi chuẩn trở lên trong 30 phiên liên tiếp, vụ tách được xếp vào loại \"hard fork quan trọng\" (Significant Fork), và khi đó quỹ vẫn cần SEC chấp thuận mới được bán, kể cả sau 180 ngày hay khi tỷ lệ vốn hóa đã tụt dưới 10%.",
+          "Mũi nhọn được cho là nhắm vào cách các nhà quản lý lớn như BlackRock đang vận hành. Theo hồ sơ công bố của iShares Bitcoin Trust (IBIT), khi xảy ra hard fork, đơn vị quản lý có quyền chọn mạng nào được coi là Bitcoin và từ bỏ quyền với tài sản trên mạng còn lại, nghĩa là nhà đầu tư ETF có thể mất phần lợi ích từ coin mới.",
+          "Lummis nói thẳng bối cảnh: trong lúc các nhà phát triển xây dựng hệ thống bảo mật kháng lượng tử, khả năng mạng bị chia tách cần được tính đến nghiêm túc, và quyết định kinh doanh của một tổ chức lớn không nên định hướng cả thị trường. Cộng đồng Bitcoin hiện vẫn tranh luận về việc thay hệ mật mã dễ bị máy tính lượng tử tấn công, và có nên đóng băng các ví lâu năm không di chuyển hay không. Nếu được thông qua, các điều khoản chính có hiệu lực 180 ngày sau khi luật được ban hành và áp dụng cả với các ETF giao ngay một tài sản số đã niêm yết."
+        ]
+      }
+    ],
+    "tags": ["Chính sách", "ETF", "Hard fork"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (10/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177348" }
+  },
+  {
+    "slug": "google-quantum-ai-can-13-may-luong-tu-de-pha-khoa-bitcoin-trong-21-giay",
+    "image": "/thumbs/google-quantum-ai-can-13-may-luong-tu-de-pha-khoa-bitcoin-trong-21-giay.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Google Quantum AI: phá một khóa riêng Bitcoin trong 21 giây cần tới 13 máy lượng tử nối mạng…loại máy chưa tồn tại",
+    "excerpt": "Nghiên cứu lý thuyết của Google Quantum AI và Viện Công nghệ Hoàng gia Thụy Điển (KTH) ước tính phần cứng cần để phá chữ ký secp256k1 của Bitcoin. Sau công bố, BTC hồi khoảng 6%, cổ phiếu Coinbase và Strategy tăng gần 9%.",
+    "summary": ["Theo nghiên cứu công bố ngày 9/12 (giờ Mỹ), cần tối đa 13 máy lượng tử siêu dẫn nối qua mạng lượng tử, hoặc 37 máy nối qua mạng thông thường, để phá một khóa riêng Bitcoin trong khoảng 21 giây.", "Đây là ước tính lý thuyết với thiết bị và công nghệ mạng chưa có; Bitcoin Security Consortium nói an ninh Bitcoin hiện \"không có gì thay đổi\".", "Sau công bố, Bitcoin hồi khoảng 6%; Coinbase và Strategy đóng cửa tăng gần 9%, Strive và Robinhood tăng hơn 7%."],
+    "body": [
+      {
+        "p": [
+          "Muốn phá khóa Bitcoin bằng máy tính lượng tử thì cần bao nhiêu máy? Nhóm nghiên cứu của Google Quantum AI và KTH vừa đưa ra con số: tối đa 13.",
+          "Theo báo cáo công bố ngày 9/12 (giờ Mỹ) của Google Quantum AI và Viện Công nghệ Hoàng gia Thụy Điển (KTH), để giải một khóa riêng Bitcoin trong khoảng 21 giây cần tối đa 13 máy lượng tử siêu dẫn tốc độ cao chạy đồng thời và nối với nhau qua mạng lượng tử; nếu nối bằng mạng truyền thông thông thường thì cần tối đa 37 máy. Nhóm tác giả tính toán cho secp256k1, hệ mật mã đường cong elliptic dùng cho chữ ký điện tử của Bitcoin và nhiều tài sản số lớn. Cả loại máy lẫn công nghệ mạng được giả định đều chưa tồn tại.",
+          "Nói cách khác, không có khóa nào bị phá thật. Bitcoin Security Consortium (BSC) nhấn mạnh trên X rằng bài báo chỉ ước tính tài nguyên cần thiết về mặt lý thuyết, không có thiết bị hay kết quả thí nghiệm mới, và \"an ninh của Bitcoin hiện không có gì thay đổi\". Về lâu dài, nhóm này đề xuất chữ ký kháng lượng tử dựa trên hàm băm (hash-based), loại không bị ảnh hưởng bởi kiểu tấn công nêu trong nghiên cứu. CEO Strive Matt Cole cũng cho rằng tấn công lý thuyết này đòi hỏi phần cứng vượt xa những gì đã được chứng minh, và cho biết bản thiết kế ban đầu cho công nghệ kháng lượng tử của Bitcoin đã được công bố, các nhà phát triển dự kiến có dự thảo đề xuất cải tiến trước cuối tháng 1 năm sau.",
+          "Thị trường đón tin theo hướng tích cực. Bitcoin hồi khoảng 6% sau công bố. Trên sàn New York, Coinbase (COIN) và Strategy (MSTR) cùng đóng cửa tăng gần 9%, Strive (ASST) và Robinhood (HOOD) tăng hơn 7%. Trên StockTwits, tâm lý nhà đầu tư nhỏ lẻ với Bitcoin chuyển từ \"giảm\" sang \"trung lập\" trong 24 giờ.",
+          "Bối cảnh là tuần trước NSA cùng hai cơ quan liên bang khác cảnh báo việc thu thập dữ liệu trước để chờ giải mã bằng máy lượng tử tương lai đã diễn ra, và hối thúc doanh nghiệp chuyển sang mật mã kháng lượng tử (PQC). Tuy vậy, nhà phân tích Michaël van de Poppe cho rằng chính đợt giảm giá đã khuếch đại nỗi sợ lượng tử, và mối liên hệ trực tiếp giữa đà giảm của Bitcoin với các tin về lượng tử có lẽ không lớn."
+        ]
+      }
+    ],
+    "tags": ["Lượng tử", "Google", "Bitcoin"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (10/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177273" }
+  },
+  {
+    "slug": "fed-tang-lai-suat-len-4-25-bitcoin-mat-lai-moc-50000-usd",
+    "image": "/thumbs/fed-tang-lai-suat-len-4-25-bitcoin-mat-lai-moc-50000-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Fed tăng lãi suất lên 4,00–4,25%, báo hiệu thêm 2 lần tăng năm sau…Bitcoin lại rơi khỏi 50.000 USD",
+    "excerpt": "Fed nâng lãi suất 0,25 điểm và báo hiệu có thể tăng thêm hai lần trong năm tới. Bitcoin chạm 50.000 USD rồi trượt về quanh 48.900 USD khi hợp đồng tương lai chỉ số Mỹ giảm mạnh.",
+    "summary": ["Fed nâng lãi suất cơ bản 0,25 điểm lên 4,00–4,25% và báo hiệu có thể tăng thêm hai lần năm 2027; Chủ tịch Kevin Warsh nói chính sách thắt chặt sẽ làm giảm khẩu vị rủi ro.", "Lúc 11:58 sáng 10/12 giờ Hàn Quốc, BTC ở khoảng 48.912 USD, vẫn tăng 4,1% trong 24 giờ, sau khi rơi khỏi mốc 50.000 USD.", "Thị trường chờ CPI tháng 11 của Mỹ công bố ngày 10/12, dự báo tăng 3,7% so với cùng kỳ."],
+    "body": [
+      {
+        "p": [
+          "Fed tiếp tục nâng lãi suất, và tín hiệu thắt chặt thêm trong năm sau đang đè nặng lên tâm lý với tài sản rủi ro.",
+          "Một ngày trước đó (9/12), Fed nâng lãi suất cơ bản thêm 0,25 điểm, đưa vùng lãi suất lên 4,00–4,25%, và để ngỏ khả năng tăng thêm hai lần trong năm tới. Chủ tịch Kevin Warsh nói chính sách tiền tệ thắt chặt sẽ làm giảm mức sẵn sàng chấp nhận rủi ro của nhà đầu tư.",
+          "Bitcoin có lúc lấy lại 50.000 USD trong sáng 10/12 (giờ Hàn Quốc), nhưng không giữ được. Theo TradingView, lúc 11:58 giờ Hàn Quốc, BTC giao dịch quanh 48.912 USD, vẫn cao hơn 4,1% so với 24 giờ trước. Cùng thời điểm, ETH tăng 4,80% lên khoảng 1.491 USD, XRP tăng 2,40% lên khoảng 0,807 USD. Lực kéo xuống đến từ chứng khoán: hợp đồng tương lai Nasdaq 100 giảm 1,68%, S&P 500 giảm khoảng 1,03%, Dow giảm khoảng 0,91%; trong giao dịch ngoài giờ, AMD mất 3,57%, Micron mất 2,97%.",
+          "Đòn bẩy trên thị trường phái sinh vẫn cao. Theo CoinGlass, khoảng 620 triệu USD vị thế bị thanh lý trong 24 giờ tính đến sáng 10/12, phe bán khống chịu thiệt nặng khi giá bật lên; hợp đồng mở Bitcoin tăng 2,19%. Theo CryptoQuant, chỉ báo NUPL (lãi/lỗ chưa thực hiện ròng) của Bitcoin đã xuống vùng âm lần đầu kể từ 2023, nhưng đường trung bình động hàm mũ 100 ngày của chỉ báo này, vốn từng rơi xuống dưới 0 khi các đáy thị trường giá xuống trước đây hình thành, hiện vẫn chưa xuống dưới 0.",
+          "Mốc tiếp theo là số liệu lạm phát CPI tháng 11 của Mỹ, công bố ngày 10/12; Phố Wall dự báo tăng 3,7% so với cùng kỳ. Nếu lạm phát cao hơn dự báo, lo ngại thắt chặt thêm có thể kéo Bitcoin giảm sâu hơn."
+        ]
+      }
+    ],
+    "tags": ["Fed", "Lãi suất", "Bitcoin"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (10/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177319" }
+  },
+  {
     "slug": "47-co-phieu-token-hoa-apple-nvidia-tesla-len-xrp-ledger-qua-sodax",
     "image": "/thumbs/47-co-phieu-token-hoa-apple-nvidia-tesla-len-xrp-ledger-qua-sodax.jpg",
     "locale": "vi",
