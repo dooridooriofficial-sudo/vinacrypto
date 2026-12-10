@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "47-co-phieu-token-hoa-apple-nvidia-tesla-len-xrp-ledger-qua-sodax",
+    "image": "/thumbs/47-co-phieu-token-hoa-apple-nvidia-tesla-len-xrp-ledger-qua-sodax.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "47 cổ phiếu token hóa, gồm Apple, NVIDIA, Tesla, lên XRP Ledger qua SODAX…validator: \"Giờ chúng ta đã có cổ phiếu token hóa trên XRP\"",
+    "excerpt": "SODAX đưa 47 token cổ phiếu và quỹ, bản bắc cầu từ chứng khoán do Robinhood phát hành, vào giao dịch hoán đổi trên XRP Ledger. Một validator XRPL xem đây là dấu hiệu mạng làm được nhiều hơn thanh toán.",
+    "summary": ["SODAX mở hoán đổi 47 token cổ phiếu và quỹ trên XRP Ledger qua API, trong đó có AAPL, NVDA, TSLA, SPY, GLD.", "Token được đúc trên XRPL tương ứng với token gốc bị khóa trên Robinhood Chain; SODAX nói token do chính SODAX phát hành, không phải Robinhood.", "Lúc ra mắt chưa có sổ lệnh hay pool AMM trên sàn gốc của XRPL; cổ phiếu Robinhood token hóa trước đó đã có trên Hedera, Stellar và Sonic."],
+    "body": [
+      {
+        "p": [
+          "XRP Ledger vừa có thêm một lớp tài sản mới: cổ phiếu Mỹ dạng token.",
+          "Qua API của SODAX, người dùng giờ có thể hoán đổi (swap) 47 token trên XRP Ledger, từ AAPL (Apple), NVDA (NVIDIA), TSLA (Tesla) đến hai quỹ SPY và GLD. Cơ chế là bắc cầu: chứng khoán dạng token do Robinhood phát hành được khóa trên Robinhood Chain, và một token tương ứng được đúc ra trên XRPL. Người phát hành bản trên XRPL là SODAX, chứ không phải Robinhood hay công ty có cổ phiếu gốc, nền tảng này lưu ý.",
+          "Vet (@Vet_X0), một validator trên XRP Ledger, đã lên tiếng về thông báo này. \"Giờ chúng ta đã có cổ phiếu token hóa trên XRP\", anh viết, đồng thời kêu gọi nhà phát triển đọc tài liệu, tích hợp API để người dùng XRP tiếp cận các thị trường này 24/7. Theo Vet, phí ổn định, dễ đoán và tốc độ quyết toán nhanh là lý do XRPL hợp với loại tài sản này. Khi một người hỏi có thể giữ token trong ví riêng không, Vet trả lời là có; token tồn tại trên XRPL dưới dạng IOU (giấy nhận nợ).",
+          "Dù vậy, hạ tầng giao dịch còn mỏng. Lúc ra mắt, cả 47 token đều chưa có sổ lệnh hay pool AMM trên sàn phi tập trung gốc của XRPL; việc hoán đổi chỉ chạy qua API của SODAX bên trong các ứng dụng đã tích hợp. SODAX cũng cho phép truy cập các token này trên 27 mạng blockchain.",
+          "Cộng đồng cũng lên tiếng. Wietse Wind (@WietseWind), nhà sáng lập ví Xaman, đề nghị làm rõ các địa chỉ để có thể tích hợp API mà tránh được kẻ lừa đảo; Panos Mekras bày tỏ mong có thêm những thông báo kiểu này. Với XRPL, đây là phép thử khả năng mang tài sản thực ở quy mô lớn, trong cuộc đua với các mạng đã có cổ phiếu Robinhood token hóa từ trước như Hedera (HBAR), Stellar (XLM) và Sonic."
+        ]
+      }
+    ],
+    "tags": ["Token hóa", "XRPL", "Cổ phiếu"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (9/12/2026)", "url": "https://timestabloid.com/latest-xrp-news-from-apple-nvidia-and-tesla-things-tokenized-on-xrp/" }
+  },
+  {
+    "slug": "cfo-coinbase-hon-nua-tai-san-luu-ky-da-khang-luong-tu",
+    "image": "/thumbs/cfo-coinbase-hon-nua-tai-san-luu-ky-da-khang-luong-tu.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "CFO Coinbase: Hơn nửa tài sản lưu ký đã kháng lượng tử…cổ phiếu COIN bật 8,8%",
+    "excerpt": "Giám đốc tài chính Coinbase Alesia Haas cho rằng nỗi lo máy tính lượng tử đang bị thổi phồng: công nghệ chống lượng tử đã có, phần còn lại chỉ là triển khai.",
+    "summary": ["Alesia Haas, CFO Coinbase, nói tại một hội nghị nhà đầu tư của Nasdaq rằng mật mã kháng lượng tử đã được biết đến, \"giờ chỉ còn là chuyện thực thi\".", "Bà cho biết hơn một nửa tài sản số Coinbase lưu ký đã kháng được tấn công lượng tử, nhưng không công bố chi tiết kỹ thuật.", "Theo Haas, cú sập vừa qua đến từ tâm lý sợ hãi và thanh lý dây chuyền hơn là từ mối đe dọa thật; cổ phiếu Coinbase tăng 8,8% trong ngày."],
+    "body": [
+      {
+        "p": [
+          "Coinbase lên tiếng: nỗi sợ lượng tử đang lớn hơn mức cần thiết.",
+          "Theo MarketWatch ngày 9/12 (giờ Mỹ), Giám đốc tài chính (CFO) Alesia Haas phát biểu tại một hội nghị nhà đầu tư của Nasdaq rằng các kỹ thuật mã hóa và bảo mật kháng lượng tử \"đã được biết đến\", và \"giờ chỉ còn là chuyện thực thi\". Trong ngày phát biểu của bà được đưa tin, cổ phiếu Coinbase tăng 8,8%.",
+          "Với Haas, rủi ro này đáng coi trọng hơn trước nhưng không phải điều mới; Coinbase vốn đã ghi máy tính lượng tử vào danh mục rủi ro từ trước khi lên sàn Nasdaq tháng 4/2021. Bà thừa nhận mốc nguy hiểm đã gần hơn so với ước tính của năm ngoái, kể cả của tháng trước. Nhưng theo bà, khoảng cách vẫn tính bằng tháng hoặc năm, còn triển khai biện pháp phòng thủ chỉ mất vài tuần đến vài tháng.",
+          "Điểm đáng chú ý nhất: theo Haas, hơn một nửa tài sản số Coinbase đang lưu ký đã có khả năng kháng tấn công lượng tử. Phần lớn tài sản Coinbase lưu ký là Bitcoin. Bà không nói rõ dùng công nghệ nào hay tiêu chí để xem là \"kháng lượng tử\".",
+          "Về cú sập đầu tháng, sau khi NSA và một số công ty công nghệ lớn cảnh báo rủi ro với hệ mật mã, Bitcoin mất hơn 23% trong hai ngày, còn cổ phiếu Coinbase giảm 15,5%. Haas cho rằng nguyên nhân chính là tâm lý sợ hãi của nhà đầu tư và làn sóng thanh lý dây chuyền khi tài sản thế chấp mất giá, và cú giảm bị kích hoạt bởi tiêu đề báo chí nhiều hơn là bởi mối đe dọa thật. Với Coinbase, biến động lớn cũng có mặt lợi: bà nói biến động tăng kéo theo khối lượng giao dịch tăng, và gần đây khối lượng thực tế đã tăng."
+        ]
+      }
+    ],
+    "tags": ["Coinbase", "Lượng tử", "Bitcoin"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (10/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177224" }
+  },
+  {
     "slug": "bitcoin-tang-gan-9-phan-tram-lay-lai-moc-50000-usd-truoc-quyet-dinh-lai-suat",
     "image": "/thumbs/bitcoin-tang-gan-9-phan-tram-lay-lai-moc-50000-usd-truoc-quyet-dinh-lai-suat.jpg",
     "locale": "vi",
