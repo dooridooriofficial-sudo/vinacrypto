@@ -116,6 +116,55 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "remixpoint-mua-them-toi-da-500-trieu-yen-bitcoin",
+    "image": "/thumbs/remixpoint-mua-them-toi-da-500-trieu-yen-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Remixpoint của Nhật mua thêm Bitcoin tới 500 triệu yen…3 ngày sau thương vụ 1 tỷ yen",
+    "excerpt": "Công ty niêm yết Nhật Bản Remixpoint thông qua kế hoạch mua thêm Bitcoin tối đa 500 triệu yen, chỉ ba ngày sau khi công bố đã chi 1 tỷ yen mua 127,5 BTC.",
+    "summary": ["HĐQT Remixpoint ngày 10/12 duyệt mua thêm Bitcoin tối đa 500 triệu yen (khoảng 3,1 triệu USD); nếu dùng hết, tổng vốn hai đợt là 1,5 tỷ yen.", "Đợt công bố ngày 7/12: 1 tỷ yen cho 127,5 BTC, giá bình quân 7.842.925 yen/BTC.", "Công ty đang giữ khoảng 1.641 BTC, trong đó 1.200 BTC cho vay lấy phí, không thể đòi lại trong 180 ngày, đến hết 29/5/2027."],
+    "body": [
+      {
+        "p": [
+          "Một doanh nghiệp niêm yết Nhật Bản tiếp tục gom Bitcoin, lần thứ hai chỉ trong vài ngày.",
+          "Remixpoint, công ty niêm yết tại Nhật, cho biết HĐQT ngày 10/12 đã thông qua kế hoạch mua thêm Bitcoin giao ngay, tối đa 500 triệu yen (khoảng 3,1 triệu USD). Quyết định đến chỉ ba ngày sau khi công ty công bố, vào ngày 7/12, đã chi 1 tỷ yen mua 127,5 BTC với giá bình quân 7.842.925 yen mỗi đồng. Nếu dùng hết hạn mức mới, tổng số tiền rót vào hai đợt sẽ là 1,5 tỷ yen. Thời điểm mua cụ thể sẽ tùy diễn biến giá và thị trường, và nguồn tiền là vốn nhàn rỗi sau khi đã giữ đủ cho vận hành và đầu tư tăng trưởng.",
+          "Hai ngày trước đó, ngày 8/12, Remixpoint vừa giải thích với cổ đông về cách quản lý Bitcoin. Nhắc đến việc giá cổ phiếu gần đây đi xuống, công ty cho biết mỗi lần mua thêm sẽ cân nhắc cả sức khỏe tài chính lẫn các cơ hội đầu tư kinh doanh khác, và loại trừ việc phát hành chứng quyền (warrant) để huy động tiền mua BTC.",
+          "Tính đến 7/12, Remixpoint giữ khoảng 1.641 BTC. Phần lớn (1.200 BTC, khoảng 73%) đang cho vay lấy phí và bị khóa 180 ngày đến 29/5/2027; công ty định gia hạn hợp đồng khi đáo hạn. Khoảng 441 BTC còn lại là phần có thể bán để rót vốn vào kinh doanh nếu cần.",
+          "Công ty định giá tài sản số theo giá thị trường mỗi quý và ghi nhận lãi lỗ vào kết quả hợp nhất, nghĩa là kể cả không bán, giá BTC cuối quý vẫn tác động thẳng vào lợi nhuận. Remixpoint sẽ công bố chi tiết đợt mua mới khi hoàn tất. Lúc 15:16 ngày 10/12 (giờ Hàn Quốc), Bitcoin giao dịch quanh 48.705 USD, tăng 2,52% trong 24 giờ, theo TradingView."
+        ]
+      }
+    ],
+    "tags": ["Doanh nghiệp", "Nhật Bản", "Bitcoin"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (10/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177399" }
+  },
+  {
+    "slug": "khoang-68000-co-dong-sbi-nhan-xrp-qua-chuong-trinh-uu-dai",
+    "image": "/thumbs/khoang-68000-co-dong-sbi-nhan-xrp-qua-chuong-trinh-uu-dai.jpg",
+    "locale": "vi",
+    "date": "2026-12-10",
+    "kind": "news",
+    "title": "Khoảng 68.000 cổ đông SBI ở Nhật nhận XRP qua chương trình ưu đãi…hơn 70% người đủ điều kiện tham gia",
+    "excerpt": "SBI Global Asset Management cho biết khoảng 68.000 cổ đông cá nhân đã nhận phần thưởng XRP, chiếm hơn 70% người đủ điều kiện. Cổ đông phải mở tài khoản SBI VC Trade để nhận.",
+    "summary": ["Khoảng 68.000 cổ đông cá nhân của SBI Global Asset Management nhận XRP trong chương trình ưu đãi cổ đông năm nay, hơn 70% số người đủ điều kiện.", "Việc phân phối hoàn tất chậm nhất ngày 16/11 và kết quả được công bố ngày 8/12; người nhận phải mở và xác minh tài khoản trên sàn SBI VC Trade.", "Mức thưởng từ 2.500 đến 12.000 yen tiền XRP tùy số cổ phiếu và thời gian nắm giữ; SBI đã dùng XRP làm quà cổ đông nhiều năm nay."],
+    "body": [
+      {
+        "p": [
+          "Ở Nhật, hàng chục nghìn cổ đông của một công ty niêm yết đã nhận XRP thật như một phần quà ưu đãi cổ đông.",
+          "SBI Global Asset Management, công ty quản lý tài sản thuộc tập đoàn SBI, cho biết khoảng 68.000 cổ đông cá nhân đã nhận phần thưởng XRP trong chương trình ưu đãi cổ đông năm nay, chiếm hơn 70% số người đủ điều kiện. Chương trình áp dụng cho cổ đông chốt danh sách ngày 31/3/2026; việc phân phối hoàn tất chậm nhất ngày 16/11, và kết quả được công bố ngày 8/12.",
+          "XRP không tự rơi vào tài khoản chứng khoán. Muốn nhận, cổ đông phải mở tài khoản trên SBI VC Trade, sàn crypto do một công ty con khác của SBI vận hành, và hoàn tất xác minh danh tính. Mức thưởng dao động từ 2.500 yen (100–499 cổ phiếu) đến 12.000 yen (từ 500 cổ phiếu, giữ trên một năm); riêng đợt kỷ niệm 25 năm, cổ đông dài hạn từ 1.000 cổ phiếu nhận tối đa 15.000 yen. Lượng XRP tính theo giá 17:00 ngày 31/3/2026. Gói ưu đãi còn có chứng chỉ quỹ Hifumi Crossover Pro và thực phẩm chức năng của một công ty khác trong tập đoàn.",
+          "Nhà đầu tư Pumpius đăng trên X gọi đây là bước tiến lớn cho việc phổ cập XRP tại Nhật, nhấn mạnh việc cổ đông nhận \"XRP thật\". Tuy vậy, đây không phải lần đầu: SBI đã đưa XRP vào quà cổ đông nhiều năm, theo truyền thống kabunushi yutai của Nhật, nơi công ty niêm yết tặng ưu đãi cho người nắm giữ cổ phiếu."
+        ]
+      }
+    ],
+    "tags": ["SBI", "Nhật Bản", "XRP"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (10/12/2026)", "url": "https://timestabloid.com/japan-just-took-xrp-adoption-to-an-entirely-new-level-find-out-what-just-happened/" }
+  },
+  {
     "slug": "lummis-de-xuat-hold-act-bao-ve-nha-dau-tu-etf-khi-bitcoin-hard-fork",
     "image": "/thumbs/lummis-de-xuat-hold-act-bao-ve-nha-dau-tu-etf-khi-bitcoin-hard-fork.jpg",
     "locale": "vi",
