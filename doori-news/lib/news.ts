@@ -116,6 +116,81 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "bitcoin-rot-ve-47500-usd-dow-giam-1258-diem-sau-cpi",
+    "image": "/thumbs/bitcoin-rot-ve-47500-usd-dow-giam-1258-diem-sau-cpi.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "Bitcoin rơi về 47.500 USD, vốn hóa thủng 1.000 tỷ USD…Dow mất 1.258 điểm vì lo thắt chặt và AI",
+    "excerpt": "CPI tháng 11 của Mỹ khớp dự báo nhưng không xua được nỗi lo Fed tăng lãi suất tiếp. Chứng khoán Mỹ lao dốc, Bitcoin giảm hơn 6% và chỉ số sợ hãi chỉ ở mức 4.",
+    "summary": ["Ngày 10/12 (giờ Mỹ), BTC giảm 6,39% xuống khoảng 47.546 USD, vốn hóa xuống dưới 1.000 tỷ USD; Dow giảm 1.258 điểm (2,48%) trong phiên.", "CPI tháng 11 tăng 3,7% so với cùng kỳ, khớp dự báo; xác suất Fed tăng tiếp 0,25 điểm ngày 27/1 lên khoảng 80%.", "Khoảng 491 triệu USD vị thế phái sinh bị đóng cưỡng bức trong một ngày, phần lớn là lệnh mua; chỉ số sợ hãi và tham lam ở mức 4."],
+    "body": [
+      {
+        "p": [
+          "Số liệu lạm phát không gây bất ngờ, nhưng thị trường vẫn bán tháo.",
+          "Theo Cục Thống kê Lao động Mỹ (BLS), CPI tháng 11 tăng 3,7% so với cùng kỳ và giảm 0,1% so với tháng trước; CPI lõi (bỏ thực phẩm, năng lượng) tăng 2,9% và 0,2%. Cả bốn con số đều khớp dự báo. Giá năng lượng giảm 4,6% trong tháng nhờ xăng rẻ đi, nhưng CPI lõi theo năm đã tăng từ 2,6% (tháng 9) lên 2,9%. Một ngày trước, Fed vừa nâng lãi suất lên 4,00–4,25% và phát tín hiệu tăng thêm ít nhất 0,5 điểm trong năm tới. Chủ tịch Kevin Warsh nói lạm phát vẫn quá cao. Theo CME FedWatch, khoảng 15 phút sau khi CPI ra, xác suất Fed tăng tiếp 0,25 điểm ngày 27/1 lên 80,4%, so với 74,1% hôm trước và 60,1% một tháng trước.",
+          "Phố Wall đổ dốc trong phiên 10/12 (giờ Mỹ): Dow Jones có lúc mất 1.258,65 điểm (2,48%) xuống 49.476,50, S&P 500 giảm 2,14%, Nasdaq giảm 2,09%. Ngoài chuyện lãi suất, nỗi lo về đầu tư hạ tầng AI bùng lên sau khi Nscale dừng xây một trung tâm dữ liệu ở bang West Virginia liên quan đến Anthropic vì vướng vốn; Caterpillar mất hơn 6%, CoreWeave giảm 3%, Nebius giảm 7%.",
+          "Crypto đi theo. Theo CoinMarketCap, BTC giảm 6,39% xuống khoảng 47.546 USD, vốn hóa rơi dưới 1.000 tỷ USD; tổng vốn hóa thị trường giảm 4,26% còn 1.730 tỷ USD. ETH giảm 1,93% xuống khoảng 1.472 USD, BNB giảm 3,01% xuống khoảng 445 USD, XRP giảm 1,02% xuống khoảng 0,798 USD, TRX giảm 0,49%. Khoảng 491 triệu USD vị thế phái sinh đã bị xóa sổ trong một ngày, trong đó khoảng 323 triệu USD là lệnh mua (long). Trước quyết định của Fed, BTC từng thử vượt 51.000 USD.",
+          "Giới phân tích chia rẽ. Bitfinex cho rằng nhịp hồi vừa rồi có thể chủ yếu do phe bán khống đóng lệnh, chưa có dòng mua giao ngay đủ mạnh. Theo Glassnode, chu kỳ giảm hiện đã kéo dài 431 ngày, lâu hơn thời gian chạm đáy của ba lần trước, dù mức giảm từ đỉnh (61%) nhẹ hơn. Matt Mena của 21Shares cảnh báo BTC có thể lùi về 38.800 USD nếu lạm phát dai dẳng; ngược lại, K33 nghiêng về khả năng đáy chu kỳ đã qua nhưng dự báo giá sẽ đi ngang, biến động mạnh. Chỉ số sợ hãi và tham lam của CoinMarketCap ở mức 4, \"sợ hãi tột độ\"."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "CPI", "Fed"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (10/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177631" }
+  },
+  {
+    "slug": "dtcc-dua-tai-san-token-hoa-len-stellar-nua-dau-2027",
+    "image": "/thumbs/dtcc-dua-tai-san-token-hoa-len-stellar-nua-dau-2027.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "DTCC chuẩn bị token hóa tài sản trên Stellar từ nửa đầu 2027…Bu11runner: XLM có thể dẫn đầu nhịp hồi",
+    "excerpt": "Nhà bình luận Bu11runner cho rằng kế hoạch token hóa của DTCC trên Stellar có thể giúp XLM dẫn đầu đợt phục hồi tới. Giai đoạn đầu dự kiến bắt đầu nửa đầu 2027.",
+    "summary": ["Tháng 5/2026, DTCC và Stellar Development Foundation công bố hợp tác token hóa tài sản do DTC lưu ký trên Stellar; giai đoạn đầu dự kiến nửa đầu 2027.", "Theo nhà bình luận Bu11runner, tài sản đưa lên gồm trái phiếu kho bạc Mỹ, ETF và cổ phiếu thuộc chỉ số Russell 1000.", "Stellar không phải mạng duy nhất: lộ trình token hóa của DTCC còn có Canton, Solana và hạ tầng Besu riêng."],
+    "body": [
+      {
+        "p": [
+          "Stellar (XLM) vừa được một trong những tổ chức nặng ký nhất của hạ tầng tài chính Mỹ đưa vào lộ trình token hóa, và có người cho rằng đó là lý do XLM có thể dẫn đầu nhịp hồi tới.",
+          "Ngày 8/12, nhà bình luận crypto Bu11runner (@thebu11runner) viết trên X rằng tài chính truyền thống \"không chỉ nhìn vào đường ray crypto nữa, mà đang xây trên đó\". Theo anh, DTCC, xương sống của hệ thống thanh toán bù trừ thị trường Mỹ, dự định đưa trái phiếu kho bạc Mỹ, ETF và cổ phiếu Russell 1000 dạng token lên Stellar trong nửa đầu 2027.",
+          "Là đơn vị lo phần bù trừ, thanh toán và lưu ký cho thị trường Mỹ, DTCC đã công bố hợp tác với Stellar Development Foundation từ tháng 5/2026 nhằm token hóa tài sản do Depository Trust Company (DTC) lưu ký. Giai đoạn đầu dự kiến khởi động trong nửa đầu 2027. Điều này có thể mở cho Stellar một kết nối với hạ tầng tài chính truyền thống, thay vì chỉ dừng ở giao dịch và thanh toán crypto.",
+          "Stellar vốn được xây quanh thanh toán, phát hành tài sản và dịch vụ tài chính, với các tính năng tuân thủ dành cho tổ chức chịu quản lý. Mạng này đã có mặt ở các tích hợp với Franklin Templeton, MoneyGram và Circle. Tuy vậy, Stellar không phải lựa chọn duy nhất của DTCC: lộ trình token hóa của tổ chức này còn có Canton, Solana cùng hạ tầng Besu riêng.",
+          "Bu11runner tin những diễn biến này có thể đặt XLM vào vị trí dẫn đầu đợt phục hồi tới của thị trường. Đây là nhận định cá nhân, dựa trên xu hướng token hóa tài sản thực và việc tổ chức tài chính ngày càng dùng blockchain. Tuy nhiên, việc mạng được dùng nhiều hơn không tự động kéo giá XLM tăng tương ứng, và lịch trình của DTCC vẫn phụ thuộc vào yếu tố pháp lý, vận hành."
+        ]
+      }
+    ],
+    "tags": ["Stellar", "DTCC", "Token hóa"],
+    "coins": ["XLM"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (10/12/2026)", "url": "https://timestabloid.com/pundit-says-xlm-will-lead-the-recovery-in-2027-heres-why/" }
+  },
+  {
+    "slug": "kien-truc-su-aws-ung-ho-manh-xrp-ledger-tu-goc-nhin-nha-phat-trien",
+    "image": "/thumbs/kien-truc-su-aws-ung-ho-manh-xrp-ledger-tu-goc-nhin-nha-phat-trien.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "Trưởng kiến trúc giải pháp AWS tự nhận rất ủng hộ XRP Ledger từ góc nhìn nhà phát triển…nhắc tới tài chính do AI agent vận hành",
+    "excerpt": "Greg Pierce, trưởng bộ phận kiến trúc giải pháp của Amazon Web Services, đánh giá cao các tính năng có sẵn và lịch sử vận hành của XRP Ledger trong podcast của XRPL Commons.",
+    "summary": ["Greg Pierce (AWS) nói ông là người ủng hộ mạnh XRP Ledger, nhất là từ góc nhìn nhà phát triển, vì mạng có sẵn nhiều tính năng.", "Theo ông, lịch sử vận hành dài giúp doanh nghiệp tự tin hơn khi cân nhắc XRPL làm đối tác công nghệ.", "Cuộc trò chuyện xoay quanh \"agentic finance\": doanh nghiệp muốn dùng AI agent cung cấp dịch vụ tài chính trên cả blockchain công khai lẫn riêng tư."],
+    "body": [
+      {
+        "p": [
+          "Một lãnh đạo mảng kiến trúc giải pháp của Amazon Web Services (AWS) vừa dành lời khen cho XRP Ledger.",
+          "Greg Pierce, trưởng bộ phận kiến trúc giải pháp của AWS, là khách mời của XRPL Insights Podcast do XRPL Commons thực hiện, trò chuyện với Odelia Torteman, trưởng mảng tài sản số của XRPL Commons, bên lề AI and FinTech XRPL Hackathon ở New York. Nhà thiết kế game Chad Steingraber (@ChadSteingraber) chia sẻ tập podcast trên X ngày 8/12 với dòng chú thích về \"tiền của robot\".",
+          "Pierce cho biết AWS thấy ngày càng nhiều ngân hàng, tổ chức tài chính và công ty blockchain muốn kết hợp công nghệ của nhau: bên tài chính tìm ứng dụng blockchain, bên blockchain muốn mở rộng sang khách doanh nghiệp. Ông nối điều này với khái niệm agentic finance, tức doanh nghiệp dùng AI agent để cung cấp dịch vụ tài chính trên cả blockchain công khai lẫn riêng tư; nền tảng Amazon Bedrock cho phép nhà phát triển chọn mô hình AI phù hợp.",
+          "Một trong những phần đáng chú ý nhất là đánh giá của ông về XRPL. Pierce tự nhận là người ủng hộ mạnh mạng này, nhất là từ góc nhìn nhà phát triển, vì XRPL có sẵn nhiều tính năng, giúp giảm phần hạ tầng phải tự dựng khi làm ứng dụng tài chính. Ông cũng nhấn mạnh lịch sử vận hành: tổ chức tài chính cần công nghệ có thể kiểm chứng và tin cậy trong thời gian dài, và quá trình hoạt động lâu năm của XRPL giúp doanh nghiệp yên tâm hơn khi cân nhắc nó làm đối tác công nghệ.",
+          "Hai bên còn bàn về môi trường có cấp phép (permissioned), có thể giúp tổ chức chịu quản lý chuyển từ blockchain riêng sang mạng công khai mà vẫn kiểm soát được hoạt động, và về vai trò của xác minh danh tính khi AI agent bắt đầu tự thực hiện giao dịch."
+        ]
+      }
+    ],
+    "tags": ["AWS", "XRPL", "AI"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (10/12/2026)", "url": "https://timestabloid.com/the-xrp-ledger-and-amazon-heres-what-just-happened/" }
+  },
+  {
     "slug": "remixpoint-mua-them-toi-da-500-trieu-yen-bitcoin",
     "image": "/thumbs/remixpoint-mua-them-toi-da-500-trieu-yen-bitcoin.jpg",
     "locale": "vi",
