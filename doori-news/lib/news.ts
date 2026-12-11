@@ -116,6 +116,105 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "chi-so-thanh-khoan-xrp-tren-binance-thap-nhat-tu-2019",
+    "image": "/thumbs/chi-so-thanh-khoan-xrp-tren-binance-thap-nhat-tu-2019.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "Chỉ số thanh khoản XRP trên Binance giảm 92%, thấp nhất từ 2019…lệnh lớn dễ làm giá biến động mạnh hơn",
+    "excerpt": "Theo CryptoQuant, chỉ số thanh khoản 30 ngày của XRP trên Binance rơi từ 0,041 xuống 0,0031, mức thấp nhất khoảng bảy năm. Khối lượng giao dịch 30 ngày còn khoảng 204,89 triệu USD.",
+    "summary": ["Báo cáo ngày 8/12 của CryptoQuant: chỉ số thanh khoản 30 ngày của XRP trên Binance giảm khoảng 92%, từ 0,041 xuống 0,0031, thấp nhất kể từ 2019.", "Khối lượng giao dịch XRP 30 ngày trên Binance vào khoảng 204,89 triệu USD.", "Thanh khoản mỏng làm lệnh lớn tác động mạnh hơn lên giá, nhưng tự nó không dự báo giá sẽ tăng hay giảm, và chỉ phản ánh riêng Binance."],
+    "body": [
+      {
+        "p": [
+          "Thanh khoản XRP trên Binance vừa rơi xuống mức thấp nhất trong khoảng bảy năm.",
+          "Theo báo cáo ngày 8/12 của CryptoQuant, chỉ số thanh khoản 30 ngày của XRP trên Binance đã giảm khoảng 92%, từ 0,041 xuống 0,0031, mức thấp nhất kể từ năm 2019, tức khoảng bảy năm. Kênh tin BSCN (@BSCNews) chia sẻ số liệu này trên X ngày 9/12. Cùng báo cáo, khối lượng giao dịch XRP 30 ngày trên Binance vào khoảng 204,89 triệu USD.",
+          "Con số này đo khả năng thị trường \"hấp thụ\" lệnh mua bán lớn. Khi sổ lệnh dày, một lệnh lớn được khớp dần với các lệnh chờ sẵn mà giá không xê dịch nhiều. Khi sổ lệnh mỏng, cùng lệnh đó có thể đẩy giá đi xa hơn, chênh lệch giá mua và bán (spread) cũng dễ nới rộng, và cá voi muốn mua bán khối lượng lớn sẽ chịu trượt giá nhiều hơn.",
+          "Tuy vậy, thanh khoản thấp không có nghĩa XRP sắp sập thêm. Chỉ số này không dự báo hướng đi của giá; nó chỉ cho biết biến động có thể bị khuếch đại theo cả hai chiều, tùy bên mua hay bên bán chiếm ưu thế. Số liệu cũng chỉ nói về Binance, không có nghĩa thanh khoản biến mất trên mọi sàn; các sàn tập trung khác và nền tảng phi tập trung có thể cho kết quả khác.",
+          "Điều giới giao dịch sẽ theo dõi trong vài tuần tới là chỉ số này có phục hồi hay không, cùng với khối lượng giao dịch và độ sâu sổ lệnh trên Binance."
+        ]
+      }
+    ],
+    "tags": ["Thanh khoản", "Binance", "On-chain"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (11/12/2026)", "url": "https://timestabloid.com/xrp-liquidity-on-binance-shocks-xrp-army-heres-the-current-number/" }
+  },
+  {
+    "slug": "garlinghouse-o-abu-dhabi-vu-hack-binance-la-hoi-chuong-canh-tinh",
+    "image": "/thumbs/garlinghouse-o-abu-dhabi-vu-hack-binance-la-hoi-chuong-canh-tinh.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "CEO Ripple tại Abu Dhabi: vụ hack Binance là \"hồi chuông cảnh tỉnh cho toàn bộ dịch vụ tài chính\"…con người là mắt xích yếu nhất",
+    "excerpt": "Tại Abu Dhabi Finance Week, Brad Garlinghouse dùng vụ Binance bị tấn công bằng thủ đoạn lừa đảo xã hội để cảnh báo rằng con người mới là điểm yếu lớn nhất của mọi hệ thống bảo mật.",
+    "summary": ["Brad Garlinghouse tham gia phiên trò chuyện \"Crypto, Incorporated: The Institutional Era\" tại Abu Dhabi Finance Week.", "Ông nói vụ hack Binance, dùng thủ đoạn lừa đảo xã hội nhắm vào kỹ sư, là \"hồi chuông cảnh tỉnh cho toàn bộ dịch vụ tài chính\".", "Ripple trước đó đã đẩy lịch chống lượng tử cho XRP từ 2028 lên 2027."],
+    "body": [
+      {
+        "p": [
+          "CEO Ripple Brad Garlinghouse vừa nhắc cả ngành tài chính một điều khó nghe: điểm yếu lớn nhất của hệ thống bảo mật là chính con người.",
+          "Garlinghouse là khách mời phiên trò chuyện mang tên \"Crypto, Incorporated: The Institutional Era\" tại Abu Dhabi Finance Week. Nhà bình luận Archie (@Archie_XRPL) đăng đoạn video ngày 10/12 trên X, gọi đây là những hình ảnh đầu tiên của Garlinghouse tại sự kiện.",
+          "Trọng tâm phần phát biểu là vụ tấn công Binance. Trong vụ việc này, tin tặc ban đầu lấy khoảng 6,3 tỷ USD và Binance mất khoảng 3,5 tỷ USD. Garlinghouse giải thích vụ việc dùng thủ đoạn lừa đảo xã hội (social engineering): một người đã phỏng vấn một kỹ sư trước khi phần mềm độc hại được tải xuống. Ông dùng vụ việc để giải thích kẻ tấn công có thể lọt vào hệ thống qua chính những nhân viên có quyền truy cập. \"Đó là mắt xích yếu nhất trong mọi cơ chế bảo mật của chúng ta, chính là chúng ta\", ông nói, rồi mở rộng: \"Đây thực sự là hồi chuông cảnh tỉnh cho toàn bộ dịch vụ tài chính, cho mọi loại tài sản được bảo vệ\".",
+          "Bài đăng của Archie còn nối phát biểu này với câu chuyện bảo mật lượng tử. NSA gần đây khuyến nghị các tổ chức đẩy nhanh việc thay hệ mật mã cũ bằng loại chống được máy lượng tử, còn Garlinghouse đã đẩy lịch chống lượng tử của XRP sớm lên một năm, từ 2028 về 2027. XRPL đã cho phép đổi khóa ký mà không đổi địa chỉ, nhưng muốn kháng lượng tử thực sự vẫn phải nâng cấp mật mã. \"Ripple đang chuẩn bị cho những mối đe dọa của ngày mai\", Archie viết."
+        ]
+      }
+    ],
+    "tags": ["Ripple", "Bảo mật", "Binance"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (11/12/2026)", "url": "https://timestabloid.com/first-footage-of-ripple-ceo-in-abu-dhabi-heres-what-he-said/" }
+  },
+  {
+    "slug": "david-schwartz-phu-nhan-la-satoshi-nakamoto",
+    "image": "/thumbs/david-schwartz-phu-nhan-la-satoshi-nakamoto.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "David Schwartz lên tiếng về tin đồn là Satoshi: \"Chắc chắn là có lý, chỉ là không đúng\"",
+    "excerpt": "Nhân vật kỳ cựu của Ripple David Schwartz bác tin đồn ông là Satoshi Nakamoto, đồng thời thừa nhận không có cách nào chứng minh điều đó. Tin đồn bùng lại sau phát biểu của Charles Hoskinson và một bài đăng gây hiểu lầm.",
+    "summary": ["Ngày 10/12, David Schwartz viết trên X rằng giả thuyết ông là Satoshi \"chắc chắn có lý, chỉ là không đúng\".", "Tin đồn nóng lại sau khi Charles Hoskinson nói lý lịch của Schwartz phù hợp, và First Ledger đăng bài gây hiểu lầm rằng một người có ảnh hưởng đã xác nhận.", "Người có ảnh hưởng Clavicular thực tế chỉ nói biết danh tính Satoshi và hứa công bố trong hai tuần, chưa nêu tên Schwartz hay đưa bằng chứng."],
+    "body": [
+      {
+        "p": [
+          "Một trong những tin đồn lâu năm nhất của crypto vừa nhận câu trả lời trực tiếp từ người trong cuộc.",
+          "\"Chắc chắn là có lý, chỉ là nó không đúng. Tôi không có bằng chứng thực sự nào để chứng minh mình không phải, và nếu đúng thì tôi cũng sẽ phủ nhận, vậy đấy\", David Schwartz (@JoelKatz), nhân vật kỳ cựu của Ripple và là người tham gia phát triển XRP Ledger, viết trên X ngày 10/12.",
+          "Câu trả lời đến sau khi nhà sáng lập Cardano Charles Hoskinson nói Schwartz có kỹ năng và lý lịch phù hợp với hình mẫu Satoshi. Hoskinson còn nhắc thời gian Schwartz làm việc tại NSA, cho rằng kinh nghiệm đó có thể giải thích vì sao Satoshi chọn một đường cong elliptic ít phổ biến thay vì đường cong tiêu chuẩn có thể đã bị can thiệp. Trước đó, tài khoản First Ledger đăng bài nói người có ảnh hưởng Clavicular đã xác nhận Schwartz là Satoshi. Bài này gây hiểu lầm: Clavicular chỉ nói biết danh tính Satoshi và định công bố trong hai tuần, chưa hề nêu tên Schwartz hay đưa bằng chứng.",
+          "Phản hồi của cộng đồng đưa ra nhiều lập luận khác nhau. Validator XRPL Vet (@Vet_X0) phản bác từ góc độ kỹ thuật: theo anh, lõi XRP Ledger trông giống một phiên bản Bitcoin được \"giải ngược\" rồi lược bớt tính năng, và anh cho rằng sản phẩm của Satoshi lẽ ra sẽ đi theo dòng proof-of-stake hay mô hình extended UTXO của Cardano. Một người khác lại so việc Satoshi nói đã \"chuyển sang việc khác\" với thói quen của Schwartz là giải xong một bài toán thì chuyển sang bài toán mới.",
+          "Đến nay chưa có bằng chứng xác thực nào cho thấy Schwartz là Satoshi, và chính ông đã phủ nhận."
+        ]
+      }
+    ],
+    "tags": ["Satoshi", "Ripple", "XRPL"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (11/12/2026)", "url": "https://timestabloid.com/ripple-veteran-finally-responds-to-satoshi-nakamoto-rumors-xrp-army-reacts/" }
+  },
+  {
+    "slug": "galaxy-research-lo-hong-ledger-toi-da-1211-btc-gap-rui-ro",
+    "image": "/thumbs/galaxy-research-lo-hong-ledger-toi-da-1211-btc-gap-rui-ro.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "Galaxy Research: lỗ hổng ứng dụng Bitcoin cũ của Ledger có thể đe dọa tới 1.211 BTC…51.855 địa chỉ Taproot",
+    "excerpt": "Báo cáo của Galaxy Research ước tính tối đa 1.211 BTC ở 51.855 địa chỉ Taproot có thể bị lộ do lỗi tạo số ngẫu nhiên khi ký Schnorr trên ứng dụng Bitcoin cũ của Ledger.",
+    "summary": ["Galaxy Research ngày 11/12 (giờ Mỹ) ước tính tối đa 1.211 BTC, khoảng 0,006% lượng lưu hành, có thể gặp rủi ro; số địa chỉ Taproot có thể bị ảnh hưởng là 51.855.", "Từ 1/12 đến 10/12, 22 địa chỉ Taproot đã bị rút tổng cộng 1,1 BTC, nhưng chưa xác định được đó có phải ví Ledger hay không.", "Cập nhật ứng dụng không tự đổi khóa riêng cũ; cần chuyển tài sản sang ví tạo từ cụm từ khôi phục mới. Địa chỉ bc1q không bị ảnh hưởng."],
+    "body": [
+      {
+        "p": [
+          "Một lỗ hổng trong ứng dụng Bitcoin cũ của Ledger có thể khiến tới 1.211 BTC gặp rủi ro.",
+          "Trong báo cáo ngày 11/12 (giờ Mỹ), Galaxy Research cho rằng lỗi trong quá trình ký giao dịch của ứng dụng Bitcoin phiên bản cũ trên Ledger có thể làm lộ tối đa 1.211 BTC, khoảng 0,006% tổng lượng Bitcoin lưu hành. Phân tích dữ liệu on-chain, nhóm nghiên cứu lọc ra 51.855 địa chỉ Taproot có khả năng bị ảnh hưởng, đều đã ký ít nhất 55 đầu vào giao dịch; địa chỉ của sàn giao dịch và cầu nối được loại khỏi phân tích.",
+          "Đã có dấu hiệu tiền bị rút. Từ ngày 1 đến 10/12, tổng cộng 1,1 BTC rời khỏi 22 địa chỉ Taproot, tất cả đều từng ký từ 61 đầu vào giao dịch trở lên. Tuy nhiên, chưa xác định được các ví này có phải sản phẩm Ledger hay không, nên con số 1.211 BTC là ước tính mức phơi nhiễm tiềm năng, không phải thiệt hại thực tế.",
+          "Theo phân tích, gốc rễ nằm ở cách tạo số ngẫu nhiên (nonce) khi ký Schnorr, loại chữ ký dùng cho giao dịch Taproot. Nếu giá trị ngẫu nhiên này được tạo yếu, kẻ tấn công có thể phân tích nhiều chữ ký để suy ngược ra khóa riêng. Các nhà phát triển Ledger đã sửa cách tạo số ngẫu nhiên, áp dụng phương pháp tổng hợp theo chuẩn BIP-340.",
+          "Điểm quan trọng: cập nhật ứng dụng không tự đổi khóa riêng của các địa chỉ cũ. Cụm từ khôi phục và địa chỉ Native SegWit bắt đầu bằng bc1q không bị ảnh hưởng bởi lỗ hổng này. Galaxy Research khuyến nghị cập nhật ứng dụng Ledger lên bản mới nhất và chuyển tài sản ở các địa chỉ Taproot có thể bị ảnh hưởng sang ví tạo từ cụm từ khôi phục mới; nhóm cũng cung cấp công cụ theo dõi on-chain miễn phí để người dùng tự kiểm tra."
+        ]
+      }
+    ],
+    "tags": ["Bảo mật", "Ledger", "Taproot"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (11/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177972" }
+  },
+  {
     "slug": "sp-dow-jones-ngung-tinh-chi-so-bitcoin-tu-18-12",
     "image": "/thumbs/sp-dow-jones-ngung-tinh-chi-so-bitcoin-tu-18-12.jpg",
     "locale": "vi",
