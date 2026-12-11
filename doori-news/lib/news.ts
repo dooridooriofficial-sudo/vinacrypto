@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "sp-dow-jones-ngung-tinh-chi-so-bitcoin-tu-18-12",
+    "image": "/thumbs/sp-dow-jones-ngung-tinh-chi-so-bitcoin-tu-18-12.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "S&P Dow Jones ngừng tính S&P Bitcoin Index và một số chỉ số tài sản số từ 18/12…lý do \"việc tính chỉ số bị tổn hại\"",
+    "excerpt": "Nhà cung cấp chỉ số S&P Dow Jones Indices sẽ dừng tính giá theo thời gian thực và giá đóng cửa của một số chỉ số Bitcoin, tài sản số sau phiên 18/12, viện dẫn \"Index Impairment\".",
+    "summary": ["Theo thông báo ngày 10/12 (giờ Mỹ), sau phiên 18/12, S&P Dow Jones Indices ngừng tính S&P Bitcoin Index và một số chỉ số tài sản số khác.", "Lý do được nêu là \"Index Impairment\" (việc tính chỉ số bị tổn hại), không kèm nguyên nhân cụ thể; giá thời gian thực, giá đóng cửa và một số tệp dữ liệu cũng dừng.", "Quyết định trùng thời điểm công ty hợp nhất mảng chỉ số tài sản số với Kaiko thành hệ \"S&P Kaiko\"; phương pháp mới áp dụng trước giờ mở cửa ngày 21/12."],
+    "body": [
+      {
+        "p": [
+          "Một trong những thước đo Bitcoin quen thuộc của giới tổ chức sắp biến mất.",
+          "Trong thông báo chính thức ngày 10/12 (giờ Mỹ), S&P Dow Jones Indices cho biết sẽ ngừng vận hành một số chỉ số sau khi kết thúc phiên giao dịch 18/12, gồm S&P Bitcoin Index, chỉ số thị trường rộng toàn cầu (BMI) và Cryptocurrency Broad Digital Asset Index. Lý do được ghi là \"Index Impairment\", tức việc tính chỉ số bị tổn hại, nhưng công ty không nói rõ nguyên nhân cụ thể.",
+          "Kể từ đó, các chỉ số này sẽ không còn giá theo thời gian thực hay giá đóng cửa hằng ngày. Các tệp dữ liệu đóng cửa liên quan cũng bị ảnh hưởng; một số tệp sẽ ngừng phân phối qua nền tảng SFTP (EDX), kể cả các phiên bản NC, NCS và NS. Các tổ chức tài chính và công ty dữ liệu từng dùng những chỉ số này nhiều khả năng phải tìm thước đo thay thế và rà lại hệ thống nội bộ.",
+          "Thời điểm này trùng với đợt tái cấu trúc mảng chỉ số tài sản số của S&P Dow Jones. Ngày 1/9, công ty công bố hợp tác với hãng dữ liệu Kaiko, gộp các chỉ số tài sản số của S&P và mảng dữ liệu, chỉ số của Kaiko thành một hệ duy nhất mang tên S&P Kaiko. Ngày 8/12, công ty tiếp tục thông báo thay đổi phương pháp tính: S&P Digital Asset Broad Index (BDA) sẽ đổi tên thành S&P Kaiko Broad Digital Asset Index, đồng thời thay tiêu chí chọn tài sản, đánh giá sàn, cách tính thanh khoản và vốn hóa. Phương pháp mới áp dụng trước giờ mở cửa ngày 21/12.",
+          "Quyết định này không tác động trực tiếp đến giá Bitcoin hay hoạt động của mạng lưới. Ảnh hưởng chủ yếu rơi vào các tổ chức dùng những chỉ số này làm chuẩn so sánh hiệu suất hoặc xây chiến lược đầu tư; họ nhiều khả năng sẽ phải tìm chuẩn tham chiếu mới."
+        ]
+      }
+    ],
+    "tags": ["S&P", "Chỉ số", "Tổ chức"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (11/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177905" }
+  },
+  {
+    "slug": "canh-bao-vi-ledger-cu-lo-khoa-taproot-bitcoin",
+    "image": "/thumbs/canh-bao-vi-ledger-cu-lo-khoa-taproot-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-11",
+    "kind": "news",
+    "title": "Cảnh báo khẩn: ví Ledger chạy OS cũ hơn 2.6.0 có thể lộ khóa riêng Taproot…đã có người mất sạch BTC ở địa chỉ bc1p",
+    "excerpt": "Đồng sáng lập Satflow Robert Clark cảnh báo thiết bị Ledger chưa cập nhật lên OS 2.6.0 có thể làm lộ khóa riêng của địa chỉ Taproot trong một số điều kiện. Ledger chưa xác nhận lỗ hổng.",
+    "summary": ["Robert Clark, đồng sáng lập Satflow, nói trên X rằng thiết bị Ledger chạy OS trước 2.6.0 có thể làm lộ khóa riêng Taproot (địa chỉ bắt đầu bằng bc1p) trong điều kiện nhất định.", "Ông đang hỗ trợ những người đã mất toàn bộ BTC ở địa chỉ Taproot; các loại địa chỉ khác cùng cụm từ khôi phục không bị ảnh hưởng trong các trường hợp ông xem xét.", "Khuyến nghị: cập nhật OS ngay và chuyển BTC ở địa chỉ Taproot sang địa chỉ mới. Ledger chưa chính thức xác nhận lỗ hổng."],
+    "body": [
+      {
+        "p": [
+          "Nếu bạn đang giữ Bitcoin trên ví cứng Ledger mà lâu rồi chưa cập nhật phần mềm, đây là tin cần đọc ngay.",
+          "Theo tin ngày 10/12 (giờ Mỹ), Robert Clark, đồng sáng lập Satflow, đã cảnh báo trên X rằng các thiết bị Ledger chạy hệ điều hành (OS) cũ hơn phiên bản 2.6.0 có thể làm lộ khóa riêng của địa chỉ Taproot trong một số điều kiện nhất định. Taproot là nâng cấp của Bitcoin từ năm 2021 nhằm cải thiện hiệu quả giao dịch và quyền riêng tư; địa chỉ Taproot bắt đầu bằng \"bc1p\".",
+          "Clark cho biết ông đang hỗ trợ những người dùng đã bị lấy sạch Bitcoin ở địa chỉ Taproot. Trong các trường hợp ông xem xét, tài sản ở những loại địa chỉ khác được tạo từ cùng cụm từ khôi phục (seed phrase) không bị ảnh hưởng. Theo trang chính thức của Ledger, OS 2.6.0 ra mắt ngày 17/11/2025, nên nhóm có nguy cơ chính là thiết bị chưa cập nhật từ đó đến nay.",
+          "Lời khuyên của Clark khá rõ: cập nhật hệ điều hành ngay và chuyển Bitcoin đang nằm ở địa chỉ Taproot sang địa chỉ mới. Ông đã gửi kết quả nghiên cứu cho Ledger và sẽ công bố báo cáo chi tiết sau khi người dùng chuyển tài sản an toàn. Các nhà nghiên cứu bảo mật khác, trong đó có Udi Wertheimer, đồng sáng lập Taproot Wizards, cũng cảnh báo có thể còn thêm nạn nhân. Ledger hiện chưa chính thức xác nhận lỗ hổng này.",
+          "Đây không phải rắc rối duy nhất của Ledger gần đây. Tháng 10, thiết bị Ledger bán qua đại lý chính thức CryptoBilis ở Indonesia, Malaysia và Philippines bị phát hiện có gắn phần cứng trái phép; sau hàng loạt báo cáo mất tài sản, Ledger mở điều tra và yêu cầu đại lý này ngừng bán, giao hàng. Tháng 11, các trường hợp tương tự xuất hiện ở Berlin (Đức) và Dubai (UAE), với thiết bị bị sửa để đánh cắp cụm từ khôi phục khi người dùng thiết lập ví lần đầu. Khi đó Ledger cho biết sự cố chuỗi cung ứng không xuất phát từ lỗi chip bảo mật hay hệ điều hành của hãng, và chưa ghi nhận thiệt hại với thiết bị mua trực tiếp trên trang chính thức."
+        ]
+      }
+    ],
+    "tags": ["Bảo mật", "Ledger", "Taproot"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia (11/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1177871" }
+  },
+  {
     "slug": "bitcoin-rot-ve-47500-usd-dow-giam-1258-diem-sau-cpi",
     "image": "/thumbs/bitcoin-rot-ve-47500-usd-dow-giam-1258-diem-sau-cpi.jpg",
     "locale": "vi",
