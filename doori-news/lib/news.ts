@@ -116,6 +116,81 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "sbi-lo-chua-thuc-hien-57-phan-tram-khoan-dau-tu-evernorth",
+    "image": "/thumbs/sbi-lo-chua-thuc-hien-57-phan-tram-khoan-dau-tu-evernorth.jpg",
+    "locale": "vi",
+    "date": "2026-12-12",
+    "kind": "news",
+    "title": "SBI lỗ chưa thực hiện khoảng 57% ở khoản đầu tư Evernorth…cổ phiếu công ty dự trữ XRP rơi về 7,14 USD",
+    "excerpt": "Tập đoàn tài chính Nhật Bản SBI Holdings đang lỗ chưa thực hiện khoảng 110,8 triệu USD ở cổ phần Evernorth, công ty chuyên tích trữ XRP, khi giá XRP giảm sâu.",
+    "summary": ["Theo hồ sơ Schedule 13D, SBI và các công ty liên kết mua khoảng 11,79 triệu cổ phiếu Evernorth, giá bình quân 16,54 USD, tổng 195 triệu USD; giá đóng cửa 10/12 là 7,14 USD.", "Số cổ phiếu SBI được phân bổ giảm khoảng 40% vì điều khoản gắn với giá XRP, sau khi XRP rơi từ khoảng 2,40 USD xuống 1,43 USD trong giai đoạn tính.", "SBI vẫn coi đây là khoản đầu tư chiến lược và chưa có thông tin cho thấy đã bán cổ phiếu; quỹ ETF XRP ở Mỹ mất khoảng 31,12 triệu USD trong 9 phiên đầu tháng 12."],
+    "body": [
+      {
+        "p": [
+          "Đà giảm của XRP đang gây thiệt hại cho cả chiến lược tích trữ của các nhà đầu tư tổ chức.",
+          "Theo hồ sơ công bố sở hữu (Schedule 13D) nộp SEC, SBI Holdings và các công ty liên kết đã mua khoảng 11,79 triệu cổ phiếu Evernorth, công ty niêm yết chuyên tích trữ XRP, với giá bình quân 16,54 USD, tổng cộng 195 triệu USD. Cổ phiếu Evernorth đóng cửa ngày 10/12 ở 7,14 USD, kéo giá trị phần nắm giữ của SBI xuống khoảng 84,2 triệu USD, tức lỗ chưa thực hiện khoảng 110,8 triệu USD, tương đương khoảng 57%.",
+          "Điều khoản hợp đồng đã đẩy giá vốn thực tế lên cao. Theo thỏa thuận ký tháng 10 năm ngoái, SBI dự kiến nhận 19,5 triệu cổ phiếu với giá 10 USD mỗi cổ phiếu. Nhưng hợp đồng được sửa vào tháng 8, số cổ phiếu cuối cùng gắn với giá XRP. Trong giai đoạn tính, XRP rơi từ khoảng 2,40 USD xuống 1,43 USD, nên số cổ phiếu SBI được phân bổ giảm khoảng 40% và giá vốn thực tế mỗi cổ phiếu tăng lên.",
+          "Bản thân Evernorth cũng chịu áp lực. Công ty lên Nasdaq ngày 12/10 sau khi sáp nhập với Armada Acquisition Corp. II, lúc đó nắm khoảng 473 triệu XRP, trị giá khoảng 672 triệu USD. Theo số liệu tài chính công bố tháng 11, khoản lỗ suy giảm giá trị lũy kế với lượng XRP nắm giữ trước sáp nhập đã lên khoảng 505 triệu USD tính đến 30/9; theo chính sách kế toán của công ty, khoản này không được hoàn nhập chỉ vì giá XRP hồi phục. XRP hiện giao dịch quanh 0,76 USD, rất xa đỉnh 3,65 USD hồi tháng 7 năm ngoái.",
+          "Dòng tiền tổ chức cũng chưa quay lại: theo SoSoValue, các quỹ ETF XRP niêm yết ở Mỹ ghi nhận dòng tiền ra khoảng 31,12 triệu USD trong 9 phiên đầu tháng 12. Dù vậy, SBI vẫn giữ quan điểm đây là khoản đầu tư chiến lược để hỗ trợ mảng tích trữ XRP. Tập đoàn cho biết dùng vốn lưu động và tiền của các công ty liên kết chứ không vay nợ, và để ngỏ khả năng mua thêm. Đến nay chưa có thông tin cho thấy SBI đã bán cổ phiếu nào."
+        ]
+      }
+    ],
+    "tags": ["SBI", "Evernorth", "Doanh nghiệp"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia (11/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1178217" }
+  },
+  {
+    "slug": "thi-diem-tai-tro-doanh-nghiep-the-chap-xrp-dau-tien-tren-canton",
+    "image": "/thumbs/thi-diem-tai-tro-doanh-nghiep-the-chap-xrp-dau-tien-tren-canton.jpg",
+    "locale": "vi",
+    "date": "2026-12-12",
+    "kind": "news",
+    "title": "Hoàn tất thử nghiệm tài trợ doanh nghiệp đầu tiên thế chấp bằng XRP trên Canton…người giữ XRP nhận phí mà không phải bán",
+    "excerpt": "Zeconomy hoàn tất giao dịch thử nghiệm: XRP khóa ký quỹ trên XRP Ledger, sổ sách riêng tư ghi trên Canton Network, còn USD đi qua ngân hàng truyền thống. Khoản vay được trả đủ sau khoảng ba tuần.",
+    "summary": ["Zeconomy hoàn tất thử nghiệm tài trợ hóa đơn cho một nhà thầu phụ ở Mỹ, dùng XRP làm tài sản đảm bảo qua cơ chế RAPS.", "XRP khóa ký quỹ (escrow) trên XRPL, Canton Network ghi sổ riêng tư, USD giải ngân và hoàn trả qua ngân hàng; khoản tài trợ được trả đủ sau khoảng ba tuần.", "Đây mới là bằng chứng khái niệm nội bộ: cả tiền USD lẫn XRP đều từ các bên liên quan đến Zeconomy, chưa mở cho người dùng bên ngoài."],
+    "body": [
+      {
+        "p": [
+          "Người nắm XRP có thể kiếm phí bằng cách dùng XRP làm tài sản thế chấp cho khoản tài trợ doanh nghiệp, mà không cần bán coin. Ít nhất là trên lý thuyết, và giờ là trong một giao dịch thử nghiệm.",
+          "Ngày 9/12, trang tin độc lập Generation Infinity (@Genfinity) đưa tin trên X rằng thử nghiệm tài trợ doanh nghiệp đầu tiên thế chấp bằng XRP, ghi nhận trên Canton Network, đã hoàn tất. Đơn vị đứng sau là Zeconomy, với cơ chế RAPS (Risk Allocation and Pledge Structure) tách vai trò bên cấp tiền mặt khỏi bên cung cấp tài sản đảm bảo. Trong giao dịch này, một nền tảng tài chính chuyên biệt ứng trước tiền cho một nhà thầu phụ tại Mỹ dựa trên hóa đơn chưa được thanh toán, còn một người giữ XRP cầm cố coin để bảo đảm khoản tài trợ.",
+          "Ba hệ thống chia nhau công việc. XRP Ledger giữ tài sản đảm bảo bằng tính năng ký quỹ (escrow) gốc: XRP bị khóa cho đến khi các điều kiện thỏa thuận được đáp ứng. Canton Network ghi sổ riêng tư, gồm vị thế tài chính, cam kết thế chấp, trạng thái thanh toán và điều kiện giải phóng, đồng thời che thông tin hóa đơn nhạy cảm. Còn dòng tiền USD, cả lúc giải ngân lẫn lúc hoàn trả, đi qua ngân hàng truyền thống.",
+          "Khoảng ba tuần sau khi giải ngân, khách hàng thanh toán hóa đơn, bên cho vay thu lại tiền, XRP được trả về cho chủ sở hữu kèm phí cầm cố cho cả thời gian tài trợ. Người giữ XRP không phải bán coin và vẫn giữ nguyên mức phơi nhiễm với giá.",
+          "Tuy vậy, đây vẫn là bằng chứng khái niệm nội bộ. Cả tiền USD lẫn XRP thế chấp đều đến từ các bên liên quan đến Zeconomy; công ty chưa mở thị trường cho bên thứ ba, và người giữ XRP thông thường hiện chưa có cổng đăng ký để tham gia."
+        ]
+      }
+    ],
+    "tags": ["XRPL", "Canton", "Tài trợ"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid (11/12/2026)", "url": "https://timestabloid.com/first-xrp-backed-business-financing-pilot-is-complete/" }
+  },
+  {
+    "slug": "justin-sun-va-world-liberty-tranh-cai-ve-lenh-chi-phi-to-tung",
+    "image": "/thumbs/justin-sun-va-world-liberty-tranh-cai-ve-lenh-chi-phi-to-tung.jpg",
+    "locale": "vi",
+    "date": "2026-12-12",
+    "kind": "news",
+    "title": "Justin Sun nói tòa buộc World Liberty trả một phần chi phí kiện…đồng sáng lập WLFI phản bác",
+    "excerpt": "Nhà sáng lập Tron Justin Sun và World Liberty Financial, dự án được gia đình Trump hậu thuẫn, đưa ra hai phiên bản trái ngược về quyết định của tòa liên bang California. Văn bản quyết định chưa được công bố.",
+    "summary": ["Justin Sun nói ngày 10/12 tòa liên bang California buộc World Liberty và luật sư của họ chịu một phần chi phí kiện của ông, vì không công khai cơ cấu sở hữu ở nước ngoài.", "Đồng sáng lập Zach Witkoff phản bác: yêu cầu áp chế tài của Sun bị bác, World Liberty chỉ đồng ý trả khoản chi phí đi lại nhỏ của luật sư.", "Văn bản quyết định chưa được công bố; nghị sĩ Richard Blumenthal cảnh báo có thể ra trát đòi nếu World Liberty không nộp tài liệu trước 4/1/2027."],
+    "body": [
+      {
+        "p": [
+          "Cuộc chiến pháp lý giữa nhà sáng lập Tron (TRX) Justin Sun và World Liberty Financial (WLFI), dự án được gia đình Trump hậu thuẫn, vừa có thêm một màn đấu khẩu.",
+          "Theo Crypto in America, Sun nói ngày 10/12 (giờ Mỹ) tòa án liên bang ở California đã ra lệnh buộc World Liberty và luật sư đại diện chịu một phần chi phí kiện tụng của ông, vì tòa cho rằng việc công ty không công khai cơ cấu sở hữu ở nước ngoài là hành vi liều lĩnh. Đồng sáng lập World Liberty Zach Witkoff phản bác trên X: \"Thẩm phán đã bác yêu cầu áp chế tài của anh\", và \"chúng tôi chỉ đồng ý trả khoản chi phí đi lại nhỏ của luật sư\". Ông còn nói vụ kiện sẽ bị bác.",
+          "Văn bản quyết định của tòa chưa được công bố, nên Crypto in America cho biết chưa thể kiểm chứng độc lập tuyên bố của hai bên; số tiền phải trả cũng không được nêu. Trước đó Sun đã yêu cầu bồi hoàn 263.821,20 USD chi phí phát sinh khi phản đối việc World Liberty muốn đưa tranh chấp ra trọng tài.",
+          "Tranh chấp bắt đầu từ tháng 4, khi Sun kiện World Liberty vì cho rằng công ty đóng băng trái phép token ông mua theo hợp đồng ký tháng 11/2024; World Liberty phủ nhận. Theo Sun, ban đầu World Liberty chỉ công khai chủ sở hữu tại Florida, rồi đến tháng 8 mới nộp danh sách 22 thành viên, trong đó có liên hệ với UAE, và dùng chính cơ cấu sở hữu nước ngoài đó để chất vấn thẩm quyền của tòa liên bang. Sun cho biết đã nộp đơn kiện lại tại tòa bang California.",
+          "Áp lực từ Quốc hội Mỹ cũng tăng. Sau khi token WLFI lao dốc và stablecoin USD1 tạm mất neo giá tháng trước, các hạ nghị sĩ Dân chủ đề nghị các cơ quan quản lý liên bang điều tra công ty và hoãn phê duyệt cuối cùng giấy phép ngân hàng ủy thác liên bang. Thượng nghị sĩ Elizabeth Warren, Jeff Merkley và hạ nghị sĩ Ro Khanna cũng yêu cầu nộp tài liệu; thượng nghị sĩ Richard Blumenthal, người sắp làm chủ tịch Tiểu ban Điều tra thường trực Thượng viện, cảnh báo có thể ra trát đòi nếu tài liệu không được nộp trước ngày 4/1/2027."
+        ]
+      }
+    ],
+    "tags": ["Justin Sun", "World Liberty", "Pháp lý"],
+    "coins": ["TRX"],
+    "author": "market",
+    "source": { "name": "Blockmedia (11/12/2026)", "url": "https://www.blockmedia.co.kr/archives/1178165" }
+  },
+  {
     "slug": "chi-so-thanh-khoan-xrp-tren-binance-thap-nhat-tu-2019",
     "image": "/thumbs/chi-so-thanh-khoan-xrp-tren-binance-thap-nhat-tu-2019.jpg",
     "locale": "vi",
