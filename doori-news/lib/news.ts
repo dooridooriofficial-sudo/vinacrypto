@@ -116,6 +116,32 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "uphold-cho-vay-rlusd-the-chap-xrp-qua-flare",
+    "image": "/thumbs/uphold-cho-vay-rlusd-the-chap-xrp-qua-flare.jpg",
+    "locale": "vi",
+    "date": "2026-12-12",
+    "kind": "news",
+    "title": "Uphold mở dịch vụ vay RLUSD thế chấp bằng XRP, chạy trên hạ tầng Flare",
+    "excerpt": "Khách hàng Uphold tại một số bang của Mỹ giờ có thể gửi XRP làm tài sản đảm bảo để vay stablecoin RLUSD mà không phải bán coin. Phía sau là FXRP của Flare cùng Morpho và LayerZero.",
+    "summary": ["Uphold cho phép người giữ XRP vay RLUSD bằng cách dùng XRP làm tài sản thế chấp, ngay trong ứng dụng di động", "Hệ thống chuyển XRP thành FXRP trên Flare; thị trường cho vay do Morpho cung cấp, LayerZero lo chuyển chuỗi, Sentora theo dõi rủi ro", "Khoản vay không có hạn trả cố định, không kiểm tra tín dụng, lãi suất thả nổi; tài sản thế chấp có thể bị thanh lý nếu XRP giảm sâu"],
+    "body": [
+      {
+        "p": [
+          "Người giữ XRP trên sàn Uphold vừa có thêm một cách tiếp cận thanh khoản mà không phải bán coin. Theo thông báo của đồng sáng lập Flare Hugo Philion trên X ngày 10/12, khách hàng Uphold nay có thể gửi XRP làm tài sản đảm bảo và vay stablecoin RLUSD của Ripple. Philion gọi đây là \"một bước mở khóa lớn cho người giữ XRP trên Uphold\" và là sự tín nhiệm dành cho Flare khi sàn này chọn Flare làm đối tác công nghệ.",
+          "Về phía người dùng, quy trình được làm gọn trong ứng dụng. Khách không cần tạo ví ngoài, tự giữ khóa riêng hay thao tác với cầu nối chuỗi. Khi XRP được nạp vào, hệ thống FAssets của Flare chuyển nó thành FXRP, phiên bản XRP hoạt động trên blockchain Flare, rồi dùng FXRP làm tài sản thế chấp. RLUSD vay được sẽ được ghi thẳng vào tài khoản Uphold.",
+          "Đằng sau còn vài bên hạ tầng khác. Morpho cung cấp thị trường cho vay nơi FXRP được dùng để vay RLUSD, LayerZero xử lý việc chuyển tài sản khi thị trường cho vay nằm trên một mạng EVM khác, còn Sentora giám sát phân bổ rủi ro.",
+          "Điều kiện hiện tại khá cụ thể: dịch vụ chỉ dành cho khách ở các bang đủ điều kiện tại Mỹ, cần ứng dụng Uphold bản 6.118.1 trở lên, và lượng XRP gửi tối thiểu tương đương 100 USD. Khoản vay RLUSD không có hạn trả cố định, không yêu cầu kiểm tra tín dụng, nhưng lãi tính theo lãi suất thả nổi cho đến khi tất toán. Khác với các sản phẩm vay USD và USDC sẵn có của Uphold, khoản vay RLUSD không liên kết được với thẻ tín dụng Exa.",
+          "Rủi ro nằm ở giá. Nếu XRP giảm đủ sâu, Uphold có thể thanh lý tài sản thế chấp để bảo vệ khoản vay. FXRP cũng không được bảo đảm giữ đúng giá trị như XRP khi thị trường căng thẳng, và người dùng có thể phải trả thêm phí mạng, phí đúc (mint) và phí quy đổi ngược (redemption).",
+          "Với Flare, việc Uphold tích hợp FXRP đưa token này vào một sản phẩm tài chính thực tế, còn người dùng phổ thông không cần hiểu về cầu nối hay ví để sử dụng."
+        ]
+      }
+    ],
+    "tags": ["XRP", "RLUSD", "Uphold", "Flare", "DeFi"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/big-uphold-news-for-xrp-holders/" }
+  },
+  {
     "slug": "sbi-lo-chua-thuc-hien-57-phan-tram-khoan-dau-tu-evernorth",
     "image": "/thumbs/sbi-lo-chua-thuc-hien-57-phan-tram-khoan-dau-tu-evernorth.jpg",
     "locale": "vi",
