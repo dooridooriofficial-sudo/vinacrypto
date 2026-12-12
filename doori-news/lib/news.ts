@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "xrpl-vuot-bnb-chain-len-thu-5-bang-xep-hang-rwa",
+    "image": "/thumbs/xrpl-vuot-bnb-chain-len-thu-5-bang-xep-hang-rwa.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "XRPL vượt BNB Chain, lên thứ 5 về giá trị tài sản thực token hóa với 7 tỷ USD",
+    "excerpt": "Theo bảng xếp hạng RWA mới nhất, XRP Ledger nắm khoảng 7 tỷ USD tài sản thực token hóa, nhỉnh hơn BNB Chain khoảng 400 triệu USD dù số dự án ít hơn nhiều.",
+    "summary": ["XRPL đứng thứ 5 trong bảng xếp hạng tài sản thực (RWA) token hóa với 7 tỷ USD, tăng 12,13% trong 30 ngày", "BNB Chain lùi xuống thứ 6 với 6,6 tỷ USD, dù có 3.099 dự án RWA so với 464 của XRPL", "Canton Network vẫn dẫn đầu áp đảo với 408,5 tỷ USD, chiếm 81,85% thị phần"],
+    "body": [
+      {
+        "p": [
+          "XRP Ledger vừa leo thêm một bậc trên bảng xếp hạng tài sản thực (RWA) token hóa. Theo dữ liệu được tài khoản X Finance Bull chia sẻ trên X ngày 10/12, XRPL hiện đứng thứ 5 với tổng giá trị RWA khoảng 7 tỷ USD, chiếm 1,41% thị phần, sau khi tăng 12,13% trong 30 ngày qua.",
+          "Người bị vượt là BNB Chain. Mạng này lùi xuống vị trí thứ 6 với 6,6 tỷ USD và 1,32% thị phần, mức tăng trong cùng kỳ chỉ 2,76%. Khoảng cách giữa hai bên vào khoảng 400 triệu USD.",
+          "Điểm đáng để ý nằm ở số dự án. BNB Chain có tới 3.099 dự án RWA, trong khi XRPL chỉ có 464. Dù vậy, XRPL vẫn dẫn trước về tổng giá trị tài sản.",
+          "Nhóm dẫn đầu vẫn cách rất xa. Canton Network đứng số 1 với 408,5 tỷ USD, tức 81,85% toàn thị trường. Provenance theo sau với 28 tỷ USD (5,60%), Ethereum 14,8 tỷ USD (2,96%) và Avalanche 12,3 tỷ USD (2,46%).",
+          "Dưới bài đăng, không phải ai cũng hào hứng. Một người dùng chỉ ra rằng giá XRP không đi lên cùng chiều với số liệu này. X Finance Bull đáp rằng giá chỉ là một yếu tố, còn thị phần RWA ngày càng lớn của XRPL là một diễn biến quan trọng."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "BNB", "RWA", "Token hóa"],
+    "coins": ["XRP", "BNB"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/xrp-ledger-just-flipped-bnb-chain-heres-what-happened/" }
+  },
+  {
+    "slug": "xrpl-co-thang-11-soi-dong-nhat-nam-2026",
+    "image": "/thumbs/xrpl-co-thang-11-soi-dong-nhat-nam-2026.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "XRPL có tháng 11 sôi động nhất năm: 146.002 tài khoản mới, giá XRP vẫn giảm gần 25%",
+    "excerpt": "Tháng 11, XRP Ledger mở thêm hơn 146.000 tài khoản và xử lý gần 110 triệu giao dịch, mức cao nhất kể từ tháng 1/2024. Cùng tháng đó, XRP ghi nhận tháng 11 tệ nhất lịch sử.",
+    "summary": ["Theo dữ liệu XRPScan, XRPL có 146.002 tài khoản mới trong tháng 11, cao hơn tháng 10 gần 40% và là mức cao nhất năm", "Số giao dịch đạt 109,59 triệu, cao nhất kể từ tháng 1/2024", "Giá XRP lại giảm gần 25% trong tháng 11, từ 1,25 USD xuống 0,94 USD; sang tháng 12, giá tiếp tục giảm và tốc độ mở tài khoản cũng chậm lại"],
+    "body": [
+      {
+        "p": [
+          "Trên chuỗi, tháng 11 là tháng bận rộn nhất của XRP Ledger trong năm 2026. Dữ liệu XRPScan do trang BSCN dẫn ngày 10/12 cho thấy mạng lưới có thêm 146.002 tài khoản mới, cao hơn khoảng 40% so với 104.749 của tháng 10. Trong năm nay chưa tháng nào khác vượt mốc 111.000; sát nhất là tháng 9 với 110.763, còn thấp nhất là tháng 8 với 61.301.",
+          "Tính trung bình, mỗi ngày tháng 11 có gần 4.900 tài khoản được mở (4.867). Số giao dịch cũng tăng mạnh, từ 86,41 triệu trong tháng 10 lên 109,59 triệu, mức cao nhất của mạng lưới kể từ tháng 1/2024.",
+          "Giá thì đi theo hướng ngược lại. XRP mất gần 25% trong tháng 11, từ 1,25 USD xuống 0,94 USD. Đây là tháng 11 tệ nhất từ trước tới nay của đồng coin, tệ hơn cả mức giảm 23,5% năm 2019.",
+          "Sang tháng 12, giá tiếp tục đi xuống còn hoạt động mạng lưới cũng hạ nhiệt. XRP mở tháng ở 0,94 USD rồi có lúc xuống 0,65 USD, còn số tài khoản mới mỗi ngày giảm còn khoảng 4.200. Dù vậy, tốc độ này vẫn cao hơn tháng 10.",
+          "Nói cách khác, số ví mới và số giao dịch phản ánh việc mạng lưới được dùng nhiều đến đâu, chứ chưa nói lên nhà đầu tư lạc quan hay bi quan về giá. Tháng 11 cho thấy rõ độ vênh đó: hoạt động trên sổ cái lên đỉnh năm trong khi giá XRP có tháng 11 tệ nhất lịch sử."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "On-chain"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/november-was-xrps-busiest-month-of-2026-here-are-the-numbers/" }
+  },
+  {
     "slug": "uphold-cho-vay-rlusd-the-chap-xrp-qua-flare",
     "image": "/thumbs/uphold-cho-vay-rlusd-the-chap-xrp-qua-flare.jpg",
     "locale": "vi",
