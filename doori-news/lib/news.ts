@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "blackrock-dua-xrpl-vao-sach-trang-blockchain-hop-dong-thong-minh",
+    "image": "/thumbs/blackrock-dua-xrpl-vao-sach-trang-blockchain-hop-dong-thong-minh.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "BlackRock đưa XRP Ledger vào sách trắng so sánh 7 blockchain, nhắc XRP 22 lần",
+    "excerpt": "Trong sách trắng về blockchain hợp đồng thông minh, BlackRock đặt XRPL cạnh Ethereum, Solana, BNB Chain, TRON, Hyperliquid và Avalanche, đồng thời ghi rõ doanh thu của XRPL quá nhỏ để tính ra một bội số doanh thu có ý nghĩa.",
+    "summary": ["Sách trắng của BlackRock so sánh 7 mạng, lấy Ethereum làm chuẩn; XRP được nhắc 22 lần", "XRPL được mô tả là không dùng staking, phí khoảng 0,0002 USD, xác nhận trong 3–5 giây, phí giao dịch bị đốt toàn bộ", "BlackRock tính vốn hóa XRP 79 tỷ USD ở giá 1,25 USD, điều chỉnh lên 125 tỷ USD nếu tính cả lượng Ripple nắm giữ; doanh thu 12 tháng chỉ khoảng 2 triệu USD"],
+    "body": [
+      {
+        "p": [
+          "XRP Ledger có mặt trong một tài liệu nghiên cứu của công ty quản lý tài sản lớn nhất thế giới. Sách trắng của BlackRock về các blockchain hợp đồng thông minh so sánh 7 mạng: Ethereum, Solana, BNB Chain, TRON, Hyperliquid, XRP Ledger và Avalanche C-Chain, trong đó Ethereum được dùng làm mốc chuẩn. Theo tài khoản BankXRP trên X, bài đăng ngày 11/12 chỉ ra rằng XRP được nhắc tới 22 lần trong tài liệu.",
+          "Về cơ chế, báo cáo ghi: \"XRP Ledger không sử dụng staking\". Mỗi máy chủ xác nhận sổ cái khi 80% validator trong danh sách tin cậy của nó đồng thuận. BlackRock gọi đây là Giao thức Đồng thuận XRPL và lưu ý rằng an ninh của mạng phụ thuộc vào độ tin cậy của validator và sự chồng lấn giữa các danh sách tin cậy, chứ không dựa vào vốn bị khóa của người nắm giữ.",
+          "Các con số vận hành được nêu khá cụ thể. Phí giao dịch trung bình khoảng 0,0002 USD, thời gian xác nhận cuối cùng 3–5 giây, và toàn bộ phí bị đốt, không chia cho validator. Báo cáo cũng ghi nhận XRPL có sẵn chức năng phát hành token và sàn trao đổi tích hợp, hỗ trợ thanh toán và chuyển tài sản token hóa mà không cần một lớp hợp đồng thông minh riêng.",
+          "Về định giá, BlackRock tính vốn hóa XRP khoảng 79 tỷ USD ở mức giá 1,25 USD dùng trong báo cáo. Nếu tính cả lượng XRP Ripple nắm giữ và lượng đang ký quỹ trên sổ cái, vốn hóa điều chỉnh lên khoảng 125 tỷ USD. Nguồn cung lưu hành tăng 5% trong 12 tháng, mà theo báo cáo đến từ việc token đi vào lưu thông, \"bao gồm việc bán và các hình thức phân phối khác từ lượng nắm giữ của Ripple\".",
+          "Doanh thu 12 tháng của XRPL chỉ khoảng 2 triệu USD, và BlackRock đánh giá con số này quá nhỏ để tính ra một bội số doanh thu có ý nghĩa. XRPL được BlackRock đánh giá bằng cùng bộ tiêu chí về độ tin cậy và hiệu suất mà hãng áp dụng cho Ethereum, Solana và các mạng còn lại."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "BlackRock", "BNB", "TRON"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/blackrock-is-analyzing-xrp-ledger-heres-what-just-happened/" }
+  },
+  {
+    "slug": "chi-so-lai-lo-bitcoin-sat-day-2022-lo-thuc-hien-ky-luc",
+    "image": "/thumbs/chi-so-lai-lo-bitcoin-sat-day-2022-lo-thuc-hien-ky-luc.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Chỉ số lãi lỗ Bitcoin sát mức đáy năm 2022, lỗ thực hiện một tuần lập kỷ lục 16,4 tỷ USD",
+    "excerpt": "Chỉ số P&L của Bitcoin xuống −1,93, chỉ cách đáy tháng 11/2022 0,09 điểm. MVRV khoảng 0,92 cho thấy giá vẫn nằm dưới giá vốn trung bình của thị trường.",
+    "summary": ["Chỉ số lãi lỗ (P&L Index) của Bitcoin chạm −1,93 ngày 5/12, sát mức −2,02 của đáy tháng 11/2022; dưới −1,2 được xem là vùng định giá thấp", "Theo Glassnode, lỗ thực hiện trong 7 ngày đến 6/12 là 16,4 tỷ USD, cao nhất tính bằng USD, nhưng chỉ bằng 1,6% vốn hóa thực hiện", "Theo CoinShares, MVRV khoảng 0,92: vốn hóa thị trường thấp hơn vốn hóa thực hiện khoảng 8%"],
+    "body": [
+      {
+        "p": [
+          "Các chỉ báo on-chain của Bitcoin đang lặp lại hình ảnh của những đáy thị trường gấu trước đây. Theo NewsBTC, chỉ số lãi lỗ (P&L Index) của Bitcoin xuống −1,93 vào ngày 5/12, khi giá BTC có lúc thủng 41.000 USD, chỉ cao hơn 0,09 điểm so với mức −2,02 ở đáy tháng 11/2022.",
+          "Chỉ số này gộp lãi lỗ chưa thực hiện và lãi lỗ phát sinh khi coin di chuyển, dựa trên các thước đo như MVRV, NUPL và SOPR của nhóm nắm giữ dài hạn. Càng thấp nghĩa là người nắm giữ càng chịu áp lực tài chính; dưới −1,2 được xếp vào vùng định giá thấp. Lịch sử cho thấy chỉ số còn có thể xuống sâu hơn: −2,40 vào tháng 12/2018 và −3,25 vào tháng 1/2015. Năm 2022, chỉ số chạm −1,64 trong đợt sập tháng 6 rồi tiếp tục trượt đến −2,02 năm tháng sau, trong khi tháng 3/2020, khi xảy ra cú sốc COVID-19, chỉ số xuống −1,58 và thoát khỏi vùng thấp khá nhanh.",
+          "Lỗ thực hiện cũng phá kỷ lục. Báo cáo của Glassnode ngày 8/12 cho biết trong 7 ngày tính đến 6/12, nhà đầu tư đã chốt lỗ tổng cộng 16,4 tỷ USD, lớn nhất từ trước đến nay tính bằng USD. Tuy vậy, so với quy mô vốn của thị trường, con số này chỉ bằng 1,6% vốn hóa thực hiện, chưa đến một nửa các đợt bán tháo lớn trước đây: 3,6% tháng 6/2022, 3,3% tháng 3/2020 và 4,3% tháng 2/2018.",
+          "Từ đáy 40.832,9 USD ngày 5/12 trên Binance, BTC đã hồi lên 47.625,4 USD khi đóng cửa ngày 12/12 (giờ Hàn Quốc), tăng khoảng 16,6%. Nhưng giá vẫn nằm dưới giá thực hiện, tức giá vốn trung bình của toàn thị trường. Báo cáo của CoinShares ngày 11/12 ghi MVRV khoảng 0,92, nghĩa là vốn hóa thị trường đang thấp hơn vốn hóa thực hiện khoảng 8%.",
+          "Áp lực còn nằm ở những người vẫn đang lỗ. Ví dụ, ai mua ở 60.000 USD thì dù giá hồi từ 41.000 lên 50.000 USD vẫn lỗ gần 17%; nếu nhóm này bán để giảm lỗ khi giá hồi, thị trường cần thêm lực mua mới để hấp thụ. NewsBTC lưu ý BTC từng lấy lại 50.000 USD ngày 9/12 rồi giảm ngay hôm sau, và cho rằng điều quan trọng không chỉ là vượt 50.000 USD mà là lấy lại giá vốn trung bình, kèm lỗ thực hiện giảm và chỉ số lãi lỗ cải thiện."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "On-chain", "MVRV", "Glassnode"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178488" }
+  },
+  {
     "slug": "hop-dong-mo-xrp-giam-74-phan-tram-thap-nhat-hai-nam",
     "image": "/thumbs/hop-dong-mo-xrp-giam-74-phan-tram-thap-nhat-hai-nam.jpg",
     "locale": "vi",
