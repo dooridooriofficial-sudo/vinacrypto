@@ -116,6 +116,81 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "trump-media-chuyen-300-btc-vao-binance-trong-mot-tuan",
+    "image": "/thumbs/trump-media-chuyen-300-btc-vao-binance-trong-mot-tuan.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "Trump Media chuyển 300 BTC vào cùng một địa chỉ nạp Binance trong một tuần",
+    "excerpt": "Ví liên kết với Trump Media đã gửi hai lần, mỗi lần 150 BTC, vào cùng một địa chỉ nạp tiền trên Binance. Số dư ví chính giảm khoảng 39% trong 9 ngày, nhưng chưa rõ công ty có bán hay không.",
+    "summary": ["Ví liên kết Trump Media gửi 150 BTC vào Binance ngày 4/12 và thêm 150 BTC ngày 11/12, tổng trị giá khoảng 14,22 triệu USD theo giá lúc chuyển", "Số dư ví chính giảm từ 4.263,6 BTC xuống 2.589,8 BTC, tương đương khoảng 122,8 triệu USD", "Công ty đã nộp 25 triệu USD để đáp ứng lệnh gọi ký quỹ của khoản vay thế chấp BTC 200 triệu USD; việc bán ra chưa được xác nhận"],
+    "body": [
+      {
+        "p": [
+          "Ví Bitcoin của Trump Media & Technology Group (TMTG) tiếp tục chuyển coin lên sàn. Theo dữ liệu blockchain, ví liên kết với công ty đã gửi 150 BTC vào một địa chỉ nạp tiền trên Binance lúc 20:54 (UTC) ngày 11/12. Đúng một tuần trước đó, ngày 4/12, khi BTC trượt về vùng 42.000 USD, cùng ví này cũng gửi 150 BTC vào chính địa chỉ đó.",
+          "Tổng cộng 300 BTC, trị giá khoảng 14,22 triệu USD theo giá tại thời điểm chuyển. Nhà phân tích CryptoReviewing ước tính lần chuyển thứ hai trị giá khoảng 6,98 triệu USD; theo Lookonchain, lần đầu khoảng 7,24 triệu USD, và trong 2 giờ hôm đó công ty đã di chuyển tổng cộng 575,5 BTC.",
+          "Không chỉ có Binance. Theo mempool.space, từ ngày 3 đến 5/12 ví chính đã gửi 1.773,8 BTC sang một địa chỉ khác, rồi nhận lại 400 BTC vào ngày 8/12. Tính cả hai lần nạp Binance, số dư ví chính giảm từ 4.263,6 BTC xuống 2.589,8 BTC, tức khoảng 39% trong 9 ngày. Với giá 47.435 USD ngày 12/12, phần còn lại trị giá khoảng 122,8 triệu USD. Trước đó, tổng lượng BTC trên các địa chỉ liên quan đến công ty được ước tính khoảng 8.773,5 BTC.",
+          "Bối cảnh là khoản vay. Theo Reuters, Trump Media đã chuyển 25 triệu USD để đáp ứng lệnh gọi ký quỹ (margin call) từ khoản vay thế chấp Bitcoin trị giá 200 triệu USD. CryptoReviewing đặt câu hỏi liệu công ty có đang bán ra hay không, có nhắc đến việc nhà sáng lập Binance Changpeng Zhao được Tổng thống Donald Trump ân xá hồi tháng 10 năm ngoái. Tuy vậy, chưa có xác nhận nào cho thấy số BTC này đã được bán.",
+          "Thời điểm các lần chuyển trùng với giai đoạn thị trường biến động mạnh: BTC chạm 40.832 USD ngày 5/12, mức thấp nhất trong khoảng hai năm, hồi lên 51.100 USD ngày 9/12 rồi giảm 7% sau khi Fed tăng lãi suất."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Trump Media", "Binance", "On-chain"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178433" }
+  },
+  {
+    "slug": "do-kho-khai-thac-bitcoin-giam-7-18-phan-tram",
+    "image": "/thumbs/do-kho-khai-thac-bitcoin-giam-7-18-phan-tram.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "Độ khó khai thác Bitcoin giảm 7,18%, lần giảm sâu trên 7% thứ năm trong năm",
+    "excerpt": "Độ khó khai thác Bitcoin vừa được điều chỉnh xuống 134,68 nghìn tỷ, mức thấp nhất từ đầu tháng 10. Thợ đào có thể thu thêm khoảng 7,7% doanh thu nếu giá BTC giữ nguyên.",
+    "summary": ["Ngày 12/12, độ khó khai thác Bitcoin giảm 7,18% xuống 134,68 nghìn tỷ tại khối 979.776, thấp hơn đỉnh tháng 10 năm ngoái khoảng 14%", "Đây là lần thứ năm trong năm độ khó giảm hơn 7% trong một lần điều chỉnh, nhiều nhất trong một năm kể từ khi mạng ra đời", "Hashprice ở mức khoảng 21,54 USD/PH/s mỗi ngày; phí giao dịch chỉ chiếm 1,1% tổng phần thưởng"],
+    "body": [
+      {
+        "p": [
+          "Thợ đào Bitcoin vừa được nới bớt áp lực. Ngày 12/12 (giờ Mỹ), độ khó khai thác của mạng lưới được điều chỉnh giảm 7,18% xuống 134,68 nghìn tỷ tại khối 979.776. Đây là mức thấp nhất kể từ đầu tháng 10 và thấp hơn khoảng 14% so với đỉnh lịch sử ghi nhận cuối tháng 10 năm ngoái.",
+          "Bitcoin tự điều chỉnh độ khó sau mỗi 2.016 khối để giữ thời gian tạo khối trung bình ở 10 phút. Ngay trước lần điều chỉnh này, thời gian trung bình đã kéo dài lên 10,8 phút, cho thấy sức đào đang hụt so với mức cần thiết.",
+          "Một tháng qua, độ khó dao động khá mạnh. Ngày 14/11 nó giảm 9,13%, đến 27/11 tăng lại 7,61%, và lần điều chỉnh mới đã xóa sạch phần tăng đó. Tính từ đầu năm, đây là lần thứ năm độ khó giảm hơn 7% trong một lần, nhiều nhất trong một năm kể từ khi mạng Bitcoin ra đời. Sau điều chỉnh, hashrate toàn mạng được ước tính khoảng 963 EH/s.",
+          "Với thợ đào, độ khó giảm nghĩa là cùng một lượng máy sẽ đào được nhiều BTC hơn. Nếu giá BTC và phần thưởng khối giữ nguyên, doanh thu dự kiến của họ có thể tăng khoảng 7,7%. Hashprice, chỉ số đo doanh thu mỗi ngày trên mỗi PH/s, hiện ở khoảng 21,54 USD.",
+          "Nhưng phần cải thiện đó rất dễ bị giá BTC lấy lại. Phí giao dịch hiện chỉ chiếm 1,1% tổng phần thưởng, nghĩa là khoảng 99% doanh thu của thợ đào đến từ BTC mới phát hành. Nếu giá tiếp tục giảm, lợi ích từ độ khó thấp hơn có thể bị xóa sạch."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Khai thác", "Hashrate"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178445" }
+  },
+  {
+    "slug": "babylon-tvl-giam-92-phan-tram-sau-de-xuat-dung-staking",
+    "image": "/thumbs/babylon-tvl-giam-92-phan-tram-sau-de-xuat-dung-staking.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "Babylon mất 92% TVL trong 17 ngày sau đề xuất dừng staking Bitcoin",
+    "excerpt": "Tổng giá trị khóa trên Babylon rơi xuống 194 triệu USD, mức thấp nhất từ trước tới nay, sau khi đồng sáng lập đề xuất dừng staking để chuyển sang công nghệ vay thế chấp BTC.",
+    "summary": ["TVL của Babylon giảm từ 2,48 tỷ USD ngày 25/11 xuống 194 triệu USD ngày 12/12, thấp hơn khoảng 97% so với đỉnh 7,14 tỷ USD", "Lượng BTC gửi giảm 87% trong khoảng 25/11–3/12; Kraken được ước tính đã rút khoảng 33.000 BTC, hơn 90% tổng lượng rút", "Đồng sáng lập Fisher Yu đề xuất dừng staking để tập trung vào 'trustless Bitcoin vault' cho vay thế chấp BTC; đề xuất chưa được bỏ phiếu thông qua"],
+    "body": [
+      {
+        "p": [
+          "Babylon, giao thức staking Bitcoin từng giữ hàng tỷ USD, đang bị rút vốn ồ ạt. Theo DefiLlama, tổng giá trị khóa (TVL) của Babylon giảm từ 2,48 tỷ USD ngày 25/11 xuống còn 194 triệu USD ngày 12/12, tức giảm hơn 92% chỉ trong 17 ngày và là mức thấp nhất từ trước tới nay. So với đỉnh 7,14 tỷ USD hồi tháng 10 năm ngoái, con số này thấp hơn khoảng 97%.",
+          "Dòng tiền bắt đầu rời đi sau khi đồng sáng lập Fisher Yu đăng đề xuất quản trị ngày 17/11, đề nghị dừng staking trong năm nay. Ngày 23/11, ông cho biết đã bàn với các nhà gửi lớn và dự kiến một số bên sẽ rút vốn.",
+          "Giá BTC giảm cũng góp phần kéo TVL tính bằng USD đi xuống, nhưng lượng coin gửi cũng sụt thật: từ khoảng 41.600 BTC ngày 25/11 còn 5.400 BTC ngày 3/12, giảm 87%. Theo nhà phân tích on-chain Punkquidity, Kraken đã rút khoảng 33.000 BTC trong giai đoạn này, chiếm hơn 90% tổng lượng rút. Kraken, một trong những bên gửi lớn nhất của Babylon suốt hai năm, đã dừng dịch vụ staking Bitcoin vào ngày 10/12.",
+          "Theo đề xuất, Babylon sẽ dừng nhận tiền gửi mới và ngừng trả thưởng, còn việc rút của người đang tham gia vẫn theo quy định hiện hành. Thay vào đó, nhóm sẽ tập trung vào 'trustless Bitcoin vault', công nghệ cho phép vay thế chấp BTC mà không phải giao coin cho bên thứ ba hay chuyển sang blockchain khác. Babylon Labs đã huy động 15 triệu USD từ mảng tài sản số của Andreessen Horowitz hồi tháng 1 cho hướng đi này.",
+          "Thành lập năm 2022, Babylon trả thưởng bằng token BABY cho người gửi BTC để hỗ trợ bảo mật cho các mạng khác. Fisher Yu cho rằng dừng staking sẽ giúp hạ tốc độ tăng cung BABY mỗi năm từ 5,5% xuống 2%. Giá BABY đã giảm hơn 68% từ đầu năm. Đề xuất này đến nay vẫn chưa được thông qua chính thức."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Babylon", "Staking", "DeFi"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178424" }
+  },
+  {
     "slug": "xrpl-vuot-bnb-chain-len-thu-5-bang-xep-hang-rwa",
     "image": "/thumbs/xrpl-vuot-bnb-chain-len-thu-5-bang-xep-hang-rwa.jpg",
     "locale": "vi",
