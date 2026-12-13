@@ -116,6 +116,55 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "hop-dong-mo-xrp-giam-74-phan-tram-thap-nhat-hai-nam",
+    "image": "/thumbs/hop-dong-mo-xrp-giam-74-phan-tram-thap-nhat-hai-nam.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "Hợp đồng mở XRP trên 5 sàn lớn giảm 74%, thấp nhất hơn hai năm",
+    "excerpt": "Tổng hợp đồng mở (open interest) của XRP trên Binance, Bybit, OKX, Bitfinex và Kraken chỉ còn 412,2 triệu USD. Riêng Binance và Bybit đã mất hơn 1,1 tỷ USD so với mức cuối năm 2024.",
+    "summary": ["Theo CryptoQuant, OI XRP trên 5 sàn lớn còn 412,2 triệu USD ngày 12/12, giảm 74,4% so với 1,61 tỷ USD ngày 22/11/2024", "Bybit giảm mạnh nhất về giá trị (−83%), Binance −69,2%, OKX −55,9%; Bitfinex (−95,9%) và Kraken (−99,8%) gần như không còn OI", "Binance và Bybit chiếm khoảng 92% tổng mức giảm, tương đương 1,1025 tỷ USD"],
+    "body": [
+      {
+        "p": [
+          "Giá XRP đi xuống kéo theo cả dòng tiền đầu cơ rút khỏi thị trường phái sinh. Theo dữ liệu CryptoQuant ngày 12/12, tổng hợp đồng mở (open interest, OI) của XRP trên 5 sàn lớn là Binance, Bybit, OKX, Bitfinex và Kraken chỉ còn 412,2 triệu USD. So với mức 1,61 tỷ USD ghi nhận ngày 22/11/2024, con số này đã giảm 74,4%, xuống thấp nhất kể từ tháng 11/2024.",
+          "OI phản ánh lượng hợp đồng phái sinh còn mở. Chỉ số này giảm đồng nghĩa nhà giao dịch đang chốt bớt vị thế và thu hẹp mức rủi ro trên thị trường phái sinh.",
+          "Phần lớn dòng tiền rút ra nằm ở hai sàn lớn nhất. Gộp lại, Binance và Bybit mất 1,1025 tỷ USD OI, khoảng 92% tổng mức giảm của cả 5 sàn. Bybit giảm sâu nhất trong nhóm này, còn 126,3 triệu USD so với 742,8 triệu USD cuối năm 2024 (−83%); Binance còn 216,2 triệu USD từ 702,2 triệu USD (−69,2%). OKX nhẹ hơn, từ 157,6 triệu USD xuống 69,4 triệu USD (−55,9%).",
+          "Ở hai sàn nhỏ, OI XRP gần như về không: Kraken chỉ còn khoảng 2.000 USD OI so với 1,04 triệu USD trước đây (−99,8%), Bitfinex còn 260.500 USD so với 6,37 triệu USD (−95,9%)."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Phái sinh", "Open Interest"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178500" }
+  },
+  {
+    "slug": "ngan-hang-nam-phi-gotyme-dua-xrp-xlm-vao-ung-dung-nam-2027",
+    "image": "/thumbs/ngan-hang-nam-phi-gotyme-dua-xrp-xlm-vao-ung-dung-nam-2027.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "Ngân hàng số Nam Phi GoTyme sẽ cho mua bán XRP, XLM và 8 coin khác ngay trong app từ quý 1/2027",
+    "excerpt": "Sau khi được cơ quan quản lý FSCA cấp phép, GoTyme Bank chuẩn bị mở dịch vụ mua, giữ và bán vàng, stablecoin và 10 loại tiền số, trong đó có XRP và Stellar.",
+    "summary": ["GoTyme Bank được FSCA Nam Phi cho phép cung cấp dịch vụ trung gian tài sản crypto theo giấy phép dịch vụ tài chính Hạng I", "Danh sách 10 coin gồm BTC, ETH, SOL, XRP, BNB, TRX, LINK, LTC, XLM và AVAX, cùng vàng và stablecoin", "Dịch vụ dự kiến triển khai giai đoạn đầu có giới hạn trong quý 1/2027"],
+    "body": [
+      {
+        "p": [
+          "Một ngân hàng có giấy phép tại Nam Phi sắp đưa tiền số vào ứng dụng ngân hàng hằng ngày. Trong thông báo ngày 9/12, GoTyme cho biết mảng ngân hàng tại Nam Phi sẽ mở rộng dịch vụ sang vàng, stablecoin và tiền mã hóa trong quý 1/2027.",
+          "Bước đi này dựa trên phê duyệt của Cơ quan Quản lý Hành vi Khu vực Tài chính Nam Phi (FSCA), cho phép GoTyme Bank Ltd cung cấp dịch vụ trung gian tài sản crypto theo giấy phép dịch vụ tài chính Hạng I (Category I).",
+          "Khách hàng sẽ mua, giữ và bán tài sản trực tiếp trong app GoTyme. Danh sách gồm 10 đồng: Bitcoin, Ethereum, Solana, XRP, BNB, Tron, Chainlink, Litecoin, Stellar và Avalanche. Ngân hàng hứa hẹn giao dịch một chạm, giá minh bạch, thanh toán tức thì và dùng các lớp bảo mật, giám sát giao dịch sẵn có.",
+          "Theo CEO tập đoàn Coenraad Jonker, việc mở sang tài sản số là bước đi tự nhiên trong cách công ty đơn giản hóa dịch vụ tài chính, đưa thêm sản phẩm đầu tư vào trải nghiệm ngân hàng mà khách đã quen. GoTyme sẽ bắt đầu bằng một giai đoạn giới hạn để đánh giá trải nghiệm khách hàng và vận hành trước khi mở rộng.",
+          "Nhà nghiên cứu crypto SMQKE đã chia sẻ thông tin này trên X ngày 11/12, nhấn mạnh sự có mặt của XRP và XLM. Tuy vậy, cả hai chỉ là một phần trong danh mục đầu tư số rộng hơn; GoTyme không công bố dịch vụ riêng cho XRP hay Stellar."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XLM", "Nam Phi", "Ngân hàng", "GoTyme"],
+    "coins": ["XRP", "XLM"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/a-licensed-south-african-bank-is-set-activate-xrp-and-xlm/" }
+  },
+  {
     "slug": "my-tranh-duoc-dong-cua-chinh-phu-bitcoin-vuot-48400-usd",
     "image": "/thumbs/my-tranh-duoc-dong-cua-chinh-phu-bitcoin-vuot-48400-usd.jpg",
     "locale": "vi",
