@@ -116,6 +116,32 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "my-tranh-duoc-dong-cua-chinh-phu-bitcoin-vuot-48400-usd",
+    "image": "/thumbs/my-tranh-duoc-dong-cua-chinh-phu-bitcoin-vuot-48400-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-13",
+    "kind": "news",
+    "title": "Mỹ tránh được đóng cửa chính phủ, Bitcoin vượt 48.400 USD nhờ phe bán khống bị thanh lý",
+    "excerpt": "Tổng thống Trump đã ký dự luật ngân sách tạm thời kéo dài đến 19/3/2027. Bitcoin nới rộng đà tăng cuối tuần, nhưng lực đẩy chủ yếu đến từ thị trường phái sinh chứ không phải người mua giao ngay.",
+    "summary": ["Nhà Trắng cho biết ngày 12/12 Tổng thống Trump đã ký dự luật ngân sách tạm thời H.R. 1520, duy trì hoạt động phần lớn cơ quan liên bang đến 19/3/2027", "BTC giao dịch quanh 48.437 USD trưa 13/12 (giờ Việt Nam); phe short mất 133 triệu USD vì thanh lý trong một ngày, chiếm khoảng 82% tổng số", "Trên Binance, lệnh mua chủ động chiếm ưu thế ở hợp đồng vĩnh cửu nhưng thị trường giao ngay nghiêng về bên bán"],
+    "body": [
+      {
+        "p": [
+          "Rủi ro chính phủ Mỹ đóng cửa dịp cuối năm đã qua, và Bitcoin nới rộng đà tăng trong phiên cuối tuần. Theo TradingView, BTC giao dịch quanh 48.437 USD lúc 12:20 trưa 13/12 (giờ Việt Nam), sau khi lấy lại mốc 48.000 USD vào buổi sáng rồi tăng tốc vượt 48.400 USD.",
+          "Nhà Trắng cho biết ngày 12/12 (giờ Mỹ), Tổng thống Donald Trump đã ký dự luật ngân sách tạm thời H.R. 1520, cấp kinh phí cho phần lớn cơ quan liên bang đến ngày 19/3/2027. Thượng viện thông qua dự luật với 82 phiếu thuận, 14 phiếu chống, chỉ khoảng 3 giờ trước khi ngân sách cũ hết hiệu lực. Ban đầu đảng Cộng hòa muốn thông qua một gói ngân sách toàn diện, gồm cả quốc phòng, nhưng bất đồng với đảng Dân chủ về khoản chi liên quan đến chiến tranh Iran khiến họ phải chuyển sang phương án tạm thời.",
+          "Bất định ngắn hạn giảm đi, nhưng vòng đàm phán tháng 3 sẽ diễn ra với cục diện khác: từ tháng 1, đảng Dân chủ nắm đa số ở cả Thượng viện và Hạ viện.",
+          "Trên thị trường phái sinh, phe đặt cược giá giảm chịu thiệt nặng. Dữ liệu CoinGlass cho thấy trong 24 giờ, tổng vị thế bị thanh lý toàn thị trường là 162 triệu USD, trong đó short chiếm 133 triệu USD, khoảng 82%. Phía long chỉ bị thanh lý khoảng 29 triệu USD.",
+          "Điểm cần lưu ý là ai đang mua. Theo CoinDesk, trên hợp đồng vĩnh cửu BTC của Binance, khối lượng mua chủ động vượt khối lượng bán chủ động 176,5 triệu USD từ chiều hôm trước đến sáng hôm sau. Cùng khoảng thời gian, ở thị trường giao ngay, bên bán chủ động lại nhiều hơn bên mua 40 triệu USD. Nghĩa là lực mua trên thị trường phái sinh, hơn là nhu cầu mua BTC giao ngay, đang dẫn dắt đà hồi. Khi việc thanh lý bắt buộc và đóng vị thế short diễn ra cùng lúc, trong phiên cuối tuần thanh khoản mỏng, mức tăng có thể bị khuếch đại.",
+          "Nếu giữ được đà, BTC có cơ hội chấm dứt chuỗi giảm 9 tuần liên tiếp. Theo CoinDesk, chỉ cần đóng tuần trên 46.492 USD, Bitcoin sẽ có tuần tăng đầu tiên kể từ đầu tháng 10."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Vĩ mô", "Thanh lý", "Chính phủ Mỹ"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178469" }
+  },
+  {
     "slug": "trump-media-chuyen-300-btc-vao-binance-trong-mot-tuan",
     "image": "/thumbs/trump-media-chuyen-300-btc-vao-binance-trong-mot-tuan.jpg",
     "locale": "vi",
