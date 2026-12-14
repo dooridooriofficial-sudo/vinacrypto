@@ -116,6 +116,80 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "ripple-gop-ten-trong-bao-cao-tai-san-so-g20",
+    "image": "/thumbs/ripple-gop-ten-trong-bao-cao-tai-san-so-g20.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Ripple có tên trong nhóm đóng góp báo cáo tài sản số của G20, cùng JPMorgan, Visa và IMF",
+    "excerpt": "Vài ngày trước Hội nghị thượng đỉnh G20 tại Miami, Nhóm công tác Tài sản số G20 công bố báo cáo khuyến nghị chính sách. Hai nhân viên Ripple có tên trong danh sách đóng góp, bên cạnh các ngân hàng và tổ chức thanh toán lớn.",
+    "summary": ["Báo cáo của Nhóm công tác Tài sản số G20 được thực hiện cùng Atlantic Council, Viện Tài chính Quốc tế (IIF) và Phòng Thương mại Mỹ", "Danh sách đóng góp có JPMorganChase, Goldman Sachs, BNY, Swift, Visa, Mastercard, Santander, Euroclear, IMF và Ripple; hai nhân viên Ripple được nêu tên", "Báo cáo khuyến nghị kiểm tra hệ thống tài chính đã sẵn sàng cho mật mã hậu lượng tử hay chưa và công nhận lẫn nhau quy tắc stablecoin giữa các khung như GENIUS Act và MiCA"],
+    "body": [
+      {
+        "p": [
+          "Hội nghị thượng đỉnh các nhà lãnh đạo G20 năm 2026 sắp khai mạc tại Miami, và Ripple xuất hiện trong phần tài liệu nền phía sau. Vài ngày trước hội nghị, Nhóm công tác Tài sản số G20 (G20 Digital Assets Task Force) đã công bố báo cáo khuyến nghị chính sách, thực hiện qua hợp tác giữa Atlantic Council, Viện Tài chính Quốc tế (IIF) và Phòng Thương mại Mỹ.",
+          "Báo cáo đưa ra các khuyến nghị cho chính sách tài sản số của G20 trong giai đoạn cuối nhiệm kỳ Chủ tịch G20 của Mỹ và nhiệm kỳ Chủ tịch G20 của Anh năm 2027. Theo danh sách được tài khoản Archie (@Archie_XRPL) đăng trên X ngày 13/12, các bên đóng góp gồm JPMorganChase, Goldman Sachs, BNY, Swift, Visa, Mastercard, Santander, Euroclear và IMF. Ripple cũng có mặt trong danh sách này, với hai nhân viên là Sam Dreiman và Tatiana Manga được nêu tên ở phần ghi nhận.",
+          "Về nội dung, báo cáo kêu gọi đánh giá mức độ sẵn sàng của các hệ thống tài chính trọng yếu trước kỷ nguyên mật mã hậu lượng tử, đồng thời khuyến nghị công nhận lẫn nhau các quy tắc stablecoin theo những khung pháp lý như GENIUS Act của Mỹ và MiCA của EU.",
+          "Archie cho rằng đây là bằng chứng giới tài chính truyền thống và doanh nghiệp crypto đã ngồi chung bàn để định hình luật chơi toàn cầu cho tài sản số, và báo cáo là \"nền tảng cho chính sách tài sản số của G20\". Dưới bài đăng, một người dùng chia sẻ tài liệu chương trình hội nghị, tài liệu này được cho là liệt kê CEO Ripple Brad Garlinghouse là diễn giả và đối tác của hội nghị, kèm một phiên bàn tròn kín mang tên \"Tokenized Nations\" đồng tổ chức với Ripple."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "G20", "Chính sách", "Stablecoin"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/" }
+  },
+  {
+    "slug": "luong-btc-de-ton-thuong-luong-tu-giam-910000-btc-trong-9-ngay",
+    "image": "/thumbs/luong-btc-de-ton-thuong-luong-tu-giam-910000-btc-trong-9-ngay.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Lượng Bitcoin dễ tổn thương trước máy tính lượng tử giảm khoảng 910.000 BTC trong 9 ngày",
+    "excerpt": "Sau cảnh báo của NSA, nhà đầu tư dồn dập chuyển BTC sang địa chỉ chưa lộ khóa công khai. Theo Glassnode, lượng BTC dễ tổn thương giảm 12,5% còn khoảng 6,36 triệu BTC.",
+    "summary": ["Theo Glassnode, lượng BTC dễ tổn thương trước máy tính lượng tử giảm từ 7,27 triệu (3/12) xuống 6,36 triệu (12/12); đến 13/12 còn khoảng 6,35 triệu, bằng 31,6% tổng cung", "Theo Chainalysis, từ 3 đến 10/12, hơn 30 tỷ USD BTC đã rời các địa chỉ lộ khóa công khai qua hơn 610.000 giao dịch", "Khoảng 1,1 triệu BTC được cho là của Satoshi vẫn lộ khóa công khai; Coinbase dự kiến hoàn tất gia cố bảo mật toàn bộ BTC lưu ký trước 19/1/2027"],
+    "body": [
+      {
+        "p": [
+          "Cảnh báo về máy tính lượng tử đang làm thay đổi bản đồ ví Bitcoin. Theo Glassnode, lượng BTC được xếp vào nhóm dễ tổn thương trước máy tính lượng tử giảm từ 7,27 triệu BTC ngày 3/12 xuống 6,36 triệu BTC ngày 12/12, tức giảm 12,5%, tương đương khoảng 910.000 BTC chỉ trong 9 ngày. Đến 13/12, con số còn khoảng 6,35 triệu BTC, bằng 31,6% tổng cung.",
+          "Lý do chính là nhà đầu tư chuyển coin sang ví chưa lộ khóa công khai. Mốc khởi đầu là cảnh báo ngày 2/12 của NSA, cho biết các công ty AI đã báo cáo những kết quả nghiên cứu mới có thể ảnh hưởng đến an toàn của hệ mật mã hiện hành, và khuyến nghị đẩy nhanh việc áp dụng mật mã kháng lượng tử (PQC).",
+          "Dữ liệu của Chainalysis cho thấy từ 3 đến 10/12, hơn 30 tỷ USD Bitcoin đã rời các địa chỉ lộ khóa công khai, qua hơn 610.000 giao dịch. Trong số coin nằm im hơn 10 năm, gần 1 tỷ USD cũng đã dịch chuyển, có cả BTC được đào từ tháng 5/2009. Tuy vậy, chỉ khoảng 3% lượng coin ngủ đông lâu năm mà Chainalysis theo dõi được chuyển thẳng lên sàn.",
+          "Rủi ro chưa biến mất. Tính đến 13/12, khoảng 1,86 triệu BTC lộ khóa công khai do yếu tố cấu trúc như kiểu giao dịch P2PK đời đầu và Taproot, còn khoảng 4,49 triệu BTC chủ yếu do các yếu tố như tái sử dụng địa chỉ ví. Khoảng 1,1 triệu BTC mà giới phân tích gắn với Satoshi Nakamoto cũng đã lộ khóa, và khó giảm rủi ro nếu chính Satoshi không chuyển coin. Đến nay, chưa có máy tính lượng tử nào được công khai xác nhận đủ sức phá hệ mật mã này.",
+          "Giới trong ngành đang tăng tốc ứng phó. Ngày 10/12, Coinbase cho biết trên blog chính thức rằng đã bắt đầu cải thiện cách tái sử dụng khóa của các ví hiện có, và dự kiến hoàn tất gia cố bảo mật cho toàn bộ BTC lưu ký trên nền tảng trước ngày 19/1/2027."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Lượng tử", "On-chain", "Glassnode"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178710" }
+  },
+  {
+    "slug": "hop-dong-quyen-chon-bitcoin-12-26-ty-usd-dao-han-giang-sinh",
+    "image": "/thumbs/hop-dong-quyen-chon-bitcoin-12-26-ty-usd-dao-han-giang-sinh.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "12,26 tỷ USD quyền chọn Bitcoin đáo hạn dịp Giáng sinh, giá 'max pain' cao hơn giá hiện tại hơn 30%",
+    "excerpt": "Lượng quyền chọn BTC đáo hạn ngày 25/12 trên 4 sàn lớn chiếm khoảng 42% tổng hợp đồng mở quyền chọn. Mức max pain gộp là 62.000 USD, trong khi giá chỉ số đang ở khoảng 47.464 USD.",
+    "summary": ["Quyền chọn BTC đáo hạn 25/12 trên Deribit, OKX, Binance, Bybit trị giá 12,26 tỷ USD, gấp khoảng 5 lần lượng đáo hạn 18/12", "Max pain gộp 62.000 USD, cao hơn 30,6% so với giá chỉ số Deribit 47.464 USD; riêng Deribit 64.000 USD", "Tỷ lệ put/call 0,78 nghiêng về call, nhưng put chiếm khoảng 56% khối lượng giao dịch ngày 13/12"],
+    "body": [
+      {
+        "p": [
+          "Thị trường quyền chọn Bitcoin đang dồn về một ngày: 25/12. Theo một nền tảng phân tích dữ liệu tài sản số, sáng 14/12 (giờ Mỹ), hợp đồng mở quyền chọn BTC đáo hạn ngày Giáng sinh trên Deribit, OKX, Binance và Bybit lên tới 12,26 tỷ USD. Con số này bằng khoảng 42% tổng hợp đồng mở quyền chọn và gấp khoảng 5 lần lượng đáo hạn ngày 18/12 (2,44 tỷ USD).",
+          "Deribit chiếm khoảng 80% lượng đáo hạn Giáng sinh, với mức max pain cao nhất là 64.000 USD. Max pain ở OKX là 60.000 USD, Bybit 59.000 USD, Binance 58.000 USD; tính gộp cả 4 sàn là 62.000 USD. Max pain là mức giá khiến tổng số tiền phải trả cho người mua quyền chọn khi đáo hạn là nhỏ nhất. Việc bên bán điều chỉnh vị thế phòng hộ có thể tác động đến giá giao ngay và hợp đồng tương lai, nhưng giá BTC không nhất thiết phải hội tụ về mức này.",
+          "Khoảng cách hiện khá xa. Giá chỉ số BTC trên Deribit cùng thời điểm là 47.464 USD, cần tăng 30,6% để chạm max pain gộp và khoảng 35% để chạm mức của Deribit.",
+          "Về cơ cấu, hợp đồng mở call là 145.490 BTC, put là 112.890 BTC, tỷ lệ put/call 0,78, tức bên đặt cược tăng giá vẫn nhiều hơn. Dù vậy, theo Bitcoinist, put chiếm khoảng 56% khối lượng giao dịch quyền chọn ngày 13/12, và biến động ngụ ý của put đáo hạn Giáng sinh cao hơn call tương đương 17 điểm phần trăm, cho thấy nhu cầu phòng ngừa giảm giá vẫn lớn.",
+          "Khi đợt đáo hạn lớn trùng với thanh khoản mỏng cuối năm, biến động có thể tăng do các vị thế phòng hộ được đóng và hợp đồng được chuyển sang kỳ sau. Deribit sẽ chốt giá quyền chọn Giáng sinh lúc 15:00 ngày 25/12 (giờ Việt Nam), dựa trên giá trung bình theo thời gian (TWAP) của chỉ số BTC trong 30 phút trước đó."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Quyền chọn", "Phái sinh", "Deribit"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178642" }
+  },
+  {
     "slug": "bitcoin-cham-dut-chuoi-9-tuan-giam-lien-tiep",
     "image": "/thumbs/bitcoin-cham-dut-chuoi-9-tuan-giam-lien-tiep.jpg",
     "locale": "vi",
