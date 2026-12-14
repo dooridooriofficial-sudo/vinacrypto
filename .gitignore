@@ -4,3 +4,5 @@ next-env.d.ts
 .env*
 .vercel
 *.tsbuildinfo
+out
+doori-news/운영/수집/v2/

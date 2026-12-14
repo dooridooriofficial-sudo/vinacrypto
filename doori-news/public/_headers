@@ -1,0 +1,21 @@
+# Cloudflare Pages 응답 헤더 (정적 배포). Vercel 등 다른 호스팅은 이 파일을 무시합니다.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  # 유튜브 임베드(youtube-nocookie)만 허용
+  Content-Security-Policy: frame-src https://www.youtube-nocookie.com; frame-ancestors 'self'
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/thumbs/*
+  Cache-Control: public, max-age=604800
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
