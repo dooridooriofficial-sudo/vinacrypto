@@ -58,3 +58,29 @@ export function articleSocial(a: {
     },
   };
 }
+
+// 기사가 아닌 화면(첫 화면·목록·코인 섹션·안내)의 소셜 카드. 홈/목록을 SNS에 올려도 카드가 뜨게.
+export function pageSocial(a: {
+  title: string;
+  description: string;
+  url: string;
+  locale: Locale;
+}): Pick<Metadata, "openGraph" | "twitter"> {
+  return {
+    openGraph: {
+      type: "website",
+      siteName: SITE_NAME,
+      locale: OG_LOCALE[a.locale],
+      title: a.title,
+      description: a.description,
+      url: a.url,
+      images: [DEFAULT_OG_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: a.title,
+      description: a.description,
+      images: [DEFAULT_OG_IMAGE.url],
+    },
+  };
+}

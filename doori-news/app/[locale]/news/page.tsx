@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import { DEFAULT_LOCALE, LOCALES, TEXT, isLocale } from "@/lib/regions";
 import { NEWS_TEXT, articlesFor, formatDate } from "@/lib/news";
 import { FRONT } from "@/lib/front";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { pageSocial } from "@/lib/seo";
 import { Hero, Card, Band } from "@/components/Story";
 import ReferralBanner from "@/components/ReferralBanner";
 
@@ -23,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: `/${locale}/news/`,
       languages: { ...Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/news/`])), "x-default": `/${DEFAULT_LOCALE}/news/` },
     },
+    ...pageSocial({ title: `${n.title} - ${SITE_NAME}`, description: n.sub, url: `${SITE_URL}/${locale}/news/`, locale }),
   };
 }
 

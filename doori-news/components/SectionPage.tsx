@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import { LOCALES, TEXT, DEFAULT_LOCALE, type Locale } from "@/lib/regions";
 import { articlesWithCoins, formatDate } from "@/lib/news";
 import { FRONT, PORTFOLIO, customSectionTickers } from "@/lib/front";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { pageSocial } from "@/lib/seo";
 import { Hero, Card, Band } from "@/components/Story";
 import ReferralBanner from "@/components/ReferralBanner";
 import CoinLogo from "@/components/CoinLogo";
@@ -30,6 +31,12 @@ export function sectionMeta(locale: Locale, section: SectionKey): Metadata {
         "x-default": `/${DEFAULT_LOCALE}/${section}/`,
       },
     },
+    ...pageSocial({
+      title: `${TITLES[section]} — ${SITE_NAME}`,
+      description: f.sectionLead[section],
+      url: `${SITE_URL}/${locale}/${section}/`,
+      locale,
+    }),
   };
 }
 

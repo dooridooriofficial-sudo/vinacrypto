@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import { DEFAULT_LOCALE, LOCALES, TEXT, isLocale } from "@/lib/regions";
 import { articlesFor, articlesWithCoins, NEWS_TEXT } from "@/lib/news";
 import { FRONT } from "@/lib/front";
-import { SITE_NAME, FEATURED_VIDEO } from "@/lib/site";
+import { SITE_NAME, SITE_URL, FEATURED_VIDEO } from "@/lib/site";
+import { pageSocial } from "@/lib/seo";
 import { Hero, Mini, Card, HeadList, Band, Ranked, SectionBlock } from "@/components/Story";
 import PortfolioStrip from "@/components/PortfolioStrip";
 import ReferralBanner from "@/components/ReferralBanner";
@@ -22,6 +23,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: `/${locale}/`,
       languages: { ...Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/`])), "x-default": `/${DEFAULT_LOCALE}/` },
     },
+    ...pageSocial({
+      title: `${SITE_NAME} — ${f.brandTag}`,
+      description: f.portfolioLead,
+      url: `${SITE_URL}/${locale}/`,
+      locale,
+    }),
   };
 }
 

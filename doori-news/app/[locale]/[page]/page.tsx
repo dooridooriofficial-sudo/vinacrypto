@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { DEFAULT_LOCALE, LOCALES, TEXT, isLocale } from "@/lib/regions";
 import { CONTENT, INFO_PAGES, isInfoPage } from "@/lib/content";
-import { CONTACT_EMAIL, SITE_NAME } from "@/lib/site";
+import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { pageSocial } from "@/lib/seo";
 
 // 안내 페이지: /vi/about-us, /ja/contact-us, /zh-tw/disclaimer 등. 내용은 lib/content.ts 에 있습니다.
 
@@ -23,6 +24,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: `/${locale}/${page}`,
       languages: { ...Object.fromEntries(LOCALES.map((l) => [TEXT[l].htmlLang, `/${l}/${page}`])), "x-default": `/${DEFAULT_LOCALE}/${page}` },
     },
+    ...pageSocial({
+      title: `${CONTENT[locale].pages[page].title} - ${SITE_NAME}`,
+      description: CONTENT[locale].pages[page].sections[0]?.p?.slice(0, 150) ?? CONTENT[locale].pages[page].title,
+      url: `${SITE_URL}/${locale}/${page}`,
+      locale,
+    }),
   };
 }
 
