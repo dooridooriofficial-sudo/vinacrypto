@@ -116,6 +116,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "credit-union-of-texas-cho-vay-the-chap-xrp",
+    "image": "/thumbs/credit-union-of-texas-cho-vay-the-chap-xrp.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Credit Union of Texas sắp cho hội viên vay tiền thế chấp bằng XRP, tối đa 2 triệu USD",
+    "excerpt": "Sản phẩm CUTX UNLOC, làm cùng BankSocial, cho phép hội viên cầm cố tài sản số thay vì bán để vay từ 1.000 USD đến 2 triệu USD, kỳ hạn cố định 24 tháng.",
+    "summary": ["Credit Union of Texas (CUTX) hợp tác với BankSocial ra mắt CUTX UNLOC, cho vay dựa trên tài sản số; hiện nhận BTC, ETH, LINK và sắp bổ sung XRP", "Khoản vay từ 1.000 USD đến 2 triệu USD, kỳ hạn cố định 24 tháng, tỷ lệ cho vay trên giá trị tài sản tối đa 50% khi nộp hồ sơ", "Điều kiện vay dựa chủ yếu vào giá trị tài sản cầm cố, không phải thu nhập hay lịch sử tín dụng"],
+    "body": [
+      {
+        "p": [
+          "Một quỹ tín dụng tại Mỹ sắp nhận XRP để cầm cố vay tiền. Credit Union of Texas (CUTX) ở bang Texas ngày 2/12 đã công bố CUTX UNLOC, mở rộng danh mục tài sản được chấp nhận khi cho vay. Hiện Bitcoin, Ethereum và Chainlink đã đủ điều kiện, XRP sẽ được bổ sung sớm. Nhà nghiên cứu SMQKE chia sẻ trên X ngày 12/12 rằng CUTX \"sắp cho phép hội viên vay thế chấp bằng XRP\".",
+          "Sản phẩm mang tên CUTX UNLOC, được xây dựng cùng BankSocial. Hội viên cầm cố tài sản số thay vì bán, rồi rút tiền mặt dựa trên giá trị đó. Mỗi khoản vay từ 1.000 USD đến 2 triệu USD, kỳ hạn cố định 24 tháng, tỷ lệ cho vay trên giá trị tài sản (LTV) tối đa 50% tại thời điểm nộp hồ sơ. Tài sản thế chấp phải nằm trong ví BankSocial của hội viên suốt thời hạn khoản vay.",
+          "Khác với khoản vay truyền thống dựa vào thu nhập và lịch sử tín dụng, CUTX UNLOC xét điều kiện chủ yếu theo giá trị tài sản số mà hội viên đem cầm cố.",
+          "Chủ tịch kiêm CEO CUTX Eric Pointer gắn sản phẩm mới với sứ mệnh của quỹ: \"Gần 100 năm qua, CUTX đã giúp người Texas tận dụng tốt nhất đồng tiền của mình, và cam kết đó không thay đổi.\" Ông cũng cho rằng cách hội viên nắm giữ tài sản đã thay đổi.",
+          "Động thái này diễn ra song song với kế hoạch riêng của Ripple. Công ty này dự kiến ra mắt dịch vụ tín dụng dùng XRP làm thế chấp cho các khoản vay thanh toán vào năm 2027, theo những gì Chủ tịch Ripple Monica Long trình bày tại hội nghị XRP Seoul ngày 3/10/2026. Khi XRP bị khóa làm tài sản thế chấp trong suốt kỳ hạn vay, lượng coin đó tạm thời rời khỏi thị trường, khác với việc chỉ đi qua trong một giao dịch thanh toán."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Cho vay", "Mỹ", "Quỹ tín dụng"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/credit-union-of-texas-news-for-xrp-holders/" }
+  },
+  {
+    "slug": "strategy-chi-2-ty-usd-mua-lai-co-phieu-uu-dai-strc-gap-5-lan-mua-btc",
+    "image": "/thumbs/strategy-chi-2-ty-usd-mua-lai-co-phieu-uu-dai-strc-gap-5-lan-mua-btc.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Strategy chi 2,02 tỷ USD mua lại cổ phiếu ưu đãi STRC, gấp hơn 5 lần tiền mua Bitcoin trong quý 4",
+    "excerpt": "Từ 1/10 đến 6/12, Strategy dùng 2,02 tỷ USD mua lại cổ phiếu ưu đãi STRC nhưng chỉ chi 378,3 triệu USD mua BTC. Gánh nặng cổ tức và thị trường tín dụng co lại là lý do chính.",
+    "summary": ["Theo hồ sơ SEC, Strategy mua lại khoảng 20,5 triệu cổ phiếu STRC với 2,02 tỷ USD trong khi chỉ chi 378,3 triệu USD mua BTC", "Tuần đến 6/12: bán 4,37 triệu cổ phiếu MSTR thu 319,7 triệu USD, dùng 292,7 triệu USD mua lại cổ phiếu ưu đãi, chỉ 24,1 triệu USD (7,5%) mua BTC", "Strategy cho biết BTC phải giảm về khoảng 12.309 USD thì tài sản mới chỉ còn ngang tổng mệnh giá STRC cộng các khoản nợ ưu tiên hơn"],
+    "body": [
+      {
+        "p": [
+          "Strategy vẫn mua Bitcoin, nhưng phần lớn tiền đang đi vào chỗ khác. Theo phân tích hồ sơ nộp lên SEC của The Block, từ 1/10 đến 6/12, công ty đã chi 2,02 tỷ USD mua lại khoảng 20,5 triệu cổ phiếu ưu đãi vĩnh viễn lãi suất thả nổi Stretch (STRC). Cùng giai đoạn, số tiền dành cho BTC chỉ là 378,3 triệu USD, tức chưa bằng một phần năm.",
+          "Tuần gần nhất cho thấy rõ hơn. Trong 7 ngày đến 6/12, Strategy bán 4,37 triệu cổ phiếu phổ thông loại A (MSTR), thu 319,7 triệu USD. Trong đó 292,7 triệu USD được dùng mua lại cổ phiếu ưu đãi, còn khoản mua 500 BTC chỉ tốn 24,1 triệu USD, khoảng 7,5% tổng số tiền huy động. Ngay cả tháng 10, khi công ty bỏ qua việc mua BTC, họ vẫn chi 204,9 triệu USD mua lại cổ phiếu ưu đãi. Ngày 13/12 (giờ Mỹ), Michael Saylor đăng biểu đồ các lần mua BTC kèm dòng chữ \"Dots don't panic\" (Các chấm không hoảng loạn), kiểu bài thường xuất hiện một ngày trước khi công ty công bố đợt mua mới, gợi ý tuần mua thứ bảy liên tiếp.",
+          "Lý do nằm ở cổ tức. STRC được thiết kế để giao dịch quanh mệnh giá 100 USD, và Strategy điều chỉnh tỷ lệ cổ tức hằng tháng để giữ giá ở đó. Khi BTC giảm và thị trường tín dụng co lại, giá STRC bị kéo xuống: phiên 11/12 nó đóng cửa ở 91,96 USD, thấp hơn mệnh giá hơn 8%, đẩy tỷ suất cổ tức thực tế lên 13,05%. Hồi tháng 7, khi công bố kế hoạch mua lại, CEO Phong Le giải thích rằng mua lại cổ phiếu ưu đãi khi giá dưới mệnh giá 100 USD là cách giảm gánh nặng cổ tức tương lai với giá chiết khấu.",
+          "Saylor nói trong buổi trình bày trực tuyến với nhà đầu tư ngày 20/11 rằng công ty đang thu hẹp lượng STRC lưu hành về mức thị trường có thể hấp thụ với cổ tức 12%/năm, ước tính 5–7,5 tỷ USD. Hiện lượng lưu hành khoảng 7 tỷ USD, đã nằm trong khoảng này. Tính đến 6/12, hạn mức mua lại còn 600,6 triệu USD, đủ cho hơn hai tuần nếu giữ tốc độ tuần trước.",
+          "Strategy hiện giữ 853.000 BTC, tổng chi phí 64,32 tỷ USD, giá vốn bình quân 75.409 USD. Với giá khoảng 47.800 USD, lượng BTC này trị giá khoảng 40,8 tỷ USD, lỗ chưa thực hiện khoảng 23,5 tỷ USD. Để trấn an nhà đầu tư cổ phiếu ưu đãi, công ty công bố phân tích rằng BTC phải giảm khoảng 74%, về 12.309 USD, thì giá trị tài sản mới chỉ còn ngang tổng mệnh giá STRC cộng phần nghĩa vụ ưu tiên thanh toán cao hơn."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strategy", "MicroStrategy", "Cổ phiếu ưu đãi"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178521" }
+  },
+  {
     "slug": "blackrock-dua-xrpl-vao-sach-trang-blockchain-hop-dong-thong-minh",
     "image": "/thumbs/blackrock-dua-xrpl-vao-sach-trang-blockchain-hop-dong-thong-minh.jpg",
     "locale": "vi",
