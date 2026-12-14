@@ -120,6 +120,92 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // ── C35 (2026-12-15 06:55 KST) 신규 1건 · 3개국어 ─────────────────────────
+  // 원문: Cointelegraph "Etherscan discloses server breach linked to Microsoft vulnerabilities" (2026-12-14)
+  {
+    "slug": "etherscan-xac-nhan-xam-nhap-may-chu-lo-hong-microsoft",
+    "image": "/thumbs/etherscan-xac-nhan-xam-nhap-may-chu-lo-hong-microsoft.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Etherscan xác nhận máy chủ bị xâm nhập qua lỗ hổng Microsoft… cảnh báo nguy cơ lộ dữ liệu người dùng",
+    "excerpt": "Trình khám phá khối Ethereum cho biết một số máy chủ bị khai thác qua hai lỗ hổng NemesIIS và IIS2Bleed của Microsoft, đang vá lỗi, xoay vòng khóa bảo mật và điều tra xem dữ liệu ngoài chuỗi có bị truy cập hay không.",
+    "summary": [
+      "Etherscan ngày 14/12 xác nhận một số máy chủ bị xâm nhập liên quan đến hai lỗ hổng máy chủ web Microsoft: NemesIIS (CVE-2026-142748) và IIS2Bleed (CVE-2026-145705)",
+      "Dù giao dịch Ethereum công khai trên chuỗi, Etherscan lưu dữ liệu ngoài chuỗi như email, lịch sử tìm kiếm và nhật ký kỹ thuật — nếu lộ có thể giúp kẻ tấn công ghép danh tính với địa chỉ ví",
+      "Etherscan đang vá lỗi, thay khóa xác thực và cảnh báo người dùng đề phòng email lừa đảo; các trình khám phá liên kết gồm BscScan, PolygonScan và BaseScan vẫn hoạt động"
+    ],
+    "body": [
+      {
+        "p": [
+          "Etherscan, trình khám phá khối Ethereum phổ biến nhất hiện nay, ngày 14/12 thông báo một số máy chủ của hãng đã bị xâm nhập thông qua hai lỗ hổng bảo mật mới được phát hiện trên hạ tầng máy chủ web Microsoft. Sự cố liên quan đến NemesIIS (CVE-2026-142748), lỗ hổng cho phép thực thi mã từ xa không cần xác thực, và IIS2Bleed (CVE-2026-145705), có thể làm lộ dữ liệu cấu hình máy chủ cùng một số khóa mã hóa.",
+          "Microsoft đã phát hành bản vá cho cả hai lỗ hổng từ ngày 8/12, nhưng hãng an ninh mạng Huntress ghi nhận hơn 3.000 máy chủ đã bị khai thác kể từ ngày 9/12 để đánh cắp thông tin đăng nhập và cài mã độc. Etherscan chưa công bố số lượng máy chủ bị ảnh hưởng, chỉ cho biết đã bắt đầu vá hệ thống, xoay vòng khóa bảo mật và phát cảnh báo phòng ngừa email lừa đảo.",
+          "Theo chính sách quyền riêng tư của Etherscan, dù dữ liệu giao dịch trên Ethereum vốn công khai, nền tảng vẫn thu thập dữ liệu ngoài chuỗi gồm địa chỉ email, truy vấn tìm kiếm và nhật ký kỹ thuật. Nhà điều tra on-chain ZachXBT đặt câu hỏi liệu kẻ tấn công nhắm tới lừa đảo người dùng hay nhằm truy vết danh tính chủ ví. Etherscan cho biết cuộc điều tra phạm vi ảnh hưởng vẫn đang tiếp diễn, trong khi Etherscan, BscScan, PolygonScan và BaseScan đều đang vận hành bình thường."
+        ]
+      }
+    ],
+    "tags": ["Etherscan", "Bảo mật", "Ethereum"],
+    "coins": ["ETH"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities" }
+  },
+  {
+    "slug": "etherscan-server-breach-microsoft-vulnerabilities-ja",
+    "image": "/thumbs/etherscan-server-breach-microsoft-vulnerabilities-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Etherscan、Microsoft製サーバーの脆弱性突かれ侵害を公表…オフチェーン情報流出の有無を調査",
+    "excerpt": "Ethereumのブロックエクスプローラー大手Etherscanが、NemesIISとIIS2Bleedの2つの脆弱性に関連するサーバー侵害を発表。パッチ適用と認証キー刷新を進め、フィッシング警戒を呼びかけた。",
+    "summary": [
+      "Etherscanは12月14日、Microsoft製Webサーバーの2つの脆弱性「NemesIIS（CVE-2026-142748）」および「IIS2Bleed（CVE-2026-145705）」に関連し一部サーバーが侵害されたと公表",
+      "オンチェーン取引は公開情報である一方、Etherscanはメールアドレスや検索履歴、技術ログなどのオフチェーン情報を保有しており、ウォレットと身元の紐づけリスクが懸念される",
+      "パッチ適用と認証キーのローテーションを実施中で、フィッシング詐欺への注意喚起を発出。BscScan・PolygonScan・BaseScanを含め稼働自体は継続"
+    ],
+    "body": [
+      {
+        "p": [
+          "Ethereumの代表的なブロックエクスプローラーであるEtherscanは12月14日、MicrosoftのWebサーバー基盤に見つかった2つのセキュリティ脆弱性に関連し、一部サーバーが不正アクセスを受けたと明らかにした。対象は認証なしで遠隔コード実行を許すNemesIIS（CVE-2026-142748）と、サーバー設定情報や一部の暗号鍵が漏れる恐れのあるIIS2Bleed（CVE-2026-145705）。",
+          "Microsoftは12月8日に修正パッチを公開していたが、セキュリティ企業Huntressは12月9日以降に3,000台超のサーバーが認証情報の窃取やマルウェア展開の標的にされたと報告している。Etherscanは影響を受けたサーバー台数やユーザー情報の流出有無を明らかにしていないものの、パッチ適用と認証キーの刷新に着手し、フィッシングへの警戒を呼びかけた。",
+          "プライバシーポリシー上、Etherscanはメールアドレスや検索クエリ、技術ログなどのオフチェーンデータを収集している。オンチェーン調査官のZachXBT氏は、狙いがフィッシングかウォレット保有者の特定にあるのか疑問を呈した。現在も影響範囲の調査は続いており、Etherscanおよび関連のBscScan、PolygonScan、BaseScanは通常通り稼働している。"
+        ]
+      }
+    ],
+    "tags": ["Etherscan", "セキュリティ", "Ethereum"],
+    "coins": ["ETH"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities" }
+  },
+  {
+    "slug": "etherscan-server-breach-microsoft-vulnerabilities-zh-tw",
+    "image": "/thumbs/etherscan-server-breach-microsoft-vulnerabilities-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Etherscan 證實伺服器遭微軟漏洞入侵…正輪換金鑰並清查用戶資料是否外洩",
+    "excerpt": "以太坊區塊瀏覽器 Etherscan 披露部分伺服器受微軟 NemesIIS 與 IIS2Bleed 兩項漏洞波及，已著手修補、更新憑證並提醒用戶防範釣魚攻擊。",
+    "summary": [
+      "Etherscan 於 12 月 14 日證實，部分伺服器因微軟網頁伺服器兩項漏洞 NemesIIS（CVE-2026-142748）與 IIS2Bleed（CVE-2026-145705）遭到入侵",
+      "鏈上交易雖為公開，但 Etherscan 蒐集電子郵件、搜尋紀錄與技術日誌等鏈下資料，若外洩恐讓攻擊者將用戶身分與錢包地址關聯",
+      "官方已套用修補程式並輪換安全金鑰與憑證，同時發布釣魚警告；目前 Etherscan 與 BscScan、PolygonScan、BaseScan 皆維持運作"
+    ],
+    "body": [
+      {
+        "p": [
+          "以太坊主流區塊瀏覽器 Etherscan 於 12 月 14 日公告，公司基礎設施檢視發現部分伺服器遭到入侵，事件與微軟網頁伺服器架構近期揭露的兩項漏洞有關，分別為可未經驗證遠端執行惡意程式的 NemesIIS（CVE-2026-142748），以及可能外洩伺服器設定與部分加密金鑰的 IIS2Bleed（CVE-2026-145705）。",
+          "微軟已於 12 月 8 日釋出兩項漏洞的修補程式，但資安公司 Huntress 指出，自 12 月 9 日以來已有超過 3,000 台伺服器遭駭客利用來竊取憑證並植入惡意軟體。Etherscan 未公布受影響伺服器數量及用戶資料是否外洩，僅表示已展開修補與金鑰輪換，並提醒用戶防範釣魚郵件。",
+          "依隱私權政策，Etherscan 仍保存電子郵件、搜尋查詢與技術日誌等鏈下資料。鏈上調查員 ZachXBT 也質疑攻擊動機究竟是釣魚詐騙，還是試圖去匿名化鏈上用戶。Etherscan 表示影響範圍仍在調查中，目前旗下 BscScan、PolygonScan 與 BaseScan 均正常運作。"
+        ]
+      }
+    ],
+    "tags": ["Etherscan", "資安", "Ethereum"],
+    "coins": ["ETH"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities" }
+  },
   // ── C34 (2026-12-15 04:5x KST) 신규 2건 · 3개국어 ─────────────────────────
   // 원문: Decrypt "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed" (2026-12-14)
   //       Cointelegraph "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks" (2026-12-14)

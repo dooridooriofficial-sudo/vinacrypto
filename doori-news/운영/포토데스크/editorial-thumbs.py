@@ -74,6 +74,10 @@ OVERRIDES = {
     "xrp-ngoi-cung-jpmorgan-visa-imf-ban-soan-luat-g20": "OsLDe3Y4B_Q-2",     # G20 리플 특보(vi)
     "xrp-jpmorgan-visa-imf-to-g20-rule-table": "OsLDe3Y4B_Q-2",               # (ja)
     "xrp-yu-mogen-dachang-visa-imf-tong-zhuo-g20-guize": "OsLDe3Y4B_Q-2",     # (zh-tw)
+    # C35 (2026-12-15 06:55 KST): Etherscan MS IIS 서버 침해 3개 언어 = 보안 위협 아트 한 장
+    "etherscan-xac-nhan-xam-nhap-may-chu-lo-hong-microsoft": "ja-tax-2",
+    "etherscan-server-breach-microsoft-vulnerabilities-ja": "ja-tax-2",
+    "etherscan-server-breach-microsoft-vulnerabilities-zh-tw": "ja-tax-2",
     # C34 (2026-12-15): Trezor 고객정보 유출 3개 언어 = 사이버 위협 아트 한 장
     "trezor-lo-them-du-lieu-114133-khach-hang-don-tu-2021": "tyKBM7mp9a8-1",
     "trezor-customer-data-leak-114133-ja": "tyKBM7mp9a8-1",
