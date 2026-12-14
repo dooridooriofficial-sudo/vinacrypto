@@ -74,6 +74,14 @@ OVERRIDES = {
     "xrp-ngoi-cung-jpmorgan-visa-imf-ban-soan-luat-g20": "OsLDe3Y4B_Q-2",     # G20 리플 특보(vi)
     "xrp-jpmorgan-visa-imf-to-g20-rule-table": "OsLDe3Y4B_Q-2",               # (ja)
     "xrp-yu-mogen-dachang-visa-imf-tong-zhuo-g20-guize": "OsLDe3Y4B_Q-2",     # (zh-tw)
+    # C34 (2026-12-15): Trezor 고객정보 유출 3개 언어 = 사이버 위협 아트 한 장
+    "trezor-lo-them-du-lieu-114133-khach-hang-don-tu-2021": "tyKBM7mp9a8-1",
+    "trezor-customer-data-leak-114133-ja": "tyKBM7mp9a8-1",
+    "trezor-customer-data-leak-114133-zh-tw": "tyKBM7mp9a8-1",
+    # C34: BTC 되밀림·미중 회담 3개 언어 = 하락 아트 한 장
+    "bitcoin-duoi-47-000-usd-truoc-dam-phan-trump-xi-177-trieu-usd-bi-thanh-ly": "vi-sNZgkC8QBGI",
+    "bitcoin-46824-usd-trump-xi-talks-177m-liquidation-ja": "vi-sNZgkC8QBGI",
+    "bitcoin-46824-usd-trump-xi-talks-177m-liquidation-zh-tw": "vi-sNZgkC8QBGI",
     "blackrock-dua-xrpl-vao-sach-trang-blockchain-hop-dong-thong-minh": "ja-mm-1",
     "chi-so-lai-lo-bitcoin-sat-day-2022-lo-thuc-hien-ky-luc": "vi-sNZgkC8QBGI",
     "chi-so-so-hai-tham-lam-crypto-xuong-8-thap-hon-thoi-ftx": "2-korea-drain",

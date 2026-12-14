@@ -120,6 +120,192 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // ── C34 (2026-12-15 04:5x KST) 신규 2건 · 3개국어 ─────────────────────────
+  // 원문: Decrypt "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed" (2026-12-14)
+  //       Cointelegraph "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks" (2026-12-14)
+  {
+    "slug": "trezor-lo-them-du-lieu-114133-khach-hang-don-tu-2021",
+    "image": "/thumbs/trezor-lo-them-du-lieu-114133-khach-hang-don-tu-2021.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Trezor lộ thêm dữ liệu 114.133 khách hàng… đơn từ 2021 vẫn chưa được xóa",
+    "excerpt": "Hãng ví phần cứng Bitcoin công bố thêm hai bộ dữ liệu khách hàng bị rò rỉ qua đối tác vận chuyển Skladon, trong đó 103.964 đơn cũ từ 2021 lẽ ra phải được xóa hoặc ẩn danh.",
+    "summary": [
+      "Trezor ngày 14/12 cho biết thêm 114.133 khách hàng bị lộ thông tin cá nhân qua đối tác vận chuyển Skladon, nối tiếp vụ việc công bố hồi tháng 11",
+      "Hai bộ dữ liệu: 10.169 khách đặt hàng từ 8/11 đến 4/12, và 103.964 đơn cũ hơn, phần lớn từ năm 2021, mà chính sách của Trezor yêu cầu phải xóa hoặc ẩn danh",
+      "Thông tin bị lộ không gồm khóa riêng tư; Trezor đã rút thời gian Skladon lưu dữ liệu từ 90 ngày xuống 24 giờ sau khi giao hàng"
+    ],
+    "body": [
+      {
+        "p": [
+          "Trezor thông báo ngày 14/12 rằng thêm 114.133 khách hàng bị lộ thông tin cá nhân qua Skladon, đơn vị vận chuyển của hãng. Đây là phần mở rộng của vụ rò rỉ mà hãng ví phần cứng Bitcoin này công bố lần đầu vào tháng 11.",
+          "Skladon xác nhận hai lần lộ dữ liệu mới vào ngày 9/12 và 13/12. Thông tin gồm tên, số điện thoại, email, địa chỉ giao hàng và chi tiết đơn hàng. Một bộ thuộc về 10.169 khách đặt hàng giữa ngày 8/11 và 4/12; bộ còn lại là 103.964 đơn cũ hơn, phần lớn từ năm 2021, mà theo chính sách của Trezor đơn vị vận chuyển không còn được giữ ở dạng nhận diện được.",
+          "Trezor nói chính sách dữ liệu của hãng yêu cầu số dữ liệu này phải được xóa hoặc ẩn danh, và bày tỏ thất vọng vì đối tác không tuân thủ. Hãng cho biết đang thông báo cho những khách hàng mới được xác định trong ngày 14/12, và chưa đưa ra con số hợp nhất về số người bị ảnh hưởng sau tất cả các lần công bố.",
+          "Dữ liệu bị lộ không chứa khóa riêng tư để mở ví. Nhưng biết một người sống ở đâu và đã mua ví phần cứng tự nó đã là rủi ro, vì kẻ lừa đảo có thể dùng đúng thông tin đó để giả danh hãng. Trezor khẳng định hãng không bao giờ gọi điện hay yêu cầu bản sao lưu ví.",
+          "Trong năm nay, hãng đã xử lý vài sự cố tương tự. Tháng 8, vụ rò rỉ ở đối tác ShipMonk ban đầu được ghi nhận dưới 14.000 khách, sau đó tăng lên 80.689. Tháng 9, hệ thống email của hãng bị chiếm và tin cảnh báo giả đi ra từ chính hạ tầng liên lạc của Trezor. Tuần trước, ví Bitkey của Jack Dorsey cho biết khoảng 8.700 địa chỉ email khách bị lộ qua đơn vị theo dõi vận chuyển AfterShip.",
+          "Trezor đã rút thời gian Skladon được lưu thông tin khách từ 90 ngày xuống 24 giờ sau khi giao hàng. Cuộc điều tra của Skladon vẫn tiếp tục nên con số cuối cùng có thể còn thay đổi. Với người giữ BTC trong ví tự quản, phần cần kiểm tra là email, tin nhắn và thư giấy mạo danh hãng ví, không phải khóa riêng tư."
+        ]
+      }
+    ],
+    "tags": ["Trezor", "Bảo mật", "Ví phần cứng"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt", "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach" }
+  },
+  {
+    "slug": "bitcoin-duoi-47-000-usd-truoc-dam-phan-trump-xi-177-trieu-usd-bi-thanh-ly",
+    "image": "/thumbs/bitcoin-duoi-47-000-usd-truoc-dam-phan-trump-xi-177-trieu-usd-bi-thanh-ly.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Bitcoin dưới 47.000 USD trước đàm phán Trump–Xi… 177 triệu USD vị thế bị thanh lý",
+    "excerpt": "Bitcoin giảm 1,4% xuống 46.824 USD ngay sau khi chấm dứt chuỗi 9 tuần giảm, trong lúc chứng khoán Mỹ tăng và giới đầu tư chờ cuộc gặp Mỹ–Trung bên lề hội nghị G20.",
+    "summary": [
+      "Bitcoin giao dịch ở 46.824 USD lúc 4 giờ 33 phút chiều 14/12 (giờ UTC), giảm 1,4% trong 24 giờ, sau khi vừa kết thúc chuỗi 9 tuần giảm liên tiếp",
+      "Hơn 177 triệu USD vị thế đòn bẩy bị xóa trong 24 giờ, theo CoinGlass, ảnh hưởng hơn 67.500 nhà giao dịch; lệnh long chiếm gần 68% giá trị",
+      "Cuộc gặp Trump–Xi bên lề hội nghị G20 tại Florida dự kiến bàn việc gia hạn thỏa thuận thương mại hết hạn ngày 10/1/2027"
+    ],
+    "body": [
+      {
+        "p": [
+          "Bitcoin giảm 1,4% trong phiên 14/12, giao dịch ở 46.824 USD lúc 4 giờ 33 phút chiều giờ UTC theo CoinGecko, một ngày sau khi chấm dứt chuỗi 9 tuần giảm liên tiếp. Ether giảm 1,7% xuống 1.445 USD, XRP giảm 1,1% xuống 0,77 USD, BNB giảm 0,7% xuống 445 USD, Solana gần như đứng giá ở 57,54 USD. Vốn hóa toàn thị trường crypto ở khoảng 1,79 nghìn tỷ USD.",
+          "Trong 24 giờ, hơn 177 triệu USD vị thế đòn bẩy bị thanh lý với hơn 67.500 nhà giao dịch, theo CoinGlass. Phe đặt cược giá tăng chiếm gần 68% giá trị bị thanh lý, với khoảng 120 triệu USD là lệnh long so với 57,4 triệu USD lệnh short. Bitcoin dẫn đầu ở 82,8 triệu USD, Ether 25,5 triệu USD; khoản lớn nhất là một vị thế long BTC trị giá 12,8 triệu USD trên sàn Gate.",
+          "Phía sau đợt giảm là lịch sự kiện. Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình dự kiến gặp nhau vào thứ Ba bên lề hội nghị G20 ở Florida, bàn việc gia hạn thỏa thuận đình chiến thương mại sẽ hết hạn ngày 10/1/2027. Ông Trump nói hôm thứ Năm rằng Mỹ sẽ gia hạn, phía Bắc Kinh chưa xác nhận. Chứng khoán Mỹ cùng lúc tăng, với Nasdaq khoảng 0,7% và S&P 500 0,3% tính đến 4 giờ 01 phút chiều giờ UTC.",
+          "Dòng tiền qua các quỹ ETF vẫn trái chiều. Quỹ ETF Bitcoin spot tại Mỹ có hai phiên rút ròng liên tiếp nhưng cả tuần vẫn hút ròng 570,9 triệu USD, theo SoSoValue; quỹ ETF Ether spot ghi nhận tuần rút ròng thứ 11 liên tiếp với 21,8 triệu USD. Tuần trước, Fed đã nâng lãi suất điều hành thêm 25 điểm cơ bản, với lý do lạm phát còn cao, đưa mức lãi suất chính sách lên vùng 4,00–4,25%.",
+          "Trang Ha Nguyen, trưởng bộ phận nghiên cứu của nền tảng phân tích Birdeye, nói với Cointelegraph rằng nên chờ một tuần giằng co thay vì hồi phục rõ rệt: \"Bitcoin đã ổn định ở vùng 40.000 USD cao, nhưng tâm lý đã kẹt ở mức sợ hãi cực độ suốt một tháng và thị trường phản ứng với từng tiêu đề.\" Bà cũng cho rằng nếu dữ liệu lạm phát và chi tiêu tiêu dùng của Mỹ cho thấy giá vẫn nóng, khả năng Fed tăng lãi suất thêm một lần vào tháng 1 sẽ cao hơn.",
+          "Điều cần theo dõi trong tuần là kết quả cuộc gặp Mỹ–Trung và các số liệu lạm phát, chi tiêu của Mỹ. Với người đang dùng đòn bẩy, mức thanh lý 177 triệu USD cho thấy biên an toàn bị đẩy qua trong một phiên giảm 1,4%, nên khoảng cách tới giá thanh lý quan trọng hơn dự đoán hướng đi."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Thanh lý", "Đàm phán thương mại"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains" }
+  },
+  {
+    "slug": "trezor-customer-data-leak-114133-ja",
+    "image": "/thumbs/trezor-customer-data-leak-114133-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Trezor、運送委託先経由で新たに11万4,133人分の顧客情報が流出…2021年の注文データも",
+    "excerpt": "ビットコイン用ハードウェアウォレットのTrezorは、運送委託先Skladon経由で新たに11万4,133人分の顧客情報が流出したと発表した。2021年以降の10万3,964件の注文データは、本来削除・匿名化されているはずだった。",
+    "summary": [
+      "Trezorは12月14日、運送委託先Skladon経由で新たに11万4,133人分の顧客情報が流出したと発表。11月に初めて公表した事案の拡大にあたる",
+      "2つのデータセットの内訳は、11月8日から12月4日までの注文1万169人分と、大半が2021年の古い注文10万3,964件。後者はTrezorのポリシー上、識別できる形で保管してはならないものだった",
+      "流出情報に秘密鍵は含まれない。TrezorはSkladonが顧客情報を保管できる期間を配送後90日から24時間に短縮した"
+    ],
+    "body": [
+      {
+        "p": [
+          "Trezorは12月14日、運送委託先のSkladon経由で新たに11万4,133人分の顧客情報が流出したと発表した。ビットコイン用ハードウェアウォレットを手がける同社が11月に初めて公表した漏えい事案の拡大にあたる。",
+          "Skladonは12月9日と13日に新たな漏えいを確認した。流出したのは氏名、電話番号、メールアドレス、配送先住所、注文内容。1万169人分は11月8日から12月4日までの注文で、10万3,964件はそれより古い注文、大半が2021年のものだった。Trezorのポリシーでは、これらは識別できる形で保管してはならないデータにあたる。",
+          "Trezorは自社のデータポリシーがこのデータの削除または匿名化を求めていたと説明し、委託先が従わなかったことに失望を表明した。新たに判明した該当顧客への通知は14日に行い、これまでの公表分を合わせた実人数は明らかにしていない。",
+          "流出した情報に、ウォレットを開くための秘密鍵は含まれていない。それでも、どこに住み、ハードウェアウォレットを買ったという事実は、なりすましに使える情報になる。Trezorは「当社が電話をかけたり、ウォレットのバックアップを尋ねたりすることはない」としている。",
+          "同社は今年、同種の事案を繰り返している。8月のShipMonkの漏えいは当初1万4,000人未満とされたが、後に8万689人に増えた。9月にはメール配信システムが侵害され、正規の連絡経路から偽の警告が送られた。先週は、Jack Dorsey氏が支援するBitkeyが、配送追跡サービスAfterShip経由で約8,700件のメールアドレスが流出したと公表した。",
+          "TrezorはSkladonが顧客情報を保管できる期間を、配送後90日から24時間に短縮した。Skladonの調査は続いており、最終的な件数は変わりうる。自分でBTCを管理する利用者にとって確認すべきは、ウォレット会社を装ったメールや郵便であり、秘密鍵ではない。"
+        ]
+      }
+    ],
+    "tags": ["Trezor", "セキュリティ", "ハードウェアウォレット"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt", "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach" }
+  },
+  {
+    "slug": "bitcoin-46824-usd-trump-xi-talks-177m-liquidation-ja",
+    "image": "/thumbs/bitcoin-46824-usd-trump-xi-talks-177m-liquidation-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "ビットコイン4万6,824ドルへ下落、米中協議を前に…1億7,700万ドル相当が清算",
+    "excerpt": "ビットコインは12月14日、24時間で1.4%下落して4万6,824ドル。9週連続下落を止めた直後だった。24時間の清算額は1億7,700万ドルを超え、15日の米中首脳会談を前に市場は様子見に戻っている。",
+    "summary": [
+      "ビットコインは12月14日午後4時33分（UTC）時点で4万6,824ドル、24時間で1.4%下落。9週連続下落を終えた翌日だった",
+      "24時間の清算額は1億7,700万ドル超、影響を受けた取引者は6万7,500人超（CoinGlass）。買い方の損失が全体の約68%を占めた",
+      "15日にフロリダのG20首脳会議の場で予定されるトランプ・習会談では、2027年1月10日に期限を迎える貿易停戦の延長が議題になる見込み"
+    ],
+    "body": [
+      {
+        "p": [
+          "ビットコインは12月14日の取引で1.4%下落し、午後4時33分（UTC）時点で4万6,824ドル（CoinGecko）。9週連続の下落を終えた翌日の動きだった。イーサは1.7%安の1,445ドル、XRPは1.1%安の0.77ドル、BNBは0.7%安の445ドル、ソラナは57.54ドルでほぼ横ばい。暗号資産の時価総額合計は約1兆7,900億ドル。",
+          "24時間で1億7,700万ドル超のレバレッジ建玉が清算され、6万7,500人超の取引者が影響を受けた（CoinGlass）。値上がりに賭けた買い方が清算額の約68%を占め、ロングが約1億2,000万ドル、ショートが5,740万ドルだった。通貨別ではビットコインが8,280万ドルで最も多く、イーサが2,550万ドル。単体で最大はGateでのビットコインのロング1,280万ドル。",
+          "背景にあるのはイベント日程だ。トランプ米大統領と習近平・中国国家主席は15日、フロリダで開かれるG20首脳会議の場で会談する予定で、2027年1月10日に期限を迎える貿易停戦の延長を話し合う見通し。トランプ氏は先週木曜、米国が延長すると述べたが、中国側はまだ確認していない。同じ時間帯の米株は上昇し、ナスダックは約0.7%、S&P500は0.3%高（午後4時1分UTC時点）。",
+          "ETFへの資金流入は方向が定まらない。米国のビットコイン現物ETFは2日連続の流出のあと、週間では5億7,090万ドルの純流入だった（SoSoValue）。イーサ現物ETFは2,180万ドルの純流出で、11週連続の流出となる。前週、FRBはインフレが高い状態にあるとして政策金利を0.25%ポイント引き上げ、4.00〜4.25%とした。",
+          "Birdeyeの調査責任者、Trang Ha Nguyen氏はCointelegraphに対し、はっきりした回復ではなく「神経質なもみ合いの一週間」になると話した。「ビットコインは4万ドル台後半で落ち着いたが、センチメントは一カ月にわたり極度の恐怖に固定され、市場は見出しのたびに反応している」。同氏は、米国のインフレと個人消費のデータが価格の強さを示せば、1月の追加利上げの可能性が高まるとも述べた。",
+          "今週見るべきは米中会談の結果と、米国のインフレ・消費関連の統計だ。レバレッジを使っている場合、1.4%の下落で1億7,700万ドルが清算されたことは、値動きの予想以上に清算価格までの距離が重要になることを示している。"
+        ]
+      }
+    ],
+    "tags": ["ビットコイン", "清算", "米中協議"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains" }
+  },
+  {
+    "slug": "trezor-customer-data-leak-114133-zh-tw",
+    "image": "/thumbs/trezor-customer-data-leak-114133-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Trezor 再公布 11 萬 4,133 名客戶資料外洩…2021 年訂單仍未刪除",
+    "excerpt": "比特幣硬體錢包廠商 Trezor 表示，透過物流夥伴 Skladon 又有 11 萬 4,133 名客戶的個人資料外洩。其中 10 萬 3,964 筆是 2021 年的舊訂單，依公司政策早該刪除或匿名化。",
+    "summary": [
+      "Trezor 於 12 月 14 日表示，透過物流夥伴 Skladon 又有 11 萬 4,133 名客戶的個人資料外洩，是 11 月首次公布事件的擴大",
+      "兩批資料分別為 11 月 8 日至 12 月 4 日的 1 萬 169 名客戶，以及 10 萬 3,964 筆較舊訂單、多數為 2021 年，依 Trezor 政策不應以可辨識形式保存",
+      "外洩資料不含私鑰；Trezor 已把 Skladon 保存客戶資料的期限從出貨後 90 天縮短為 24 小時"
+    ],
+    "body": [
+      {
+        "p": [
+          "Trezor 於 12 月 14 日表示，透過物流夥伴 Skladon 又有 11 萬 4,133 名客戶的個人資料外洩。這是這家比特幣硬體錢包廠商 11 月首次公布外洩事件後的擴大。",
+          "Skladon 在 12 月 9 日與 13 日確認了兩批新的外洩。外洩內容包括姓名、電話號碼、電子郵件、收件地址與訂單明細。其中一批是 11 月 8 日至 12 月 4 日下單的 1 萬 169 名客戶，另一批是 10 萬 3,964 筆更早的訂單，多數可追溯至 2021 年，依 Trezor 政策，物流商不應再以可辨識的形式保存。",
+          "Trezor 表示公司資料政策要求這些資料必須刪除或匿名化，並對夥伴未遵守表達失望。公司稱 14 日已通知新確認的受影響客戶，但未提供歷次公告合計的實際受影響人數。",
+          "外洩資料不包含開啟錢包所需的私鑰。不過，知道一個人住在哪裡、買過硬體錢包，本身就是可被利用的風險，詐騙者可拿這些資訊假冒廠商。Trezor 強調，公司不會打電話給客戶，也不會詢問錢包備份。",
+          "今年該公司已多次處理類似事件。8 月 ShipMonk 的外洩最初記錄不到 1 萬 4,000 名客戶，後來增至 8 萬 689 人。9 月公司的電子郵件系統遭入侵，假的安全通知從 Trezor 自己的聯絡管道發出。上週，Jack Dorsey 支持的 Bitkey 表示約 8,700 個客戶電子郵件透過物流追蹤服務 AfterShip 外洩。",
+          "Trezor 已把 Skladon 保存客戶資料的期限，從出貨後 90 天縮短到 24 小時。Skladon 的調查仍在進行，最終數字可能再變動。對自行保管 BTC 的人來說，要檢查的是冒充錢包廠商的郵件、訊息與實體信件，而不是私鑰。"
+        ]
+      }
+    ],
+    "tags": ["Trezor", "資安", "硬體錢包"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt", "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach" }
+  },
+  {
+    "slug": "bitcoin-46824-usd-trump-xi-talks-177m-liquidation-zh-tw",
+    "image": "/thumbs/bitcoin-46824-usd-trump-xi-talks-177m-liquidation-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "比特幣回落至 46,824 美元、川習會前觀望…24 小時清算 1.77 億美元",
+    "excerpt": "比特幣 12 月 14 日下跌 1.4%，報 46,824 美元，才剛結束連續 9 週下跌。24 小時內槓桿部位清算超過 1.77 億美元，市場在 15 日川習會前轉為觀望。",
+    "summary": [
+      "比特幣 12 月 14 日 UTC 下午 4 時 33 分報 46,824 美元，24 小時下跌 1.4%，就在結束連續 9 週下跌的隔天",
+      "24 小時清算金額超過 1.77 億美元，逾 6.75 萬名交易者受影響（CoinGlass），多方占清算金額近 68%",
+      "15 日在佛州 G20 峰會場邊舉行的川習會，預計討論 2027 年 1 月 10 日到期的貿易休戰延長"
+    ],
+    "body": [
+      {
+        "p": [
+          "比特幣 12 月 14 日下跌 1.4%，UTC 下午 4 時 33 分報 46,824 美元（CoinGecko），就在結束連續 9 週下跌的隔天。以太幣跌 1.7% 至 1,445 美元，XRP 跌 1.1% 至 0.77 美元，BNB 跌 0.7% 至 445 美元，Solana 幾乎持平於 57.54 美元。整體加密貨幣市值約 1.79 兆美元。",
+          "24 小時內有超過 1.77 億美元的槓桿部位被清算，逾 6.75 萬名交易者受影響（CoinGlass）。押注上漲的多方占清算金額近 68%，多單約 1.2 億美元，空單 5,740 萬美元。幣別上比特幣最多，達 8,280 萬美元，以太幣 2,550 萬美元；單筆最大是 Gate 上一筆 1,280 萬美元的比特幣多單。",
+          "背後是事件時程。美國總統川普與中國國家主席習近平預計 15 日在佛州舉行的 G20 峰會場邊會面，討論延長 2027 年 1 月 10 日到期的貿易休戰。川普上週四表示美國會延長，北京方面尚未確認。同一時間美股走高，那斯達克漲約 0.7%，標普 500 漲 0.3%（UTC 下午 4 時 1 分）。",
+          "ETF 資金流向仍分歧。美國比特幣現貨 ETF 連續兩個交易日淨流出，但整週仍淨流入 5.709 億美元（SoSoValue）；以太幣現貨 ETF 淨流出 2,180 萬美元，為連續第 11 週淨流出。前一週，Fed 以通膨仍高為由升息 0.25 個百分點，利率區間來到 4.00% 至 4.25%。",
+          "Birdeye 研究主管 Trang Ha Nguyen 對 Cointelegraph 表示，本週較可能是「震盪、緊張的一週」，而非明確復甦：「比特幣在高 4 萬美元區間站穩，但市場情緒一個月來都停在極度恐懼，任何頭條都會引發反應。」她也指出，若美國通膨與消費支出數據顯示價格仍偏熱，1 月再升息的機率會上升。",
+          "本週要觀察的是川習會結果與美國通膨、消費數據。對使用槓桿的人來說，1.4% 的跌幅就造成 1.77 億美元清算，代表清算價距離比預測方向更值得先算清楚。"
+        ]
+      }
+    ],
+    "tags": ["比特幣", "清算", "美中會談"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains" }
+  },
   {
     "slug": "bnb-chain-cong-bo-thiet-ke-quyen-rieng-tu-cap-l1",
     "image": "/thumbs/bnb-chain-cong-bo-thiet-ke-quyen-rieng-tu-cap-l1.jpg",
