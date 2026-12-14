@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { isLocale } from "@/lib/regions";
+import { TEXT, isLocale } from "@/lib/regions";
 import { ARTICLES, DESKS, NEWS_TEXT, articlesFor, findArticle, formatDate } from "@/lib/news";
 import { CONTENT } from "@/lib/content";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_LOGO, SITE_NAME, SITE_URL } from "@/lib/site";
 import NewsCard from "@/components/NewsCard";
 import AdSlot from "@/components/AdSlot";
 
@@ -28,6 +28,60 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+// 기사 구조화 데이터 (schema.org NewsArticle + BreadcrumbList).
+// 검색엔진·AI 검색이 제목·발행일·발행사·썸네일을 읽는 곳이라, 본문과 같은 값만 넣는다(없는 값은 만들지 않는다).
+type Ld = Record<string, unknown>;
+
+function articleJsonLd(
+  locale: "/vi" | "/ja" | "/zh-tw" | string,
+  a: ReturnType<typeof findArticle>,
+  deskName: string,
+  section: string,
+  homeName: string,
+): Ld[] {
+  if (!a) return [];
+  const url = `${SITE_URL}/${locale}/news/${a.slug}`;
+  const listUrl = `${SITE_URL}/${locale}/news`;
+  const kindUrl = `${SITE_URL}/${locale}/news?kind=${a.kind}`;
+  // 발행 시각은 날짜만 기록되므로 베트남 시간 자정으로 둔다 (sitemap 과 같은 기준)
+  const published = `${a.date}T00:00:00+07:00`;
+  const publisher = {
+    "@type": "Organization",
+    name: SITE_NAME,
+    url: SITE_URL,
+    logo: { "@type": "ImageObject", url: `${SITE_URL}${SITE_LOGO}`, width: 512, height: 512 },
+  };
+  const news: Ld = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    url,
+    headline: a.title,
+    description: a.excerpt,
+    ...(a.image ? { image: [`${SITE_URL}${a.image}`] } : {}),
+    datePublished: published,
+    dateModified: published,
+    inLanguage: TEXT[a.locale].htmlLang,
+    articleSection: section,
+    author: { "@type": "Organization", name: deskName },
+    publisher,
+    isAccessibleForFree: true,
+    ...(a.tags?.length || a.coins?.length
+      ? { keywords: [...(a.tags ?? []), ...(a.coins ?? [])].join(", ") }
+      : {}),
+  };
+  const crumbs: Ld = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: homeName, item: listUrl },
+      { "@type": "ListItem", position: 2, name: section, item: kindUrl },
+      { "@type": "ListItem", position: 3, name: a.title, item: url },
+    ],
+  };
+  return [news, crumbs];
+}
+
 export default async function ArticlePage({ params }: Props) {
   const { locale, slug } = await params;
   if (!isLocale(locale)) notFound();
@@ -35,9 +89,18 @@ export default async function ArticlePage({ params }: Props) {
   if (!a) notFound();
   const n = NEWS_TEXT[locale];
   const others = articlesFor(locale).filter((x) => x.slug !== slug).slice(0, 3);
+  const ld = articleJsonLd(locale, a, a.author ? DESKS[a.author].name : n.byline, n.kinds[a.kind], CONTENT[locale].home);
 
   return (
     <main className="shell page">
+      {ld.map((obj, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          // 값은 전부 lib/news.ts 에서 오며, "<" 만 막아 두면 스크립트가 끊기지 않는다.
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(obj).replace(/</g, "\\u003c") }}
+        />
+      ))}
       <div className="crumbs">
         <Link href={`/${locale}/news`}>{CONTENT[locale].home}</Link> › <Link href={`/${locale}/news?kind=${a.kind}`}>{n.kinds[a.kind]}</Link>
       </div>
