@@ -46,7 +46,7 @@ export default function HqPage() {
     <main style={{ background: "#0b0b0b", color: "#fff", minHeight: "100vh", padding: "26px 20px 60px", fontFamily: "system-ui, -apple-system, 'Malgun Gothic', sans-serif" }}>
       <div style={{ maxWidth: 1180, margin: "0 auto" }}>
         <p style={{ color: "#ff5a5f", fontWeight: 800, letterSpacing: ".12em", fontSize: 13, margin: "0 0 6px" }}>DOORINEWS · ADMIN</p>
-        <h1 style={{ fontSize: 30, margin: "0 0 8px", lineHeight: 1.2 }}>통합 관리 허브</h1>
+        <h1 style={{ fontSize: 30, margin: "0 0 8px", lineHeight: 1.2, color: "#fff" }}>통합 관리 허브</h1>
         <p style={{ color: "#9a9a9a", margin: "0 0 26px", fontSize: 15 }}>
           독자 메뉴에는 없는 페이지입니다. 검색 노출은 <b>noindex·nofollow</b> 로 막아 두었습니다. 링크는 모두 새 탭에서 열립니다.
         </p>
@@ -57,7 +57,7 @@ export default function HqPage() {
             <section key={c.locale} style={card}>
               <div style={{ display: "flex", alignItems: "baseline", gap: 10, marginBottom: 4 }}>
                 <span style={{ fontSize: 26, lineHeight: 1 }}>{c.flag}</span>
-                <h2 style={{ fontSize: 22, margin: 0 }}>{c.name}</h2>
+                <h2 style={{ fontSize: 22, margin: 0, color: "#fff" }}>{c.name}</h2>
                 <span style={{ color: "#7d7d7d", fontSize: 13 }}>/{c.locale}/ · 기사 {c.total}편</span>
               </div>
               <p style={{ color: "#8a8a8a", fontSize: 13, margin: "0 0 14px" }}>{c.note}</p>
@@ -73,7 +73,7 @@ export default function HqPage() {
         </div>
 
         {/* 같은 사건 3개국어 비교 */}
-        <h2 style={{ fontSize: 20, margin: "0 0 10px", borderTop: "1px solid #2a2a2a", paddingTop: 20 }}>같은 사건 · 3개국어 비교</h2>
+        <h2 style={{ fontSize: 20, margin: "0 0 10px", borderTop: "1px solid #2a2a2a", paddingTop: 20, color: "#fff" }}>같은 사건 · 3개국어 비교</h2>
         <p style={{ color: "#8a8a8a", fontSize: 14, margin: "0 0 12px" }}>G20 리플 특보 — 나라 말 제목·썸네일·본문이 한 번에 열립니다.</p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 10, marginBottom: 32 }}>
           {STORY.map((s) => (
@@ -91,11 +91,11 @@ export default function HqPage() {
         </div>
 
         {/* 나라별 최근 발행 기사 */}
-        <h2 style={{ fontSize: 20, margin: "0 0 10px", borderTop: "1px solid #2a2a2a", paddingTop: 20 }}>최근 발행 기사</h2>
+        <h2 style={{ fontSize: 20, margin: "0 0 10px", borderTop: "1px solid #2a2a2a", paddingTop: 20, color: "#fff" }}>최근 발행 기사</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: 14 }}>
           {news.map((c) => (
             <section key={c.locale} style={card}>
-              <h3 style={{ fontSize: 17, margin: "0 0 12px" }}>{c.flag} {c.name}</h3>
+              <h3 style={{ fontSize: 17, margin: "0 0 12px", color: "#fff" }}>{c.flag} {c.name}</h3>
               <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 10 }}>
                 {c.items.map((a) => (
                   <li key={a.slug} style={{ borderTop: "1px solid #232323", paddingTop: 9 }}>
