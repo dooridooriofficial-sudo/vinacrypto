@@ -21,6 +21,11 @@ export type Article = {
   tier?: "main" | "sub"; // 비우면 자동: 다루는 코인(MAIN_COINS)이 coins 에 있으면 메인, 아니면 서브
   source?: { name: string; url: string }; // 뉴스 기사의 원문 출처
   image?: string; // 썸네일 (16:9). public/thumbs/<slug>.jpg 에 넣고 "/thumbs/<slug>.jpg" 로 적는다. 만드는 법은 운영/썸네일가이드.md
+  // ── v2(2026-12-14) 추가 필드 ────────────────────────────────────────────
+  opinion?: string[]; // 기사 끝 "도리아크 시각" 상자 — 편집 의견이라 사실 보도와 분리해 표시한다
+  figure?: { src: string; caption: string }; // 본문 중간에 넣는 자체 제작 그래픽
+  video?: { id: string; title: string }; // 기사 하단 도리아크 영상 (유튜브 id)
+  sourceCredit?: { name: string; url: string }; // 화면 아래 작게 남기는 참고 출처 (원문 복사 없이 인용한 경우)
 };
 
 // 메인 기사 = 도리 뉴스가 다루는 코인 기사 (발행인 2026-12-06). 나머지 일반 기사는 서브.
@@ -115,6 +120,232 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // ── v2 시범 기사 1호 (2026-12-14) ─────────────────────────────────────────
+  // 원문(Times Tabloid, 2026-12-14)을 그대로 옮기지 않고, 팩트만 확인해 다시 쓴 기사입니다.
+  // 도리님 영상의 시각(양자 금융 대비·기관 테이블 합류·XRP·XLM 동반 부각)은 "도리아크 시각" 상자에 따로 분리했습니다.
+  {
+    slug: "xrp-ngoi-cung-jpmorgan-visa-imf-ban-soan-luat-g20",
+    image: "/thumbs/g20-xrp-miami.jpg",
+    locale: "vi",
+    date: "2026-12-14",
+    kind: "news",
+    breaking: true,
+    title: "XRP ngồi cùng JPMorgan, Visa và IMF ở bàn soạn luật G20 — điểm đáng chú ý nằm ở phần “chống lượng tử”",
+    excerpt:
+      "Báo cáo của G20 Digital Assets Task Force công bố trước thềm hội nghị ở Miami có tên Ripple trong danh sách người đóng góp, cạnh JPMorganChase, Visa, Swift và IMF. Nhưng khuyến nghị về hạ tầng “sẵn sàng cho máy tính lượng tử” mới là phần đáng đọc kỹ.",
+    summary: [
+      "G20 Digital Assets Task Force công bố báo cáo phối hợp với Atlantic Council, IIF và Phòng Thương mại Mỹ, trước thềm Hội nghị thượng đỉnh G20 tại Miami",
+      "Danh sách người đóng góp gồm JPMorganChase, Goldman Sachs, BNY, Swift, Visa, Mastercard, Santander, Euroclear, IMF — và Ripple, với hai nhân sự được ghi tên",
+      "Khuyến nghị chính: đánh giá mức sẵn sàng của mật mã hậu lượng tử cho hệ thống tài chính, và công nhận lẫn nhau quy tắc stablecoin (GENIUS Act, MiCA). Đây là khuyến nghị, chưa phải luật",
+    ],
+    body: [
+      {
+        h: "Chuyện gì đã xảy ra",
+        p: [
+          "Hội nghị thượng đỉnh G20 năm 2026 nhóm họp tại Miami. Vài ngày trước khi hội nghị khai mạc, G20 Digital Assets Task Force công bố báo cáo thực hiện cùng Atlantic Council, Institute of International Finance (IIF) và Phòng Thương mại Mỹ.",
+          "Tài khoản Archie (@Archie_XRPL) đăng danh sách người đóng góp lên X ngày 13/12. Trong danh sách có JPMorganChase, Goldman Sachs, BNY, Swift, Visa, Mastercard, Santander, Euroclear và IMF. Ripple cũng ở đó, với hai nhân sự là Sam Dreiman và Tatiana Manga được ghi tên trong phần cảm ơn.",
+          "Điểm đáng chú ý không phải việc một công ty crypto được nhắc tên. Điểm đáng chú ý là đây là danh sách người soạn khuyến nghị chính sách cho G20, không phải danh sách nhà tài trợ hay khách mời dự khán.",
+        ],
+      },
+      {
+        h: "Khuyến nghị: hạ tầng tài chính phải sẵn sàng cho máy tính lượng tử",
+        p: [
+          "Khuyến nghị được nhắc nhiều nhất là đưa các tuyến thanh toán xuyên biên giới lên trạng thái sẵn sàng với máy tính lượng tử. Báo cáo kêu gọi đánh giá mức độ sẵn sàng của mật mã hậu lượng tử (post-quantum cryptography) trong các hệ thống tài chính then chốt.",
+          "Báo cáo cũng đề cập việc công nhận lẫn nhau giữa các bộ quy tắc stablecoin, dựa trên những khuôn khổ như GENIUS Act của Mỹ và MiCA của EU. Nếu đi vào thực thi, một stablecoin đáp chuẩn ở thị trường này sẽ dễ được chấp nhận ở thị trường kia hơn — thay vì mỗi nơi kiểm tra lại từ đầu.",
+          "Cần nói rõ: đây là văn bản khuyến nghị. Nó không tạo ra nghĩa vụ pháp lý cho bất kỳ quốc gia nào.",
+        ],
+      },
+      {
+        h: "Vì sao XRP và XLM thường xuất hiện cùng một chỗ",
+        p: [
+          "Trong các tài liệu được cộng đồng chia sẻ lại, tên Stellar (XLM) và Hedera (HBAR) cũng xuất hiện bên cạnh Ripple. Cả ba đều là mạng ghi sổ (ledger) hướng tới thanh toán, vận hành bằng một bộ xác thực viên do tổ chức hoặc đối tác tin cậy chỉ định — khác với mạng mở, nơi bất kỳ ai có thiết bị cũng có thể tham gia xác thực.",
+          "Cấu trúc đó giải thích vì sao nhóm này hay đi cùng nhau trong các rổ chỉ số. Khi câu hỏi là “hệ thống này đã sẵn sàng cho lượng tử chưa”, một mạng có danh sách xác thực viên hữu hạn thường dễ trả lời hơn: chỉ cần nâng cấp giao thức cho một nhóm đã biết, thay vì thuyết phục toàn bộ một mạng mở.",
+          "Đây là mô tả về cơ chế, không phải đánh giá mạng nào an toàn hơn mạng nào.",
+        ],
+      },
+      {
+        h: "CEO Ripple có tên trong chương trình nghị sự",
+        p: [
+          "Một tài liệu chương trình khác được chia sẻ trên X ghi Brad Garlinghouse, CEO Ripple, là diễn giả và đối tác của hội nghị, kèm một phiên kín tên “Tokenized Nations” do Ripple đồng tổ chức, bàn về hạ tầng của hệ thống tài chính kế tiếp.",
+          "Thông tin này đến từ tài liệu do cộng đồng đăng lại, chưa có xác nhận đầy đủ từ ban tổ chức hội nghị. Vì vậy nên đọc nó như một dấu hiệu, không phải sự thật đã được xác nhận.",
+        ],
+      },
+      {
+        h: "Điều cần giữ lại",
+        p: [
+          "Báo cáo khuyến nghị không phải luật. Một cái tên nằm trong danh sách người đóng góp cũng không tạo ra dòng tiền mới, và giá không đổi chỉ vì một danh sách được công bố.",
+          "Phần đáng theo dõi là bước tiếp theo: Mỹ giữ vai trò chủ tịch G20 trong phần cuối nhiệm kỳ, Anh tiếp quản vào năm 2027. Nếu những khuyến nghị này đi vào văn bản chính thức, lúc đó mới có thứ để đối chiếu và đo lường.",
+        ],
+      },
+    ],
+    opinion: [
+      "Trong video ngày 14/12, DooriArk gọi đây là tin mang tính cấu trúc, không phải tin giá. Lập luận quen thuộc: khi hạ tầng tài chính toàn cầu chuyển sang mật mã hậu lượng tử, mạng nào có bộ xác thực do tổ chức vận hành và có lộ trình nâng cấp rõ ràng sẽ vào bàn trước. Đó cũng là lý do XRP và XLM thường được nhắc cùng nhau.",
+      "Kênh cũng nhắc lại một con số đáng chú ý: 8 trong 10 coin thuộc danh mục theo dõi đã nằm trong rổ Coinbase 50 Index dùng cho sản phẩm ETP tại châu Âu; BNB và TRON là hai coin còn ngoài rổ. Với cách nhìn đó, câu chuyện G20 không còn là câu chuyện riêng của Ripple.",
+      "Đây là góc nhìn của kênh, không phải khuyến nghị mua hay bán. Báo cáo chưa thành luật, và giá vẫn do thị trường quyết định.",
+    ],
+    figure: {
+      src: "/thumbs/g20-xrp-quantum-road.jpg",
+      caption: "Đồ họa DooriNews: từ báo cáo của G20 Digital Assets Task Force đến hai khuyến nghị được chú ý nhất — đánh giá mật mã hậu lượng tử và công nhận lẫn nhau quy tắc stablecoin.",
+    },
+    video: { id: "zXGwUkCETTM", title: "XRP의 신분 상승 / 글로벌 금융자산이 된다?" },
+    tags: ["G20", "XRP", "XLM", "Ripple", "IMF", "chống lượng tử", "stablecoin"],
+    coins: ["XRP", "XLM", "HBAR"],
+    author: "market",
+    source: { name: "Times Tabloid", url: "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/" },
+    sourceCredit: {
+      name: "Times Tabloid — “Ripple (XRP) Joins Payment Giants At G20 Leaders Summit. Here’s why” (Solomon Odunayo, 14/12/2026)",
+      url: "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/",
+    },
+  },
+
+  {
+    slug: "xrp-jpmorgan-visa-imf-to-g20-rule-table",
+    image: "/thumbs/g20-xrp-miami-ja.jpg",
+    locale: "ja",
+    date: "2026-12-14",
+    kind: "news",
+    breaking: true,
+    title: "XRPがJPモルガン、Visa、IMFと同じテーブルに — G20ルール策定で本当に読むべきは「量子対策」の部分",
+    excerpt:
+      "マイアミのG20首脳会議を前に公表された G20 Digital Assets Task Force の報告書に、Ripple の名前が JPモルガン、Visa、Swift、IMF と並んで入っていました。ただし読みどころは、国家間決済網を「量子計算機に備える」よう求めた勧告のほうです。",
+    summary: [
+      "G20 Digital Assets Task Force が Atlantic Council、IIF、米国商工会議所と共同で報告書を公表（マイアミ首脳会議の直前）",
+      "寄稿者リストには JPモルガン、ゴールドマン・サックス、BNY、Swift、Visa、マスターカード、サンタンデール、Euroclear、IMF、そして Ripple（Sam Dreiman、Tatiana Manga の2名が名前入り）",
+      "主な勧告は「ポスト量子暗号への準備状況の評価」と「ステーブルコイン規則の相互承認（GENIUS Act・MiCA）」。勧告であって法律ではない",
+    ],
+    body: [
+      {
+        h: "何が起きたか",
+        p: [
+          "2026年のG20首脳会議はマイアミで開かれます。開幕の数日前、G20 Digital Assets Task Force が Atlantic Council、Institute of International Finance（IIF）、米国商工会議所と共同で報告書を公表しました。",
+          "X アカウント Archie（@Archie_XRPL）は12月13日、寄稿者リストを投稿しました。名を連ねたのは JPモルガン・チェース、ゴールドマン・サックス、BNY、Swift、Visa、マスターカード、サンタンデール、Euroclear、IMF。そこに Ripple も入り、Sam Dreiman と Tatiana Manga の2名が謝辞に明記されています。",
+          "重要なのは「暗号資産企業が名前を出した」ことではありません。これが G20 への政策勧告を書いた人たちのリストであって、スポンサーや聴衆のリストではない、という点です。",
+        ],
+      },
+      {
+        h: "勧告：金融インフラを量子計算機に備えさせる",
+        p: [
+          "最も注目されたのは、クロスボーダー決済網を量子計算機に対応した状態にする、という勧告です。報告書は主要な金融システムにおけるポスト量子暗号（post-quantum cryptography）の準備状況を評価するよう求めています。",
+          "あわせて、ステーブルコイン規則の相互承認にも触れています。米国の GENIUS Act や EU の MiCA のような枠組みを前提に、一方の市場で基準を満たしたステーブルコインが他方でも受け入れられやすくする、という発想です。",
+          "ただし、これは勧告文書です。どの国にも法的義務を生むものではありません。",
+        ],
+      },
+      {
+        h: "XRP と XLM が同じ場所に出てくる理由",
+        p: [
+          "コミュニティで共有された資料には、Ripple の隣に Stellar（XLM）と Hedera（HBAR）の名前も見えます。3つに共通するのは、決済向けの台帳を、信頼できる機関・パートナーが指定したバリデータ群で運営している点です。誰でも機器さえあれば検証に参加できるオープン型とは違います。",
+          "この構造が、指数バスケットでこのグループが一緒に入る理由でもあります。「このシステムは量子時代に備えられているか」と問われたとき、バリデータが有限のリストで管理されているネットワークは答えやすいからです。既知の集団にプロトコルの更新を促せばよく、開かれたネットワーク全体を説得する必要はありません。",
+          "これは仕組みの説明であって、どのネットワークがより安全かの評価ではありません。",
+        ],
+      },
+      {
+        h: "リップルCEOの名前がアジェンダに",
+        p: [
+          "X で共有された別のアジェンダ資料には、リップルの Brad Garlinghouse CEO が登壇者兼サミットパートナーとして載り、「Tokenized Nations」という非公開ラウンドテーブルをリップルが共催し、次の金融システムのレールを議論する、と書かれていました。",
+          "この情報はコミュニティが転載した資料に基づくもので、主催者による完全な確認は取れていません。事実として確定したものではなく、兆候として読むべきです。",
+        ],
+      },
+      {
+        h: "残しておきたいこと",
+        p: [
+          "勧告は法律ではありません。寄稿者リストに名前があるからといって資金が流れ込むわけでも、価格が動くわけでもありません。",
+          "次に見るべきはその先です。米国がG20議長国の任期の最後を担当し、2027年には英国が引き継ぎます。この勧告が公式文書に入るかどうかが、後から検証できる最初の分岐点になります。",
+        ],
+      },
+    ],
+    opinion: [
+      "DooriArk は12月14日の動画で、これを「価格のニュースではなく構造のニュース」と位置づけました。よく使う論理はこうです。世界の金融インフラがポスト量子暗号へ移るとき、機関が運用するバリデータ群を持ち、更新の道筋が明確なネットワークからテーブルに着く。だから XRP と XLM はよく一緒に語られる、と。",
+      "動画では数字も挙げています。追跡している10銘柄のうち8銘柄が、欧州のETP向け Coinbase 50 Index に入っており、BNB と TRON は外れている、という点です。この見方に立てば、G20の話はリップルだけの話ではありません。",
+      "これはチャンネルの見解であり、売買の推奨ではありません。報告書はまだ法律ではなく、価格は市場が決めます。",
+    ],
+    figure: {
+      src: "/thumbs/g20-xrp-quantum-road-ja.jpg",
+      caption: "DooriNews 作成：G20 Digital Assets Task Force の報告書から、注目された2つの勧告（ポスト量子暗号の準備評価・ステーブルコイン規則の相互承認）まで。",
+    },
+    video: { id: "zXGwUkCETTM", title: "XRP의 신분 상승 / 글로벌 금융자산이 된다?" },
+    tags: ["G20", "XRP", "XLM", "リップル", "IMF", "ポスト量子", "ステーブルコイン"],
+    coins: ["XRP", "XLM", "HBAR"],
+    author: "market",
+    source: { name: "Times Tabloid", url: "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/" },
+    sourceCredit: {
+      name: "Times Tabloid — “Ripple (XRP) Joins Payment Giants At G20 Leaders Summit. Here’s why” (Solomon Odunayo, 2026-12-14)",
+      url: "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/",
+    },
+  },
+  {
+    slug: "xrp-yu-mogen-dachang-visa-imf-tong-zhuo-g20-guize",
+    image: "/thumbs/g20-xrp-miami-zh-tw.jpg",
+    locale: "zh-tw",
+    date: "2026-12-14",
+    kind: "news",
+    breaking: true,
+    title: "XRP 與摩根大通、Visa、IMF 同桌起草 G20 規則 — 真正該讀的是「抗量子」那一段",
+    excerpt:
+      "邁阿密 G20 領袖峰會登場前，G20 Digital Assets Task Force 公布報告，Ripple 與摩根大通、Visa、Swift、IMF 同列貢獻名單。不過最值得細讀的，是要求跨境金融軌道「為量子電腦做好準備」的那條建議。",
+    summary: [
+      "G20 Digital Assets Task Force 與大西洋理事會、國際金融協會（IIF）、美國商會共同發布報告，時間點就在邁阿密 G20 峰會前",
+      "貢獻名單包括摩根大通、高盛、BNY、Swift、Visa、萬事達卡、桑坦德、Euroclear、IMF，以及 Ripple（Sam Dreiman、Tatiana Manga 兩位員工列名致謝）",
+      "主要建議為「評估後量子密碼準備度」與「穩定幣規則相互承認（GENIUS Act、MiCA）」。這是建議，還不是法律",
+    ],
+    body: [
+      {
+        h: "發生了什麼事",
+        p: [
+          "2026 年 G20 領袖峰會在邁阿密舉行。開幕前幾天，G20 Digital Assets Task Force 與大西洋理事會、國際金融協會（IIF）、美國商會共同發布報告。",
+          "X 帳號 Archie（@Archie_XRPL）於 12 月 13 日貼出貢獻者名單：摩根大通、高盛、BNY、Swift、Visa、萬事達卡、桑坦德、Euroclear、IMF，以及 Ripple；Ripple 的 Sam Dreiman 與 Tatiana Manga 列在致謝名單中。",
+          "重點不是「有加密公司在名單上」，而是這是一份替 G20 撰寫政策建議的名單，不是贊助商名單，也不是與會來賓名單。",
+        ],
+      },
+      {
+        h: "建議：金融基礎設施必須為量子電腦做好準備",
+        p: [
+          "最受關注的一條，是讓跨境支付軌道具備量子電腦時代的防護能力。報告建議評估關鍵金融系統的後量子密碼（post-quantum cryptography）準備程度。",
+          "報告同時談到穩定幣規則的相互承認，以美國 GENIUS Act 與歐盟 MiCA 這類框架為基礎，讓在一個市場符合標準的穩定幣，在另一個市場更容易被接受。",
+          "需要說清楚：這是建議文件，不會對任何國家產生法律義務。",
+        ],
+      },
+      {
+        h: "為什麼 XRP 與 XLM 常一起出現",
+        p: [
+          "社群轉貼的資料中，Ripple 旁邊還出現 Stellar（XLM）與 Hedera（HBAR）。三者共同點是：以支付為主的帳本，由機構或合作夥伴指定的驗證者群運作，而不是任何人都能加入驗證的開放式網路。",
+          "這也解釋了它們為何常被放進同一個指數籃子。當問題是「這套系統準備好面對量子時代了嗎」，驗證者名單有限、可以針對已知群體推動協定升級的網路，比較容易給出答案。",
+          "這是機制描述，不是在評價哪個網路更安全。",
+        ],
+      },
+      {
+        h: "Ripple 執行長列在議程上",
+        p: [
+          "另一份在 X 上流傳的議程文件寫著：Ripple 執行長 Brad Garlinghouse 為講者與峰會合作夥伴，並有一場名為「Tokenized Nations」的閉門圓桌由 Ripple 共同主辦，討論下一套金融體系的軌道。",
+          "這項資訊來自社群轉貼的文件，尚未獲得主辦單位完整確認，應視為徵兆，而不是已確認的事實。",
+        ],
+      },
+      {
+        h: "該留下來的重點",
+        p: [
+          "建議不是法律。名字出現在貢獻者名單裡，不會帶來新資金，價格也不會因為一份名單而改變。",
+          "接下來要看的是下一步：美國擔任 G20 主席國到任期結束，2027 年由英國接棒。這些建議會不會寫進正式文件，才是之後可以對照檢驗的第一個分岔點。",
+        ],
+      },
+    ],
+    opinion: [
+      "DooriArk 在 12 月 14 日的影片中把這件事定位為「結構新聞」，而不是價格新聞。慣用的論證是：當全球金融基礎設施轉向後量子密碼，擁有機構營運的驗證者群、升級路徑明確的網路會先進到談判桌。這也是 XRP 與 XLM 經常被一起提到的原因。",
+      "影片也提到一個數字：追蹤的 10 檔幣中，有 8 檔已被納入歐洲 ETP 使用的 Coinbase 50 指數，BNB 與 TRON 則不在其中。用這個角度看，G20 的故事不只是 Ripple 的故事。",
+      "以上是頻道觀點，不是買賣建議。報告還不是法律，價格仍由市場決定。",
+    ],
+    figure: {
+      src: "/thumbs/g20-xrp-quantum-road-zh-tw.jpg",
+      caption: "DooriNews 自製圖：從 G20 Digital Assets Task Force 報告，到最受關注的兩項建議（後量子密碼準備評估、穩定幣規則相互承認）。",
+    },
+    video: { id: "zXGwUkCETTM", title: "XRP의 신분 상승 / 글로벌 금융자산이 된다?" },
+    tags: ["G20", "XRP", "XLM", "瑞波", "IMF", "抗量子", "穩定幣"],
+    coins: ["XRP", "XLM", "HBAR"],
+    author: "market",
+    source: { name: "Times Tabloid", url: "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/" },
+    sourceCredit: {
+      name: "Times Tabloid — “Ripple (XRP) Joins Payment Giants At G20 Leaders Summit. Here’s why” (Solomon Odunayo, 2026-12-14)",
+      url: "https://timestabloid.com/ripple-xrp-joins-payment-giants-at-g20-leaders-summit-heres-why/",
+    },
+  },
   {
     "slug": "ripple-gop-ten-trong-bao-cao-tai-san-so-g20",
     "image": "/thumbs/ripple-gop-ten-trong-bao-cao-tai-san-so-g20.jpg",
@@ -2042,6 +2273,10 @@ export const articlesFor = (locale: Locale) =>
 
 export const findArticle = (locale: Locale, slug: string) =>
   ARTICLES.find((a) => a.locale === locale && a.slug === slug);
+
+// 코인 섹션(XRP·SHIB·XLM·포트폴리오10)용: coins 배열에 그 티커가 있는 기사만.
+export const articlesWithCoins = (locale: Locale, tickers: string[]) =>
+  articlesFor(locale).filter((a) => (a.coins ?? []).some((c) => tickers.includes(c)));
 
 // 2026-12-04 → 04/12/2026 (vi), 2026年12月4日 (ja), 2026/12/04 (zh-tw)
 export function formatDate(locale: Locale, iso: string) {

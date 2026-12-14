@@ -4,11 +4,14 @@ import type { Metadata } from "next";
 import { TEXT, isLocale } from "@/lib/regions";
 import { ARTICLES, DESKS, NEWS_TEXT, articlesFor, findArticle, formatDate } from "@/lib/news";
 import { CONTENT } from "@/lib/content";
+import { FRONT } from "@/lib/front";
 import { SITE_LOGO, SITE_NAME, SITE_URL } from "@/lib/site";
-import NewsCard from "@/components/NewsCard";
+import { Card, Band, Ranked } from "@/components/Story";
 import AdSlot from "@/components/AdSlot";
+import ReferralBanner from "@/components/ReferralBanner";
+import VideoSlot from "@/components/VideoSlot";
 
-// 기사 한 편: /vi/news/<slug>. 내용은 lib/news.ts 에 있습니다.
+// 기사 한 편: /vi/news/<slug>/ . 내용은 lib/news.ts 에 있습니다.
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
 export const dynamicParams = false;
@@ -23,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${a.title} - ${SITE_NAME}`,
     description: a.excerpt,
-    alternates: { canonical: `/${locale}/news/${slug}` },
+    alternates: { canonical: `/${locale}/news/${slug}/` },
     openGraph: { type: "article", title: a.title, description: a.excerpt, publishedTime: a.date, images: a.image ? [a.image] : undefined },
   };
 }
@@ -33,17 +36,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 type Ld = Record<string, unknown>;
 
 function articleJsonLd(
-  locale: "/vi" | "/ja" | "/zh-tw" | string,
+  locale: string,
   a: ReturnType<typeof findArticle>,
   deskName: string,
   section: string,
   homeName: string,
 ): Ld[] {
   if (!a) return [];
-  const url = `${SITE_URL}/${locale}/news/${a.slug}`;
-  const listUrl = `${SITE_URL}/${locale}/news`;
-  const kindUrl = `${SITE_URL}/${locale}/news?kind=${a.kind}`;
-  // 발행 시각은 날짜만 기록되므로 베트남 시간 자정으로 둔다 (sitemap 과 같은 기준)
+  const url = `${SITE_URL}/${locale}/news/${a.slug}/`;
+  const listUrl = `${SITE_URL}/${locale}/news/`;
   const published = `${a.date}T00:00:00+07:00`;
   const publisher = {
     "@type": "Organization",
@@ -75,7 +76,7 @@ function articleJsonLd(
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: homeName, item: listUrl },
-      { "@type": "ListItem", position: 2, name: section, item: kindUrl },
+      { "@type": "ListItem", position: 2, name: section, item: listUrl },
       { "@type": "ListItem", position: 3, name: a.title, item: url },
     ],
   };
@@ -88,6 +89,7 @@ export default async function ArticlePage({ params }: Props) {
   const a = findArticle(locale, slug);
   if (!a) notFound();
   const n = NEWS_TEXT[locale];
+  const f = FRONT[locale];
   const others = articlesFor(locale).filter((x) => x.slug !== slug).slice(0, 3);
   const ld = articleJsonLd(locale, a, a.author ? DESKS[a.author].name : n.byline, n.kinds[a.kind], CONTENT[locale].home);
 
@@ -102,8 +104,9 @@ export default async function ArticlePage({ params }: Props) {
         />
       ))}
       <div className="crumbs">
-        <Link href={`/${locale}/news`}>{CONTENT[locale].home}</Link> › <Link href={`/${locale}/news?kind=${a.kind}`}>{n.kinds[a.kind]}</Link>
+        <Link href={`/${locale}/`}>{CONTENT[locale].home}</Link> › <Link href={`/${locale}/news/`}>{n.nav}</Link>
       </div>
+      <div className="article-layout">
       <article className="article">
         <div className="story-meta">
           <span className={`kind ${a.kind}`}>{n.kinds[a.kind]}</span>
@@ -122,6 +125,12 @@ export default async function ArticlePage({ params }: Props) {
         )}
         {a.image ? <img className="article-hero" src={a.image} alt="" /> : null}
         <AdSlot place="article-top" locale={locale} />
+        {a.figure ? (
+          <figure className="figure">
+            <img src={a.figure.src} alt="" loading="lazy" />
+            <figcaption>{a.figure.caption}</figcaption>
+          </figure>
+        ) : null}
         <div className="prose">
           {a.body.map((s, i) => (
             <section key={i}>
@@ -130,7 +139,23 @@ export default async function ArticlePage({ params }: Props) {
               {s.p.map((p, j) => <p key={j} className={p.startsWith("•") ? "pt" : p.startsWith("→") ? "arrow" : undefined}>{p}</p>)}
             </section>
           ))}
-          {/* 출처는 화면에 안 보임 (발행인 2026-12-06 "출처는 다 빼"). a.source 는 내부 기록으로만 남김 */}
+
+          {/* 편집 의견은 사실 보도와 분리해 검은 상자에 담는다 */}
+          {a.opinion?.length ? (
+            <div className="opinion">
+              <h2>{f.opinion}</h2>
+              {a.opinion.map((p, i) => <p key={i}>{p}</p>)}
+            </div>
+          ) : null}
+
+          {/* 출처는 화면에 안 보이게 두던 규칙(2026-12-06)을 v2에서 바꿨습니다:
+              원문을 인용·재구성한 기사는 아래에 작게 참고 출처를 남깁니다(복붙 방지·투명성). */}
+          {a.sourceCredit ? (
+            <p className="credit">
+              {f.reference}: <a href={a.sourceCredit.url} target="_blank" rel="noopener noreferrer nofollow">{a.sourceCredit.name}</a>
+            </p>
+          ) : null}
+
           {a.tags?.length || a.coins?.length ? (
             <div className="article-tags">
               {a.tags?.map((t) => <span key={t} className="hashtag">#{t}</span>)}
@@ -145,12 +170,23 @@ export default async function ArticlePage({ params }: Props) {
           ) : null}
           <p className="article-note">{n.note}</p>
         </div>
+
       </article>
+
+        <aside className="article-side">
+          <div className="side-box">
+            <h2>{f.trending}</h2>
+            <ol className="ranked">{others.map((x) => <Ranked key={x.slug} a={x} />)}</ol>
+          </div>
+          <VideoSlot locale={locale} videoId={a.video?.id} title={a.video?.title} />
+          <ReferralBanner locale={locale} id="binance" />
+        </aside>
+      </div>
 
       {others.length > 0 && (
         <>
-          <div className="section-title"><span>{n.latest}</span></div>
-          <div className="stories">{others.map((x) => <NewsCard key={x.slug} a={x} />)}</div>
+          <Band chip="NEXT" name={n.latest} moreHref={`/${locale}/news/`} moreLabel={f.readAll} />
+          <div className="cards">{others.map((x) => <Card key={x.slug} a={x} />)}</div>
         </>
       )}
     </main>
