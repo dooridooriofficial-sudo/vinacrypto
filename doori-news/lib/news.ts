@@ -120,6 +120,52 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "bnb-chain-cong-bo-thiet-ke-quyen-rieng-tu-cap-l1",
+    "image": "/thumbs/bnb-chain-cong-bo-thiet-ke-quyen-rieng-tu-cap-l1.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "BNB Chain công bố thiết kế quyền riêng tư ngay ở tầng L1: thanh toán công khai, sổ sách riêng tư",
+    "excerpt": "Trong sách trắng mới, BNB Chain đề xuất khung 'Public Settlement, Private Books', cho phép giấu tài sản và lịch sử giao dịch mà vẫn tham gia được giao dịch công khai.",
+    "summary": ["BNB Chain đề xuất khung 'Public Settlement, Private Books': chỉ xác minh thông tin cần thiết, chỉ công khai phần bắt buộc", "Kiến trúc mới chạy song song môi trường EVM công khai với một không gian riêng tư, tài sản biểu diễn dưới dạng 'note' mã hóa", "Hỗ trợ BNB và các token BEP-20 được cho phép; tính năng AtomicCall cho phép dùng tiền riêng tư để tham gia giao dịch công khai"],
+    "body": [
+      {
+        "p": [
+          "BNB Chain muốn đưa quyền riêng tư vào thẳng tầng nền. Theo trang tin Odaily ngày 14/12, mạng lưới này đã công bố sách trắng về quyền riêng tư, đề xuất khung mang tên \"Public Settlement, Private Books\" (thanh toán công khai, sổ sách riêng tư). Nguyên tắc cốt lõi là chỉ kiểm tra những thông tin cần cho việc xác minh giao dịch, và chỉ công khai ra bên ngoài những gì thực sự bắt buộc.",
+          "Sách trắng điểm lại các công cụ riêng tư đang dùng trên BNB Smart Chain (BSC), gồm Fluidkey, Privacy Pools của 0xbow, Hinkal, Primus, zkPass và Brevis.",
+          "Bên cạnh đó, BNB Chain đưa ra kiến trúc riêng tư gốc ở tầng L1: một không gian riêng tư chạy song song với môi trường EVM công khai. Trong không gian này, tài sản được biểu diễn dưới dạng các \"note\" đã mã hóa, hỗ trợ BNB và những token BEP-20 được cho phép. BNB Chain còn thiết kế tính năng AtomicCall, cho phép dùng tiền đang nằm trong vùng riêng tư để tham gia các giao dịch công khai."
+        ]
+      }
+    ],
+    "tags": ["BNB", "BNB Chain", "Quyền riêng tư", "Layer 1"],
+    "coins": ["BNB"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126548" }
+  },
+  {
+    "slug": "thu-nhap-tho-dao-bitcoin-chi-bang-mot-nua-chi-phi",
+    "image": "/thumbs/thu-nhap-tho-dao-bitcoin-chi-bang-mot-nua-chi-phi.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Thu nhập thợ đào Bitcoin chỉ bằng khoảng một nửa chi phí ước tính, nguy cơ thêm máy phải tắt",
+    "excerpt": "Theo Unfolded, tính đến 5/12, ngành đào Bitcoin thu về khoảng 0,50 USD cho mỗi 1 USD chi phí ước tính. Hashrate trung bình 30 ngày đã thấp hơn cùng kỳ năm trước 133 ngày liên tiếp.",
+    "summary": ["Theo Unfolded, ngày 5/12 thu nhập của ngành đào BTC chỉ khoảng 0,50 USD trên mỗi 1 USD chi phí ước tính", "Hashrate trung bình 30 ngày thấp hơn cùng kỳ năm trước 133 ngày liên tiếp, theo Unfolded là chuỗi giảm so với cùng kỳ dài nhất từ trước tới nay, gấp hơn hai lần chuỗi 64 ngày sau lệnh cấm khai thác ở Trung Quốc năm 2021", "Unfolded dự báo thêm máy có thể ngừng chạy cho tới khi độ khó giảm đủ sâu để cải thiện biên lợi nhuận"],
+    "body": [
+      {
+        "p": [
+          "Áp lực lợi nhuận lên thợ đào Bitcoin đang gia tăng. Theo nền tảng thông tin crypto Unfolded ngày 14/12 (giờ địa phương), tính đến 5/12, ngành đào Bitcoin chỉ thu về khoảng 0,50 USD cho mỗi 1 USD chi phí ước tính. Đây là con số ước tính cho toàn ngành, không có nghĩa mọi doanh nghiệp đào đều có kết quả lãi lỗ như nhau.",
+          "Một số liệu khác được Unfolded dẫn lại cho thấy hashrate trung bình 30 ngày của mạng Bitcoin đã thấp hơn cùng kỳ năm trước trong 133 ngày liên tiếp. Unfolded gọi đây là chuỗi giảm so với cùng kỳ dài nhất từ trước tới nay, dài gấp hơn hai lần chuỗi 64 ngày sau khi Trung Quốc cấm khai thác năm 2021.",
+          "Unfolded dự báo sẽ có thêm máy đào ngừng hoạt động cho tới khi độ khó giảm đủ để cải thiện biên lợi nhuận. Khi độ khó được điều chỉnh xuống, những doanh nghiệp còn trụ lại có thể được hưởng lợi. Theo dữ liệu mạng lưới Bitcoin, lần điều chỉnh độ khó gần nhất vào ngày 12/12 đã giảm 7,18%."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Khai thác", "Hashrate"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126560" }
+  },
   // ── v2 시범 기사 1호 (2026-12-14) ─────────────────────────────────────────
   // 원문(Times Tabloid, 2026-12-14)을 그대로 옮기지 않고, 팩트만 확인해 다시 쓴 기사입니다.
   // 도리님 영상의 시각(양자 금융 대비·기관 테이블 합류·XRP·XLM 동반 부각)은 "도리아크 시각" 상자에 따로 분리했습니다.
