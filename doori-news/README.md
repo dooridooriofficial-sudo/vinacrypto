@@ -6,7 +6,7 @@
 ## 동작 방식
 
 - 나라별 주소가 따로 있습니다: `/vi/`, `/ja/`, `/zh-tw/` (첫 화면 + 코인 섹션 + 기사 목록)
-- 첫 화면(`/`)에 들어오면 **브라우저 언어**로 나라를 고릅니다(정적 배포라 서버가 국가를 모름). 방문자가 상단에서 직접 고른 언어는 쿠키(`region`)로 1년 기억됩니다. 고르지 못하면 베트남어(기본)입니다. 지역 선택 화면: `/?choose`
+- 첫 화면(`/`)에 들어오면 **Cloudflare Edge 가 접속 국가로 바로 이동**시킵니다(302): JP→`/ja/`, TW·HK·MO→`/zh-tw/`, VN→`/vi/`. 국가를 모르면 `Accept-Language`(ja/zh/vi)로, 그것도 없으면 베트남어. 규칙은 `functions/index.js`(= Git/wrangler 배포용)와 `public/_worker.js`(= 대시보드 드래그앤드롭 배포용, 같은 규칙) 두 곳에 있고 **함께 고쳐야** 합니다. `/?choose` 는 나라 고르는 화면.
 - **코인 섹션**: `/vi/xrp/`, `/vi/shib/`, `/vi/xlm/`, `/vi/portfolio/` (기사 `coins` 배열이 자동으로 이 섹션을 결정)
 - 기사 목록: `/vi/news/` (뉴스·가이드 한 화면, 종류 배지로 구분)
 - 기사 한 편: `/vi/news/<slug>/`
@@ -26,6 +26,9 @@
 | 제휴 배너 | `components/ReferralBanner.tsx` · `lib/site.ts` 의 `PARTNERS` | **실제 코드가 확인된 곳만** 넣습니다(Binance `XRP333`, Ledger). 광고 표시·제휴 고지 포함 |
 | 영상 칸 | `components/VideoSlot.tsx` | 기사 `video` 값이 있으면 유튜브 임베드(개인정보 모드), 없으면 채널 카드 |
 | 원문 100% 복붙 금지 | `lib/news.ts` 의 `opinion`·`sourceCredit` | 사실과 도리님 시각을 분리해 "도리아크 시각" 상자에 넣고, 참고 출처를 작게 남깁니다 |
+| 기사 썸네일(글자 없는 아트) | `운영/포토데스크/editorial-thumbs.py` · `운영/포토데스크/아트/` | slug 주제별로 아트 21종을 돌려 배정해 `public/thumbs/<slug>.jpg` 를 다시 씀 |
+| 퍼가기 바 | `components/ShareBar.tsx` · `lib/share.ts` | 링크 복사·Telegram·Facebook·X·Zalo·기본 공유(현지어 라벨) |
+| 유튜브 카드(나라말) | `lib/videos.ts` · `components/VideoSlot.tsx` | 나라말 썸네일+제목, 클릭 재생(`hl=vi/ja/zh-TW`) |
 | 정적 빌드 | `next.config.ts` | `output: "export"` · `trailingSlash` · 이미지 최적화 끔. 미들웨어는 `운영/보관/middleware.ts.txt` 로 이동 |
 
 **포트폴리오 10종**: BTC · ETH · XRP · XLM · ADA · BCH · SHIB · BNB · TRX · ETC.

@@ -83,6 +83,40 @@ curl -I https://doorinews.com/vi/     # 200
 - 문제가 생기면 Pages 프로젝트의 **Deployments → 이전 배포 → Rollback** (1분)
 - 또는 `doorinews.com` 커스텀 도메인만 잠시 빼고 Vercel 주소를 안내 (Vercel 프로젝트는 건드리지 않았습니다)
 
+## 5-1. 2026-12-14 실제 배포 기록 (지금 상태)
+
+| 항목 | 값 |
+|---|---|
+| Cloudflare 계정 | `dooridooriofficial@gmail.com` · Account ID `beedc40204ebf5345315181990d402f2` |
+| Pages 프로젝트 | **`doorinews-static`** (Direct Upload, Production) → https://doorinews-static.pages.dev |
+| 존(zone) | `doorinews.com` (Free) 생성됨. **배정 네임서버: `ara.ns.cloudflare.com` · `kareem.ns.cloudflare.com`** |
+| 가비아에 남아 있는 옛 네임서버 | `jeremy.ns.cloudflare.com` · `mimi.ns.cloudflare.com` → **가비아에서 위 2개로 교체해야 존이 Active** |
+| 커스텀 도메인 | 존이 Active 되면 `doorinews.com` · `www.doorinews.com` 추가 (그 전에는 Cloudflare가 막음) |
+
+**중요 — functions/ vs _worker.js**
+대시보드 드래그앤드롭 업로드는 `functions/` 폴더를 컴파일하지 못합니다(Cloudflare 공식 문서). 그래서 같은 분기 규칙을
+`functions/index.js`(Git 연동·wrangler 배포용)와 `public/_worker.js`(빌드하면 `out/_worker.js` 로 복사되어 드래그앤드롭 배포에 적용) 두 곳에 두었습니다. **한쪽만 고치면 라이브와 코드가 어긋납니다.**
+
+**배포 절차(드래그앤드롭)**
+```bash
+cd doori-news
+NEXT_PUBLIC_SITE_URL=https://doorinews.com npm run build      # out/ 에 HTML 108장 + _worker.js
+python3 - <<'EOF'                                            # out/ → zip (zip 명령이 없어 파이썬 사용)
+import os, zipfile
+src="out"; dst="../downloads/doorinews-deploy.zip"
+with zipfile.ZipFile(dst,"w",zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+    for r,d,f in os.walk(src):
+        for x in f: z.write(os.path.join(r,x), os.path.relpath(os.path.join(r,x), src))
+EOF
+# dash.cloudflare.com → Workers & Pages → doorinews-static → Create deployment → zip 업로드 → Save and deploy
+```
+
+**확인(배포 후)**
+```bash
+curl -sI https://doorinews-static.pages.dev/ | grep -i location          # /vi/ (국가·언어에 따라 다름)
+curl -sI -H 'Accept-Language: ja' https://doorinews-static.pages.dev/ | grep -i location   # /ja/
+```
+
 ## 6. 이번에 바뀐 구조 (배포자가 알아야 할 것)
 
 | 이전 | v2 | 이유 |
