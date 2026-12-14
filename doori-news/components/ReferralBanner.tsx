@@ -20,7 +20,7 @@ export default function ReferralBanner({ locale, id = "binance" }: { locale: str
         <span className="eyebrow">{f.partner}</span>
         <strong>{p.name}</strong>
         <p>{p.note[locale] ?? p.note.vi}</p>
-        <p style={{ marginTop: 6, fontSize: 11.5 }}>{DISCLOSE[locale] ?? DISCLOSE.vi}</p>
+        <p style={{ marginTop: 6, fontSize: 13.5 }}>{DISCLOSE[locale] ?? DISCLOSE.vi}</p>
       </div>
       <a className="go" href={p.url} target="_blank" rel="sponsored noopener noreferrer">
         {p.cta[locale] ?? p.cta.vi}
