@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { NEWS_TEXT, formatDate, type Article } from "@/lib/news";
 import { FRONT } from "@/lib/front";
+import CoinLogo, { type CoinLogoKey } from "@/components/CoinLogo";
 
 // 기사 한 칸의 네 가지 모양: hero(대표) · mini(옆 기사) · card(그리드) · row(제목 목록)
 export function kickerOf(a: Article): string {
@@ -71,10 +72,11 @@ export function Ranked({ a }: { a: Article }) {
 }
 
 // 섹션 띠: 검은 제목 + 빨간 칩 + 오른쪽 "모두 보기"
-export function Band({ chip, name, moreHref, moreLabel }: { chip: string; name: string; moreHref?: string; moreLabel?: string }) {
+// coin 을 주면 칩 안에 그 코인 공식 로고가 함께 들어갑니다(XRP · SHIB · XLM 섹션 머리).
+export function Band({ chip, name, moreHref, moreLabel, coin }: { chip: string; name: string; moreHref?: string; moreLabel?: string; coin?: CoinLogoKey }) {
   return (
     <div className="band">
-      <span className="chip">{chip}</span>
+      <span className="chip">{coin ? <CoinLogo coin={coin} size={18} /> : null}{chip}</span>
       <span className="name">{name}</span>
       {moreHref && moreLabel ? <Link className="more" href={moreHref}>{moreLabel} ›</Link> : null}
     </div>
@@ -97,6 +99,7 @@ export function SectionBlock({
   href: more,
   items,
   lead,
+  coin,
 }: {
   locale: Article["locale"];
   ticker: string;
@@ -104,12 +107,13 @@ export function SectionBlock({
   href: string;
   items: Article[];
   lead?: string;
+  coin?: CoinLogoKey;
 }) {
   const f = FRONT[locale];
   const [first, ...rest] = items;
   return (
     <section>
-      <Band chip={ticker} name={title} moreHref={more} moreLabel={f.readAll} />
+      <Band chip={ticker} name={title} moreHref={more} moreLabel={f.readAll} coin={coin} />
       {lead ? <p className="lead" style={{ marginTop: -8 }}>{lead}</p> : null}
       {!first ? (
         <div className="empty">{f.empty}</div>

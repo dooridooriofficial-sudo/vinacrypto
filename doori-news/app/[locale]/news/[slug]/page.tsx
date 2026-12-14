@@ -10,6 +10,8 @@ import { Card, Band, Ranked } from "@/components/Story";
 import AdSlot from "@/components/AdSlot";
 import ReferralBanner from "@/components/ReferralBanner";
 import VideoSlot from "@/components/VideoSlot";
+import ShareBar from "@/components/ShareBar";
+import { articleSocial } from "@/lib/seo";
 
 // 기사 한 편: /vi/news/<slug>/ . 내용은 lib/news.ts 에 있습니다.
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -23,11 +25,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const a = isLocale(locale) ? findArticle(locale, slug) : undefined;
   if (!a) return {};
+  // 2026-12-14: og:image 절대 주소 + twitter:card + hreflang. 소셜(Zalo·Facebook·Telegram·X)에
+  // 링크를 올렸을 때 그 나라 말 아트가 큰 카드로 뜨게 하는 값입니다.
+  const url = `${SITE_URL}/${locale}/news/${slug}/`;
   return {
     title: `${a.title} - ${SITE_NAME}`,
     description: a.excerpt,
-    alternates: { canonical: `/${locale}/news/${slug}/` },
-    openGraph: { type: "article", title: a.title, description: a.excerpt, publishedTime: a.date, images: a.image ? [a.image] : undefined },
+    alternates: { canonical: url, languages: { [TEXT[a.locale].htmlLang]: url } },
+    ...articleSocial({ title: a.title, excerpt: a.excerpt, date: a.date, locale: a.locale, image: a.image, url }),
   };
 }
 
@@ -124,6 +129,7 @@ export default async function ArticlePage({ params }: Props) {
           <p className="article-lead">{a.excerpt}</p>
         )}
         {a.image ? <img className="article-hero" src={a.image} alt="" /> : null}
+        <ShareBar locale={a.locale} url={`${SITE_URL}/${a.locale}/news/${a.slug}/`} title={a.title} place="top" />
         <AdSlot place="article-top" locale={locale} />
         {a.figure ? (
           <figure className="figure">
@@ -168,6 +174,7 @@ export default async function ArticlePage({ params }: Props) {
               <p>{DESKS[a.author].intro}</p>
             </div>
           ) : null}
+          <ShareBar locale={a.locale} url={`${SITE_URL}/${a.locale}/news/${a.slug}/`} title={a.title} place="bottom" />
           <p className="article-note">{n.note}</p>
         </div>
 

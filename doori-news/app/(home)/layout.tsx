@@ -5,6 +5,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
+  twitter: { card: "summary_large_image" },
 };
 
 export default function HomeLayout({ children }: { children: React.ReactNode }) {

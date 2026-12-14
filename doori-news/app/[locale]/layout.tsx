@@ -7,11 +7,25 @@ import SiteFooter from "@/components/SiteFooter";
 import Ticker from "@/components/Ticker";
 import { ADSENSE_CLIENT } from "@/lib/ads";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 // metadataBase 가 있어야 og:image·canonical 이 절대 주소로 나간다.
+// 2026-12-14: 소셜 미리보기(OG·Twitter Card) 기본값을 여기서 잡습니다.
+// 페이지가 openGraph 를 따로 지정하면 그 값이 이 기본값을 대신합니다(기사·섹션 페이지).
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
+  applicationName: SITE_NAME,
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    title: SITE_NAME,
+    images: [DEFAULT_OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_NAME,
+  },
 };
 
 export function generateStaticParams() {

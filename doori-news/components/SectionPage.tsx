@@ -7,6 +7,7 @@ import { FRONT, PORTFOLIO, customSectionTickers } from "@/lib/front";
 import { SITE_NAME } from "@/lib/site";
 import { Hero, Card, Band } from "@/components/Story";
 import ReferralBanner from "@/components/ReferralBanner";
+import CoinLogo from "@/components/CoinLogo";
 
 export type SectionKey = "xrp" | "shib" | "xlm" | "portfolio";
 
@@ -49,7 +50,10 @@ export default function SectionPage({ locale, section }: { locale: string; secti
       <div className="crumbs">
         <Link href={`/${l}/`}>{f.nav.home}</Link> › <span>{TITLES[section]}</span>
       </div>
-      <h1>{section === "portfolio" ? f.portfolioTitle : `${coin ? coin.ticker + " · " : ""}${TITLES[section]}`}</h1>
+      <h1>
+        {coin ? <CoinLogo coin={coin.key} size={40} className="h1-logo" /> : null}
+        {section === "portfolio" ? f.portfolioTitle : `${coin ? coin.ticker + " · " : ""}${TITLES[section]}`}
+      </h1>
       <p className="lead">{f.sectionLead[section]}</p>
 
       {section === "portfolio" ? (
@@ -59,7 +63,10 @@ export default function SectionPage({ locale, section }: { locale: string; secti
           <div className="pf-grid">
             {PORTFOLIO.map((c) => (
               <Link key={c.key} href={`/${l}/${c.section ?? "portfolio"}/`} className="pf-card">
-                <span className="tick" style={{ color: c.accent }}>{c.ticker}</span>
+                <span className="pf-top">
+                  <CoinLogo coin={c.key} size={26} />
+                  <span className="tick" style={{ color: c.accent }}>{c.ticker}</span>
+                </span>
                 <span className="role">{c.role[l]}</span>
                 <span className="bar" style={{ background: c.accent }} />
               </Link>
@@ -78,6 +85,7 @@ export default function SectionPage({ locale, section }: { locale: string; secti
         <div className="cards" style={{ marginBottom: 34 }}>
           {PORTFOLIO.map((c) => (
             <article key={c.key} className="card">
+              <CoinLogo coin={c.key} size={34} className="card-logo" />
               <span className="kicker" style={{ color: c.accent }}>{c.ticker}</span>
               <h3>{c.role[l]}</h3>
               <p>{c.profile[l]}</p>

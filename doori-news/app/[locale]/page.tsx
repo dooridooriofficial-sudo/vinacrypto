@@ -62,6 +62,7 @@ export default async function FrontPage({ params }: Props) {
           <SectionBlock
             locale={locale}
             ticker="XRP"
+            coin="xrp"
             title="Ripple · XRP Ledger"
             href={`/${locale}/xrp/`}
             items={articlesWithCoins(locale, ["XRP"]).slice(0, 6)}
@@ -70,6 +71,7 @@ export default async function FrontPage({ params }: Props) {
           <SectionBlock
             locale={locale}
             ticker="SHIB"
+            coin="shib"
             title="Shiba Inu · Shibarium"
             href={`/${locale}/shib/`}
             items={articlesWithCoins(locale, ["SHIB", "SHIBARIUM"]).slice(0, 6)}
@@ -78,6 +80,7 @@ export default async function FrontPage({ params }: Props) {
           <SectionBlock
             locale={locale}
             ticker="XLM"
+            coin="xlm"
             title="Stellar · XLM"
             href={`/${locale}/xlm/`}
             items={articlesWithCoins(locale, ["XLM", "STELLAR"]).slice(0, 6)}

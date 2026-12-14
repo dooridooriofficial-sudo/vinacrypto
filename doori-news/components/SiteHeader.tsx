@@ -6,7 +6,6 @@ import { LOGO_SPLIT, SITE_NAME } from "@/lib/site";
 import { articlesFor, formatDate } from "@/lib/news";
 import Nav, { type NavItem } from "./Nav";
 import Today from "./Today";
-import LangSwitch from "./LangSwitch";
 
 export function Logo({ href, tagline }: { href: string; tagline: string }) {
   const cut = Math.min(LOGO_SPLIT, SITE_NAME.length);
@@ -45,7 +44,9 @@ export default function SiteHeader({ locale }: { locale?: Locale }) {
       <div className="topbar">
         <div className="shell">
           <span className="today"><Today lang={t?.htmlLang ?? "en"} /></span>
-          <LangSwitch locale={locale} />
+          {/* 2026-12-14 도리님 지시: 나라 고르는 버튼(VI · JA · ZH-TW)은 화면에서 뺍니다.
+              나라별 주소(/vi/ · /ja/ · /zh-tw/)와 Cloudflare 국가 분기는 그대로라,
+              방문자에게는 그 나라 전용 매체처럼 보이고 주소를 직접 치면 언제든 다른 나라로 갈 수 있습니다. */}
         </div>
       </div>
       <div className="masthead">

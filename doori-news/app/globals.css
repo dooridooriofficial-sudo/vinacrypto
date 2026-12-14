@@ -59,8 +59,9 @@ img { max-width: 100%; }
 .ticker { background: var(--red); color: #fff; display: flex; align-items: stretch; overflow: hidden; }
 .ticker-label { flex: 0 0 auto; background: var(--red-dark); font-family: var(--font-head); font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; padding: 9px 15px; display: flex; align-items: center; gap: 6px; }
 .ticker-track { position: relative; overflow: hidden; flex: 1; min-width: 0; }
-.ticker-move { display: inline-flex; gap: 34px; white-space: nowrap; padding: 9px 0; font-size: 15px; animation: ticker 42s linear infinite; }
-.ticker-move:hover { animation-play-state: paused; }
+.ticker-move { display: flex; width: max-content; white-space: nowrap; padding: 9px 0; font-size: 15px; will-change: transform; animation: ticker 46s linear infinite; }
+.ticker-seq { display: inline-flex; gap: 34px; padding-right: 34px; }
+.ticker-move:hover, .ticker-move:active, .ticker-move:focus-within { animation-play-state: paused; }
 .ticker-move a { opacity: .96; }
 .ticker-move a:hover { text-decoration: underline; }
 .ticker-move .sep { opacity: .55; }
@@ -147,10 +148,18 @@ h1 { font-family: var(--font-head); font-weight: 700; font-size: 38px; line-heig
 .pf-head > p { color: #b9b9b9; font-size: 16px; margin: 0; flex: 1; }
 .pf-more { flex: 0 0 auto; font-family: var(--font-head); font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #fff; border-bottom: 2px solid var(--red); padding-bottom: 2px; white-space: nowrap; }
 .pf-more:hover { color: #ff8d90; }
-.pf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(126px, 1fr)); gap: 8px; }
+/* 2026-12-14 도리님 지시: 10칸이 빈틈없이 5열 × 2줄로 떨어지게 (좁은 화면은 아래 미디어쿼리에서 3열·2열) */
+.pf-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
 .pf-card { background: #191919; border: 1px solid #2b2b2b; padding: 10px 10px 11px; display: block; min-width: 0; }
 .pf-card:hover { border-color: var(--red); background: #1f1f1f; }
+.pf-card .pf-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .pf-card .tick { font-family: var(--font-head); font-weight: 700; font-size: 22px; line-height: 1; letter-spacing: .01em; }
+
+/* 코인 공식 로고 (components/CoinLogo.tsx) */
+.coin-logo { flex: 0 0 auto; display: block; border-radius: 50%; }
+.card-logo { margin: 0 0 10px; }
+h1 .coin-logo, h1 .h1-logo { vertical-align: -5px; margin-right: 12px; }
+.band > .chip { display: inline-flex; align-items: center; gap: 7px; }
 .pf-card .role { display: block; margin-top: 7px; font-size: 13px; color: #a9a9a9; line-height: 1.4; word-break: keep-all; }
 .pf-card .bar { display: block; height: 3px; width: 26px; margin-top: 9px; }
 .pf-foot { margin-top: 16px; font-size: 14px; color: #8f8f8f; }
@@ -223,9 +232,36 @@ h1 { font-family: var(--font-head); font-weight: 700; font-size: 38px; line-heig
 .video-card .frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
 .video-card iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .video-card .meta { padding: 12px 16px 14px; }
+/* 클릭 전: 나라말 썸네일 + 재생 단추. 누르면 같은 자리에서 iframe 재생 (2026-12-14) */
+.video-card .poster { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; display: block; overflow: hidden; }
+.video-card .poster img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.video-card .poster:hover img { transform: scale(1.03); }
+.video-card .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 62px; height: 62px; border-radius: 50%; background: rgba(8, 8, 8, .6); border: 2px solid rgba(255, 255, 255, .92); display: flex; align-items: center; justify-content: center; }
+.video-card .play::after { content: ""; margin-left: 5px; border-left: 17px solid #fff; border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+.video-card .poster:hover .play, .video-card .poster:focus-visible .play { background: var(--red); border-color: var(--red); }
+.video-card .poster:focus-visible { outline: 3px solid var(--red); outline-offset: -3px; }
 .video-card .eyebrow { font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--red); }
 .video-card strong { display: block; font-family: var(--font-head); font-size: 20px; margin: 4px 0 6px; }
 .video-card a.cta { font-size: 15px; font-weight: 700; color: var(--blue); }
+
+/* ── 퍼가기 바 (2026-12-14 추가) — 폰에서 엄지로 누르기 좋게 큰 버튼 ─────── */
+.share-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 20px 0 6px; padding: 12px 14px; border: 1px solid var(--line); background: #fafafa; }
+.share-bar.bottom { margin: 26px 0 8px; }
+.share-bar .share-title { font-family: var(--font-head); font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.share-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font-family: var(--font-ui); font-size: 15px; font-weight: 600; cursor: pointer; text-decoration: none; }
+.share-btn:hover { border-color: var(--ink); }
+.share-btn.copy { border-color: var(--ink); }
+.share-btn.copy.done { background: #0a7d33; border-color: #0a7d33; color: #fff; }
+.share-btn.tg { color: #177bb5; border-color: #bfe3f6; }
+.share-btn.fb { color: #1462c4; border-color: #c3d8f5; }
+.share-btn.xa { color: #000; }
+.share-btn.zalo { color: #0068ff; border-color: #bcd3ff; }
+.share-btn.native { background: var(--ink); border-color: var(--ink); color: #fff; }
+@media (max-width: 720px) {
+  .share-bar { padding: 10px; gap: 7px; }
+  .share-btn { min-height: 44px; padding: 9px 13px; font-size: 14.5px; }
+  .share-bar .share-title { flex: 1 1 100%; margin: 0 0 2px; }
+}
 
 /* ── 꼬리말 ─────────────────────────────────────────────────────────────── */
 .footer { background: var(--ink); color: #fff; margin-top: 10px; }
@@ -278,3 +314,6 @@ h1 { font-family: var(--font-head); font-weight: 700; font-size: 38px; line-heig
   .article h1 { font-size: 31px; }
   .heads .t { font-size: 18.5px; }
 }
+
+/* 퍼가기 안내문 (링크 복사됨 / Zalo 안내) */
+.share-hint { flex: 1 1 100%; font-size: 13.5px; color: #0a7d33; font-weight: 600; }
