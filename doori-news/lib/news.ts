@@ -116,6 +116,55 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "bitcoin-cham-dut-chuoi-9-tuan-giam-lien-tiep",
+    "image": "/thumbs/bitcoin-cham-dut-chuoi-9-tuan-giam-lien-tiep.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Bitcoin chấm dứt chuỗi 9 tuần giảm liên tiếp, nhưng kịch bản năm 2022 vẫn khiến thị trường dè chừng",
+    "excerpt": "BTC tăng khoảng 3% trong tuần qua, tuần tăng đầu tiên sau 10 tuần. Lần duy nhất trước đây có chuỗi giảm 9 tuần là năm 2022, và khi đó giá đã rơi thêm khoảng 40% chỉ chưa đầy hai tuần sau cú hồi.",
+    "summary": ["BTC tăng khoảng 3% tuần qua (2,9–3,6% tùy sàn), kết thúc chuỗi 9 tuần giảm liên tiếp", "Trong 9 tuần đó, giá đi từ khoảng 86.500 USD xuống quanh 46.400 USD, giảm khoảng 46%", "Năm 2022, sau chuỗi 9 tuần giảm 37%, BTC hồi lên rồi lại mất thêm khoảng 40% trong chưa đầy hai tuần"],
+    "body": [
+      {
+        "p": [
+          "Bitcoin cuối cùng đã có một tuần tăng giá. Theo Cointelegraph và các nguồn khác, BTC tăng khoảng 3% trong tuần vừa qua, với mức tăng 2,9–3,6% tùy sàn, khép lại chuỗi 9 tuần giảm liên tiếp. Đây là tuần tăng đầu tiên sau 10 tuần.",
+          "Chuỗi giảm bắt đầu từ tuần có ngày 5/10. Trong 9 tuần, giá đi từ khoảng 86.500 USD xuống quanh 46.400 USD, mất khoảng 46%. Riêng tuần vừa rồi cũng không yên ả: BTC có lúc rơi xuống vùng 45.600 USD, rồi vọt qua 51.000 USD, trước khi trả lại một phần và đóng tuần trong khoảng 47.000–48.000 USD.",
+          "Thị trường từng gặp kịch bản tương tự. Từ 28/3 đến 29/5/2022, Bitcoin cũng giảm 9 tuần liền, từ 46.828 USD xuống 29.468 USD, tức khoảng 37%. Sau đó giá cũng hồi lên, nhưng chưa đầy hai tuần sau lại lao dốc thêm khoảng 40%. Lần này, mức giảm trong 9 tuần còn sâu hơn 2022 khoảng 9 điểm phần trăm.",
+          "Dòng tiền tổ chức chưa cho thấy chuyển biến rõ ràng. Trong giai đoạn giá hồi, các quỹ ETF Bitcoin spot ở Mỹ lúc vào lúc ra, riêng phiên thứ Sáu đã rút ròng 197,2 triệu USD."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Thị trường", "ETF"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178590" }
+  },
+  {
+    "slug": "noi-tinh-vu-binance-mat-7000-btc-nam-2019",
+    "image": "/thumbs/noi-tinh-vu-binance-mat-7000-btc-nam-2019.jpg",
+    "locale": "vi",
+    "date": "2026-12-14",
+    "kind": "news",
+    "title": "Nội tình vụ Binance mất 7.000 BTC năm 2019: phát hiện kẻ xâm nhập nhưng không chặn được",
+    "excerpt": "Một cựu nhân viên an ninh Binance kể lại chuỗi sai sót dẫn tới vụ hack năm 2019: nhân viên khai gian về máy tính nhiễm mã độc, mật khẩu quản trị không mã hóa và tài khoản không có 2FA.",
+    "summary": ["Ngày 13/4/2019, đội an ninh Binance phát hiện dấu hiệu xâm nhập, nhưng một nhân viên khai máy công ty bị nhiễm mã độc là máy cá nhân nên máy này bị loại khỏi diện xử lý bảo mật chung", "Mật khẩu quản trị lưu không mã hóa, không được đổi theo yêu cầu, tài khoản quản trị không có xác thực hai lớp", "Ngày 7/5/2019, 7.000 BTC (khoảng 40 triệu USD lúc đó) rời ví nóng trong một giao dịch; Binance thừa nhận có vấn đề trong quản lý tài sản và quyền truy cập"],
+    "body": [
+      {
+        "p": [
+          "Bảy năm sau vụ Binance mất 7.000 BTC, những gì xảy ra bên trong mới được kể lại. Trong cuộc phỏng vấn độc quyền với trang tin WuBlockchain ngày 14/12 (giờ Mỹ), một cựu nhân viên an ninh từng tham gia điều tra vụ việc mô tả cách hàng rào bảo mật nội bộ sụp đổ. Thời điểm câu chuyện được công bố là chưa đầy hai tháng sau vụ hack 6,34 tỷ USD mà Binance gặp phải hồi tháng 10.",
+          "Theo người này, dấu hiệu đầu tiên xuất hiện ngày 13/4/2019. Đội an ninh phát hiện vết xâm nhập từ bên ngoài và bắt đầu kiểm tra xem máy tính trong công ty có bị nhiễm mã độc hay không. Nhưng một nhân viên đã nói dối rằng chiếc máy công ty bị nhiễm là thiết bị cá nhân, khiến nó nằm ngoài diện xử lý bảo mật chung.",
+          "Lớp bảo vệ máy chủ cũng có lỗ hổng. Theo cựu nhân viên này, người phụ trách DevOps lưu mật khẩu quản trị ở dạng không mã hóa và không làm theo yêu cầu đổi mật khẩu; tài khoản quản trị thậm chí không bật xác thực hai lớp (2FA). Kẻ tấn công sau đó lọt vào hệ thống và, theo lời người này, đã dùng các lệnh rút tiền giả mạo để gần như vét sạch BTC trong ví nóng.",
+          "Ngày 7/5/2019 (UTC), chỉ bằng một giao dịch on-chain, 7.000 BTC đã rời Binance, trị giá khoảng 40 triệu USD lúc đó và tương đương khoảng 2% tổng lượng BTC sàn nắm giữ. Thiệt hại được bù bằng quỹ bảo vệ người dùng SAFU. Cựu nhân viên tóm gọn vụ việc: \"Phát hiện thì thành công, nhưng ứng phó thì thất bại.\"",
+          "Vụ hack ngày 29/10 năm nay lớn hơn nhiều. Theo báo cáo điều tra Binance công bố ngày 3/11, tổng tài sản bị ảnh hưởng là 6,34 tỷ USD, gấp khoảng 159 lần năm 2019, trong đó 2,85 tỷ USD đã bị phong tỏa hoặc chặn lại. Trả lời WuBlockchain, Binance thừa nhận năm 2019 công ty \"có vấn đề trong quản lý tài sản, kiểm soát quyền truy cập, quản lý mật khẩu và cơ chế phối hợp ứng phó sự cố giữa các bộ phận\", và mong việc nhìn lại sẽ là bài học cho toàn ngành."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Binance", "Bảo mật", "Hack"],
+    "coins": ["BTC", "BNB"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1178606" }
+  },
+  {
     "slug": "credit-union-of-texas-cho-vay-the-chap-xrp",
     "image": "/thumbs/credit-union-of-texas-cho-vay-the-chap-xrp.jpg",
     "locale": "vi",
