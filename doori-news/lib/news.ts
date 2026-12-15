@@ -120,6 +120,55 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "thuong-nghi-si-blumenthal-yeu-cau-ripple-giai-trinh-khoan-tai-tro-phong-tiec-nha-trang",
+    "image": "/thumbs/thuong-nghi-si-blumenthal-yeu-cau-ripple-giai-trinh-khoan-tai-tro-phong-tiec-nha-trang.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Thượng nghị sĩ Mỹ gửi thư chất vấn CEO Ripple: tài trợ phòng tiệc Nhà Trắng có đổi lấy ưu ái?",
+    "excerpt": "Thượng nghị sĩ Dân chủ Richard Blumenthal yêu cầu Brad Garlinghouse nộp tài liệu và trả lời trước ngày 4/1/2027 về khoản Ripple đóng góp cho dự án phòng tiệc của Tổng thống Trump. Ripple nằm trong số 26 doanh nghiệp và lãnh đạo nhận thư.",
+    "summary": ["Thượng nghị sĩ Richard Blumenthal gửi thư cho CEO Ripple Brad Garlinghouse ngày 14/12, yêu cầu trả lời trước 4/1.", "Ông muốn biết ai đề nghị và ai quyết định khoản tài trợ, số tiền, thời điểm và liên lạc với phía Nhà Trắng.", "Coinbase, Amazon, Meta, Palantir, Lockheed Martin nằm trong số 26 doanh nghiệp và lãnh đạo nhận thư tương tự."],
+    "body": [
+      {
+        "p": [
+          "Ripple vừa bị kéo vào một cuộc điều tra của Quốc hội Mỹ. Thượng nghị sĩ Richard Blumenthal (Đảng Dân chủ) đã gửi thư cho CEO Ripple Brad Garlinghouse, yêu cầu giải trình về khoản đóng góp của công ty cho dự án xây phòng tiệc (ballroom) ở Nhà Trắng của Tổng thống Donald Trump, và liệu công ty có nhận được ưu ái nào từ chính quyền hay không.",
+          "Theo Tiểu ban Điều tra Thường trực (PSI) thuộc Ủy ban An ninh Nội địa và Các vấn đề Chính phủ Thượng viện, lá thư được gửi ngày 14/12 và đề nghị Ripple nộp thêm tài liệu, câu trả lời trước ngày 4/1 năm tới. \"Người dân Mỹ có quyền biết liệu các khoản đóng góp cho phòng tiệc có được đổi lấy sự đối xử thuận lợi từ chính quyền hay không\", ông Blumenthal viết.",
+          "Danh sách câu hỏi khá chi tiết: ai đã đề nghị Ripple đóng góp hoặc tham gia vào quá trình chuyển tiền, ai trong Ripple quyết định có góp và góp bao nhiêu, số tiền và thời điểm của từng khoản cam kết tài trợ được quyết định vào lúc nào. Ông cũng yêu cầu Ripple nộp các tài liệu nội bộ bàn về số tiền và tác động của khoản đóng góp tới hoạt động kinh doanh, cùng các liên lạc với người phía Nhà Trắng hoặc bên gây quỹ.",
+          "Ripple không phải là cái tên duy nhất. Ông Blumenthal đã gửi thư với nội dung tương tự tới tổng cộng 26 doanh nghiệp và lãnh đạo, trong đó có Coinbase, Amazon, Meta, Palantir và Lockheed Martin. Mục tiêu của cuộc điều tra là làm rõ liệu có xung đột lợi ích giữa việc các công ty tư nhân góp tiền xây phòng tiệc và những ưu đãi về quản lý hay kinh doanh mà họ có thể đã nhận được từ chính quyền."
+        ]
+      }
+    ],
+    "tags": ["Ripple", "Brad Garlinghouse", "Quốc hội Mỹ", "Nhà Trắng"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126639" }
+  },
+  {
+    "slug": "gemini-co-the-ban-bitcoin-de-chi-tra-trai-phieu-loi-suat-50-trieu-usd",
+    "image": "/thumbs/gemini-co-the-ban-bitcoin-de-chi-tra-trai-phieu-loi-suat-50-trieu-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Gemini muốn phát hành tối đa 50 triệu USD trái phiếu sinh lời… ghi rõ có thể bán Bitcoin để trả tiền cho nhà đầu tư",
+    "excerpt": "Hồ sơ sửa đổi gửi SEC của công ty mẹ sàn Gemini có thêm một điều khoản mới: khi thiếu tiền chi trả, công ty có thể dùng tiền mặt và tiền bán Bitcoin cùng các tài sản số chưa đem thế chấp.",
+    "summary": ["Gemini Space Station muốn phát hành tối đa 50 triệu USD 'Gemini Premium Yield Notes', mức đầu tư từ 1.000 USD.", "Hồ sơ sửa đổi gửi SEC cho phép dùng tiền bán BTC và tài sản số chưa thế chấp làm nguồn dự phòng khi thiếu tiền hoàn trả; bản đầu ngày 25/11 không có điều này.", "Cuối tháng 9, Gemini có 51,2 triệu USD tài sản số chưa thế chấp và 194,1 triệu USD tiền mặt, tương đương tiền."],
+    "body": [
+      {
+        "p": [
+          "Sàn giao dịch Gemini đang chuẩn bị huy động tối đa 50 triệu USD qua một sản phẩm sinh lời, và lần này công ty nói thẳng rằng có thể phải bán Bitcoin đang nắm giữ để trả tiền cho nhà đầu tư khi họ yêu cầu rút.",
+          "Nội dung này nằm trong bản đăng ký chứng khoán sửa đổi mà Gemini Space Station, công ty mẹ của Gemini, nộp cho Ủy ban Chứng khoán và Giao dịch Mỹ (SEC) ngày 14/12. Theo đó, nếu tiền thu hồi từ khoản vay ký quỹ hoặc từ xử lý tài sản thế chấp về chậm hay không đủ, hoặc nếu một phần tiền huy động đã được dùng cho hoạt động chung của công ty, Gemini có thể lấy tiền mặt của công ty và tiền bán Bitcoin cùng các tài sản số chưa đem thế chấp để chi trả. Điều khoản dùng tiền bán Bitcoin làm nguồn dự phòng không có trong bản cáo bạch đầu tiên nộp ngày 25/11.",
+          "Sản phẩm mang tên Gemini Premium Yield Notes, là trái phiếu không có tài sản bảo đảm: khách hàng đủ điều kiện tại Mỹ cho công ty vay từ 1.000 USD trở lên và nhận lãi suất thả nổi. Gemini dự định dùng số tiền này cho các khoản như cho vay ký quỹ, loại khoản vay có thể bị đòi trả trong thời gian ngắn. Sản phẩm chỉ được bán sau khi hồ sơ đăng ký có hiệu lực.",
+          "Về nguyên tắc, Gemini phải hoàn tiền chậm nhất vào ngày làm việc đầu tiên sau 30 ngày kể từ khi nhận yêu cầu. Tuy nhiên, trong các trường hợp ngoại lệ ghi trong bản cáo bạch, như thị trường biến động cực mạnh hoặc giao dịch bị đình chỉ, thời hạn này có thể kéo dài thêm tối đa 30 ngày.",
+          "Theo báo cáo quý 3, tính đến cuối tháng 9, giá trị hợp lý của tài sản số chưa thế chấp của Gemini là 51,2 triệu USD, còn tiền mặt và tương đương tiền là 194,1 triệu USD. Cổ phiếu Gemini có lúc rơi xuống 1,08 USD, thấp hơn khoảng 98% so với đỉnh tháng 9 năm ngoái."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Gemini", "SEC", "Trái phiếu"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126658" }
+  },
   // C45 (2026-12-15 20:50 GST) — 시바리움 웹·익스플로러 Cloudflare 장애(12/12)·개발자 "체인 정상" (3개 언어)
   {
     "slug": "shibarium-shib-io-shibariumscan-cloudflare-outage-chain-healthy",
