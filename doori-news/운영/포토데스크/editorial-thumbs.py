@@ -71,6 +71,14 @@ POOLS = {
 # 특정 기사는 주제와 상관없이 이 아트로 고정 (같은 사건을 다룬 3개 언어 기사가 같은 그림을 쓰도록).
 # slug 전체가 정확히 같을 때만 적용합니다 — 비슷한 slug 가 엉뚱한 그림을 받지 않게.
 OVERRIDES = {
+    # C41 (2026-12-15 17:52 KST): BTC 44,044 USD·ETF 3일 순유출 3개 언어 = 하락 아트 한 장
+    "bitcoin-lui-ve-44044-usd-thap-nhat-9-ngay-etf-rut-rong-3-phien": "vi-sNZgkC8QBGI",
+    "bitcoin-44044-dollar-9-day-low-etf-outflows-three-days-ja": "vi-sNZgkC8QBGI",
+    "bitcoin-44044-usd-9-day-low-etf-outflows-zh-tw": "vi-sNZgkC8QBGI",
+    # C41: XRPL rippled → xrpld 개명 3개 언어 = 블록체인 네트워크 아트 한 장
+    "xrp-ledger-xoa-ten-ripple-phan-mem-loi-rippled-doi-thanh-xrpld": "ja-zX-3",
+    "xrpl-rippled-kara-xrpld-namae-henkou-ja": "ja-zX-3",
+    "xrpl-hexin-ruanjian-zhengshi-gaiming-xrpld-zh-tw": "ja-zX-3",
     # C39 (2026-12-15 14:55 KST)
     "bitcoin-thung-45000-usd-chi-so-dxy-ap-sat-106-du-lieu-trung-quoc-yeu": "vi-sNZgkC8QBGI",
     "bitcoin-slips-below-45000-dollar-index-106-china-data-ja": "vi-sNZgkC8QBGI",

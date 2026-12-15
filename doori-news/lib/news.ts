@@ -120,6 +120,182 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C41 (2026-12-15 17:52 KST) 1) The Block — BTC 44,044 USD 9일 최저·ETF 3일 연속 순유출
+  {
+    "slug": "bitcoin-lui-ve-44044-usd-thap-nhat-9-ngay-etf-rut-rong-3-phien",
+    "image": "/thumbs/bitcoin-lui-ve-44044-usd-thap-nhat-9-ngay-etf-rut-rong-3-phien.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Bitcoin lùi về 44.044 USD, thấp nhất 9 ngày… ETF Bitcoin spot rút ròng 289 triệu USD ba phiên liền",
+    "excerpt": "Đợt bán tháo lan từ chứng khoán Mỹ sang châu Á kéo Bitcoin xuống mức thấp nhất kể từ 5/12, trong khi tiền tiếp tục rời các quỹ ETF Bitcoin spot phiên thứ ba liên tiếp. Giới phân tích chỉ ra bất định vĩ mô, thanh lý đòn bẩy và áp lực bán lỗ cuối năm.",
+    "summary": [
+      "Bitcoin giảm 7,3% trong 24 giờ về 44.044 USD lúc 1h30 ngày 15/12 giờ ET, mức thấp nhất trong 9 ngày; ETH về 1.369 USD, giảm 7,7%",
+      "Quỹ ETF Bitcoin spot tại Mỹ bị rút ròng 289 triệu USD trong phiên 14/12, phiên thứ ba liên tiếp; quỹ ETF ETH spot mất thêm 46,5 triệu USD",
+      "S&P 500 giảm 1,15%, Nasdaq 1,18%, Kospi 2,36%, Nikkei 0,83%; cổ phiếu Nvidia mất 3,1%, xuống thấp nhất kể từ tháng 5/2025"
+    ],
+    "body": [
+      {
+        "p": [
+          "Bitcoin ngày 15/12 rơi về quanh 44.000 USD, mức thấp nhất trong 9 ngày, khi đợt bán tháo đồng loạt trên thị trường chứng khoán Mỹ và châu Á kéo tài sản rủi ro đi xuống. Theo dữ liệu giá của The Block, BTC đứng ở 44.044 USD lúc 1h30 sáng 15/12 giờ ET, giảm 7,3% trong 24 giờ, còn ETH ở 1.369 USD, giảm 7,7%. Vùng giá này từng xuất hiện ngày 5/12, khi Bitcoin lao về khoảng 41.000 USD giữa lo ngại trí tuệ nhân tạo và máy tính lượng tử đe dọa mật mã.",
+          "Áp lực lớn nhất đến từ dòng tiền qua quỹ ETF. Theo dữ liệu của Farside Investors, quỹ ETF Bitcoin spot niêm yết tại Mỹ ghi nhận 289 triệu USD rút ròng trong phiên 14/12, ngày thứ ba liên tiếp tiền ra nhiều hơn tiền vào. Quỹ ETF ETH spot mất thêm 46,5 triệu USD trong cùng phiên.",
+          "Dominick John, chuyên viên phân tích tại Zeus Research, cho rằng ba lực đẩy cùng lúc: \"Đợt bán tháo đang được dẫn dắt bởi bất định vĩ mô, thanh lý đòn bẩy và nhu cầu từ tổ chức đang phai nhạt\". Ông cũng nói triển vọng lãi suất cứng rắn của Fed đang bóp khẩu vị rủi ro. Jeff Mei, giám đốc vận hành sàn BTSE, chỉ thêm hai yếu tố mùa vụ: bán lỗ để giảm thuế cuối năm và việc tổ chức tái cơ cấu danh mục trước kỳ nghỉ lễ.",
+          "Chứng khoán đi cùng chiều. Chỉ số S&P 500 mất 1,15% trong phiên 14/12, Nasdaq Composite giảm 1,18%, Dow Jones 1%. Cổ phiếu Nvidia giảm 3,1%, xuống mức thấp nhất kể từ tháng 5/2025 và xóa phần tăng từ khi Jensen Huang trở lại vị trí giám đốc điều hành, theo CNBC. Sang phiên 15/12, Kospi của Hàn Quốc giảm 2,36%, Nikkei 225 của Nhật 0,83%, Hang Seng của Hong Kong 0,76%. John nói nhà giao dịch sẽ chờ số liệu giá sản xuất (PPI) của Mỹ công bố trong ngày, số đơn xin trợ cấp thất nghiệp ngày 17/12, và xem dòng tiền của hai nhóm quỹ ETF Bitcoin, ETH là thước đo nhu cầu tổ chức."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "ETF", "Fed"],
+    "coins": ["BTC", "ETH"],
+    "author": "market",
+    "source": { "name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411" }
+  },
+  {
+    "slug": "bitcoin-44044-dollar-9-day-low-etf-outflows-three-days-ja",
+    "image": "/thumbs/bitcoin-44044-dollar-9-day-low-etf-outflows-three-days-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "ビットコイン44,044ドルへ下落、9日ぶり安値…米ビットコインETFは3日連続2億8,900万ドルの純流出",
+    "excerpt": "米国とアジアの株式市場がそろって売られ、ビットコインは12月5日以来の安値に沈んだ。米国の現物ビットコインETFは3日連続の純流出となり、アナリストはマクロの不確実性と年末の損出し売り、FRBのタカ派姿勢を指摘している。",
+    "summary": [
+      "ビットコインは24時間で7.3％下落し、米東部時間15日午前1時30分時点で44,044ドルと9日ぶり安値。イーサは1,369ドル（7.7％安）",
+      "米国の現物ビットコインETFは14日に2億8,900万ドルの純流出で3日連続、現物イーサETFも4,650万ドルが流出",
+      "S&P500は1.15％安、ナスダック総合は1.18％安、韓国コスピは2.36％安、日経平均は0.83％安。エヌビディアは3.1％安で2025年5月以来の安値"
+    ],
+    "body": [
+      {
+        "p": [
+          "ビットコインは12月15日、約4万4,000ドルまで下落して9日ぶりの安値をつけた。米国とアジアの株式市場で売りが広がり、投資家がリスク資産から資金を引き上げた。The Blockの価格データによると、BTCは米東部時間15日午前1時30分時点で44,044ドルと24時間で7.3％下落し、イーサ（ETH）は1,369ドルで7.7％安となった。この水準は12月5日以来で、当時はAIと量子コンピューティングが暗号技術を脅かすとの懸念から約4万1,000ドルまで急落していた。",
+          "重荷になっているのはETFを通じた資金流出だ。Farside Investorsのデータによると、米国に上場する現物ビットコインETFは14日に2億8,900万ドルの純流出を記録し、3営業日連続で流出が流入を上回った。現物イーサETFからも同じ日に4,650万ドルが抜けた。",
+          "Zeus Researchのアナリスト、ドミニク・ジョン氏は「今回の売りはマクロの不確実性、レバレッジの清算、そして薄れつつある機関需要が同時に働いた結果だ」と述べた。FRBのタカ派的な金利見通しがリスク選好を押し下げているとも指摘する。BTSEの最高執行責任者（COO）ジェフ・メイ氏は、年末の損出し売りとホリデー前の機関投資家のポートフォリオ組み替えという季節要因を挙げた。",
+          "株式市場も同じ方向に動いた。14日のS&P500は1.15％安、ナスダック総合は1.18％安、ダウ工業株30種は1％安。エヌビディア株は3.1％下落し、2025年5月以来の安値をつけてジェンセン・フアン氏のCEO復帰以降の上昇分を消したとCNBCが伝えた。15日のアジア市場では韓国コスピが2.36％安、日経平均が0.83％安、香港ハンセン指数が0.76％安となった。ジョン氏は、取引参加者がこの日発表される米生産者物価指数（PPI）と17日の新規失業保険申請件数を見極めるとし、ビットコインとイーサのETF資金動向が機関需要の回復を測る指標になると述べた。"
+        ]
+      }
+    ],
+    "tags": ["ビットコイン", "ETF", "FRB"],
+    "coins": ["BTC", "ETH"],
+    "author": "market",
+    "source": { "name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411" }
+  },
+  {
+    "slug": "bitcoin-44044-usd-9-day-low-etf-outflows-zh-tw",
+    "image": "/thumbs/bitcoin-44044-usd-9-day-low-etf-outflows-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "比特幣跌至 44,044 美元、創 9 日新低…美國現貨比特幣 ETF 連 3 日淨流出 2.89 億美元",
+    "excerpt": "美股與亞股同步走弱，比特幣跌至 12 月 5 日以來最低。美國現貨比特幣 ETF 連續第 3 個交易日淨流出，分析師點出總體不確定性、槓桿清算與年底節稅賣壓三大原因。",
+    "summary": [
+      "比特幣 24 小時內下跌 7.3%，美東時間 15 日凌晨 1 時 30 分報 44,044 美元，創 9 日新低；以太幣報 1,369 美元、跌 7.7%",
+      "美國現貨比特幣 ETF 於 14 日淨流出 2.89 億美元，為連續第 3 個交易日；現貨以太幣 ETF 同日再流出 4,650 萬美元",
+      "標普 500 跌 1.15%、那斯達克跌 1.18%、韓國 KOSPI 跌 2.36%、日經 225 跌 0.83%；輝達下跌 3.1%，創 2025 年 5 月以來新低"
+    ],
+    "body": [
+      {
+        "p": [
+          "比特幣 15 日回落至約 44,000 美元，寫下 9 日以來最低價位，美股與亞洲股市同步遭到拋售，風險資產全面走弱。根據 The Block 的報價資料，BTC 在美東時間 15 日凌晨 1 時 30 分報 44,044 美元，24 小時內下跌 7.3%；以太幣（ETH）報 1,369 美元，跌幅 7.7%。前一次出現這個價位是在 12 月 5 日，當時市場憂心 AI 與量子運算威脅加密技術，比特幣一度急跌至約 41,000 美元。",
+          "ETF 資金流向是這波跌勢的主要壓力來源。據 Farside Investors 統計，在美國掛牌的現貨比特幣 ETF 於 14 日淨流出 2.89 億美元，為連續第 3 個交易日資金淨流出；現貨以太幣 ETF 同日也流失 4,650 萬美元。",
+          "Zeus Research 分析師多明尼克・約翰（Dominick John）指出，這波賣壓同時來自三個方向：「總體經濟的不確定性、槓桿部位遭到清算，以及機構需求轉淡。」他並表示，聯準會偏鷹的利率展望正壓抑市場的風險胃納。交易所 BTSE 營運長梅傑夫（Jeff Mei）則補上季節性因素：年底的節稅賣壓，以及機構在假期前調整投資組合。",
+          "股市同步走跌。14 日標普 500 下跌 1.15%，那斯達克綜合指數跌 1.18%，道瓊工業指數跌 1%。輝達（NVIDIA）股價下跌 3.1%，寫下 2025 年 5 月以來新低，並回吐執行長黃仁勳回任以來的全部漲幅，CNBC 報導指出。15 日亞股方面，韓國 KOSPI 下跌 2.36%，日經 225 指數跌 0.83%，香港恆生指數跌 0.76%。約翰表示，交易員接下來將緊盯當天公布的美國生產者物價指數（PPI）與 17 日的初領失業救濟金數據，並以比特幣、以太幣 ETF 的資金流向判斷機構需求是否回籠。"
+        ]
+      }
+    ],
+    "tags": ["比特幣", "ETF", "聯準會"],
+    "coins": ["BTC", "ETH"],
+    "author": "market",
+    "source": { "name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411" }
+  },
+  // C41 2) Times Tabloid — XRPL rippled → xrpld 명칭 전환 완료
+  {
+    "slug": "xrp-ledger-xoa-ten-ripple-phan-mem-loi-rippled-doi-thanh-xrpld",
+    "image": "/thumbs/xrp-ledger-xoa-ten-ripple-phan-mem-loi-rippled-doi-thanh-xrpld.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "XRP Ledger xóa dấu vết cuối cùng của tên Ripple… phần mềm lõi rippled đổi thành xrpld",
+    "excerpt": "Một validator của XRP Ledger xác nhận mã nguồn, tệp nhị phân, tài liệu và tệp cấu hình đã chuyển hết sang tên xrpld. Thay đổi chủ yếu mang tính biểu tượng, tách phần mềm mã nguồn mở khỏi công ty Ripple.",
+    "summary": [
+      "Validator Vet (@Vet_X0) thông báo trên X ngày 14/12 rằng tên cũ rippled (Ripple Daemon) đã chuyển hoàn toàn sang xrpld (XRPL Daemon)",
+      "Tài khoản XRP Ledger Operations cũng xác nhận và nhắc lập trình viên chạy bản sao cục bộ cập nhật git remote",
+      "Giao dịch, đồng thuận và xác thực không thay đổi; XRPL là mạng mã nguồn mở mà Ripple không sở hữu hay kiểm soát"
+    ],
+    "body": [
+      {
+        "p": [
+          "Phần mềm lõi của XRP Ledger đã bỏ toàn bộ chữ \"rippled\" khỏi mã nguồn, tệp nhị phân, tài liệu và tệp cấu hình; tên mới là xrpld. Ngày 14/12, Vet (@Vet_X0), một validator của mạng, đăng lên X xác nhận việc chuyển đổi đã xong và gọi đây là bước lớn nhất trong quá trình đổi tên kéo dài nhiều năm.",
+          "Vet chia sẻ lại bài đăng của tài khoản XRP Ledger Operations, nơi thông báo việc chuyển từ rippled sang xrpld đã hoàn tất và nhắc lập trình viên đang chạy bản sao cục bộ của mã nguồn cập nhật git remote. Anh giải thích thêm rằng daemon là chương trình chạy nền liên tục, giống phần mềm của XRP Ledger, nên cái tên mới nói đúng thứ phần mềm đang làm.",
+          "Ripple, công ty gắn với đồng XRP, đã nhiều năm tách thương hiệu của mình khỏi danh tính của XRP Ledger. Hai bên khác nhau về pháp lý và vận hành: Ripple không sở hữu hay kiểm soát XRPL, một mạng mã nguồn mở, phi tập trung do nhiều validator và lập trình viên cùng duy trì. Tên cũ rippled vẫn khiến công chúng gắn phần mềm với công ty, còn xrpld thì không còn chỗ cho cách hiểu đó.",
+          "Không phải ai cũng thấy đây là thắng lợi trọn vẹn. Amonyx phản ứng mạnh, cho rằng Ripple và XRP bị coi là một khi thuận tiện, và chỉ ra các đợt bán XRP hằng tháng mà theo anh người nắm giữ dài hạn đã hấp thụ với khoản lỗ. Một người dùng khác đoán tên mới là cách nhắc đến Matt Damon; Vet trả lời rằng anh thường được hỏi chữ \"d\" trong xrpld hay rippled nghĩa là gì, nên nhân dịp này đùa lại. Damon là diễn giả chính tại hội nghị Swell 2026 của Ripple hồi tháng 10.",
+          "Bản thân việc đổi tên không thay đổi cách mạng lưới chạy: giao dịch, đồng thuận và xác thực vẫn như trước. Thay đổi nằm ở thương hiệu và cách nhìn. Ripple tách bạch hơn khỏi mạng lưới mà công ty này góp phần xây dựng nhưng không còn kiểm soát, còn một phần cộng đồng XRP vẫn tranh luận về quan hệ giữa công ty và đồng tiền."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "Ripple"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid · X @Vet_X0 2026-12-14 (https://x.com/Vet_X0/status/2132524525694615966)", "url": "https://timestabloid.com/xrp-ledger-just-cut-its-last-link-to-ripples-name-heres-what-happened/" }
+  },
+  {
+    "slug": "xrpl-rippled-kara-xrpld-namae-henkou-ja",
+    "image": "/thumbs/xrpl-rippled-kara-xrpld-namae-henkou-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "XRP Ledgerの中核ソフトが「rippled」から「xrpld」へ…リップル社との名称の分離が完了",
+    "excerpt": "XRP Ledgerの検証者が、コードやバイナリ、ドキュメント、設定ファイルから「rippled」の表記がすべて消えて「xrpld」に切り替わったと公表した。送金や合意形成の仕組みは変わらず、変更はブランドと受け取られ方にとどまる。",
+    "summary": [
+      "XRP Ledgerの検証者Vet（@Vet_X0）が12月14日、旧名称rippled（Ripple Daemon）からxrpld（XRPL Daemon）への移行完了をXで発表",
+      "XRP Ledger Operationsも移行を確認し、ローカルでコードを動かす開発者にgit remoteの更新を呼びかけた",
+      "取引・合意形成・検証の動作は従来どおり。XRPLはリップル社が所有も管理もしないオープンソースの分散型ネットワーク"
+    ],
+    "body": [
+      {
+        "p": [
+          "XRP Ledgerの中核サーバーソフトから「rippled」の文字がコード、バイナリ、ドキュメント、設定ファイルのすべてで消え、新名称の「xrpld」に切り替わった。12月14日、ネットワークの検証者であるVet氏（@Vet_X0）がXで移行完了を公表し、長年続いた改名作業の最大の節目だと位置づけた。",
+          "同氏はXRP Ledger Operationsの投稿を共有し、rippledからxrpldへの切り替えが終わったこと、手元のコードを動かす開発者はgit remoteを更新すべきことを伝えた。デーモンとは常時バックグラウンドで動き続けるプログラムで、XRP Ledgerのソフトウェアもこれに当たると説明したうえで、新しい名前はソフトの実態に合っていると述べた。",
+          "背景には、リップル社のブランドとXRP Ledgerの成り立ちを切り離そうとする長年の動きがある。両者は法的にも運営上も別物で、XRPLは多数の検証者と開発者が維持するオープンソースの分散型ネットワークであり、リップル社が所有したり管理したりしているわけではない。旧名称はソフトウェアを同社と結びつけて受け取られやすくしていた。",
+          "反応は一様ではない。Amonyx氏は強く反発し、都合の良いときだけリップル社とXRPが同一視されていると主張、毎月の多額のXRP売却分を長期保有者が損失を抱えたまま吸収してきたと指摘した。別のユーザーは今回の改名がマット・デイモン氏を意識したものだと推測し、Vet氏はxrpldやrippledの「d」の意味をよく尋ねられるため冗談を返したと答えた。デイモン氏は10月のリップル社のイベント「Swell 2026」で基調講演を務めている。",
+          "改名によってネットワークの動きは変わらない。取引も合意形成も検証も従来と同じで、変わるのはブランドと見え方だ。リップル社は自らが築いたネットワークとの距離をより明確にする一方、XRPコミュニティーの一部では企業と資産の関係をめぐる議論が続いている。"
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "リップル"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid · X @Vet_X0 2026-12-14 (https://x.com/Vet_X0/status/2132524525694615966)", "url": "https://timestabloid.com/xrp-ledger-just-cut-its-last-link-to-ripples-name-heres-what-happened/" }
+  },
+  {
+    "slug": "xrpl-hexin-ruanjian-zhengshi-gaiming-xrpld-zh-tw",
+    "image": "/thumbs/xrpl-hexin-ruanjian-zhengshi-gaiming-xrpld-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "XRP Ledger 核心軟體正式改名「xrpld」…與瑞波公司的名稱連結全數切斷",
+    "excerpt": "XRP Ledger 驗證人宣布，程式碼、二進位檔、文件與設定檔中的「rippled」已全面改為「xrpld」。交易與共識機制不受影響，此舉主要是把開源網路軟體與瑞波公司的品牌徹底分開。",
+    "summary": [
+      "XRP Ledger 驗證人 Vet（@Vet_X0）12 月 14 日在 X 宣布，舊名 rippled（Ripple Daemon）已全面改為 xrpld（XRPL Daemon）",
+      "XRP Ledger Operations 同步確認改版完成，並提醒在本機執行節點軟體的開發者更新 git remote",
+      "交易、共識與驗證流程完全未變；XRPL 是瑞波公司並不擁有、也不控制的開源去中心化網路"
+    ],
+    "body": [
+      {
+        "p": [
+          "XRP Ledger 的核心伺服器軟體已把「rippled」這個字從程式碼、二進位檔、文件與設定檔中全面移除，改用新名稱「xrpld」。12 月 14 日，網路驗證人 Vet（@Vet_X0）在 X 上宣布改版完成，並稱這是這項多年改名工程中最關鍵的一步。",
+          "他轉發了 XRP Ledger Operations 的貼文，內容確認 rippled 已切換為 xrpld，並提醒在本機執行原始碼副本的開發者更新 git remote。他同時解釋，daemon 指的是長時間在背景運作的程式，XRP Ledger 的軟體正屬於這一類，因此新名稱更貼近軟體實際的功能。",
+          "改名背後是瑞波公司多年來試圖把自家品牌與 XRP Ledger 的定位分開。兩者在法律與營運上本來就是不同實體：XRPL 是由眾多驗證人與開發者共同維護的開源去中心化網路，瑞波公司既不擁有也不控制它。舊名稱 rippled 讓外界容易把這套軟體與公司畫上等號，xrpld 則去掉了這層聯想。",
+          "社群反應並不全是支持。Amonyx 強烈反駁，認為瑞波公司與 XRP 只在方便的時候被當成同一件事，並指出每月大量的 XRP 賣出量，是由長期持有者認賠吸收。另有使用者猜測新名字是在向麥特戴蒙（Matt Damon）致意，Vet 回應說經常有人問他 xrpld 或 rippled 裡的「d」代表什麼，乾脆趁這個機會開個玩笑。麥特戴蒙今年 10 月曾在瑞波公司的 Swell 2026 大會擔任主講。",
+          "改名不影響網路的實際運作，交易、共識與驗證都和過去一樣，改變的是品牌與外界觀感。瑞波公司與它協助打造、但已不再掌控的網路之間界線更清楚，而 XRP 社群內部對於公司與資產之間關係的爭論仍未平息。"
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "瑞波"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid · X @Vet_X0 2026-12-14 (https://x.com/Vet_X0/status/2132524525694615966)", "url": "https://timestabloid.com/xrp-ledger-just-cut-its-last-link-to-ripples-name-heres-what-happened/" }
+  },
   {
     "slug": "metaplanet-chuyen-them-1600-btc-coinbase-prime",
     "image": "/thumbs/metaplanet-chuyen-them-1600-btc-coinbase-prime.jpg",
