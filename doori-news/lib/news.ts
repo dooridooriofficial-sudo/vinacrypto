@@ -120,6 +120,55 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "metaplanet-chuyen-them-1600-btc-coinbase-prime",
+    "image": "/thumbs/metaplanet-chuyen-them-1600-btc-coinbase-prime.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Metaplanet chuyển thêm 1.600 BTC… từ 3/12 đã đưa khoảng 32% kho Bitcoin sang Coinbase Prime",
+    "excerpt": "Công ty đầu tư Bitcoin Nhật Bản tiếp tục chuyển BTC ra ví ngoài, phần lớn vào dịch vụ lưu ký và giao dịch dành cho tổ chức của Coinbase. Mục đích và việc có bán hay không vẫn chưa được xác nhận.",
+    "summary": ["Metaplanet vừa chuyển tổng cộng 1.600 BTC (khoảng 74,86 triệu USD) ra ví bên ngoài.", "1.410 BTC vào Coinbase Prime, 190 BTC còn lại sang một ví mới.", "Từ 3/12, lượng BTC chuyển ròng sang Coinbase Prime khoảng 13.530 BTC, tức 32,3% lượng nắm giữ công bố gần nhất."],
+    "body": [
+      {
+        "p": [
+          "Metaplanet, công ty Nhật Bản theo mô hình tích trữ Bitcoin, lại vừa có một đợt chuyển coin cỡ lớn. Theo dữ liệu nền tảng Onchain Lens công bố ngày 14/12, công ty gần đây đã chuyển tổng cộng 1.600 BTC, trị giá khoảng 74,86 triệu USD, ra các ví bên ngoài.",
+          "Phần lớn, 1.410 BTC (khoảng 66 triệu USD), đi thẳng vào Coinbase Prime, dịch vụ giao dịch và lưu ký crypto dành cho nhà đầu tư tổ chức. 190 BTC còn lại (khoảng 8,86 triệu USD) được đưa sang một ví mới tạo. Onchain Lens cho rằng số BTC ở ví mới này cũng có thể được chuyển tiếp vào Coinbase Prime sau đó.",
+          "Đây không phải lần đầu. Cộng dồn từ ngày 3/12, Metaplanet đã chuyển ròng khoảng 13.530 BTC sang Coinbase Prime, tương đương 32,3% tổng lượng Bitcoin mà công ty công bố gần nhất.",
+          "Việc chuyển một lượng lớn BTC vào nền tảng có chức năng giao dịch dễ làm dấy lên đồn đoán về khả năng bán ra. Tuy vậy, mục đích cụ thể của các lần chuyển này, cũng như việc có thực sự bán hay không, đến nay vẫn chưa được xác nhận. Coinbase Prime cũng là nơi nhiều tổ chức dùng để lưu ký tài sản."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Metaplanet", "Coinbase", "On-chain"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126592" }
+  },
+  {
+    "slug": "lo-hong-ledger-lan-sang-ordinals-runes-doi-boi-thuong",
+    "image": "/thumbs/lo-hong-ledger-lan-sang-ordinals-runes-doi-boi-thuong.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Lỗ hổng ví Ledger lan sang NFT Ordinals và Runes… thiệt hại thật lớn hơn nhiều so với lượng BTC bị rút",
+    "excerpt": "Lượng BTC bị rút trong đợt tấn công thứ hai chỉ khoảng 2,07 BTC, nhưng thứ kẻ tấn công nhắm tới có thể là inscription. Một gương mặt lớn của cộng đồng Ordinals đòi Ledger bồi thường toàn bộ.",
+    "summary": ["Từ 1/12 đến 12/12, khoảng 8 BTC bị nghi rút khỏi 521 ví Bitcoin Taproot.", "Đợt tấn công thứ hai di chuyển 50.126 UTXO, 95% trong đó có giá trị từ 1.000 satoshi trở xuống, dấu hiệu nhắm vào inscription.", "Một nhà đồng sáng lập Satflow ước tính inscription và Runes bị lấy trị giá khoảng 22 BTC; Ledger chưa công bố cách bồi thường."],
+    "body": [
+      {
+        "p": [
+          "Sự cố bảo mật ở phần mềm ví Ledger phiên bản cũ đang để lộ một lớp thiệt hại mà con số BTC bị rút không phản ánh hết: NFT Ordinals và token Runes trên mạng Bitcoin.",
+          "Dữ liệu của hãng phân tích Bitquery cho thấy từ ngày 1 đến 12/12 có khoảng 8 BTC bị nghi đã bị rút khỏi 521 ví Bitcoin Taproot. Đợt tấn công thứ hai, bắt đầu từ ngày 11/12 sau khi lỗ hổng được công bố, đã di chuyển 50.126 UTXO (đầu ra giao dịch chưa chi tiêu) từ 493 ví. Có điều, 95% trong số đó chỉ có giá trị từ 1.000 satoshi (0,00001 BTC) trở xuống, tổng lượng BTC bị rút chỉ 2,07 BTC. Bitquery cho rằng kiểu giao dịch này nhiều khả năng liên quan tới việc lấy cắp inscription.",
+          "Inscription là tài sản số gắn dữ liệu như hình ảnh hay văn bản vào từng satoshi, và giao thức Ordinals cho phép chuyển quyền sở hữu NFT đi cùng satoshi đó. Vì vậy một UTXO 1.000 satoshi, chỉ khoảng 0,45 USD khi BTC ở mức 45.000 USD, có thể chứa một NFT có giá thị trường 0,1 BTC, tức khoảng 4.500 USD.",
+          "Robert Clark, đồng sáng lập nền tảng giao dịch Satflow, cho biết người dùng Ordinals thường quản lý nhiều tài sản trong cùng một địa chỉ Taproot. Thói quen dùng lại địa chỉ này được xem là lý do họ chịu thiệt hại nặng. Lỗi gốc nằm ở khâu tạo số ngẫu nhiên khi ký giao dịch của phần mềm ví cũ: càng giao dịch nhiều lần từ một địa chỉ, càng nhiều chữ ký yếu nằm trên blockchain và kẻ tấn công càng dễ suy ra khóa riêng. Clark ước tính khoảng 11,5 BTC đã bị lấy, còn inscription và Runes bị mất có giá trị khoảng 22 BTC theo giá sàn, tương đương khoảng 990.000 USD nếu tính BTC ở mức 45.000 USD. Ông cũng cho biết hơn 6.300 inscription ở 109 ví đã được chuyển sang địa chỉ an toàn, ngăn ít nhất 25 BTC tài sản khác bị lấy thêm.",
+          "Leonidas, nhà sáng lập memecoin DOG trên Bitcoin và là gương mặt lớn của cộng đồng Ordinals, phản đối cách Ledger công bố thiệt hại. Ông cho rằng con số ban đầu khoảng 1 BTC mà Ledger đưa ra đã bỏ qua thiệt hại liên quan tới hơn 10.000 inscription và Runes, và yêu cầu bồi thường đầy đủ theo toàn bộ tài sản bị lấy. Ledger hiện đang nhận báo cáo và xem xét từng trường hợp, nhưng chưa công bố quy mô thiệt hại cuối cùng hay tiêu chí bồi thường cụ thể."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Ledger", "Ordinals", "Bảo mật"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1179188" }
+  },
   // ── C39 (2026-12-15 14:55 KST) 신규 2건 · 3개국어 ─────────────────────────
   // 1) CoinDesk: Bitcoin slips below $45,000 as the dollar 'wrecking-ball' rally continues
   {
