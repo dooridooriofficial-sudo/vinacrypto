@@ -60,6 +60,10 @@ LAYOUTS = {
     "default_shib": {"art": "ja-zX-3", "emblem": (0.745, 0.455, 470), "grade": 0.62},
     # XLM · 스텔라 결제/기관: 야금빛 결제 아트(좌) + 흰 XLM 마크(우)
     "default_xlm": {"art": "ja-mm-1", "emblem": (0.745, 0.455, 470), "grade": 0.60},
+    # BTC · 기업 재무/기관 매수: 기업 타워 + 금화 바닥 아트(좌) + BTC 엠블럼(우)
+    "default_btc": {"art": "l8-1", "emblem": (0.745, 0.455, 470), "grade": 0.60},
+    # BTC · 손실 물량 11년 최고 + 매크로 충격: 노을 진 수면 위에 무너진 금괴(하락) 아트 + BTC 엠블럼(우)
+    "btc_loss": {"art": "vi-sNZgkC8QBGI", "emblem": (0.745, 0.455, 470), "grade": 0.60},
 }
 
 # 기사 slug 별 구도 고정
@@ -76,6 +80,20 @@ SLUGS = {
         {"coin": "xlm", "layout": "default_xlm"},
     "stellar-wendingbi-chuang-572-million-meiyuan-jilu-zh-tw":
         {"coin": "xlm", "layout": "default_xlm"},
+    # C46 (2026-12-16) — Strategy STRC 과잉 발행 공식 인정: 기업 타워 아트 + BTC 엠블럼
+    "strategy-thua-nhan-phat-hanh-qua-muc-strc-uu-dai-mua-bitcoin":
+        {"coin": "btc", "layout": "default_btc"},
+    "strategy-strc-overissue-admission-bitcoin-buying-ja":
+        {"coin": "btc", "layout": "default_btc"},
+    "strategy-chengren-strc-youxian-gu-guoliang-faxing-zh-tw":
+        {"coin": "btc", "layout": "default_btc"},
+    # C46 — BTC 손실 보유 60.7%·11년 최고 + 미국 11월 근원 PPI 충격: 자금 유출 아트 + BTC 엠블럼
+    "bitcoin-lo-thuc-hien-607-nhat-11-nam-ppi-thang-11":
+        {"coin": "btc", "layout": "btc_loss"},
+    "bitcoin-loss-supply-607-11-year-high-ppi-ja":
+        {"coin": "btc", "layout": "btc_loss"},
+    "bitcoin-kuisun-chicang-607-11-nian-xingao-ppi-zh-tw":
+        {"coin": "btc", "layout": "btc_loss"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]

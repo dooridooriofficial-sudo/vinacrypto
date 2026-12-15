@@ -119,6 +119,13 @@ PREMIUM = {
     "stellar-stablecoin-ky-luc-572-trieu-usd-usdc-pyusd",
     "stellar-stablecoin-record-572-million-usdc-pyusd-ja",
     "stellar-wendingbi-chuang-572-million-meiyuan-jilu-zh-tw",
+    # C46 (2026-12-16): Strategy STRC 과잉 발행 인정 · BTC 손실 물량 60.7% 11년 최고 + 미국 11월 근원 PPI
+    "strategy-thua-nhan-phat-hanh-qua-muc-strc-uu-dai-mua-bitcoin",
+    "strategy-strc-overissue-admission-bitcoin-buying-ja",
+    "strategy-chengren-strc-youxian-gu-guoliang-faxing-zh-tw",
+    "bitcoin-lo-thuc-hien-607-nhat-11-nam-ppi-thang-11",
+    "bitcoin-loss-supply-607-11-year-high-ppi-ja",
+    "bitcoin-kuisun-chicang-607-11-nian-xingao-ppi-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.

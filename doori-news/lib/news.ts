@@ -169,6 +169,185 @@ export const ARTICLES: Article[] = [
     "author": "market",
     "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126658" }
   },
+  // C46 (2026-12-16 03:40 KST) — Strategy STRC 과잉 발행 공식 인정(Decrypt 12/15 18:16 UTC) 3개 언어
+  {
+    "slug": "strategy-thua-nhan-phat-hanh-qua-muc-strc-uu-dai-mua-bitcoin",
+    "image": "/thumbs/strategy-thua-nhan-phat-hanh-qua-muc-strc-uu-dai-mua-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Strategy thừa nhận phát hành quá nhiều cổ phiếu ưu đãi STRC… chuyển sang mua lại và giảm tốc mua bitcoin",
+    "excerpt": "Giám đốc quan hệ nhà đầu tư CJ Jain nói trên podcast rằng Strategy đã \"phát hành quá mức\" cổ phiếu ưu đãi vĩnh viễn Stretch (STRC) khi thị trường hưng phấn đầu năm 2026. Giá STRC có lúc xuống 71,25 USD, công ty nâng lợi suất lên 12% rồi chuyển sang mua lại.",
+    "summary": [
+      "CJ Jain, Giám đốc quan hệ nhà đầu tư của Strategy, thừa nhận trên podcast Bitcoin Treasuries rằng công ty đã phát hành quá mức cổ phiếu ưu đãi vĩnh viễn Stretch (STRC) trong giai đoạn hưng phấn đầu năm 2026.",
+      "STRC được thiết kế để giao dịch quanh mệnh giá 100 USD nhưng từ giữa tháng 5 đã nằm dưới mốc này, thấp nhất 71,25 USD; công ty nâng lợi suất lên 12% và không phát hành thêm được dưới mệnh giá.",
+      "Strategy chuyển sang mua lại hàng trăm triệu USD STRC và giảm tốc mua bitcoin theo cơ chế \"two-way issuance\"; Jain nói lẽ ra phải giữ lại tiền mặt ngay từ giai đoạn đó."
+    ],
+    "body": [
+      {
+        "p": [
+          "Strategy (trước đây là MicroStrategy), doanh nghiệp nắm bitcoin lớn nhất trong nhóm công ty niêm yết, vừa thừa nhận đã bán ra quá nhiều một loại cổ phiếu ưu đãi dùng để tài trợ cho việc mua bitcoin.",
+          "Ngày 15/12 (giờ UTC), trên podcast Bitcoin Treasuries, CJ Jain, Giám đốc quan hệ nhà đầu tư của Strategy, nói công ty đã \"phát hành quá mức\" (overissued) cổ phiếu ưu đãi vĩnh viễn Stretch mang mã STRC trong giai đoạn thị trường hưng phấn đầu năm 2026. Một doanh nghiệp kho bạc bitcoin lớn như Strategy hiếm khi công khai nhận sai sót như vậy.",
+          "STRC được thiết kế để giao dịch quanh mệnh giá 100 USD. Từ giữa tháng 5, giá cổ phiếu này nằm dưới mệnh giá và có lúc xuống 71,25 USD. Strategy đã nâng lợi suất lên 12%, nhưng việc phát hành mới dưới mệnh giá bị chặn, nên công ty chuyển sang mua lại chính STRC với quy mô hàng trăm triệu USD và giảm tốc độ mua bitcoin. Công ty gọi cách làm mới là \"two-way issuance\", tức phát hành theo hai chiều.",
+          "Jain nhìn lại giai đoạn từ tháng 2 đến tháng 5: khi nhu cầu với STRC quá nóng, công ty lẽ ra không nên nâng cổ tức để bán thêm, và không nên đưa toàn bộ số tiền huy động vào bitcoin ngay lập tức mà phải để lại một phần tiền mặt cho cổ tức và mua lại. Ông nhấn mạnh mô hình của Strategy được thiết kế để \"antifragile\", tức không bị phá vỡ hay về 0 khi thị trường đảo chiều.",
+          "Với nhà đầu tư, điểm cần theo dõi là tốc độ mua lại STRC, lượng bitcoin Strategy còn mua thêm trong các quý tới, và mức lợi suất công ty phải trả để giữ giá cổ phiếu ưu đãi quanh mệnh giá. Việc không thể phát hành dưới mệnh giá cũng có nghĩa công cụ huy động vốn chủ lực này chỉ chạy được khi giá cổ phiếu nằm trên 100 USD."
+        ]
+      }
+    ],
+    "tags": ["Strategy", "STRC", "Bitcoin"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt (15/12/2026)", "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying" }
+  },
+  {
+    "slug": "strategy-strc-overissue-admission-bitcoin-buying-ja",
+    "image": "/thumbs/strategy-strc-overissue-admission-bitcoin-buying-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "ストラテジー、優先株STRCの「過剰発行」を認める…自社株買いとビットコイン購入の減速へ",
+    "excerpt": "投資家向け広報責任者のCJ・ジャイン氏はポッドキャストで、2026年初めの熱気の中で永久優先株ストレッチ（STRC）を過剰に発行したと認めた。STRCは一時71.25ドルまで下がり、同社は配当率を12%に上げたうえで自社株買いに転じた。",
+    "summary": [
+      "ストラテジーの投資家向け広報責任者CJ・ジャイン氏が、ポッドキャスト「Bitcoin Treasuries」で、2026年初めの市場の熱気の中で永久優先株ストレッチ（STRC）を「過剰発行」したと認めた。",
+      "STRCは額面100ドル前後での取引を想定していたが、5月中旬以降は100ドルを下回り、最安値は71.25ドル。配当率を12%に上げても額面以下の新規発行はできず、数億ドル規模の自社株買いに転じた。",
+      "ジャイン氏は2〜5月に配当引き上げを控え、調達資金を全額すぐビットコインに振り向けず現金を残すべきだったと振り返り、設計は「アンチフラジャイル」だと述べた。"
+    ],
+    "body": [
+      {
+        "p": [
+          "ビットコインを財務に抱える上場企業として最大規模のストラテジー（旧マイクロストラテジー）が、ビットコイン購入の原資に使う優先株を売りすぎたと認めた。",
+          "12月15日（UTC）、ポッドキャスト「Bitcoin Treasuries」で、投資家向け広報責任者のCJ・ジャイン氏は、2026年初めの熱狂の中で永久優先株「ストレッチ」、コードSTRCを「過剰発行」（overissued）だったと述べた。ビットコイン財務を掲げる大手が誤りを認めるのは異例だ。",
+          "STRCは額面100ドル前後での取引を想定して設計された。しかし5月中旬以降は100ドルを下回って推移し、最安値は71.25ドル。ストラテジーは配当率を12%まで引き上げたが、額面を下回る新規発行はできなくなり、直近では数億ドル規模のSTRC自社株買いと、ビットコイン購入のペースダウンに方針を変えた。同社はこれを「two-way issuance」と呼んでいる。",
+          "ジャイン氏は2月から5月を振り返り、需要が過熱していた時期に配当の引き上げを見送り、調達した資金を全額すぐビットコインに投じず、配当や自社株買いに使う現金を残すべきだったと語った。同氏は、この設計が「アンチフラジャイル」、つまり壊れたりゼロになったりしない形だと強調している。",
+          "今後見るべきは、STRCの買い戻しのペースとストラテジーが追加で買うビットコインの量、そして優先株の価格を額面近くに保つために支払う配当率だ。額面以下で発行できないという制約は、株価が100ドルを上回っているときしかこの主要な資金調達手段が動かないことを意味する。"
+        ]
+      }
+    ],
+    "tags": ["ストラテジー", "STRC", "ビットコイン"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt (2026-12-15)", "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying" }
+  },
+  {
+    "slug": "strategy-chengren-strc-youxian-gu-guoliang-faxing-zh-tw",
+    "image": "/thumbs/strategy-chengren-strc-youxian-gu-guoliang-faxing-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Strategy 承認 STRC 優先股「過度發行」…轉向回購、放慢買幣腳步",
+    "excerpt": "投資人關係主管 CJ Jain 在 Podcast 中承認，公司在 2026 年初市場熱潮中過度發行了永久優先股 Stretch（STRC）。STRC 一度跌至 71.25 美元，公司把股息率提高到 12% 後轉為回購。",
+    "summary": [
+      "Strategy 投資人關係主管 CJ Jain 在 Bitcoin Treasuries Podcast 上承認，公司在 2026 年初的市場熱潮中「過度發行」了永久優先股 Stretch（STRC）。",
+      "STRC 原本設計在 100 美元面額附近交易，但 5 月中旬後一直低於面額，最低 71.25 美元；公司把股息率提高到 12%，仍無法低於面額增發，於是轉為數億美元規模的回購。",
+      "Jain 回顧說，2 至 5 月需求過熱時應避免調高股息，也不該把募得資金全數立刻投入比特幣，而要留下現金；他強調這套設計「反脆弱」。"
+    ],
+    "body": [
+      {
+        "p": [
+          "持有比特幣規模最大的上市企業 Strategy（前 MicroStrategy）承認，用來買幣的優先股賣得太多。",
+          "12 月 15 日（UTC），投資人關係主管 CJ Jain 在 Bitcoin Treasuries Podcast 上表示，公司在 2026 年初市場熱潮中對永久優先股「Stretch」（代號 STRC）「過度發行」（overissued）。對這家以比特幣財務聞名的公司而言，公開承認失誤相當罕見。",
+          "STRC 的設計是在 100 美元面額附近交易，但 5 月中旬之後一直低於面額，最低跌到 71.25 美元。Strategy 把股息率提高到 12%，仍無法在面額以下增發，近期轉向回購數億美元規模的 STRC，並放慢買幣速度，公司稱之為「two-way issuance」。",
+          "Jain 回顧 2 月到 5 月的情況說，需求過熱時不該調高股息，也不該把募到的錢全部立刻投入比特幣，而要留下一部分現金支付股息與回購。他強調 Strategy 的設計「反脆弱」（antifragile），不會被折斷、不會歸零。",
+          "接下來要觀察的是 STRC 的回購速度、Strategy 之後還會買多少比特幣，以及為把優先股價格維持在面額附近要付出的股息率。不能在面額以下增發，也意味著這項主要籌資工具只有在股價高於 100 美元時才能運作。"
+        ]
+      }
+    ],
+    "tags": ["Strategy", "STRC", "比特幣"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt (2026-12-15)", "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying" }
+  },
+  // C46 (2026-12-16 03:40 KST) — BTC 손실 보유 60.7%·11년 최고 + 미국 11월 근원 PPI 충격(The Block 16:05·Cointelegraph 18:03 UTC) 3개 언어
+  {
+    "slug": "bitcoin-lo-thuc-hien-607-nhat-11-nam-ppi-thang-11",
+    "image": "/thumbs/bitcoin-lo-thuc-hien-607-nhat-11-nam-ppi-thang-11.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "60,7% nguồn cung Bitcoin đang lỗ, cao nhất 11 năm… PPI lõi tháng 11 của Mỹ gấp đôi dự báo",
+    "excerpt": "K33 cho biết 60,7% lượng BTC đang lưu hành nằm dưới giá vốn, cao nhất trong 11 năm qua. Cùng ngày, PPI lõi của Mỹ tăng 0,4%, gấp đôi dự báo, và BTC có lúc về vùng 44.000 USD.",
+    "summary": [
+      "K33 Research: 60,7% nguồn cung Bitcoin đang lỗ, vượt đỉnh 55,1% của bear market 2022 và 60,6% hồi tháng 2/2019, cao nhất trong 11 năm, lần gần nhất cao hơn là tháng 1/2015 với 64,2%.",
+      "Tỷ trọng nhà nắm giữ dài hạn giảm từ 78,5% xuống 73,7% trong 10 ngày; Glassnode ghi nhận hơn 250 triệu USD lệnh mua chờ ở vùng 38.000–41.000 USD, giá thực hiện khoảng 51.000 USD.",
+      "PPI lõi tháng 11 của Mỹ tăng 0,4% so với dự báo 0,2%, PPI tổng giảm 0,1%; các quỹ ETF bitcoin niêm yết tại Mỹ rút ròng 289 triệu USD phiên 14/12, hợp đồng tương lai bị thanh lý 451 triệu USD trong 24 giờ."
+    ],
+    "body": [
+      {
+        "p": [
+          "Phần lớn bitcoin đang lưu hành hiện được nắm giữ dưới giá mua vào, tỷ lệ cao nhất trong 11 năm.",
+          "Ngày 15/12, K33 Research cho biết 60,7% nguồn cung Bitcoin đang lưu hành nằm trong vùng lỗ, theo tính toán của nhà phân tích Vetle Lunde. Con số này vượt đỉnh 55,1% của bear market 2022 và 60,6% ghi nhận tháng 2/2019, chỉ thấp hơn mức 64,2% của tháng 1/2015.",
+          "Cùng báo cáo, tỷ trọng nhà nắm giữ dài hạn (LTH) trong nguồn cung giảm từ 78,5% xuống 73,7% trong 10 ngày. K33 nêu khả năng một phần số coin này được chuyển sang các địa chỉ ẩn khóa công khai vì lo ngại máy tính lượng tử và AI có thể giải mã.",
+          "Ở phía lực cầu, Glassnode ghi nhận hơn 250 triệu USD lệnh mua đang chờ trên Binance và Coinbase trong vùng 38.000–41.000 USD, còn giá thực hiện (giá vốn trung bình của toàn thị trường) khoảng 51.000 USD. Thị trường quyền chọn Derive đang định giá 74–81% khả năng BTC đóng cửa dưới 50.000 USD vào ngày 25/12.",
+          "Cùng ngày, dữ liệu giá sản xuất (PPI) tháng 11 của Mỹ cho thấy PPI tổng giảm 0,1%, ít hơn mức giảm 0,2% mà thị trường dự báo, chủ yếu do năng lượng giảm 6,8%; so với cùng kỳ năm trước PPI tăng 5,7%. Nhưng PPI lõi, loại bỏ thực phẩm và năng lượng, tăng 0,4%, gấp đôi dự báo 0,2%, với nhóm dịch vụ tăng 0,5%. Con số này đưa khả năng Fed tăng lãi suất thêm một lần vào tháng 1 trở lại bàn thảo.",
+          "Dòng tiền cũng cho thấy sức ép. Các quỹ ETF bitcoin niêm yết tại Mỹ rút ròng 289 triệu USD trong phiên thứ Hai 14/12, ba phiên liền mất tổng cộng 527 triệu USD, và trong 24 giờ có 451 triệu USD hợp đồng tương lai bị thanh lý, trong đó 349 triệu USD là vị thế mua. Khi 60,7% nguồn cung đang lỗ, mỗi nhịp hồi giá đều có thể gặp người muốn bán để thoát vốn, nên điều cần theo dõi là lực mua ở vùng 38.000–41.000 USD có hấp thụ được lượng coin đó hay không."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "K33", "PPI"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "The Block (15/12/2026)", "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632" }
+  },
+  {
+    "slug": "bitcoin-loss-supply-607-11-year-high-ppi-ja",
+    "image": "/thumbs/bitcoin-loss-supply-607-11-year-high-ppi-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "ビットコインの6割超が含み損、11年ぶり高水準…米11月コアPPIは予想の2倍",
+    "excerpt": "K33は、流通するBTCの60.7%が取得単価を下回り、2015年1月以来の高さになったと指摘した。同日発表の米コアPPIは前月比0.4%と予想の2倍になり、BTCは4万4,000ドル近辺まで下げた。",
+    "summary": [
+      "K33リサーチによると、流通するビットコインの60.7%が含み損の状態にあり、2022年弱気相場の55.1%、2019年2月の60.6%を上回り、2015年1月（64.2%）以来11年ぶりの高水準となった。",
+      "長期保有者の比率は10日間で78.5%から73.7%へ低下。グラスノードは3万8,000〜4万1,000ドルに2億5,000万ドル超の買い注文が待つとし、実現価格は約5万1,000ドル。",
+      "米11月のコアPPIは前月比0.4%で予想の2倍、総合PPIは0.1%減。米現物ビットコインETFは12月14日に2億8,900万ドルの純流出、24時間の先物清算は4億5,100万ドルに達した。"
+    ],
+    "body": [
+      {
+        "p": [
+          "流通しているビットコインの多くが、買値より安い水準で保有されている。11年ぶりの水準だ。",
+          "K33リサーチは12月15日、流通するビットコインの60.7%が含み損の状態にあると発表した。アナリストのヴェトレ・ルンデ氏の集計で、2022年弱気相場の高値55.1%と2019年2月の60.6%を上回る。これより高いのは2015年1月の64.2%だけになる。",
+          "同じ報告では、長期保有者（LTH）が供給に占める比率が10日間で78.5%から73.7%へ下がった。K33は、量子コンピューターやAIによる解読を警戒して、公開鍵を隠すアドレスへ移した分が含まれる可能性にも触れている。",
+          "買い注文は下に控える。グラスノードによると、バイナンスとコインベースには3万8,000〜4万1,000ドルの範囲に2億5,000万ドル超の買い注文が待ち、実現価格（市場全体の平均取得単価）は約5万1,000ドル。デライブのオプション市場は、12月25日に5万ドルを下回って終わる確率を74〜81%と織り込んでいる。",
+          "同日発表された米11月の生産者物価指数（PPI）は、総合が前月比0.1%減と、市場予想の0.2%減より小幅な下げにとどまった。エネルギーが6.8%下がった影響で、前年同月比では5.7%上昇している。食品とエネルギーを除くコアPPIは0.4%上昇と、予想0.2%の2倍になり、サービスは0.5%上がった。1月のFRB追加利上げ観測が意識される内容だ。",
+          "資金面の圧力も続く。米現物ビットコインETFは12月14日（月）に2億8,900万ドルの純流出となり、3営業日で5億2,700万ドルが抜けた。24時間で4億5,100万ドルの先物が清算され、うち3億4,900万ドルは買い建てだった。60.7%が含み損という状態では戻り局面ごとに売りが出やすい。3万8,000〜4万1,000ドルの買いがその供給を吸収できるかが次の焦点になる。"
+        ]
+      }
+    ],
+    "tags": ["ビットコイン", "K33", "PPI"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "The Block (2026-12-15)", "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632" }
+  },
+  {
+    "slug": "bitcoin-kuisun-chicang-607-11-nian-xingao-ppi-zh-tw",
+    "image": "/thumbs/bitcoin-kuisun-chicang-607-11-nian-xingao-ppi-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "比特幣六成以上持倉陷虧損、創 11 年新高…美 11 月核心 PPI 為預期兩倍",
+    "excerpt": "K33 指出，流通中的比特幣有 60.7% 處於虧損，是 2015 年 1 月以來最高。同日公布的美國 11 月核心 PPI 月增 0.4%、為預期兩倍，比特幣一度跌向 4.4 萬美元。",
+    "summary": [
+      "K33 Research 指出，流通中的比特幣有 60.7% 處於虧損，超過 2022 年熊市高點的 55.1% 與 2019 年 2 月的 60.6%，為 2015 年 1 月（64.2%）以來 11 年新高。",
+      "長期持有者占比 10 天內由 78.5% 降至 73.7%；Glassnode 指 3.8 萬至 4.1 萬美元區間有逾 2.5 億美元買單等待，實現價格約 5.1 萬美元。",
+      "美國 11 月核心 PPI 月增 0.4%，是預期的兩倍，整體 PPI 月減 0.1%；美國現貨比特幣 ETF 12 月 14 日淨流出 2.89 億美元，24 小時期貨清算 4.51 億美元。"
+    ],
+    "body": [
+      {
+        "p": [
+          "流通中的比特幣，多數現在是賠錢的持倉，比例創下 11 年新高。",
+          "K33 Research 12 月 15 日指出，流通中的比特幣有 60.7% 處於虧損，這是分析師 Vetle Lunde 的統計。數字超過 2022 年熊市高點的 55.1% 與 2019 年 2 月的 60.6%，只低於 2015 年 1 月的 64.2%。",
+          "同一份報告顯示，長期持有者（LTH）占供給的比重在 10 天內從 78.5% 降到 73.7%。K33 也提到，其中一部分可能因為擔心量子電腦與 AI 破解加密，而移到隱藏公鑰的地址。",
+          "買盤則在下方等待。Glassnode 指出，幣安與 Coinbase 在 3.8 萬至 4.1 萬美元區間有逾 2.5 億美元買單，實現價格（全市場平均成本）約 5.1 萬美元。Derive 選擇權市場反映，比特幣在 12 月 25 日收在 5 萬美元以下的機率為 74% 至 81%。",
+          "同一天公布的美國 11 月生產者物價指數（PPI），整體月減 0.1%，減幅小於市場預期的 0.2%，主要受能源下跌 6.8% 影響，年增 5.7%。剔除食品與能源的核心 PPI 月增 0.4%，是預期 0.2% 的兩倍，服務類上漲 0.5%，讓 1 月聯準會再升息的疑慮回到市場。",
+          "資金面同樣承壓。美國現貨比特幣 ETF 在 12 月 14 日（週一）淨流出 2.89 億美元，3 個交易日合計流出 5.27 億美元；24 小時內期貨清算 4.51 億美元，其中多單 3.49 億美元。六成以上持倉虧損，意味每次反彈都可能遇到解套賣壓，3.8 萬至 4.1 萬美元的買單能否吸收，是接下來要看的重點。"
+        ]
+      }
+    ],
+    "tags": ["比特幣", "K33", "PPI"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "The Block (2026-12-15)", "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632" }
+  },
   // C45 (2026-12-15 20:50 GST) — 시바리움 웹·익스플로러 Cloudflare 장애(12/12)·개발자 "체인 정상" (3개 언어)
   {
     "slug": "shibarium-shib-io-shibariumscan-cloudflare-outage-chain-healthy",
