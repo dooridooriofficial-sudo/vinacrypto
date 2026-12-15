@@ -120,6 +120,174 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // ── C39 (2026-12-15 14:55 KST) 신규 2건 · 3개국어 ─────────────────────────
+  // 1) CoinDesk: Bitcoin slips below $45,000 as the dollar 'wrecking-ball' rally continues
+  {
+    "slug": "bitcoin-thung-45000-usd-chi-so-dxy-ap-sat-106-du-lieu-trung-quoc-yeu",
+    "image": "/thumbs/bitcoin-thung-45000-usd-chi-so-dxy-ap-sat-106-du-lieu-trung-quoc-yeu.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "Bitcoin thủng mốc 45.000 USD khi chỉ số USD áp sát 106… số liệu Trung Quốc gây thêm áp lực",
+    "excerpt": "Bitcoin giảm hơn 2% xuống 44.700 USD trong ngày 15/12 khi đồng USD tăng mạnh nhất kể từ cuối năm 2024 và số liệu kinh tế tháng 11 của Trung Quốc đồng loạt thấp hơn kỳ vọng, kéo XRP và ETH đi xuống theo.",
+    "summary": [
+      "Bitcoin rơi xuống dưới 45.000 USD (khoảng 44.700 USD, giảm hơn 2%) khi chỉ số Dollar Index tiến sát mốc 106, nâng mức tăng từ đầu quý lên 4,43%",
+      "Các altcoin vốn hóa lớn như XRP, ETH và SOL cũng chịu áp lực giảm theo diễn biến thắt chặt thanh khoản toàn cầu từ đồng USD mạnh",
+      "Số liệu tháng 11 của Trung Quốc gây thất vọng trên diện rộng: sản lượng công nghiệp tăng 4,6% (dự báo 5,0%), bán lẻ tăng 0,5%, đầu tư tài sản cố định giảm 8,9%"
+    ],
+    "body": [
+      {
+        "p": [
+          "Bitcoin ngày 15/12 lùi xuống dưới ngưỡng 45.000 USD khi đà tăng của đồng bạc xanh tiếp tục siết chặt điều kiện tài chính toàn cầu, còn số liệu kinh tế mới từ Trung Quốc khiến tâm lý né rủi ro thêm nặng nề. Theo dữ liệu của CoinDesk, BTC giảm hơn 2% kể từ 0h UTC xuống quanh 44.700 USD, rời xa nhịp hồi gần 51.000 USD hôm 9/12.",
+          "Chỉ số Dollar Index (DXY) tiến sát mốc 106, đánh dấu mức tăng 4,43% từ đầu quý đến nay — quý tăng mạnh nhất kể từ cuối năm 2024. Đồng USD tăng giá khiến nợ định danh bằng USD đắt đỏ hơn, hút dòng vốn về tài sản Mỹ có lợi suất cao và thu hẹp thanh khoản ở các thị trường rủi ro; các đồng lớn như XRP, ETH và SOL đều diễn biến yếu theo Bitcoin.",
+          "Cùng lúc, số liệu tháng 11 của Trung Quốc đồng loạt thấp hơn dự báo: sản lượng công nghiệp tăng 4,6% so với mức kỳ vọng 5,0%, doanh số bán lẻ chỉ nhích 0,5% (dự báo 0,7%), đầu tư tài sản cố định giảm 8,9% từ đầu năm và đầu tư bất động sản giảm 22,1%. Lợi suất trái phiếu chính phủ Trung Quốc kỳ hạn 10 năm rơi về mức thấp kỷ lục quanh 1,5%, trái ngược với vùng 5% của trái phiếu Mỹ kỳ hạn 10 năm."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "XRP", "Dollar Index", "Vĩ mô"],
+    "coins": ["BTC", "XRP", "ETH"],
+    "author": "market",
+    "source": { "name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news" }
+  },
+  {
+    "slug": "bitcoin-slips-below-45000-dollar-index-106-china-data-ja",
+    "image": "/thumbs/bitcoin-slips-below-45000-dollar-index-106-china-data-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "ビットコイン4万5000ドル割れ、ドル指数106迫る…中国の低調な経済指標も重荷",
+    "excerpt": "12月15日、ドル指数の急伸による世界的な金融引き締め圧力と中国11月指標の下振れを受け、ビットコインは4万4700ドルへ下落。XRPやETHなど主要アルトも軟調となった。",
+    "summary": [
+      "ビットコインが2％超下落し4万4700ドルと4万5000ドルを割り込み、ドル指数（DXY）は106に接近（四半期ベース＋4.43％）",
+      "ドル高による世界的な流動性引き締めを受け、XRP・ETH・SOLなど主要アルトコインも連動して下落基調",
+      "中国11月の鉱工業生産（＋4.6％）・小売売上高（＋0.5％）・固定資産投資（▲8.9％）がいずれも予想を下回り、リスク回避が強まる"
+    ],
+    "body": [
+      {
+        "p": [
+          "12月15日の暗号資産市場で、ビットコイン（BTC）は節目の4万5000ドルを割り込んだ。CoinDeskのデータによると、UTC午前0時以降で2％超下落し4万4700ドル近辺で推移しており、12月9日に付けた約5万1000ドルの戻り高値から反落している。",
+          "背景にはドル指数（DXY）の106接近がある。今四半期の上昇率は4.43％に達し、2024年第4四半期以来の強い伸びとなった。ドル高は世界のドル建て債務の返済負担を高め、高利回りの米国資産へ資金を引き寄せるため、リスク資産全体の重荷となりやすく、XRPやETH、SOLなど主要アルトコインも同様の値動きを見せている。",
+          "さらに中国11月の経済指標が軒並み市場予想を下回ったこともリスクオフを加速させた。鉱工業生産は前年同月比4.6％増（予想5.0％）、小売売上高は0.5％増（予想0.7％）、固定資産投資は年初来8.9％減（予想8.3％減）、不動産投資は22.1％減と落ち込んだ。中国の10年債利回りが過去最低水準の約1.5％に沈む一方、米国10年債利回りは5％近辺にとどまっており、金利差によるドル高圧力が続いている。"
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "XRP", "ドル指数", "マクロ経済"],
+    "coins": ["BTC", "XRP", "ETH"],
+    "author": "market",
+    "source": { "name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news" }
+  },
+  {
+    "slug": "bitcoin-slips-below-45000-dollar-index-106-china-data-zh-tw",
+    "image": "/thumbs/bitcoin-slips-below-45000-dollar-index-106-china-data-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "breaking": true,
+    "title": "比特幣跌破 45,000 美元、美元指數逼近 106…中國 11 月經濟數據失色再添壓力",
+    "excerpt": "受美元強勢走高收緊全球流動性及中國工業、零售與投資數據全面低於預期影響，比特幣 15 日下跌逾 2% 至 44,700 美元，XRP 與 ETH 同步承壓。",
+    "summary": [
+      "比特幣 15 日跌逾 2% 至 44,700 美元，失守 45,000 美元關卡；美元指數（DXY）逼近 106，本季累計上漲 4.43%",
+      "美元走強收緊全球金融環境，XRP、ETH 與 SOL 等主要競爭幣同步走弱",
+      "中國 11 月工業產出年增 4.6%（預期 5.0%）、零售銷售僅增 0.5%、固定資產投資年減 8.9%，加劇市場避險情緒"
+    ],
+    "body": [
+      {
+        "p": [
+          "比特幣 15 日跌破 45,000 美元大關。根據 CoinDesk 報價，BTC 自 UTC 零時以來下跌超過 2% 至 44,700 美元附近，自 12 月 9 日接近 51,000 美元的反彈高點回落。",
+          "拖累市場的主因之一是美元指數（DXY）強勢逼近 106，本季以來漲幅達 4.43%，創 2024 年第四季以來最佳季度表現。美元持續升值提高了美元計價債務的償付成本，並吸引資金流向高殖利率美元資產、抽緊全球流動性；XRP、ETH 與 SOL 等主流幣種也隨之走低。",
+          "同時，中國公布的 11 月宏觀數據全線遜於預期：規模以上工業增加值年增 4.6%（低於預期的 5.0%），社會消費品零售總額僅增 0.5%（預期 0.7%），年初至今固定資產投資年減 8.9%，房地產投資大減 22.1%。中國 10 年期公債殖利率跌至約 1.5% 的歷史低點，與維持在 5% 附近的美債 10 年期殖利率形成鮮明對比，短期內高利率與強美元仍持續壓抑風險資產。"
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "XRP", "美元指數", "總體經濟"],
+    "coins": ["BTC", "XRP", "ETH"],
+    "author": "market",
+    "source": { "name": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news" }
+  },
+  // 2) Cointelegraph: Vitalik Buterin pitches 160-bit Ethereum security
+  {
+    "slug": "vitalik-buterin-de-xuat-nang-chuan-bao-mat-ethereum-len-160-bit",
+    "image": "/thumbs/vitalik-buterin-de-xuat-nang-chuan-bao-mat-ethereum-len-160-bit.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Vitalik Buterin đề xuất nâng chuẩn bảo mật dài hạn của Ethereum lên 160-bit… lo ngại AI bẻ khóa mật mã",
+    "excerpt": "Nhà đồng sáng lập Ethereum cho rằng chuẩn 128-bit không còn chắc chắn trước tốc độ tiến bộ của AI trong phân tích mật mã, nên cần nâng lên 160-bit dù dung lượng dữ liệu và chi phí tính toán có thể tăng 25–50%.",
+    "summary": [
+      "Vitalik Buterin đề xuất trên diễn đàn Ethereum Magicians việc nâng mục tiêu bảo mật dài hạn của Ethereum từ 128-bit lên 160-bit",
+      "Trong mật mã học, tăng từ 128-bit lên 160-bit giúp mức độ khó khi tấn công tăng khoảng 4,3 tỷ lần, nhằm đón đầu rủi ro từ AI",
+      "Chuẩn 160-bit đã được chọn cho leanSPHINCS, leanXMSS và leanVM; chi phí tính toán và kích thước hash (từ 32 byte lên 40 byte) dự kiến tăng 25–50%"
+    ],
+    "body": [
+      {
+        "p": [
+          "Nhà đồng sáng lập Ethereum Vitalik Buterin ngày 15/12 đề xuất nâng chuẩn bảo mật dài hạn của mạng lưới từ 128-bit lên 160-bit, với lo ngại trí tuệ nhân tạo (AI) sẽ khiến các chuẩn mã hóa hiện tại dễ bị phá vỡ hơn trong tương lai.",
+          "Trong bài đăng trên diễn đàn Ethereum Magicians và mạng xã hội X, Buterin nhấn mạnh 128-bit không còn bảo đảm an toàn dài hạn trước tiến bộ phân tích mật mã dựa trên AI. Về mặt lý thuyết, mỗi 1 bit tăng thêm sẽ làm chi phí tính toán để bẻ khóa tăng gấp đôi; do đó, nâng từ 128-bit lên 160-bit khiến một cuộc tấn công trở nên khó hơn khoảng 4,3 tỷ lần.",
+          "Ông cho biết các cơ chế chữ ký hậu lượng tử leanSPHINCS, leanXMSS và leanVM trong tháng này đều đã hướng theo chuẩn 160-bit, nên toàn bộ hệ sinh thái Ethereum cần đồng bộ thay vì duy trì mức bảo mật chênh lệch. Dù kích thước dữ liệu và chi phí tính toán có thể tăng 25–50% (nhiều giá trị hash tăng từ 32 byte lên 40 byte), Buterin đánh giá mức tăng này \"hoàn toàn hấp thụ được\" nhờ các tối ưu hóa bằng AI thời gian gần đây."
+        ]
+      }
+    ],
+    "tags": ["Ethereum", "Vitalik Buterin", "Bảo mật", "AI"],
+    "coins": ["ETH"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security" }
+  },
+  {
+    "slug": "vitalik-buterin-pitches-160-bit-ethereum-security-ja",
+    "image": "/thumbs/vitalik-buterin-pitches-160-bit-ethereum-security-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "ヴィタリック氏、イーサリアムの長期セキュリティ基準「160ビット」引き上げを提案…AI暗号解読に備え",
+    "excerpt": "Ethereum共同創業者のヴィタリック・ブテリン氏が、AIによる暗号解読リスクを踏まえ長期安全水準を128ビットから160ビットへ引き上げるよう提案。データ・計算コスト25〜50％増も吸収可能と説明。",
+    "summary": [
+      "ヴィタリック・ブテリン氏がEthereum Magiciansフォーラムで、長期セキュリティ目標を128ビットから160ビットへ引き上げる提案を公表",
+      "128ビットから160ビットへの強化により、理論上の解読コストは約43億倍に高まり、AIによる暗号解析リスクに備える狙い",
+      "leanSPHINCS・leanXMSS・leanVMでは既に採用済み。ハッシュ長の32→40バイト化等で計算コストは25〜50％増えるが、AI最適化で十分吸収可能と主張"
+    ],
+    "body": [
+      {
+        "p": [
+          "Ethereum共同創業者のヴィタリック・ブテリン氏は12月15日、同ネットワークの長期的な暗号セキュリティ目標を現行の128ビットから160ビットへ引き上げるべきだと提案した。AIの発展によって暗号基準の突破が容易になるリスクを見据えた措置だ。",
+          "ブテリン氏はEthereum MagiciansフォーラムおよびXで「128ビットは将来にわたる安全性が保証されていない。特にAI主導の暗号解析が想定以上に進むリスクがある」と指摘。暗号理論上、安全性が1ビット増えるごとに解読に必要な計算量は2倍になるため、160ビット化により攻撃難度は理論上約43億倍に跳ね上がる。",
+          "同氏によれば、耐量子・AI対応署名方式のleanSPHINCSやleanXMSSに加え、今月進めているleanVMでも既に160ビット基準が採用されており、他の領域も統一しなければ不整合が生じるという。ハッシュ値の32バイトから40バイトへの拡大に伴いデータサイズや計算コストは25〜50％増える見通しだが、直近2カ月間のAI最適化によって同程度のコスト削減が進んでいるため「十分吸収可能」と述べている。"
+        ]
+      }
+    ],
+    "tags": ["Ethereum", "ヴィタリック", "セキュリティ", "AI"],
+    "coins": ["ETH"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security" }
+  },
+  {
+    "slug": "vitalik-buterin-pitches-160-bit-ethereum-security-zh-tw",
+    "image": "/thumbs/vitalik-buterin-pitches-160-bit-ethereum-security-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Vitalik Buterin 提議將以太坊長期安全標準升至 160 位元…防範 AI 加速破解風險",
+    "excerpt": "以太坊共同創辦人表示，面對人工智慧推進密碼分析的速度，128 位元已難保長期安全；升至 160 位元雖會讓資料與運算成本增加 25–50%，但近期 AI 最佳化已足以抵銷。",
+    "summary": [
+      "Vitalik Buterin 在 Ethereum Magicians 論壇提議，將以太坊長期安全目標從 128 位元調升至 160 位元",
+      "密碼學上每多 1 位元破解難度倍增，升至 160 位元可使理論攻擊成本提高約 43 億倍，以因應 AI 帶來的密碼分析威脅",
+      "leanSPHINCS、leanXMSS 與本月推進的 leanVM 已採用此標準；雜湊值從 32 位元組增至 40 位元組將推升 25–50% 成本，但評估仍可吸收"
+    ],
+    "body": [
+      {
+        "p": [
+          "以太坊共同創辦人 Vitalik Buterin 於 12 月 15 日提議，將以太坊的長期安全目標從現行的 128 位元提高至 160 位元，原因是人工智慧（AI）技術快速進展，未來可能讓現有密碼防線更容易被攻破。",
+          "Buterin 在 Ethereum Magicians 論壇與 X 平台發文指出，128 位元並無法保證面向未來依然安全，與其反覆小幅升級，不如一次拉高到 160 位元。依密碼學理論，安全強度每增加 1 位元，破解所需的運算量就翻倍，因此從 128 位元升至 160 位元，理論上能讓攻擊難度提高約 43 億倍。",
+          "他補充，後量子與 AI 時代簽章方案 leanSPHINCS、leanXMSS 以及本月處理中的 leanVM 均已敲定 160 位元標準，以太坊其餘模組終究必須跟進，否則網路安全等級將出現落差。雖然許多雜湊值由 32 位元組增至 40 位元組可能帶來 25% 至 50% 的資料與運算成本增加，但過去兩個月由 AI 驅動的效能最佳化幅度已足以抵銷這項負擔。"
+        ]
+      }
+    ],
+    "tags": ["Ethereum", "Vitalik Buterin", "資安", "AI"],
+    "coins": ["ETH"],
+    "author": "market",
+    "source": { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security" }
+  },
   {
     "slug": "mike-mcglone-canh-bao-bitcoin-co-the-ve-10000-usd",
     "image": "/thumbs/mike-mcglone-canh-bao-bitcoin-co-the-ve-10000-usd.jpg",

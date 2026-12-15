@@ -71,6 +71,13 @@ POOLS = {
 # 특정 기사는 주제와 상관없이 이 아트로 고정 (같은 사건을 다룬 3개 언어 기사가 같은 그림을 쓰도록).
 # slug 전체가 정확히 같을 때만 적용합니다 — 비슷한 slug 가 엉뚱한 그림을 받지 않게.
 OVERRIDES = {
+    # C39 (2026-12-15 14:55 KST)
+    "bitcoin-thung-45000-usd-chi-so-dxy-ap-sat-106-du-lieu-trung-quoc-yeu": "vi-sNZgkC8QBGI",
+    "bitcoin-slips-below-45000-dollar-index-106-china-data-ja": "vi-sNZgkC8QBGI",
+    "bitcoin-slips-below-45000-dollar-index-106-china-data-zh-tw": "vi-sNZgkC8QBGI",
+    "vitalik-buterin-de-xuat-nang-chuan-bao-mat-ethereum-len-160-bit": "1-quantum",
+    "vitalik-buterin-pitches-160-bit-ethereum-security-ja": "1-quantum",
+    "vitalik-buterin-pitches-160-bit-ethereum-security-zh-tw": "1-quantum",
     "xrp-ngoi-cung-jpmorgan-visa-imf-ban-soan-luat-g20": "OsLDe3Y4B_Q-2",     # G20 리플 특보(vi)
     "xrp-jpmorgan-visa-imf-to-g20-rule-table": "OsLDe3Y4B_Q-2",               # (ja)
     "xrp-yu-mogen-dachang-visa-imf-tong-zhuo-g20-guize": "OsLDe3Y4B_Q-2",     # (zh-tw)
