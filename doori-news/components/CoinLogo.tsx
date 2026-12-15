@@ -47,6 +47,19 @@ const LOGOS: Record<CoinLogoKey, { viewBox: string; body: string }> = {
   },
 };
 
+// 2026-12-15: Rich List 카드(canvas)가 같은 로고를 그려야 해서 SVG 원본을 밖으로 꺼냅니다.
+// data URI 로 만들면 외부 요청 없이 canvas.drawImage 로 바로 찍을 수 있습니다.
+export function coinLogoSvg(coin: CoinLogoKey): string {
+  const logo = LOGOS[coin];
+  if (!logo) return "";
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${logo.viewBox}">${logo.body}</svg>`;
+}
+
+export function coinLogoDataUri(coin: CoinLogoKey): string {
+  const svg = coinLogoSvg(coin);
+  return svg ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}` : "";
+}
+
 export default function CoinLogo({
   coin,
   size = 28,

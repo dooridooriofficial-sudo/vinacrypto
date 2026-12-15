@@ -4,6 +4,7 @@ import { FRONT } from "@/lib/front";
 import { CONTENT } from "@/lib/content";
 import { LOGO_SPLIT, SITE_NAME } from "@/lib/site";
 import { articlesFor, formatDate } from "@/lib/news";
+import { RICH_UI } from "@/lib/rich-list";
 import Nav, { type NavItem } from "./Nav";
 import Today from "./Today";
 
@@ -34,6 +35,8 @@ export default function SiteHeader({ locale }: { locale?: Locale }) {
         { href: `/${locale}/xrp/`, label: f.nav.xrp },
         { href: `/${locale}/shib/`, label: f.nav.shib },
         { href: `/${locale}/xlm/`, label: f.nav.xlm },
+        // 2026-12-15 새 메뉴: DooriAnalyst Rich List (퍼센타일 카드 페이지)
+        { href: `/${locale}/rich-list/`, label: RICH_UI[locale].nav },
         { href: `/${locale}/portfolio/`, label: f.nav.portfolio },
         { href: `/${locale}/news/`, label: f.nav.news },
         { href: `/${locale}/about-us/`, label: c ? c.pages["about-us"].title : "About" },

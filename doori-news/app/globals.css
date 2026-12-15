@@ -317,3 +317,52 @@ h1 .coin-logo, h1 .h1-logo { vertical-align: -5px; margin-right: 12px; }
 
 /* 퍼가기 안내문 (링크 복사됨 / Zalo 안내) */
 .share-hint { flex: 1 1 100%; font-size: 13.5px; color: #0a7d33; font-weight: 600; }
+
+/* ── DooriAnalyst Rich List (2026-12-15) ─────────────────────────────────────
+   캔버스 카드는 화면에서 그대로 보여 주고, 같은 그림을 PNG 로 저장합니다.
+   폰에서는 카드가 화면 폭에 맞춰 줄어들고, 버튼은 엄지로 누르기 좋은 크기. */
+.rl-eyebrow { font-family: var(--font-head); font-size: 15px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--red); margin: 0 0 6px; }
+.rl-wrap { margin: 4px 0 26px; }
+.rl-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.rl-tab { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 7px 20px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-family: var(--font-head); font-size: 17px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+.rl-tab:hover { border-color: var(--ink); }
+.rl-tab.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.rl-tab-dot { color: var(--red); font-size: 20px; line-height: 1; }
+.rl-canvas-box { background: #081726; border: 1px solid var(--line); line-height: 0; max-width: 900px; }
+.rl-canvas { display: block; width: 100%; height: auto; }
+.rl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
+.rl-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 10px 20px; border: 1px solid var(--ink); background: #fff; color: var(--ink); font-family: var(--font-head); font-size: 17px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
+.rl-btn:disabled { opacity: .6; cursor: progress; }
+.rl-btn-main { background: var(--red); border-color: var(--red); color: #fff; }
+.rl-btn-main:hover:not(:disabled) { background: var(--red-dark); }
+.rl-btn-x { background: #000; border-color: #000; color: #fff; }
+.rl-btn-x:hover:not(:disabled) { background: #222; }
+.rl-status { font-size: 14px; font-weight: 600; color: #0a7d33; }
+.rl-hint { font-size: 13.5px; color: var(--muted); margin: 8px 0 0; max-width: 70ch; }
+.rl-pending { border: 1px dashed var(--line); background: #fafafa; padding: 20px 22px; max-width: 760px; }
+.rl-pending h2 { font-family: var(--font-head); font-size: 21px; margin: 0 0 8px; }
+.rl-pending p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--muted); }
+.rl-section { margin: 34px 0; }
+.rl-section > h2 { font-family: var(--font-head); font-size: 27px; font-weight: 700; color: var(--ink); margin: 0 0 16px; padding-bottom: 7px; border-bottom: 2px solid var(--ink); }
+.rl-table-block { margin: 0 0 26px; }
+.rl-table-block h3 { display: flex; align-items: center; gap: 9px; font-family: var(--font-head); font-size: 22px; font-weight: 700; margin: 0 0 8px; }
+.rl-table-block h3 span { font-family: var(--font-ui); font-size: 15px; font-weight: 400; color: var(--muted); }
+.rl-h3-logo { flex: 0 0 auto; }
+.rl-table-scroll { overflow-x: auto; }
+.rl-table { width: 100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.rl-table th { background: var(--ink); color: #fff; text-align: left; padding: 9px 13px; font-family: var(--font-head); font-size: 14px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.rl-table td { padding: 7px 13px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.rl-table tbody tr:nth-child(odd) td { background: var(--wash); }
+.rl-table tbody tr.is-gold td { background: #f7efd9; color: #8a6a1a; font-weight: 700; }
+.rl-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 18px; margin: 10px 0 0; }
+.rl-meta dt { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.rl-meta dd { margin: 3px 0 0; font-size: 14.5px; }
+.rl-method { margin: 10px 0 0; padding-left: 20px; max-width: 80ch; }
+.rl-method li { margin: 0 0 9px; line-height: 1.6; }
+.rl-note { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 16px; }
+@media (max-width: 720px) {
+  .rl-tab { flex: 1 1 40%; justify-content: center; }
+  .rl-btn { flex: 1 1 auto; justify-content: center; }
+  .rl-meta { grid-template-columns: 1fr; }
+  .rl-section > h2 { font-size: 23px; }
+}

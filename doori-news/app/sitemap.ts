@@ -10,7 +10,7 @@ const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://vinacrypto.vercel
 // 첫 화면과 코인 섹션(XRP·SHIB·XLM·포트폴리오10)을 추가했습니다.
 export const dynamic = "force-static";
 
-const SECTIONS = ["xrp", "shib", "xlm", "portfolio"] as const;
+const SECTIONS = ["xrp", "shib", "xlm", "portfolio", "rich-list"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];

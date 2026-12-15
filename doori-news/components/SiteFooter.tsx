@@ -4,6 +4,7 @@ import { FRONT } from "@/lib/front";
 import { CONTENT, INFO_PAGES } from "@/lib/content";
 import { AD_EMAIL, CONTACT_EMAIL, SITE_NAME, TELEGRAM_URL, X_URL, YOUTUBE_CHANNEL } from "@/lib/site";
 import { Logo } from "./SiteHeader";
+import { RICH_UI } from "@/lib/rich-list";
 
 export default function SiteFooter({ locale }: { locale?: Locale }) {
   const year = new Date().getFullYear();
@@ -21,6 +22,7 @@ export default function SiteFooter({ locale }: { locale?: Locale }) {
     { href: `/${locale}/xrp/`, label: f.nav.xrp },
     { href: `/${locale}/shib/`, label: f.nav.shib },
     { href: `/${locale}/xlm/`, label: f.nav.xlm },
+    { href: `/${locale}/rich-list/`, label: RICH_UI[locale].nav },
     { href: `/${locale}/portfolio/`, label: f.nav.portfolio },
     { href: `/${locale}/news/`, label: f.nav.news },
   ];
