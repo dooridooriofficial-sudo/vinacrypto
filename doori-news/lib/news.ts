@@ -120,6 +120,56 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "mike-mcglone-canh-bao-bitcoin-co-the-ve-10000-usd",
+    "image": "/thumbs/mike-mcglone-canh-bao-bitcoin-co-the-ve-10000-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Mike McGlone cảnh báo Bitcoin có thể rơi về 10.000 USD trong kịch bản xấu nhất: bong bóng đầu cơ thời Trump phải xả hết mới có đáy thật",
+    "excerpt": "Chiến lược gia của Bloomberg Intelligence cho rằng chính sách thân crypto của Tổng thống Trump đã đẩy Bitcoin lên đỉnh quá nhanh, nhưng cũng kéo theo dòng tiền đầu cơ mà theo ông phải bị rửa sạch trước khi thị trường tạo đáy.",
+    "summary": ["Mike McGlone (Bloomberg Intelligence) cho rằng Bitcoin có thể quay về vùng 10.000 USD trong kịch bản xấu nhất.", "Ông nói 'cú hích Trump' kéo giá lên quá nhanh và hút cả dòng tiền đầu cơ, lấy memecoin như DOGE làm ví dụ.", "Theo McGlone, lợi suất trái phiếu Mỹ ở vùng cao nhất khoảng 25 năm khiến Bitcoin, tài sản không trả lãi, kém hấp dẫn hơn."],
+    "body": [
+      {
+        "p": [
+          "Mike McGlone, chiến lược gia hàng hóa cấp cao của Bloomberg Intelligence, vừa đưa ra một kịch bản khiến phe giữ Bitcoin lạnh gáy: trong trường hợp xấu nhất, giá có thể lùi về quanh 10.000 USD. Theo ông, chính sách ủng hộ crypto của Tổng thống Donald Trump đã đẩy thị trường \"bung nóc\" (blow its top) sớm hơn dự kiến.",
+          "McGlone không phải cái tên xa lạ với các cú ngoặt của Bitcoin. Năm 2018, khi giá quanh 10.000 USD, ông dự báo giá sẽ \"mất một số 0\" và Bitcoin sau đó rơi xuống khoảng 3.000 USD. Đến năm 2020, cũng ở vùng 10.000 USD, ông quay sang lạc quan với dự báo \"thêm một số 0\", và Bitcoin về sau vượt mốc 100.000 USD. Lần này, ông cho rằng xu hướng giá dài hạn của Bitcoin đã quay đầu đi xuống, gọi đó là \"tín hiệu đơn giản nhưng buộc phải tôn trọng\".",
+          "Gốc rễ của đợt giảm, theo McGlone, là phần bọt đầu cơ mà \"đợt tăng nhờ Trump\" để lại. Sự ủng hộ từ Nhà Trắng đã kéo giá lên nhanh hơn nhịp tự nhiên, nhưng cũng hút vào lượng lớn tiền đầu cơ không có giá trị thực đỡ phía sau. Ông lấy các memecoin như DOGE làm ví dụ, đồng coin không có giá trị nội tại nhưng vẫn giữ vốn hóa hàng tỷ USD, và nhấn mạnh rằng phải rửa sạch lớp bọt đó thì thị trường mới tạo được đáy thật.",
+          "Bối cảnh vĩ mô cũng không đứng về phía Bitcoin. Lợi suất trái phiếu Mỹ đang ở vùng cao nhất khoảng 25 năm, riêng kỳ hạn 5 năm từng chạm mức cao nhất kể từ 1999. \"Khi nhà đầu tư có thể khóa mức lợi suất phi rủi ro cao như vậy, Bitcoin, thứ không trả cổ tức hay lãi, khó tránh khỏi bị giảm sức hút\", McGlone giải thích.",
+          "Ông dự báo áp lực lãi suất sẽ dịu dần khi chỉ số giá sản xuất (PPI) chuyển sang tăng trưởng âm trong năm tới, và lợi suất trái phiếu dài hạn có thể lùi từ khoảng 5,3% hiện nay về quanh 3% vào cuối năm sau. Dù vậy, McGlone không khuyên rời bỏ crypto hoàn toàn: theo ông, đây không phải lúc rút hẳn khỏi thị trường, cũng không phải lúc cứ mua rồi ôm, mà là giai đoạn cần giao dịch khôn ngoan dựa trên biến động."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Mike McGlone", "Dự báo", "Trái phiếu Mỹ"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1179069" }
+  },
+  {
+    "slug": "bitcoin-va-chung-khoan-my-tuong-quan-sat-muc-cao-nhat",
+    "image": "/thumbs/bitcoin-va-chung-khoan-my-tuong-quan-sat-muc-cao-nhat.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Tương quan giữa Bitcoin và chứng khoán Mỹ sát mức cao nhất lịch sử… lý do 'đa dạng hóa danh mục' bị đặt dấu hỏi",
+    "excerpt": "Khi S&P 500 giảm tới 12% từ đỉnh tháng 10, trái phiếu dài hạn tăng còn Bitcoin mất khoảng một phần ba giá trị. Phố Wall bắt đầu nghi ngờ hiệu quả đa dạng hóa của BTC.",
+    "summary": ["Mức tương quan giữa Bitcoin và chứng khoán Mỹ đã tiến sát vùng cao nhất từ trước tới nay.", "Từ đỉnh tháng 10, S&P 500 giảm tối đa 12%, ETF trái phiếu dài hạn tăng 5,4%, còn Bitcoin mất khoảng một phần ba.", "Goldman Sachs cho rằng BTC không giúp đa dạng hóa; Fidelity và Wells Fargo vẫn giữ quan điểm nắm một tỷ trọng nhỏ."],
+    "body": [
+      {
+        "p": [
+          "Lập luận đầu tư của nhiều tổ chức, vốn kỳ vọng Bitcoin mang lại dòng lợi nhuận khác với cổ phiếu, đang lung lay. Theo Bloomberg, mức tương quan giữa Bitcoin và chứng khoán Mỹ đã tiến sát vùng cao nhất từ trước tới nay. Ngoài các rủi ro riêng của thị trường crypto như cầu đầu cơ yếu đi hay mối lo máy tính lượng tử, BTC giờ còn phản ứng nhạy với các đợt giảm của chứng khoán Mỹ.",
+          "Số liệu cho thấy rõ điều đó. Trong lúc chỉ số S&P 500 giảm tối đa 12% so với đỉnh tháng 10, các ETF trái phiếu dài hạn của Mỹ tăng 5,4%, còn ETF phòng hộ rủi ro đuôi Cambria Tail Risk tăng 13%. Cùng giai đoạn, Bitcoin mất khoảng một phần ba giá trị, vàng cũng giảm hơn 15%. Ngày 10/12, khi S&P 500 và Nasdaq 100 cùng giảm khoảng 3%, Bitcoin rơi 5% về vùng 47.000 USD. \"Bitcoin giống một cổ phiếu công nghệ nhỏ chưa có lãi, chạy theo khẩu vị rủi ro\", chiến lược gia Michael Antonelli của Baird nhận xét.",
+          "Trước đó, Phố Wall đã từng bước mở cửa cho Bitcoin. Năm 2024, BlackRock đánh giá tỷ trọng 1–2% là hợp lý; năm nay JPMorgan Asset Management lần đầu đưa Bitcoin vào dự báo thị trường vốn dài hạn. Theo thống kê của Bloomberg, quỹ phòng hộ, quỹ hưu trí và ngân hàng hiện nắm khoảng một phần ba ETF Bitcoin giao ngay IBIT của BlackRock.",
+          "Phe hoài nghi cũng có lập luận riêng. Bộ phận quản lý tài sản của Goldman Sachs cho rằng Bitcoin không mang lại hiệu quả đa dạng hóa cho danh mục rủi ro trung bình: với độ biến động cao và phần bù rủi ro chưa rõ, chỉ cần phân bổ 1% thì BTC đã phải đạt lợi nhuận quy năm khoảng 60% mới đáng.",
+          "Ở chiều ngược lại, Fidelity Digital Assets phân tích dữ liệu 10 năm và cho biết phân bổ nhỏ vào Bitcoin, kèm tái cân bằng định kỳ, giúp cải thiện lợi nhuận đã điều chỉnh rủi ro. Brian Rehling của Wells Fargo Investment Institute cho rằng rủi ro lượng tử đang bị phản ánh quá mức và vẫn giữ khuyến nghị 3% tài sản số trong danh mục tăng trưởng. Nhưng tâm lý nhà đầu tư thì đã nguội: \"Bây giờ không có khách hàng nào gọi để nói muốn mua Bitcoin\", CEO Chuck Cumello của Essex Financial Services nói, dù trước đây ông từng khuyên khách phân bổ 1–3% qua ETF giao ngay."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Chứng khoán Mỹ", "Phố Wall", "ETF"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126577" }
+  },
   // ── C35 (2026-12-15 06:55 KST) 신규 1건 · 3개국어 ─────────────────────────
   // 원문: Cointelegraph "Etherscan discloses server breach linked to Microsoft vulnerabilities" (2026-12-14)
   {
