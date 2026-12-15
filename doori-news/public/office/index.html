@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도리 AI 에이전트 오피스</title>
+<style>
+:root{
+  --bg:#0a0f16; --bg2:#0d1420; --card:#111a27; --card2:#0e1622; --line:#1e2b3c; --line2:#2a3b52;
+  --ink:#e9f0f8; --muted:#93a5bb; --dim:#6e8098;
+  --mint:#32c69a; --gold:#f0b64a; --pink:#f78fb8; --cyan:#3fb6d8; --violet:#a993e8; --red:#ef6b6b;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+  font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",-apple-system,system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased}
+body{background:
+  radial-gradient(1100px 700px at 82% -10%, rgba(63,182,216,.10), transparent 60%),
+  radial-gradient(900px 600px at -8% 6%, rgba(240,182,74,.07), transparent 55%),
+  linear-gradient(180deg,#0a0f16,#0a0f16 40%,#0b111a)}
+button{font:inherit;color:inherit;cursor:pointer}
+.mono{font-variant-numeric:tabular-nums}
+
+.app{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:14px;height:100vh;padding:14px;overflow:hidden}
+.left{display:flex;flex-direction:column;min-width:0;gap:12px;min-height:0;overflow:hidden}
+.panel{background:linear-gradient(180deg,#0e1724,#0b121c);border:1px solid var(--line);border-radius:var(--radius);
+  overflow-y:auto;padding:14px 14px 26px}
+.panel::-webkit-scrollbar,.roster::-webkit-scrollbar{width:8px}
+.panel::-webkit-scrollbar-thumb,.roster::-webkit-scrollbar-thumb{background:#233248;border-radius:8px}
+
+header{display:flex;align-items:center;gap:14px;flex:none}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;flex:none;
+  background:linear-gradient(150deg,#1c2a3e,#101a29);border:1px solid var(--line2)}
+h1{font-size:18.5px;margin:0;letter-spacing:-.02em;white-space:nowrap}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:11px;color:var(--dim);letter-spacing:.13em;text-transform:uppercase;margin-top:2px}
+.hright{margin-left:auto;display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.04);
+  border:1px solid var(--line);font-size:12px;color:var(--muted);white-space:nowrap}
+.chip b{color:var(--ink)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 9px var(--mint)}
+.dot.off{background:var(--dim);box-shadow:none}
+.dot.warn{background:var(--gold);box-shadow:0 0 9px var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:9px;border:1px solid var(--line2);
+  background:rgba(255,255,255,.04);color:var(--muted);font-size:12px;text-decoration:none}
+.btn:hover{background:rgba(255,255,255,.08);color:var(--ink)}
+.demo-badge{display:none;font-size:10px;font-weight:800;color:#ffd98a;background:rgba(240,182,74,.16);
+  border:1px solid rgba(240,182,74,.4);border-radius:999px;padding:2px 8px}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;flex:none}
+.kpi{border:1px solid var(--line);border-radius:13px;padding:9px 12px;background:linear-gradient(180deg,#101a28,#0d1521)}
+.kpi .k{font-size:10.5px;color:var(--dim);letter-spacing:.03em}
+.kpi .v{font-size:20px;font-weight:800;letter-spacing:-.03em;margin-top:2px}
+.kpi .v small{font-size:11px;font-weight:600;color:var(--dim);margin-left:4px}
+.kpi.work .v{color:var(--mint)} .kpi.appr .v{color:#ff9b8f} .kpi.idle .v{color:var(--gold)} .kpi.done .v{color:var(--cyan)}
+
+.stage{display:grid;grid-template-columns:168px minmax(0,1fr);gap:10px;flex:1;min-height:0}
+.rail{display:flex;flex-direction:column;gap:6px;overflow-y:auto;padding-right:2px}
+.rail .lbl{font-size:9.5px;letter-spacing:.2em;color:var(--dim);padding:2px 4px 4px}
+.tab{display:flex;flex-direction:column;gap:3px;padding:7px 9px;border-radius:11px;border:1px solid var(--line);
+  background:rgba(255,255,255,.02);text-align:left;transition:.15s}
+.tab:hover{background:rgba(255,255,255,.05)}
+.tab.on{border-color:var(--acc,#3fb6d8);background:rgba(63,182,216,.10)}
+.tab .n{display:flex;align-items:center;gap:6px;font-size:12.4px;font-weight:800}
+.tab .n i{width:6px;height:6px;border-radius:50%;background:var(--acc,#3fb6d8);flex:none}
+.tab .m{font-size:10px;color:var(--dim);display:flex;justify-content:space-between;gap:6px}
+
+.scene-card{position:relative;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-height:0;
+  background:linear-gradient(170deg,#131e2c,#0b1220 70%)}
+#scene{display:block;width:100%;height:100%}
+.scene-top,.scene-foot{position:absolute;left:10px;right:10px;display:flex;gap:6px;flex-wrap:wrap;pointer-events:none}
+.scene-top{top:10px}
+.scene-foot{bottom:10px}
+.pill{pointer-events:auto;display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:#dce9f7;
+  background:rgba(10,16,24,.72);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 10px;backdrop-filter:blur(4px)}
+.pill.warn{border-color:rgba(239,107,107,.55);color:#ffc7c0;background:rgba(60,16,16,.6)}
+.pill.ok{border-color:rgba(50,198,154,.5);color:#b8f3dd;background:rgba(8,34,28,.6)}
+.spacer{flex:1}
+
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:8px;max-height:172px;overflow-y:auto;flex:none}
+.mcard{display:grid;grid-template-columns:auto 1fr;gap:8px;padding:8px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.025);cursor:pointer;text-align:left}
+.mcard:hover{background:rgba(255,255,255,.05)}
+.mcard.on{border-color:var(--gold);background:rgba(240,182,74,.09)}
+.mcard .nm{font-size:12.4px;font-weight:800;display:flex;align-items:center;gap:5px}
+.mcard .rl{font-size:10.2px;color:var(--dim);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mcard .ft{grid-column:1/-1;display:flex;align-items:center;gap:6px;font-size:10px;color:var(--dim);margin-top:2px}
+.st{font-size:9.6px;font-weight:800;padding:1px 6px;border-radius:999px;border:1px solid transparent}
+.st.working{color:#a8f0d5;background:rgba(50,198,154,.14);border-color:rgba(50,198,154,.35)}
+.st.idle{color:#ffe0a6;background:rgba(240,182,74,.12);border-color:rgba(240,182,74,.3)}
+.st.off{color:#a9b8cc;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+.st.error{color:#ffc0bb;background:rgba(239,107,107,.14);border-color:rgba(239,107,107,.4)}
+.score{margin-left:auto;font-size:10.5px;color:var(--dim)}
+.score b{color:var(--ink);font-size:12px}
+
+.sec{margin-bottom:16px}
+.sec-h{display:flex;align-items:center;gap:7px;margin:0 0 9px}
+.sec-h h2{font-size:12.5px;margin:0}
+.sec-h .n{margin-left:auto;font-size:10.5px;color:var(--dim)}
+.sec-h .ico{font-size:14px}
+
+.card-pick{border:1px solid var(--line2);border-radius:15px;padding:12px;
+  background:radial-gradient(120% 140% at 0% 0%, rgba(63,182,216,.14), rgba(16,26,43,.9) 62%)}
+.card-pick .t{font-size:10px;letter-spacing:.16em;color:#9fd9ea;font-weight:800}
+.card-pick .row{display:flex;align-items:center;gap:11px;margin-top:8px}
+.card-pick .nm{font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+.card-pick .rl{font-size:11px;color:var(--muted);margin-top:1px}
+.card-pick .sc{margin-left:auto;text-align:right}
+.card-pick .sc b{font-size:24px;font-weight:800;color:#ffe08a;line-height:1}
+.card-pick .sc span{display:block;font-size:9.6px;color:var(--dim)}
+.kv{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.kv span{font-size:10.6px;color:#dbe7f6;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  padding:3px 8px;border-radius:999px}
+.kv span.warn{color:#ffd0a8;border-color:rgba(240,182,74,.4);background:rgba(240,182,74,.12)}
+.taskbox{border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:11px;padding:9px 10px;margin-top:9px}
+.taskbox .tt{font-size:11.6px;color:#dbe9f8;line-height:1.45}
+.taskbox .rr{font-size:10.4px;color:var(--dim);margin-top:4px}
+
+.alert{border:1px solid rgba(240,182,74,.35);background:linear-gradient(180deg,rgba(240,182,74,.12),rgba(240,182,74,.04));
+  border-radius:11px;padding:8px 10px;font-size:11.4px;color:#ffdfae;margin-bottom:7px;line-height:1.45}
+.alert b{color:#fff0cf}
+.rec{border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:11px;padding:8px 10px;margin-bottom:6px}
+.rec .h{display:flex;align-items:center;gap:7px;font-size:11.8px;font-weight:700}
+.rec .h .fl{margin-left:auto;font-size:9.6px;color:var(--dim)}
+.rec .t{font-size:11.2px;color:#cfe0f5;margin-top:3px}
+.rec .r{font-size:10px;color:var(--dim);margin-top:2px}
+
+.rank-row{display:grid;grid-template-columns:20px 32px 1fr auto;gap:8px;align-items:center;
+  padding:7px 4px;border-bottom:1px solid rgba(255,255,255,.05)}
+.rank-row:last-child{border-bottom:0}
+.rank-row .no{font-size:12px;font-weight:800;color:var(--dim);text-align:center}
+.rank-row.top1 .no{color:#ffd257}.rank-row.top2 .no{color:#dfe7f2}.rank-row.top3 .no{color:#e0a06a}
+.rank-row .nm{font-size:12.2px;font-weight:800;display:flex;align-items:center;gap:5px;min-width:0}
+.rank-row .nm span.fl{font-size:9px;color:var(--dim);font-weight:600;background:rgba(255,255,255,.05);border-radius:5px;padding:1px 4px}
+.rank-row .rl{font-size:10px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:4px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden;margin-top:3px}
+.bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--c,#3fb6d8),#fff6)}
+.rank-row .sc{font-size:12.5px;font-weight:800;text-align:right;min-width:28px}
+.badge{font-size:9.2px;font-weight:800;padding:1px 6px;border-radius:999px;white-space:nowrap}
+.badge.mvp{background:rgba(245,195,59,.18);color:#ffe08a;border:1px solid rgba(245,195,59,.45)}
+.badge.ace{background:rgba(63,182,216,.14);color:#9be7ff;border:1px solid rgba(63,182,216,.4)}
+.badge.risk{background:rgba(248,113,113,.14);color:#ffb4b4;border:1px solid rgba(248,113,113,.45)}
+.badge.idle{background:rgba(240,165,42,.12);color:#ffd9a0;border:1px solid rgba(240,165,42,.35)}
+.ranklist{max-height:250px;overflow-y:auto;padding-right:3px}
+
+.exp{display:grid;gap:7px}
+.ecard{border:1px solid var(--line);border-radius:12px;padding:9px 10px;background:rgba(255,255,255,.028);position:relative;overflow:hidden}
+.ecard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ec,#3fb6d8)}
+.ecard .h{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800}
+.ecard .h .stage{font-size:9.2px;padding:1px 6px;border-radius:999px;font-weight:800;margin-left:auto;background:rgba(255,255,255,.07);color:var(--muted)}
+.ecard .v{font-size:11.2px;margin-top:4px;font-weight:700;color:var(--ec,#3fb6d8)}
+.ecard .m{font-size:10.2px;color:var(--muted);margin-top:2px}
+.ecard.keep{--ec:#34d399}.ecard.test{--ec:#a78bfa}.ecard.roll{--ec:#f87171}.ecard.idea{--ec:#f5c33b}
+.exp-sum{display:flex;gap:6px;margin-bottom:7px;flex-wrap:wrap}
+.exp-sum span{font-size:10.2px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+
+.empty{font-size:11.4px;color:var(--dim);padding:10px;text-align:center}
+footer{margin-top:6px;font-size:10.2px;color:var(--dim);display:flex;gap:10px;flex-wrap:wrap}
+
+@media (max-width:1380px){
+  .app{grid-template-columns:1fr;height:auto;overflow:visible}
+  .panel{max-height:none}
+  .stage{grid-template-columns:1fr}
+  .rail{flex-direction:row;overflow-x:auto}
+  .tab{min-width:132px}
+  .scene-card{height:min(70vh,620px)}
+  .roster{max-height:none}
+}
+@media (max-width:760px){
+  .app{padding:10px;gap:10px}
+  header{flex-wrap:wrap;gap:8px}
+  h1{font-size:15.5px;white-space:normal}
+  .sub{font-size:9px;letter-spacing:.06em;margin-top:1px}
+  .logo{width:38px;height:38px;font-size:18px;border-radius:12px}
+  .hright{width:100%;justify-content:flex-start;gap:6px}
+  .chip{padding:4px 9px;font-size:10.5px}
+  .btn{padding:4px 9px;font-size:10.5px}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .kpi{padding:7px 9px}
+  .kpi .k{font-size:9.6px}
+  .kpi .v{font-size:16.5px}
+  .stage{gap:8px}
+  .rail .lbl{display:none}
+  .rail{padding-bottom:3px}
+  .tab{min-width:118px;padding:6px 8px;flex:none}
+  .scene-card{height:auto;aspect-ratio:1.72 / 1;min-height:0}
+  .scene-foot .pill:nth-child(-n+3){display:none}
+  .scene-top .pill{font-size:10px;padding:4px 8px}
+  .roster{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .mcard{padding:6px}
+  .mcard .nm{font-size:11.4px}
+  .mcard .rl{font-size:9.4px}
+  .panel{padding:12px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="left">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🏢</div>
+        <div style="min-width:0">
+          <h1>🏢 <em>도리 AI 에이전트 오피스</em></h1>
+          <div class="sub" id="subtitle">고도리프렌즈 · Doori AI Agent Office · Isometric 2.5D</div>
+        </div>
+      </div>
+      <div class="hright">
+        <span class="chip"><span class="dot off" id="live-dot"></span><span id="live-text">연결 중</span><span class="demo-badge" id="demo-badge">샘플 화면</span></span>
+        <span class="chip"><span id="clock" class="mono">--:--:--</span></span>
+        <a class="btn" id="json-btn" href="/api/state" target="_blank" rel="noreferrer">JSON</a>
+        <a class="btn" id="text-btn" href="/text" target="_blank" rel="noreferrer">텍스트</a>
+        <button class="btn" id="refresh" type="button">새로고침</button>
+      </div>
+    </header>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="stage">
+      <nav class="rail" id="rail" aria-label="방 선택"></nav>
+      <div class="scene-card">
+        <svg id="scene" aria-label="도리 AI 에이전트 오피스 아이소메트릭 평면도"></svg>
+        <div class="scene-top" id="scene-top"></div>
+        <div class="scene-foot" id="scene-foot"></div>
+      </div>
+    </div>
+
+    <div class="roster" id="roster"></div>
+  </div>
+
+  <aside class="panel" id="panel">
+    <div class="sec" id="pick-sec"></div>
+    <div class="sec" id="rank-sec"></div>
+    <div class="sec" id="mgmt-sec"></div>
+    <div class="sec" id="exp-sec"></div>
+    <footer id="foot"></footer>
+  </aside>
+</div>
+
+<script>
+/* 도리 AI 에이전트 오피스 — 아이소메트릭 2.5D 픽셀아트 평면도 (v4)
+ * ---------------------------------------------------------------------------
+ * 의존성 0 (CDN·폰트·이미지 없음). webui 가 이 파일을 HTML 에 그대로 인라인한다.
+ *
+ * 화면
+ *   plan(svg, snap)     : 9개 방(대표실·자료실·재무실·회의실·디자인실·마케팅실·개발실·응접실·QA실)
+ *                         평면도를 그리고, 스냅숏의 조직도 인원을 방에 배치한다.
+ *   updatePlan(snap)    : 5초마다 새 스냅숏으로 상태·말풍선·승인 대기 배지를 갱신한다.
+ *
+ * 움직임 규칙 (2026-12-15 도리님 지시)
+ *   1) 작업 중(running)     → 자기 부서 자리
+ *   2) 승인/결재 대기       → 대표실 앞 줄서기
+ *   3) 자료·리서치 중        → 자료실로 이동
+ *   4) 협업·검수 중          → 상대 방으로 걸어가 "QA실 들름" 말풍선 (3명 이상은 회의실 원탁)
+ *   5) 대기(idle)           → 가끔 다른 자리로 천천히 순찰
+ *   말풍선은 최소 3~5초 유지한다. 캐릭터를 누르면 폴짝 뛰고, 오른쪽 패널에 직급·권한·업무·건수가 뜬다.
+ *   탭이 뒤로 가면(document.hidden) requestAnimationFrame 루프를 멈춘다(PC 부하 방지).
+ *
+ * 좌표계: 1 unit = 56px 가로 / 28px 세로 (2:1 아이소메트릭), 높이 1 unit = 26px
+ *   sx = (u - v) * 28 ,  sy = (u + v) * 14 - z * 26
+ */
+(function (root) {
+  'use strict';
+
+  var NS = 'http://www.w3.org/2000/svg';
+  var S = 56, HALF = S / 2, QUART = S / 4, ZH = 26;
+  var FONT = "'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+  var MONO = "ui-monospace,'Cascadia Mono','Consolas',monospace";
+
+  var doc = null;
+
+  /* ------------------------------------------------------------------ 도형 */
+  function el(tag, attrs, parent) {
+    var n = doc.createElementNS(NS, tag);
+    if (attrs) { for (var k in attrs) if (attrs[k] != null) n.setAttribute(k, attrs[k]); }
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function px(n) { return Math.round(n); }
+  function proj(u, v, z) { return [(u - v) * HALF, (u + v) * QUART - (z || 0) * ZH]; }
+  function pts(list) {
+    var out = [];
+    for (var i = 0; i < list.length; i++) {
+      var p = proj(list[i][0], list[i][1], list[i][2] || 0);
+      out.push(px(p[0]) + ',' + px(p[1]));
+    }
+    return out.join(' ');
+  }
+  function poly(parent, list, fill, attrs) {
+    var a = attrs || {};
+    a.points = pts(list);
+    a.fill = fill;
+    return el('polygon', a, parent);
+  }
+  function quad(parent, u0, v0, u1, v1, z, fill, attrs) {
+    return poly(parent, [[u0, v0, z], [u1, v0, z], [u1, v1, z], [u0, v1, z]], fill, attrs);
+  }
+  function shade(hex, f) {
+    if (!hex || hex.charAt(0) !== '#') return hex;
+    var r = parseInt(hex.substr(1, 2), 16), g = parseInt(hex.substr(3, 2), 16), b = parseInt(hex.substr(5, 2), 16);
+    function c(v) { v = f > 1 ? v + (255 - v) * (f - 1) : v * f; return Math.max(0, Math.min(255, Math.round(v))); }
+    return '#' + [c(r), c(g), c(b)].map(function (v) { var s = v.toString(16); return s.length < 2 ? '0' + s : s; }).join('');
+  }
+  function rgba(hex, a) {
+    var r = parseInt(hex.substr(1, 2), 16), g = parseInt(hex.substr(3, 2), 16), b = parseInt(hex.substr(5, 2), 16);
+    return 'rgba(' + r + ',' + g + ',' + b + ',' + a + ')';
+  }
+  /* 3D 박스: 보이는 두 면(오른쪽 = u+w, 왼쪽 = v+d)과 윗면 */
+  function box(parent, u, v, z, w, d, h, col) {
+    col = col || {};
+    var base = col.color || '#dcdcdc';
+    var g = el('g', { 'class': col.cls || null }, parent);
+    var st = col.stroke === undefined ? 'rgba(0,0,0,.10)' : col.stroke;
+    var sw = col.sw || 0.6;
+    poly(g, [[u + w, v, z], [u + w, v + d, z], [u + w, v + d, z + h], [u + w, v, z + h]],
+      col.right || shade(base, 0.85), { stroke: st, 'stroke-width': sw });
+    poly(g, [[u, v + d, z], [u + w, v + d, z], [u + w, v + d, z + h], [u, v + d, z + h]],
+      col.left || shade(base, 0.97), { stroke: st, 'stroke-width': sw });
+    poly(g, [[u, v, z + h], [u + w, v, z + h], [u + w, v + d, z + h], [u, v + d, z + h]],
+      col.top || shade(base, 1.12), { stroke: st, 'stroke-width': sw });
+    return g;
+  }
+  function shadow(parent, u, v, w, d, op) {
+    var c = proj(u + w / 2, v + d / 2, 0);
+    var rx = (w + d) * 0.5 * HALF * 1.02;
+    return el('ellipse', { cx: px(c[0]), cy: px(c[1] + 2), rx: px(rx), ry: px(rx * 0.46), fill: '#2b2118', opacity: op == null ? 0.13 : op }, parent);
+  }
+  function text(parent, s, attrs) {
+    var t = el('text', attrs || {}, parent);
+    t.textContent = s;
+    return t;
+  }
+
+  /* ---------------------------------------------------------------- 팔레트 */
+  var PAL = {
+    woodA: '#d8ad78', woodB: '#cfa26b', woodSeam: '#b78a56',
+    tileA: '#f0ece2', tileB: '#e7e1d4', tileG: '#d6cfbf',
+    greyA: '#e8ebee', greyB: '#dfe3e7', greyG: '#c7ced5',
+    wall: '#fbfaf6', wallSide: '#eae5db', wallTop: '#ffffff', beam: '#e4ded2',
+    glass: '#cfe7f1', glassEdge: '#a9cfdd',
+    part: '#fdfcf9', partSide: '#eeeae1',
+    rugP: '#5f4d95', rugP2: '#6d5aa6', rugPEdge: '#493a77', rugPLight: '#8b78c4',
+    rugB: '#33507b', rugB2: '#3d5d8c', rugBEdge: '#27405f', rugBLight: '#5a7fb5',
+    deskTop: '#f3eee4', deskEdge: '#ded6c6', deskLeg: '#b9ad99',
+    deskWood: '#c08b57', deskWoodTop: '#d7a774', deskWoodEdge: '#a5723f',
+    mon: '#2b323b', monTop: '#39424d', screen: '#4a6478', screenLight: '#6e93aa',
+    white: '#ffffff', metal: '#c9d0d7', metalTop: '#e6ebef',
+    plantPot: '#f1ece1', leafA: '#6aa84f', leafB: '#8bc34a', leafC: '#4f8f3e',
+    sofa: '#d9d4c8', sofaTop: '#e9e4d8', sofaSide: '#c3bdae',
+    books: ['#d9534f', '#4f7fbf', '#e6b24a', '#5aa469', '#9b6bb5', '#e08a4a', '#4fa8a8', '#c85f7a']
+  };
+
+  /* ------------------------------------------------------------ 방 정의 */
+  var ROOMS = [
+    { id: 'lib', name: '자료실', tag: '보고·문서', u0: 0, v0: 0, u1: 5, v1: 6, floor: 'wood', accent: '#cf9350', desk: true,
+      seats: [[1.3, 2.1], [3.1, 2.1], [1.3, 4.8], [3.1, 4.8]] },
+    { id: 'ceo', name: '대표실', tag: '결재·총괄', u0: 5, v0: 0, u1: 12, v1: 6, floor: 'wood', accent: '#e0a53c', desk: true,
+      seats: [[6.3, 3.1], [6.3, 4.9], [10.2, 4.4]] },
+    { id: 'fin', name: '재무실', tag: '재무팀', u0: 12, v0: 0, u1: 18, v1: 6, floor: 'grey', accent: '#4a8ec0', desk: true,
+      seats: [[14.2, 2.6], [16.6, 2.6]] },
+    { id: 'design', name: '디자인실', tag: '썸네일·아트', u0: 0, v0: 6, u1: 5, v1: 11, floor: 'tile', accent: '#cf7595', desk: true,
+      seats: [[1.35, 8.2], [3.35, 8.2], [1.35, 10.3]] },
+    { id: 'meet', name: '회의실', tag: '공용', u0: 5, v0: 6, u1: 12, v1: 11, floor: 'grey', accent: '#a993e8', desk: false, seats: [] },
+    { id: 'mkt', name: '마케팅실', tag: '마케팅팀', u0: 12, v0: 6, u1: 18, v1: 11, floor: 'wood', accent: '#3fa6c6', desk: true,
+      seats: [[13.2, 7.4], [15.2, 7.4], [17.0, 7.4], [13.2, 10.0], [15.2, 10.0]] },
+    { id: 'dev', name: '개발실', tag: '개발팀', u0: 0, v0: 11, u1: 6, v1: 18, floor: 'tile', accent: '#5b8def', desk: true,
+      seats: [[1.45, 13.3], [3.35, 13.3], [1.45, 16.3], [3.35, 16.3], [5.0, 15.1]] },
+    { id: 'lounge', name: '응접실', tag: '접대·휴게', u0: 6, v0: 11, u1: 12, v1: 18, floor: 'wood', accent: '#3f6fa8', desk: false,
+      seats: [[7.3, 13.9], [8.7, 15.3], [10.6, 16.4]] },
+    { id: 'qa', name: 'QA실', tag: '테스트·검수', u0: 12, v0: 11, u1: 18, v1: 18, floor: 'grey', accent: '#3f9f7f', desk: true,
+      seats: [[13.2, 12.9], [15.1, 12.9], [17.0, 12.9], [13.2, 16.7], [15.1, 16.7]] }
+  ];
+  var ROOM_BY_ID = {};
+  ROOMS.forEach(function (r) { ROOM_BY_ID[r.id] = r; });
+
+  /* 방 사이 문 (경계 중앙) — 이동 경로 그래프 */
+  var EDGES = [
+    { a: 'lib', b: 'ceo', u: 5, v: 3.0, axis: 'u' },
+    { a: 'ceo', b: 'fin', u: 12, v: 2.6, axis: 'u' },
+    { a: 'lib', b: 'design', u: 2.4, v: 6, axis: 'v' },
+    { a: 'ceo', b: 'meet', u: 7.0, v: 6, axis: 'v' },
+    { a: 'fin', b: 'mkt', u: 15.2, v: 6, axis: 'v' },
+    { a: 'design', b: 'meet', u: 5, v: 8.6, axis: 'u' },
+    { a: 'meet', b: 'mkt', u: 12, v: 8.4, axis: 'u' },
+    { a: 'design', b: 'dev', u: 2.2, v: 11, axis: 'v' },
+    { a: 'meet', b: 'lounge', u: 9.0, v: 11, axis: 'v' },
+    { a: 'mkt', b: 'qa', u: 15.0, v: 11, axis: 'v' },
+    { a: 'dev', b: 'lounge', u: 6, v: 14.4, axis: 'u' },
+    { a: 'lounge', b: 'qa', u: 12, v: 14.6, axis: 'u' }
+  ];
+  function edgeDoor(a, b) {
+    for (var i = 0; i < EDGES.length; i++) {
+      var e = EDGES[i];
+      if ((e.a === a && e.b === b) || (e.a === b && e.b === a)) return { u: e.u, v: e.v };
+    }
+    return null;
+  }
+  function roomAt(u, v) {
+    for (var i = 0; i < ROOMS.length; i++) {
+      var r = ROOMS[i];
+      if (u >= r.u0 && u <= r.u1 && v >= r.v0 && v <= r.v1) return r.id;
+    }
+    return null;
+  }
+
+  /* -------------------------------------------------- 사람 → 방·표시 이름 */
+  var HOME = {
+    jini_hq: 'ceo', strategy_hq: 'ceo', roach_news: 'ceo',
+    cyber_news: 'lib', buddy_news: 'lib', sasha_news: 'lib', brony_news: 'lib',
+    finance_hq: 'fin', kkokasin_news: 'fin',
+    hana_st: 'design', sohee_st: 'design', ab_mk: 'design',
+    jini_mk: 'mkt', tracker_mk: 'mkt', trend_mk: 'mkt', aside_mk: 'mkt', shiba1_news: 'mkt',
+    wan_st: 'dev', chatter_st: 'dev', sound_st: 'dev', spambot_hq: 'dev', codex_mk: 'dev',
+    godori_hq: 'qa', codex_hq: 'qa', claude_mk: 'qa', godori_st: 'qa', claude_st: 'qa',
+    guard_hq: 'lounge', bitsy_news: 'lounge', shiba2_news: 'lounge'
+  };
+  var ALIAS = {
+    jini_hq: '지니(총괄)', strategy_hq: '전략실장', roach_news: '편집장',
+    cyber_news: '도리뉴스', buddy_news: '부들이', sasha_news: '샤샤', brony_news: '브로니',
+    finance_hq: '재무실장', kkokasin_news: '꼬까신',
+    hana_st: '엑스하나', sohee_st: '김소희', ab_mk: 'A/B 실험',
+    jini_mk: '지니(마케팅)', tracker_mk: '셀럽 트래커', trend_mk: '유튜브 다국어',
+    aside_mk: '어사이드', shiba1_news: '슈퍼시바',
+    wan_st: '5090 스튜디오', chatter_st: '보이스팀', sound_st: '음원팀',
+    spambot_hq: '스팸 클리너', codex_mk: '코덱스',
+    godori_hq: 'QA 감독관', codex_hq: '코덱스(수석)', claude_mk: '클로드',
+    godori_st: '고도리', claude_st: '클로드(검수)',
+    guard_hq: '보안 감시관', bitsy_news: '베트남 데스크', shiba2_news: '이슈 헌터'
+  };
+  /* 검수·협업으로 자주 들르는 방 */
+  var VISIT = {
+    godori_hq: ['mkt', 'dev'], codex_hq: ['dev', 'mkt'], claude_mk: ['mkt'],
+    godori_st: ['design', 'dev'], claude_st: ['design'],
+    jini_mk: ['ceo', 'qa'], tracker_mk: ['design'], trend_mk: ['design'],
+    aside_mk: ['qa', 'ceo'], shiba1_news: ['lib'], shiba2_news: ['lib'],
+    wan_st: ['qa'], chatter_st: ['qa'], sound_st: ['design'], spambot_hq: ['qa'], codex_mk: ['qa'],
+    hana_st: ['mkt'], sohee_st: ['mkt'], ab_mk: ['qa'],
+    cyber_news: ['ceo'], buddy_news: ['ceo'], sasha_news: ['qa'], brony_news: ['ceo'],
+    finance_hq: ['ceo'], kkokasin_news: ['ceo'], guard_hq: ['ceo'], bitsy_news: ['ceo'],
+    jini_hq: ['qa'], strategy_hq: ['ceo'], roach_news: ['ceo']
+  };
+  var PERMISSION = {
+    감독: '결재 승인 · 부서 지휘 · 일감 배정',
+    검수: '검수 · 반려 · 교차 확인',
+    실무: '실행 · 제작 · 보고'
+  };
+
+  function roomIdOf(mid) { return HOME[mid] || null; }
+  function aliasOf(m) {
+    if (!m) return '';
+    return ALIAS[m.mid] || (m.name || '');
+  }
+
+  /* -------------------------------------------------------------- 상태 */
+  var sim = {
+    svg: null, snap: null, agents: [], byMid: {}, world: null, items: [],
+    raf: 0, last: 0, selected: null, selectedRoom: null, roomLabels: {}, roomStats: {},
+    onTap: null, onRoomTap: null, approval: 0, approvalReview: 0, mountTime: 0, paused: false
+  };
+
+  function statusColor(st) {
+    if (st === 'working') return '#2ecc71';
+    if (st === 'error') return '#ef4444';
+    if (st === 'off' || st === 'none') return '#9aa3af';
+    if (st === 'stale') return '#f59e0b';
+    return '#f2c14e';
+  }
+
+  /* -------------------------------------------------------------- 바닥 */
+  function drawFloor(rootG) {
+    var plan = el('g', { 'class': 'floor' }, rootG);
+    // 건물 그림자
+    el('ellipse', { cx: 0, cy: px(18 * QUART + 30), rx: px(18 * HALF * 1.05), ry: px(18 * HALF * 0.26), fill: '#050a10', opacity: 0.22 }, plan);
+    // 바닥 두께(앞쪽 두 모서리)
+    poly(plan, [[18, 0, 0], [18, 18, 0], [18, 18, -0.55], [18, 0, -0.55]], '#b9b3a6');
+    poly(plan, [[0, 18, 0], [18, 18, 0], [18, 18, -0.55], [0, 18, -0.55]], '#cdc7ba');
+    ROOMS.forEach(function (r) {
+      var f = el('g', { 'class': 'rf' }, plan);
+      if (r.floor === 'wood') {
+        for (var v = r.v0; v < r.v1; v++) {
+          var c = (v % 2 === 0) ? PAL.woodA : PAL.woodB;
+          quad(f, r.u0, v, r.u1, v + 1, 0, c);
+          // 플랑크 이음선
+          poly(f, [[r.u0, v + 1, 0], [r.u1, v + 1, 0], [r.u1, v + 1, 0.001], [r.u0, v + 1, 0.001]], PAL.woodSeam, { opacity: 0.28 });
+          for (var u = r.u0 + 2; u < r.u1; u += 2.5) {
+            var off = (v % 2) * 1.1;
+            var uu = u + (off % 2.5);
+            if (uu <= r.u0 + 0.2 || uu >= r.u1 - 0.2) continue;
+            poly(f, [[uu, v, 0], [uu, v + 1, 0], [uu, v + 1, 0.001], [uu, v, 0.001]], PAL.woodSeam, { opacity: 0.2 });
+          }
+        }
+      } else {
+        var a = r.floor === 'tile' ? PAL.tileA : PAL.greyA;
+        var b = r.floor === 'tile' ? PAL.tileB : PAL.greyB;
+        var gr = r.floor === 'tile' ? PAL.tileG : PAL.greyG;
+        for (var vv = r.v0; vv < r.v1; vv++) {
+          for (var uu2 = r.u0; uu2 < r.u1; uu2++) {
+            quad(f, uu2, vv, uu2 + 1, vv + 1, 0, ((uu2 + vv) % 2 === 0) ? a : b);
+          }
+        }
+        for (var gv = r.v0; gv <= r.v1; gv++) {
+          poly(f, [[r.u0, gv, 0.001], [r.u1, gv, 0.001], [r.u1, gv + 0.04, 0.001], [r.u0, gv + 0.04, 0.001]], gr, { opacity: 0.55 });
+        }
+        for (var gu = r.u0; gu <= r.u1; gu++) {
+          poly(f, [[gu, r.v0, 0.001], [gu + 0.04, r.v0, 0.001], [gu + 0.04, r.v1, 0.001], [gu, r.v1, 0.001]], gr, { opacity: 0.55 });
+        }
+      }
+      // 방 경계 살짝 어둡게
+      poly(f, [[r.u0, r.v0, 0.002], [r.u1, r.v0, 0.002], [r.u1, r.v1, 0.002], [r.u0, r.v1, 0.002]],
+        'none', { stroke: 'rgba(60,50,40,.10)', 'stroke-width': 1.4 });
+    });
+  }
+
+  /* --------------------------------------------------------- 바깥 벽 */
+  function drawWalls(rootG) {
+    var W = el('g', { 'class': 'walls' }, rootG);
+    var H = 2.75;
+    // 뒤벽 (v = 0) — 오른쪽 위로 뻗는 벽
+    var wallV = el('g', {}, W);
+    poly(wallV, [[0, 0, 0], [18, 0, 0], [18, 0, H], [0, 0, H]], PAL.wall);
+    // 벽 패널 이음선
+    for (var u = 3; u < 18; u += 3) {
+      poly(wallV, [[u, 0, 0], [u, 0, H], [u, 0, H], [u, 0, 0]], null, { stroke: 'rgba(0,0,0,.06)', 'stroke-width': 1 });
+    }
+    poly(wallV, [[0, 0, 0.95], [18, 0, 0.95], [18, 0, 1.02], [0, 0, 1.02]], PAL.beam, { opacity: 0.55 });
+    // 창문
+    [[1.6, 3.6], [4.6, 6.4], [8.4, 10.6], [12.2, 14.2], [15.4, 17.2]].forEach(function (w) {
+      poly(wallV, [[w[0], 0, 1.35], [w[1], 0, 1.35], [w[1], 0, 2.4], [w[0], 0, 2.4]], PAL.glass, { stroke: PAL.glassEdge, 'stroke-width': 1.2 });
+      poly(wallV, [[w[0], 0, 1.35], [w[1], 0, 1.35], [w[1], 0, 1.62], [w[0], 0, 1.62]], '#ffffff', { opacity: 0.55 });
+      poly(wallV, [[(w[0] + w[1]) / 2 - 0.05, 0, 1.35], [(w[0] + w[1]) / 2 + 0.05, 0, 1.35], [(w[0] + w[1]) / 2 + 0.05, 0, 2.4], [(w[0] + w[1]) / 2 - 0.05, 0, 2.4]], '#ffffff', { opacity: 0.85 });
+    });
+    poly(wallV, [[0, 0, H], [18, 0, H], [18, 0, H + 0.12], [0, 0, H + 0.12]], PAL.wallTop, { stroke: 'rgba(0,0,0,.06)' });
+
+    // 왼벽 (u = 0) — 왼쪽 위로 뻗는 벽
+    var wallU = el('g', {}, W);
+    poly(wallU, [[0, 0, 0], [0, 18, 0], [0, 18, H], [0, 0, H]], PAL.wallSide);
+    for (var v = 3; v < 18; v += 3) {
+      poly(wallU, [[0, v, 0], [0, v, H], [0, v, H], [0, v, 0]], null, { stroke: 'rgba(0,0,0,.05)', 'stroke-width': 1 });
+    }
+    poly(wallU, [[0, 0, 0.95], [0, 18, 0.95], [0, 18, 1.02], [0, 0, 1.02]], PAL.beam, { opacity: 0.5 });
+    [[2.0, 4.2], [6.0, 8.0], [9.6, 11.5]].forEach(function (w) {
+      poly(wallU, [[0, w[0], 1.35], [0, w[1], 1.35], [0, w[1], 2.4], [0, w[0], 2.4]], PAL.glass, { stroke: PAL.glassEdge, 'stroke-width': 1.2 });
+      poly(wallU, [[0, (w[0] + w[1]) / 2 - 0.05, 1.35], [0, (w[0] + w[1]) / 2 + 0.05, 1.35], [0, (w[0] + w[1]) / 2 + 0.05, 2.4], [0, (w[0] + w[1]) / 2 - 0.05, 2.4]], '#ffffff', { opacity: 0.85 });
+    });
+    poly(wallU, [[0, 0, H], [0, 18, H], [0, 18, H + 0.12], [0, 0, H + 0.12]], '#f3f0e9', { stroke: 'rgba(0,0,0,.06)' });
+
+    // 벽-바닥 접지 그림자
+    poly(W, [[0, 0, 0], [18, 0, 0], [18, 0.7, 0], [0, 0.7, 0]], '#000', { opacity: 0.07 });
+    poly(W, [[0, 0, 0], [0.7, 0.7, 0], [0.7, 18, 0], [0, 18, 0]], '#000', { opacity: 0.06 });
+    // 벽시계 · 게시판
+    var clk = proj(16.6, 0.05, 2.1);
+    el('circle', { cx: px(clk[0]), cy: px(clk[1]), r: 11, fill: '#fff', stroke: '#c9ced6', 'stroke-width': 1.4 }, W);
+    el('line', { x1: px(clk[0]), y1: px(clk[1]), x2: px(clk[0]), y2: px(clk[1] - 6), stroke: '#3a4450', 'stroke-width': 1.6 }, W);
+    el('line', { x1: px(clk[0]), y1: px(clk[1]), x2: px(clk[0] + 5), y2: px(clk[1] - 2), stroke: '#e06a5f', 'stroke-width': 1.4 }, W);
+    var bbp = proj(0.05, 13.6, 1.9);
+    el('rect', { x: px(bbp[0] - 2), y: px(bbp[1] - 16), width: 26, height: 34, rx: 2, fill: '#c99a63', stroke: '#a5743f' }, W);
+    // 회사 간판은 응접실 입구에 세운다(아래 drawFurniture 참고)
+  }
+
+  /* ----------------------------------------------------------- 칸막이 */
+  function drawPartitions(rootG) {
+    var P = el('g', { 'class': 'parts' }, rootG);
+    var H = 0.95, T = 0.14;
+    function seg(u0, v0, u1, v1) {
+      box(P, u0, v0, 0, Math.max(T, u1 - u0), Math.max(T, v1 - v0), H,
+        { color: PAL.part, top: PAL.part, left: PAL.part, right: shade(PAL.partSide, 1.02), stroke: 'rgba(0,0,0,.08)' });
+      // 상단 캡
+      poly(P, [[u0, v0, H], [u1, v0, H], [u1, v1, H], [u0, v1, H]], '#ffffff', { opacity: 0.65 });
+    }
+    var GAP = 0.75;
+    // 세로 경계 (u = 일정)
+    [{ x: 5, v0: 0, v1: 11, doors: [3.0, 8.6] },
+     { x: 12, v0: 0, v1: 18, doors: [2.6, 8.4, 14.6] },
+     { x: 6, v0: 11, v1: 18, doors: [14.4] }].forEach(function (w) {
+      var cuts = [w.v0].concat(w.doors.reduce(function (a, d) { return a.concat([d - GAP, d + GAP]); }, []), [w.v1]);
+      for (var i = 0; i < cuts.length; i += 2) {
+        var a = cuts[i], b = cuts[i + 1];
+        if (b - a > 0.25) seg(w.x - T / 2, a, w.x + T / 2, b);
+      }
+    });
+    // 가로 경계 (v = 일정)
+    [{ y: 6, u0: 0, u1: 18, doors: [2.4, 7.0, 15.2] },
+     { y: 11, u0: 0, u1: 18, doors: [2.2, 9.0, 15.0] }].forEach(function (w) {
+      var cuts = [w.u0].concat(w.doors.reduce(function (a, d) { return a.concat([d - GAP, d + GAP]); }, []), [w.u1]);
+      for (var i = 0; i < cuts.length; i += 2) {
+        var a = cuts[i], b = cuts[i + 1];
+        if (b - a > 0.25) seg(a, w.y - T / 2, b, w.y + T / 2);
+      }
+    });
+    // 문틀 표시 (바닥)
+    EDGES.forEach(function (e) {
+      var w = 0.85;
+      if (e.axis === 'u') {
+        quad(P, e.u - 0.5, e.v - w, e.u + 0.5, e.v + w, 0.02, '#f6f2e8', { opacity: 0.75 });
+      } else {
+        quad(P, e.u - w, e.v - 0.5, e.u + w, e.v + 0.5, 0.02, '#f6f2e8', { opacity: 0.75 });
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------- 러그 */
+  function drawRugs(rootG) {
+    var g = el('g', { 'class': 'rugs' }, rootG);
+    // 회의실 보라 패턴 러그
+    var c = { u: 8.5, v: 8.5 }, rw = 3.2, rd = 2.35;
+    poly(g, [[c.u - rw, c.v - rd, 0.012], [c.u + rw, c.v - rd, 0.012], [c.u + rw, c.v + rd, 0.012], [c.u - rw, c.v + rd, 0.012]], PAL.rugPEdge);
+    poly(g, [[c.u - rw + 0.12, c.v - rd + 0.12, 0.014], [c.u + rw - 0.12, c.v - rd + 0.12, 0.014], [c.u + rw - 0.12, c.v + rd - 0.12, 0.014], [c.u - rw + 0.12, c.v + rd - 0.12, 0.014]], PAL.rugP);
+    for (var i = -3; i <= 3; i++) {
+      for (var j = -2; j <= 2; j++) {
+        if ((i + j) % 2) continue;
+        var du = c.u + i * 0.9, dv = c.v + j * 0.9;
+        poly(g, [[du, dv - 0.16, 0.016], [du + 0.16, dv, 0.016], [du, dv + 0.16, 0.016], [du - 0.16, dv, 0.016]], PAL.rugPLight, { opacity: 0.7 });
+      }
+    }
+    // 응접실 파란 러그
+    var b = { u: 9.0, v: 14.6 }, bw = 2.4, bd = 2.0;
+    poly(g, [[b.u - bw, b.v - bd, 0.012], [b.u + bw, b.v - bd, 0.012], [b.u + bw, b.v + bd, 0.012], [b.u - bw, b.v + bd, 0.012]], PAL.rugBEdge);
+    poly(g, [[b.u - bw + 0.14, b.v - bd + 0.14, 0.014], [b.u + bw - 0.14, b.v - bd + 0.14, 0.014], [b.u + bw - 0.14, b.v + bd - 0.14, 0.014], [b.u - bw + 0.14, b.v + bd - 0.14, 0.014]], PAL.rugB);
+    for (var k = -3; k <= 3; k++) {
+      poly(g, [[b.u + k * 0.62, b.v - bd + 0.3, 0.016], [b.u + k * 0.62 + 0.16, b.v - bd + 0.5, 0.016], [b.u + k * 0.62, b.v - bd + 0.7, 0.016], [b.u + k * 0.62 - 0.16, b.v - bd + 0.5, 0.016]], PAL.rugBLight, { opacity: 0.55 });
+    }
+    // 대표실 러그 (결재석)
+    poly(g, [[6.0, 2.6, 0.012], [10.9, 2.6, 0.012], [10.9, 4.0, 0.012], [6.0, 4.0, 0.012]], '#cbb9a2', { opacity: 0.55 });
+  }
+
+  /* ------------------------------------------------------------ 가구 */
+  function drawFurniture(add) {
+    /* 책상 1인석: (u,v) = 의자 중심. 책상은 앞쪽(v+0.2~v+0.9)에 놓인다. */
+    function workstation(u, v, opt) {
+      opt = opt || {};
+      var col = opt.white
+        ? { color: PAL.deskTop, top: '#fbf8f1', left: PAL.deskEdge, right: '#cfc7b7' }
+        : { color: PAL.deskWood, top: PAL.deskWoodTop, left: PAL.deskWood, right: PAL.deskWoodEdge };
+      var s0 = u + v;
+      // 의자 등받이 (캐릭터 뒤)
+      add(s0 - 0.02, function (w) {
+        box(w, u - 0.28, v - 0.32, 0.2, 0.56, 0.13, 0.42, { color: '#5b6470', top: '#6e7885', right: '#4a525c', stroke: 'rgba(0,0,0,.2)' });
+      });
+      // 책상 본체 (캐릭터 앞 — 다리를 가린다)
+      add(s0 + 0.3, function (w) {
+        shadow(w, u - 0.8, v + 0.25, 1.6, 0.7, 0.1);
+        [[u - 0.72, v + 0.32], [u + 0.66, v + 0.32], [u - 0.72, v + 0.82], [u + 0.66, v + 0.82]].forEach(function (l) {
+          box(w, l[0], l[1], 0, 0.09, 0.09, 0.66, { color: PAL.deskLeg, top: '#cfc4b0', stroke: 'none' });
+        });
+        box(w, u - 0.8, v + 0.25, 0.66, 1.6, 0.7, 0.09, col);
+        // 키보드 · 마우스 · 서류
+        box(w, u + 0.02, v + 0.34, 0.75, 0.62, 0.15, 0.03, { color: '#eef1f4', top: '#fbfcfd', stroke: 'rgba(0,0,0,.10)' });
+        box(w, u + 0.66, v + 0.36, 0.75, 0.12, 0.13, 0.03, { color: '#e6e9ec', stroke: 'rgba(0,0,0,.12)' });
+        if (opt.mug !== false) {
+          box(w, u + 0.42, v + 0.72, 0.75, 0.13, 0.13, 0.15, { color: '#ffffff', right: '#e2e2e2', stroke: 'rgba(0,0,0,.10)' });
+        }
+        if (opt.papers) {
+          box(w, u - 0.66, v + 0.3, 0.75, 0.3, 0.16, 0.02, { color: '#fffdf6', stroke: 'rgba(0,0,0,.10)' });
+        }
+      });
+      // 모니터 — 책상 왼쪽에 두어 얼굴을 가리지 않게
+      add(s0 + 0.34, function (w) {
+        monitor(w, u - 0.78, v + 0.3, 0.75, opt.dark);
+      });
+    }
+
+    function monitor(w, u, v, z, dark) {
+      box(w, u + 0.34, v + 0.05, z, 0.26, 0.18, 0.02, { color: '#cdd3da', stroke: 'none' });
+      box(w, u + 0.28, v + 0.09, z, 0.14, 0.09, 0.18, { color: '#c2c8cf', stroke: 'none' });
+      box(w, u, v + 0.12, z + 0.14, 0.74, 0.08, 0.5, { color: PAL.mon, top: PAL.monTop, left: PAL.monTop, right: '#222831', stroke: 'rgba(0,0,0,.25)' });
+      // 화면
+      poly(w, [[u + 0.05, v + 0.202, z + 0.2], [u + 0.69, v + 0.202, z + 0.2], [u + 0.69, v + 0.202, z + 0.58], [u + 0.05, v + 0.202, z + 0.58]],
+        dark ? '#1d2a34' : PAL.screen, { stroke: '#0f1720', 'stroke-width': 0.5 });
+      poly(w, [[u + 0.09, v + 0.202, z + 0.51], [u + 0.45, v + 0.202, z + 0.51], [u + 0.45, v + 0.202, z + 0.55], [u + 0.09, v + 0.202, z + 0.55]], '#7ee3c8', { opacity: 0.75 });
+      poly(w, [[u + 0.09, v + 0.202, z + 0.44], [u + 0.6, v + 0.202, z + 0.44], [u + 0.6, v + 0.202, z + 0.47], [u + 0.09, v + 0.202, z + 0.47]], '#8ab4d8', { opacity: 0.6 });
+      poly(w, [[u + 0.09, v + 0.202, z + 0.37], [u + 0.5, v + 0.202, z + 0.37], [u + 0.5, v + 0.202, z + 0.4], [u + 0.09, v + 0.202, z + 0.4]], '#9fd0a8', { opacity: 0.55 });
+    }
+
+    function plant(parent, u, v, s) {
+      s = s || 1;
+      add(u + v, function (w) {
+        shadow(w, u - 0.22 * s, v - 0.22 * s, 0.45 * s, 0.45 * s, 0.1);
+        box(w, u - 0.2 * s, v - 0.2 * s, 0, 0.4 * s, 0.4 * s, 0.42 * s, { color: PAL.plantPot, top: '#fbf7ee', right: '#ded8cb', stroke: 'rgba(0,0,0,.10)' });
+        var p = proj(u, v, 0.42 * s);
+        [[0, -22, 10], [-9, -12, 8], [9, -13, 8], [-3, -30, 7], [4, -28, 6]].forEach(function (l, i) {
+          el('ellipse', { cx: px(p[0] + l[0] * s), cy: px(p[1] + l[1] * s), rx: px(l[2] * s), ry: px(l[2] * s * 1.25), fill: i % 2 ? PAL.leafB : PAL.leafA }, w);
+        });
+      });
+    }
+
+    function bookshelf(u, v, len, along, h) {
+      h = h || 1.85;
+      var w = along === 'u' ? len : 0.38, d = along === 'u' ? 0.38 : len;
+      add(u + w + v + d, function (w2) {
+        shadow(w2, u, v, w, d, 0.1);
+        box(w2, u, v, 0, w, d, h, { color: '#f3ece0', top: '#fbf7ee', left: '#efe7d8', right: '#ddd3c2', stroke: 'rgba(0,0,0,.10)' });
+        var face = along === 'u' ? v + d : u + w;
+        var n = Math.floor((along === 'u' ? w : d) / 0.13);
+        for (var row = 0; row < 3; row++) {
+          var z0 = 0.12 + row * (h - 0.24) / 3;
+          for (var i = 0; i < n; i++) {
+            var a = (along === 'u' ? u : v) + 0.05 + i * ((along === 'u' ? w : d) - 0.1) / n;
+            var bw = ((along === 'u' ? w : d) - 0.1) / n - 0.015;
+            var bh = 0.18 + ((i * 37 + row * 13) % 7) / 60;
+            var col = PAL.books[(i + row * 3) % PAL.books.length];
+            if (along === 'u') {
+              poly(w2, [[a, face, z0], [a + bw, face, z0], [a + bw, face, z0 + bh], [a, face, z0 + bh]], col, { opacity: 0.92 });
+            } else {
+              poly(w2, [[face, a, z0], [face, a + bw, z0], [face, a + bw, z0 + bh], [face, a, z0 + bh]], col, { opacity: 0.92 });
+            }
+          }
+        }
+        // 선반 판
+        for (var r2 = 1; r2 < 3; r2++) {
+          var zz = 0.12 + r2 * (h - 0.24) / 3;
+          if (along === 'u') poly(w2, [[u, v + d, zz], [u + w, v + d, zz], [u + w, v + d, zz + 0.05], [u, v + d, zz + 0.05]], '#e6dccb');
+          else poly(w2, [[u + w, v, zz], [u + w, v + d, zz], [u + w, v + d, zz + 0.05], [u + w, v, zz + 0.05]], '#e6dccb');
+        }
+      });
+    }
+
+    function cabinet(u, v, w, d, h) {
+      add(u + w + v + d, function (g) {
+        shadow(g, u, v, w, d, 0.1);
+        box(g, u, v, 0, w, d, h, { color: '#eef1f4', top: '#f8fafb', left: '#eef1f4', right: '#d7dce1', stroke: 'rgba(0,0,0,.10)' });
+        var n = Math.max(2, Math.round(w / 0.45));
+        for (var i = 1; i < n; i++) {
+          var uu = u + i * w / n;
+          poly(g, [[uu, v + d, 0.06], [uu, v + d, h - 0.06], [uu, v + d, h - 0.06], [uu, v + d, 0.06]], null, { stroke: 'rgba(0,0,0,.10)', 'stroke-width': 0.8 });
+        }
+        for (var k = 0; k < n; k++) {
+          poly(g, [[u + k * w / n + w / n - 0.14, v + d, h * 0.6], [u + k * w / n + w / n - 0.1, v + d, h * 0.6], [u + k * w / n + w / n - 0.1, v + d, h * 0.6 + 0.06], [u + k * w / n + w / n - 0.14, v + d, h * 0.6 + 0.06]], '#98a2ac');
+        }
+      });
+    }
+
+    function whiteboard(u, v, len, along, h) {
+      h = h || 1.75;
+      var w = along === 'u' ? len : 0.1, d = along === 'u' ? 0.1 : len;
+      add(u + w + v + d + 0.3, function (g) {
+        shadow(g, u, v, w, d, 0.1);
+        box(g, u, v, 0, w, d, h, { color: '#e2e7ec', top: '#f2f5f8', left: '#fbfcfd', right: '#cfd6dd', stroke: 'rgba(0,0,0,.12)' });
+        var face = along === 'u' ? v + d : u + w;
+        if (along === 'u') {
+          poly(g, [[u + 0.05, face, 0.15], [u + w - 0.05, face, 0.15], [u + w - 0.05, face, h - 0.1], [u + 0.05, face, h - 0.1]], '#fdfdfb', { stroke: '#dfe4e9' });
+        } else {
+          poly(g, [[face, v + 0.05, 0.15], [face, v + d - 0.05, 0.15], [face, v + d - 0.05, h - 0.1], [face, v + 0.05, h - 0.1]], '#fdfdfb', { stroke: '#dfe4e9' });
+        }
+        // 스티키 노트
+        for (var i = 0; i < 5; i++) {
+          var col = ['#f7d774', '#f3a9a0', '#a8d8c0', '#a9c9ef', '#d9b8e8'][i % 5];
+          var off = 0.15 + i * 0.22;
+          if (along === 'u') poly(g, [[u + off, face, h - 0.62], [u + off + 0.16, face, h - 0.62], [u + off + 0.16, face, h - 0.44], [u + off, face, h - 0.44]], col);
+          else poly(g, [[face, v + off, h - 0.62], [face, v + off + 0.16, h - 0.62], [face, v + off + 0.16, h - 0.44], [face, v + off, h - 0.44]], col);
+        }
+      });
+    }
+
+    function sofa(u, v, w, d) {
+      add(u + w + v + d, function (g) {
+        shadow(g, u, v, w, d, 0.12);
+        box(g, u, v, 0, w, d, 0.3, { color: PAL.sofa, top: PAL.sofaTop, left: PAL.sofa, right: PAL.sofaSide });
+        box(g, u, v, 0.3, 0.22, d, 0.32, { color: PAL.sofa, top: PAL.sofaTop, left: '#e4dfd2', right: PAL.sofaSide });
+        box(g, u + 0.24, v + 0.1, 0.3, w - 0.3, (d - 0.2) / 2, 0.14, { color: PAL.sofaTop, stroke: 'none' });
+        box(g, u + 0.24, v + 0.1 + (d - 0.2) / 2, 0.3, w - 0.3, (d - 0.2) / 2, 0.14, { color: PAL.sofaTop, stroke: 'none' });
+        if (w > 1.4) box(g, u + 0.24, v + 0.35, 0.44, 0.3, 0.3, 0.14, { color: '#e8b7a0', stroke: 'none' });
+      });
+    }
+
+    function coffeeTable(u, v) {
+      add(u + 0.55 + v + 0.4, function (g) {
+        box(g, u, v, 0.24, 0.9, 0.62, 0.07, { color: '#c39a6a', top: '#dcb886', right: '#a97a46' });
+        box(g, u + 0.1, v + 0.1, 0, 0.07, 0.07, 0.24, { color: '#a97a46', stroke: 'none' });
+        box(g, u + 0.72, v + 0.1, 0, 0.07, 0.07, 0.24, { color: '#a97a46', stroke: 'none' });
+        box(g, u + 0.28, v + 0.16, 0.31, 0.2, 0.16, 0.09, { color: '#ffffff', right: '#e8e8e8', stroke: 'rgba(0,0,0,.1)' });
+      });
+    }
+
+    function waterCooler(u, v) {
+      add(u + 0.7 + v + 0.5, function (g) {
+        shadow(g, u, v, 0.6, 0.42, 0.1);
+        box(g, u, v, 0, 0.6, 0.42, 0.95, { color: '#f2f4f7', top: '#fbfcfe', right: '#dce1e7', stroke: 'rgba(0,0,0,.10)' });
+        box(g, u + 0.12, v + 0.12, 0.95, 0.36, 0.3, 0.34, { color: '#bfe3f2', top: '#d8f0fa', right: '#9ccadf', stroke: 'rgba(0,0,0,.10)' });
+        box(g, u + 0.2, v + 0.1, 0.68, 0.2, 0.08, 0.1, { color: '#4a90b8', stroke: 'none' });
+      });
+    }
+
+    function serverRack(u, v) {
+      add(u + 0.5 + v + 0.6, function (g) {
+        shadow(g, u, v, 0.5, 0.6, 0.12);
+        box(g, u, v, 0, 0.5, 0.6, 1.7, { color: '#3a424c', top: '#4b5460', right: '#2c333b', left: '#3a424c', stroke: 'rgba(0,0,0,.25)' });
+        for (var i = 0; i < 6; i++) {
+          poly(g, [[u + 0.5, v + 0.06, 0.15 + i * 0.24], [u + 0.5, v + 0.54, 0.15 + i * 0.24], [u + 0.5, v + 0.54, 0.19 + i * 0.24], [u + 0.5, v + 0.06, 0.19 + i * 0.24]], '#5a6672');
+          el('circle', { cx: px(proj(u + 0.5, v + 0.12, 0.24 + i * 0.24)[0]), cy: px(proj(u + 0.5, v + 0.12, 0.24 + i * 0.24)[1]), r: 1.8, fill: i % 3 ? '#5ee0c0' : '#f2c14e' }, g);
+        }
+      });
+    }
+
+    function printer(u, v) {
+      add(u + 0.6 + v + 0.5, function (g) {
+        shadow(g, u, v, 0.6, 0.5, 0.1);
+        box(g, u, v, 0, 0.6, 0.5, 0.75, { color: '#eef1f4', top: '#fbfcfd', right: '#d8dde2', stroke: 'rgba(0,0,0,.10)' });
+        box(g, u + 0.08, v + 0.05, 0.75, 0.44, 0.32, 0.06, { color: '#dfe4e9', top: '#f1f4f7' });
+        box(g, u + 0.12, v + 0.12, 0.55, 0.3, 0.02, 0.16, { color: '#ffffff', stroke: 'rgba(0,0,0,.12)' });
+      });
+    }
+
+    function roundTable(cu, cv, r) {
+      add(cu + r + cv + r, function (g) {
+        shadow(g, cu - r, cv - r, r * 2, r * 2, 0.14);
+        // 다리
+        box(g, cu - 0.09, cv - 0.09, 0, 0.18, 0.18, 0.66, { color: '#9c7346', stroke: 'none' });
+        var p = proj(cu, cv, 0.7), rx = r * HALF * 1.414, ry = r * QUART * 1.414;
+        el('ellipse', { cx: px(p[0]), cy: px(p[1] + 3), rx: px(rx), ry: px(ry), fill: '#a97f51' }, g);
+        el('ellipse', { cx: px(p[0]), cy: px(p[1]), rx: px(rx), ry: px(ry), fill: '#e7d3b3', stroke: 'rgba(0,0,0,.12)' }, g);
+        el('ellipse', { cx: px(p[0]), cy: px(p[1]), rx: px(rx * 0.82), ry: px(ry * 0.78), fill: 'none', stroke: '#cdb392', 'stroke-width': 1.2 }, g);
+      });
+      // 의자 8개
+      for (var i = 0; i < 8; i++) {
+        var a = (i / 8) * Math.PI * 2 + 0.2;
+        var u = cu + Math.cos(a) * (r + 0.55), v = cv + Math.sin(a) * (r + 0.55);
+        (function (u2, v2) {
+          add(u2 + v2 + 0.1, function (g) {
+            box(g, u2 - 0.19, v2 - 0.17, 0.22, 0.38, 0.34, 0.1, { color: '#4d5661', top: '#616b77', stroke: 'none' });
+            box(g, u2 - 0.19, v2 + 0.16, 0.32, 0.38, 0.07, 0.4, { color: '#4d5661', left: '#616b77', stroke: 'none' });
+          });
+        })(u, v);
+      }
+    }
+
+    function tvScreen(u, v, len) {
+      add(u + len + v + 0.15, function (g) {
+        box(g, u, v, 0.9, len, 0.08, 0.02, { color: '#c9d0d7' });
+        box(g, u + 0.05, v, 0.9, len - 0.1, 0.06, 0.62, { color: '#222a33', top: '#2f3842', right: '#1a2129' });
+        poly(g, [[u + 0.1, v + 0.062, 0.95], [u + len - 0.1, v + 0.062, 0.95], [u + len - 0.1, v + 0.062, 1.45], [u + 0.1, v + 0.062, 1.45]], '#3f6f96');
+      });
+    }
+
+    /* ---------------- 방별 배치 ---------------- */
+    var W = sim.world;
+    function add(depth, fn) {
+      if (depth == null) depth = 0;
+      var node = el('g', {}, W);
+      fn(node);
+      sim.items.push({ d: depth, node: node });
+    }
+
+    // 자료실: 책장 + 프린터 + 4석
+    bookshelf(0.45, 0.55, 2.0, 'u'); bookshelf(2.7, 0.55, 2.0, 'u');
+    bookshelf(0.45, 3.4, 1.6, 'u');
+    printer(4.0, 1.0);
+    plant(4.3, 3.2, 0.95);
+    [[1.3, 2.1], [3.1, 2.1], [1.3, 4.8], [3.1, 4.8]].forEach(function (s, i) {
+      workstation(s[0], s[1], { white: i % 2 === 0, papers: i === 1 });
+    });
+
+    // 대표실: 대형 결재 책상 + 3석 + 소파
+    add(7.4 + 0.9 + 1.0 + 1.9, function (g) {
+      shadow(g, 7.4, 0.9, 3.2, 1.0, 0.14);
+      box(g, 7.4, 0.95, 0, 3.2, 0.95, 0.72, { color: PAL.deskWood, top: PAL.deskWoodTop, left: PAL.deskWood, right: PAL.deskWoodEdge });
+      box(g, 7.55, 1.05, 0.72, 2.9, 0.75, 0.07, { color: '#b9814f', top: '#d8a473', right: '#9c6a3c' });
+      // 명판
+      box(g, 8.3, 1.1, 0.79, 1.5, 0.14, 0.09, { color: '#3d3a33', top: '#5b564b', stroke: 'rgba(0,0,0,.2)' });
+      text(g, '도리님 결재석', { x: px(proj(9.05, 1.16, 0.87)[0]), y: px(proj(9.05, 1.16, 0.87)[1]), 'text-anchor': 'middle', 'font-size': 5.4, fill: '#ffe9b8', 'font-family': FONT, 'font-weight': 700 });
+    });
+    // 대표실 의자(도리님) — 책상 뒤
+    add(7.9 + 0.6, function (g) {
+      box(g, 8.7, 0.4, 0.18, 0.62, 0.16, 0.62, { color: '#3c3630', top: '#574f45', right: '#2b2621', stroke: 'none' });
+      box(g, 8.72, 0.55, 0.18, 0.58, 0.5, 0.12, { color: '#4a433a', top: '#5f574c', stroke: 'none' });
+    });
+    // 결재 책상 위 모니터 2대
+    add(10.6 + 1.9, function (g) {
+      monitor(g, 7.7, 1.05, 0.79);
+      monitor(g, 9.0, 1.05, 0.79, true);
+    });
+    plant(5.5, 0.7, 0.85); plant(11.4, 0.7, 0.8);
+    sofa(10.4, 4.6, 1.7, 0.9);
+    coffeeTable(8.9, 4.9);
+    [[6.3, 3.1], [6.3, 4.9], [10.2, 4.4]].forEach(function (s, i) {
+      workstation(s[0], s[1], { white: true, papers: i === 0 });
+    });
+    // 대표실 명패 걸이(문 옆)
+    add(12.2, function (g) {
+      box(g, 11.6, 5.5, 0.9, 0.28, 0.06, 0.4, { color: '#e9e2d2', top: '#fffaf0' });
+      poly(g, [[11.63, 5.56, 0.98], [11.85, 5.56, 0.98], [11.85, 5.56, 1.22], [11.63, 5.56, 1.22]], '#f6c96a');
+    });
+
+    // 재무실: 캐비닛 + 금고 + 2석 + 화분
+    cabinet(12.4, 0.6, 2.4, 0.5, 1.5);
+    cabinet(15.2, 0.6, 2.2, 0.5, 1.5);
+    add(13.6 + 0.9, function (g) {
+      box(g, 13.4, 1.5, 0, 0.8, 0.7, 0.9, { color: '#8b939c', top: '#a4acb5', right: '#6e767f', stroke: 'rgba(0,0,0,.2)' });
+      var p = proj(13.8, 2.2, 0.5);
+      el('circle', { cx: px(p[0]), cy: px(p[1]), r: 5.5, fill: 'none', stroke: '#cfd5db', 'stroke-width': 1.6 }, g);
+      el('circle', { cx: px(p[0]), cy: px(p[1]), r: 1.6, fill: '#cfd5db' }, g);
+    });
+    [[14.2, 2.6], [16.6, 2.6]].forEach(function (s, i) { workstation(s[0], s[1], { white: i === 0, papers: true }); });
+    plant(17.2, 4.9, 0.95); plant(12.3, 4.9, 0.8);
+    add(16.0 + 1.2, function (g) {
+      box(g, 16.0, 4.6, 0, 0.4, 0.4, 0.55, { color: '#f5c33b', top: '#ffe08a', right: '#d8a93a' });
+    });
+
+    // 디자인실: 화이트보드 + 소품 선반 + 3석
+    whiteboard(3.9, 7.1, 1.7, 'v');
+    bookshelf(0.5, 10.1, 1.8, 'u', 1.2);
+    printer(3.8, 10.2);
+    plant(4.4, 6.6, 0.8);
+    [[1.35, 8.2], [3.35, 8.2], [1.35, 10.3]].forEach(function (s, i) { workstation(s[0], s[1], { white: i !== 1, papers: i === 2 }); });
+    // 썸네일 시안 액자 (벽)
+    add(9.0, function (g) {
+      box(g, 0.06, 6.3, 1.2, 0.04, 0.7, 0.55, { color: '#ffffff' });
+      poly(g, [[0.08, 6.36, 1.26], [0.08, 6.94, 1.26], [0.08, 6.94, 1.68], [0.08, 6.36, 1.68]], '#f0a8c4');
+    });
+
+    // 회의실: 원탁 + 8의자 (rug 위)
+    roundTable(8.5, 8.5, 1.25);
+    whiteboard(5.6, 7.1, 1.5, 'v'); whiteboard(10.4, 10.0, 1.6, 'v');
+    plant(5.4, 10.5, 0.8); plant(11.6, 6.6, 0.85);
+
+    // 마케팅실: 5석 + 화이트보드 + TV
+    [[13.2, 7.4], [15.2, 7.4], [17.0, 7.4], [13.2, 10.0], [15.2, 10.0]].forEach(function (s, i) {
+      workstation(s[0], s[1], { white: i % 2 === 0, papers: i === 3 });
+    });
+    whiteboard(17.3, 9.0, 1.5, 'v');
+    tvScreen(12.4, 6.28, 2.0);
+    plant(17.2, 6.5, 0.9); plant(12.3, 8.5, 0.75);
+
+    // 개발실: 5석 + 서버랙 + 화이트보드
+    [[1.45, 13.3], [3.35, 13.3], [1.45, 16.3], [3.35, 16.3], [5.0, 15.1]].forEach(function (s, i) {
+      workstation(s[0], s[1], { white: i % 2 !== 0, papers: i === 4 });
+    });
+    serverRack(5.3, 11.4);
+    whiteboard(4.6, 17.3, 1.7, 'u');
+    plant(0.6, 17.2, 0.9); plant(5.4, 16.9, 0.75);
+    cabinet(0.4, 11.3, 1.5, 0.45, 1.2);
+
+    // 응접실: 소파 2 + 탁자 + 정수기 + 회사 간판 + 화분
+    sofa(7.0, 12.6, 2.4, 0.9);
+    sofa(10.2, 15.0, 1.9, 0.9);
+    coffeeTable(8.4, 13.9);
+    waterCooler(11.2, 12.2);
+    add(7.2 + 16.6, function (g) {
+      shadow(g, 7.1, 16.45, 1.8, 0.3, 0.13);
+      box(g, 7.1, 16.45, 0, 1.8, 0.12, 0.06, { color: '#2b3440', stroke: 'none' });
+      box(g, 7.16, 16.47, 0.06, 0.08, 0.08, 1.5, { color: '#3a4552', stroke: 'none' });
+      box(g, 8.76, 16.47, 0.06, 0.08, 0.08, 1.5, { color: '#3a4552', stroke: 'none' });
+      box(g, 7.1, 16.42, 0.52, 1.8, 0.16, 1.0, { color: '#2b3440', top: '#3b4756', right: '#222a34', stroke: 'rgba(0,0,0,.3)' });
+      var q = proj(7.22, 16.5, 1.36);
+      text(g, '◆ GODOORI FRIENDS', { x: px(q[0]), y: px(q[1]), 'font-size': 5.0, 'font-weight': 800, fill: '#ffe6a8', 'font-family': FONT });
+      text(g, '도리 AI 에이전트 오피스', { x: px(q[0]), y: px(q[1] + 7.5), 'font-size': 5.0, 'font-weight': 700, fill: '#eef4fa', 'font-family': FONT });
+      text(g, 'DOORI AI AGENT OFFICE', { x: px(q[0]), y: px(q[1] + 13.5), 'font-size': 3.6, fill: '#8fb6cf', 'font-family': MONO, 'letter-spacing': '0.8' });
+    });
+    plant(6.4, 11.9, 0.85); plant(11.5, 17.0, 0.85);
+    add(11.0 + 0.6, function (g) {
+      box(g, 9.9, 17.2, 0, 1.2, 0.5, 0.45, { color: '#e8dcc6', top: '#f4ead8', right: '#d3c5ac' });
+      box(g, 10.1, 17.3, 0.45, 0.5, 0.3, 0.3, { color: '#f7f2e6', top: '#fffdf6' });
+    });
+
+    // QA실: 5석 + 모니터 벽 + 화이트보드
+    [[13.2, 12.9], [15.1, 12.9], [17.0, 12.9], [13.2, 16.7], [15.1, 16.7]].forEach(function (s, i) {
+      workstation(s[0], s[1], { white: i % 2 === 0, papers: i === 2 });
+    });
+    whiteboard(17.4, 14.6, 1.6, 'v');
+    plant(12.3, 17.2, 0.9); plant(17.0, 17.2, 0.8);
+    cabinet(12.4, 11.4, 1.4, 0.45, 1.3);
+
+    sim.items.sort(function (a, b) { return a.d - b.d; });
+    sim.items.forEach(function (it) { W.appendChild(it.node); });
+  }
+
+  /* --------------------------------------------------------- 픽셀 캐릭터 */
+  var PU = 2;      // 픽셀 1칸 = 2px (스프라이트 24×32px)
+  var HAIR = ['#3a2c28', '#4b3327', '#2f2a33', '#5a3f2c', '#33323a', '#4a3a2e'];
+
+  function pixel(g, x, y, w, h, fill, extra) {
+    var a = { x: x * PU, y: y * PU, width: w * PU, height: h * PU, fill: fill, 'shape-rendering': 'crispEdges' };
+    if (extra) for (var k in extra) a[k] = extra[k];
+    return el('rect', a, g);
+  }
+
+  function buildSprite(m, seed) {
+    var color = m.color || '#9fb3c8';
+    var g = el('g', { 'class': 'sp' });
+    var hair = HAIR[seed % HAIR.length];
+    var skin = '#f4d3b3', skinD = '#e2bb98';
+    var shoe = '#2c3440', pants = '#39465a';
+
+    // 그림자
+    el('ellipse', { cx: 0, cy: 1, rx: 11, ry: 4, fill: '#2b2118', opacity: 0.18 }, g);
+    // 다리
+    var legs = el('g', { 'class': 'legs' }, g);
+    var legL = pixel(legs, -3, -3, 2, 3, pants);
+    var legR = pixel(legs, 1, -3, 2, 3, pants);
+    pixel(legs, -3, -1, 2, 1, shoe);
+    pixel(legs, 1, -1, 2, 1, shoe);
+    // 몸통
+    pixel(g, -3, -9, 6, 6, color);
+    pixel(g, -4, -9, 1, 5, shade(color, 0.82));
+    pixel(g, 3, -9, 1, 5, shade(color, 0.82));
+    pixel(g, -3, -9, 6, 1, shade(color, 1.16));
+    // 팔
+    var armL = pixel(g, -5, -8, 1, 4, shade(color, 0.9));
+    var armR = pixel(g, 4, -8, 1, 4, shade(color, 0.9));
+    pixel(g, -5, -4, 1, 1, skin);
+    pixel(g, 4, -4, 1, 1, skin);
+    // 목
+    pixel(g, -1, -10, 2, 1, skinD);
+    // 얼굴
+    pixel(g, -3, -14, 6, 4, skin);
+    pixel(g, -3, -14, 1, 4, skinD);
+    // 머리카락
+    pixel(g, -4, -16, 8, 2, hair);
+    pixel(g, -4, -14, 1, 2, hair);
+    pixel(g, 3, -14, 1, 2, hair);
+    // 눈
+    var eyes = el('g', { 'class': 'eyes' }, g);
+    pixel(eyes, -2, -13, 1, 1, '#2f3540');
+    pixel(eyes, 1, -13, 1, 1, '#2f3540');
+    // 볼
+    el('rect', { x: -3 * PU, y: -12 * PU, width: PU, height: PU, fill: '#f2a5a5', opacity: 0.45 }, g);
+    el('rect', { x: 2 * PU, y: -12 * PU, width: PU, height: PU, fill: '#f2a5a5', opacity: 0.45 }, g);
+
+    // 액세서리 (캐릭터별)
+    switch (m.look) {
+      case 'crown':
+        pixel(g, -3, -18, 1, 2, '#ffd24a'); pixel(g, -1, -19, 2, 3, '#ffd24a'); pixel(g, 2, -18, 1, 2, '#ffd24a');
+        break;
+      case 'headset':
+        pixel(g, -4, -14, 1, 2, '#2f3b46'); pixel(g, 3, -14, 1, 2, '#2f3b46');
+        pixel(g, -4, -16, 8, 1, '#2f3b46');
+        break;
+      case 'headphones':
+        pixel(g, -5, -14, 1, 2, '#6f4fc4'); pixel(g, 4, -14, 1, 2, '#6f4fc4');
+        pixel(g, -4, -16, 8, 1, '#5b3fa8');
+        break;
+      case 'glasses':
+        pixel(g, -3, -13, 2, 1, '#6b5330'); pixel(g, 1, -13, 2, 1, '#6b5330');
+        break;
+      case 'visor':
+        pixel(g, -3, -13, 6, 1, '#12161d');
+        break;
+      case 'ponytail':
+        pixel(g, 4, -15, 2, 3, hair); pixel(g, 5, -13, 1, 3, hair);
+        break;
+      case 'beret':
+        pixel(g, -4, -17, 8, 2, '#8fa58f');
+        break;
+      case 'cap':
+        pixel(g, -4, -17, 8, 1, '#3f6f8a'); pixel(g, 3, -16, 3, 1, '#345d74');
+        break;
+      case 'antenna':
+        pixel(g, 0, -18, 1, 2, '#3d7f96');
+        el('circle', { cx: 0.5 * PU, cy: -18.5 * PU, r: 2, fill: '#7fe3ff' }, g);
+        break;
+      case 'ears':
+        pixel(g, -5, -16, 1, 2, '#c98a4f'); pixel(g, 4, -16, 1, 2, '#c98a4f');
+        break;
+      case 'tie':
+        pixel(g, -1, -9, 2, 1, '#33415c'); pixel(g, -1, -8, 2, 3, '#33415c');
+        break;
+      default:
+        break;
+    }
+    if (m.name === '지니' || (m.role || '').indexOf('총괄') >= 0) {
+      // 총괄 왕관
+      pixel(g, -3, -18, 1, 2, '#ffd24a'); pixel(g, -1, -19, 2, 3, '#ffd24a'); pixel(g, 2, -18, 1, 2, '#ffd24a');
+    }
+    return { g: g, legL: legL, legR: legR, armL: armL, armR: armR, eyes: eyes };
+  }
+
+  /* ------------------------------------------------------ 캐릭터 1명 노드 */
+  function makeAgent(m, room, seat) {
+    var g = el('g', { 'class': 'agent', 'data-mid': m.mid });
+    var spriteWrap = el('g', {}, g);
+    var sprite = buildSprite(m, Object.keys(HOME).indexOf(m.mid) + 1);
+    spriteWrap.appendChild(sprite.g);
+    // 이름표 (오버레이 레이어 — 가구에 가려지지 않게)
+    var tag = el('g', { 'class': 'tag' }, sim.tagLayer);
+    var label = aliasOf(m);
+    var tw = Math.max(30, label.length * 7.2 + 15);
+    el('rect', { x: px(-tw / 2), y: 2, width: px(tw), height: 11.5, rx: 5.5, fill: '#fffdf8', opacity: 0.94, stroke: 'rgba(60,60,50,.18)', 'stroke-width': 0.8 }, tag);
+    var dot = el('circle', { cx: px(-tw / 2 + 6.5), cy: 7.75, r: 2.5, fill: statusColor(m.status) }, tag);
+    text(tag, label, { x: px(-tw / 2 + 11), y: 10.8, 'font-size': 7.2, 'font-weight': 700, fill: '#3a4148', 'font-family': FONT });
+    // 말풍선 (오버레이 레이어)
+    var bub = el('g', { 'class': 'bubble' }, sim.bubbleLayer);
+    var bRect = el('rect', { x: -30, y: -80, width: 60, height: 22, rx: 7, fill: '#fffefb', opacity: 0.97, stroke: 'rgba(40,50,60,.18)', 'stroke-width': 1 }, bub);
+    var bTail = el('path', { d: 'M-4 -58 L0 -52 L4 -58 Z', fill: '#fffefb', stroke: 'rgba(40,50,60,.18)', 'stroke-width': 1 }, bub);
+    var bTxt = text(bub, '', { x: 0, y: -65, 'text-anchor': 'middle', 'font-size': 8.4, 'font-weight': 700, fill: '#2c333b', 'font-family': FONT });
+    bub.setAttribute('opacity', 0);
+
+    var p = proj(seat.u, seat.v, 0);
+    var at = 'translate(' + px(p[0]) + ',' + px(p[1]) + ')';
+    g.setAttribute('transform', at);
+    tag.setAttribute('transform', at);
+    bub.setAttribute('transform', at);
+    g.style.cursor = 'pointer';
+
+    var ag = {
+      mid: m.mid, m: m, name: label, color: m.color, slot: room.id,
+      home: { u: seat.u, v: seat.v }, pos: { u: seat.u, v: seat.v },
+      path: [], state: 'sit', node: g, sprite: sprite, bub: bub, bRect: bRect, bTail: bTail, bTxt: bTxt,
+      tag: tag, dot: dot, jump: 0, bubbleText: '', bubbleAt: 0, bubbleHold: 0, nextThink: 0,
+      leaveAt: 0, speed: 1.25, walk: 0, dirty: false, bucket: Math.floor((seat.u + seat.v) / 1.6),
+      status: m.status || 'idle', queued: false
+    };
+    g.addEventListener('click', function (e) {
+      if (e && e.stopPropagation) e.stopPropagation();
+      ag.jump = performance.now();
+      if (sim.onTap) sim.onTap(ag.mid);
+    });
+    tag.style.cursor = 'pointer';
+    bub.style.cursor = 'pointer';
+    function tapOverlay(e) {
+      if (e && e.stopPropagation) e.stopPropagation();
+      ag.jump = performance.now();
+      if (sim.onTap) sim.onTap(ag.mid);
+    }
+    tag.addEventListener('click', tapOverlay);
+    bub.addEventListener('click', tapOverlay);
+    sim.byMid[m.mid] = ag;
+    sim.agents.push(ag);
+    sim.items.push({ d: seat.u + seat.v, node: g, ag: ag });
+    return ag;
+  }
+
+  function visibleBubbles(exclude) {
+    var out = [];
+    for (var i = 0; i < sim.agents.length; i++) {
+      var a = sim.agents[i];
+      if (a === exclude) continue;
+      if (a.bubbleText && a.bub.getAttribute('opacity') !== '0') out.push(a);
+    }
+    return out;
+  }
+
+  function setBubble(ag, txt, holdMs, now) {
+    if (!txt) { ag.bub.setAttribute('opacity', 0); ag.bubbleText = ''; return; }
+    if (ag.bubbleText === txt && (now - ag.bubbleAt) < ag.bubbleHold) return; // 같은 문구는 유지
+    if (now - ag.bubbleAt < (ag.bubbleHold || 0) && ag.bubbleText) return;   // 최소 유지시간 존중
+    // 말풍선은 한 번에 5개까지만 — 가장 오래된 것을 닫는다
+    var shown = visibleBubbles(ag);
+    if (shown.length >= 5) {
+      shown.sort(function (a, b) { return a.bubbleAt - b.bubbleAt; });
+      shown[0].bub.setAttribute('opacity', 0);
+      shown[0].bubbleText = '';
+    }
+    ag.bubbleText = txt;
+    ag.bubbleAt = now;
+    ag.bubbleHold = holdMs || 4200;
+    var lines = wrap(txt, 14);
+    var w = 0;
+    lines.forEach(function (l) { w = Math.max(w, l.length * 7.4); });
+    w = Math.max(30, Math.min(124, w + 13));
+    var h = 10 + lines.length * 9.4;
+    ag.bRect.setAttribute('x', px(-w / 2));
+    ag.bRect.setAttribute('width', px(w));
+    ag.bRect.setAttribute('height', px(h));
+    ag.bRect.setAttribute('y', px(-44 - h));
+    ag.bTail.setAttribute('d', 'M-4 ' + px(-44) + ' L0 ' + px(-38.5) + ' L4 ' + px(-44) + ' Z');
+    ag.bTxt.setAttribute('y', px(-44 - h + 7.4));
+    ag.bTxt.textContent = '';
+    lines.forEach(function (l, i) {
+      el('tspan', { x: 0, dy: i === 0 ? 0 : 9.4 }, ag.bTxt).textContent = l;
+    });
+    ag.bub.setAttribute('opacity', 1);
+  }
+
+  function wrap(s, per) {
+    s = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+    var out = [], cur = '';
+    for (var i = 0; i < s.length; i++) {
+      cur += s[i];
+      if (cur.length >= per) { out.push(cur); cur = ''; }
+    }
+    if (cur) out.push(cur);
+    return out.slice(0, 2);
+  }
+
+  /* ----------------------------------------------------------- 방 라벨 */
+  function roomLabel(room) {
+    var g = el('g', { 'class': 'roomlabel' }, sim.labelLayer);
+    var def = proj(room.u0 + 0.5, room.v0 + 0.42, 0.06);
+    g.setAttribute('transform', 'translate(' + px(def[0]) + ',' + px(def[1]) + ')');
+    var title = '◆ ' + room.name;
+    var tw = 16 + title.length * 9.2 + room.tag.length * 6.6 + 10;
+    el('rect', { x: 0, y: -15, width: px(tw), height: 19, rx: 5, fill: '#fffdf7', opacity: 0.94, stroke: rgba(room.accent, 0.55), 'stroke-width': 1 }, g);
+    text(g, title, { x: 7, y: -1.5, 'font-size': 9.2, 'font-weight': 800, fill: '#2f363d', 'font-family': FONT });
+    text(g, room.tag, { x: 13 + title.length * 9.2, y: -1.5, 'font-size': 7.4, fill: '#7b8590', 'font-family': FONT });
+    sim.roomLabels[room.id] = { g: g, w: tw };
+    g.style.cursor = 'pointer';
+    g.addEventListener('click', function (e) {
+      if (e && e.stopPropagation) e.stopPropagation();
+      if (sim.onRoomTap) sim.onRoomTap(room.id);
+    });
+  }
+
+  /* ------------------------------------------------------------- 시뮬레이션 */
+  function pathRooms(from, to) {
+    if (from === to) return { rooms: [from], doors: [] };
+    var prev = {}, q = [from], seen = {};
+    seen[from] = true;
+    while (q.length) {
+      var cur = q.shift();
+      for (var i = 0; i < EDGES.length; i++) {
+        var e = EDGES[i], nb = e.a === cur ? e.b : (e.b === cur ? e.a : null);
+        if (!nb || seen[nb]) continue;
+        seen[nb] = true; prev[nb] = cur;
+        if (nb === to) {
+          var chain = [to], doors = [];
+          var node = to;
+          while (node !== from) {
+            var p = prev[node];
+            doors.unshift({ a: p, b: node, door: edgeDoor(p, node) });
+            chain.unshift(p);
+            node = p;
+          }
+          return { rooms: chain, doors: doors };
+        }
+        q.push(nb);
+      }
+    }
+    return null;
+  }
+
+  function walkTo(ag, roomId, spot, opts) {
+    opts = opts || {};
+    var route = pathRooms(ag.slot, roomId);
+    if (!route) return false;
+    var path = [];
+    route.doors.forEach(function (d) {
+      path.push({ u: d.door.u, v: d.door.v });
+    });
+    path.push({ u: spot.u, v: spot.v });
+    ag.path = path;
+    ag.state = opts.state || 'walk';
+    ag.targetRoom = roomId;
+    ag.targetSpot = spot;
+    ag.leaveAt = opts.leaveAt || 0;
+    ag.speed = opts.speed || 1.35;
+    // 이동 말풍선 — "QA실 들름", "대표실 결재 올림"
+    var room = ROOM_BY_ID[roomId];
+    if (room && opts.say !== false) {
+      var say = opts.state === 'queue' ? '대표실 결재 올림' : room.name + ' 들름';
+      setBubble(ag, say, 5200, performance.now());
+    }
+    return true;
+  }
+
+  function walkHome(ag) {
+    var route = pathRooms(ag.slot, ag.homeRoom || roomIdOf(ag.mid));
+    if (!route) return;
+    var path = [];
+    route.doors.forEach(function (d) { path.push({ u: d.door.u, v: d.door.v }); });
+    path.push({ u: ag.home.u, v: ag.home.v });
+    ag.path = path;
+    ag.state = 'home';
+  }
+
+  function freeSpot(room, exceptMid) {
+    // 방 안 빈 자리 (방 중앙 근처, 다른 사람과 겹치지 않게)
+    var ags = sim.agents.filter(function (a) { return a.slot === room.id && a.mid !== exceptMid; });
+    var tries = 0;
+    while (tries++ < 12) {
+      var u = room.u0 + 0.9 + Math.random() * (room.u1 - room.u0 - 1.8);
+      var v = room.v0 + 0.9 + Math.random() * (room.v1 - room.v0 - 1.8);
+      var ok = true;
+      for (var i = 0; i < ags.length; i++) {
+        var p = ags[i].pos;
+        if (Math.abs(p.u - u) < 0.9 && Math.abs(p.v - v) < 0.9) { ok = false; break; }
+      }
+      if (ok) return { u: u, v: v };
+    }
+    return { u: (room.u0 + room.u1) / 2, v: (room.v0 + room.v1) / 2 };
+  }
+
+  function meetingSpot(i) {
+    var c = { u: 8.5, v: 8.5 }, r = 2.05 + (i % 2) * 0.35;
+    var a = (i / 6) * Math.PI * 2;
+    return { u: c.u + Math.cos(a) * r, v: c.v + Math.sin(a) * r };
+  }
+
+  var queueSpots = [{ u: 7.7, v: 5.45 }, { u: 8.6, v: 5.5 }, { u: 9.5, v: 5.45 }, { u: 10.4, v: 5.5 }];
+
+  function think(ag, now) {
+    if (ag.path.length) return;
+    if (now < (ag.nextThink || 0)) return;
+    ag.nextThink = now + 2600 + Math.random() * 3200;
+    var st = ag.status;
+    var approval = sim.approval;
+
+    // 결재 대기 → 대표실 앞 줄서기
+    if (approval > 0 && ag.m.agents && ag.m.agents.indexOf('publisher_gate') >= 0 && ag.state !== 'queue') {
+      var idx = Math.min(approval - 1, queueSpots.length - 1);
+      if (walkTo(ag, 'ceo', queueSpots[idx], { state: 'queue', speed: 1.1 })) {
+        ag.queued = true;
+        return;
+      }
+    }
+    if (ag.state === 'queue') {
+      if (approval <= 0 || now > ag.leaveAt) { walkHome(ag); ag.queued = false; }
+      return;
+    }
+    // 자료/리서치 → 자료실
+    if (st === 'working' && ag.mid === 'trend_mk' && Math.random() < 0.5) {
+      if (walkTo(ag, 'lib', freeSpot(ROOM_BY_ID.lib, ag.mid), { state: 'visit', leaveAt: now + 14000 })) return;
+    }
+    // 협업·검수 → 상대 방
+    if (st === 'working' && Math.random() < 0.34) {
+      var targets = VISIT[ag.mid] || [];
+      if (targets.length) {
+        var target = targets[Math.floor(Math.random() * targets.length)];
+        // 같은 방으로 3명 이상 몰리면 회의실로
+        var visitors = sim.agents.filter(function (a) { return a.targetRoom === target && a.state !== 'home'; });
+        if (visitors.length >= 2) target = 'meet';
+        var spot = target === 'meet' ? meetingSpot(sim.agents.indexOf(ag)) : freeSpot(ROOM_BY_ID[target], ag.mid);
+        if (walkTo(ag, target, spot, { state: 'visit', leaveAt: now + 12000 + Math.random() * 6000 })) {
+          ag.visitRoom = target;
+          return;
+        }
+      }
+    }
+    // 대기 → 순찰
+    if ((st === 'idle' || st === 'stale') && Math.random() < 0.3) {
+      var nb = neighborRooms(ag.slot);
+      var pickRoom = nb[Math.floor(Math.random() * nb.length)];
+      if (pickRoom && pickRoom !== 'ceo') {
+        var sp = freeSpot(ROOM_BY_ID[pickRoom], ag.mid);
+        if (walkTo(ag, pickRoom, sp, { state: 'visit', leaveAt: now + 9000 + Math.random() * 5000, speed: 0.75 })) {
+          ag.visitRoom = pickRoom;
+          return;
+        }
+      }
+    }
+    if (ag.state === 'visit' && now > ag.leaveAt) walkHome(ag);
+    if (ag.state === 'visit' && ag.leaveAt && now < ag.leaveAt) return;
+    // 앉아 있을 때 말풍선
+    if (!ag.path.length && !ag.state.match(/queue|visit/)) {
+      speak(ag, now);
+    }
+  }
+
+  function neighborRooms(id) {
+    var out = [];
+    EDGES.forEach(function (e) {
+      if (e.a === id) out.push(e.b);
+      else if (e.b === id) out.push(e.a);
+    });
+    return out;
+  }
+
+  function speak(ag, now) {
+    var m = ag.m;
+    if (ag.status === 'working') {
+      if (Math.random() > 0.45) return;                 // 모든 사람이 동시에 떠들지 않게
+      var s = (m.speech && m.speech[0]) || m.task || m.status_label || '작업 중';
+      s = s.length > 20 ? s.slice(0, 20) + '…' : s;
+      // 다른 사람이 같은 말을 이미 떠들고 있으면 내 업무로 바꿔 말한다
+      var shown = visibleBubbles(ag);
+      for (var i = 0; i < shown.length; i++) {
+        if (shown[i].bubbleText === s) {
+          s = (m.task && m.task.length <= 20) ? m.task : (ROOM_BY_ID[ag.slot] ? ROOM_BY_ID[ag.slot].name + ' 작업 중' : '작업 중');
+          break;
+        }
+      }
+      setBubble(ag, s, 4200, now);
+    } else if (ag.status === 'idle' && Math.random() < 0.22) {
+      setBubble(ag, ['순찰 중', '대기 중', '다음 일감 대기'][Math.floor(Math.random() * 3)], 3600, now);
+    } else if (ag.status === 'error') {
+      setBubble(ag, '오류 확인 필요', 4600, now);
+    }
+  }
+
+  /* ------------------------------------------------------------- 애니메이션 */
+  function stopLoop() {
+    if (sim.raf) { cancelAnimationFrame(sim.raf); sim.raf = 0; }
+  }
+
+  function resume() {
+    if (sim.raf || !sim.svg) return;
+    sim.last = 0;
+    sim.raf = requestAnimationFrame(frame);
+  }
+
+  function frame(t) {
+    sim.raf = requestAnimationFrame(frame);
+    if (document.hidden) return;      // 백그라운드 탭 절전
+    if (!sim.last) sim.last = t;
+    var dt = Math.min(0.1, (t - sim.last) / 1000);
+    sim.last = t;
+    var now = t;
+
+    for (var i = 0; i < sim.agents.length; i++) {
+      var ag = sim.agents[i];
+      // 이동
+      if (ag.path.length) {
+        var next = ag.path[0];
+        var du = next.u - ag.pos.u, dv = next.v - ag.pos.v;
+        var dist = Math.sqrt(du * du + dv * dv);
+        var step = ag.speed * dt;
+        if (dist <= step || dist < 0.02) {
+          ag.pos.u = next.u; ag.pos.v = next.v;
+          ag.path.shift();
+          if (!ag.path.length) {
+            if (ag.state === 'home') { ag.state = 'sit'; ag.slot = ag.homeRoom || roomIdOf(ag.mid); ag.visitRoom = null; ag.leaveAt = 0; }
+            else if (ag.state === 'walk') { ag.slot = ag.targetRoom || ag.slot; ag.state = 'sit'; }
+            else { ag.state = ag.state; ag.leaveAt = ag.leaveAt || (now + 5000); }
+          }
+        } else {
+          ag.pos.u += du / dist * step;
+          ag.pos.v += dv / dist * step;
+          ag.walk += dt * 7.5;
+        }
+        var p = proj(ag.pos.u, ag.pos.v, 0);
+        var at = 'translate(' + px(p[0]) + ',' + px(p[1]) + ')';
+        ag.node.setAttribute('transform', at);
+        if (ag.tag) ag.tag.setAttribute('transform', at);
+        if (ag.bub) ag.bub.setAttribute('transform', at);
+        var b = Math.floor((ag.pos.u + ag.pos.v) / 1.6);
+        if (b !== ag.bucket) { ag.bucket = b; ag.dirty = true; }
+      }
+      // 걷기 스프라이트
+      if (ag.path.length) {
+        var s = Math.sin(ag.walk) > 0 ? 1 : -1;
+        ag.sprite.legL.setAttribute('y', (-3 + (s > 0 ? 0 : 0.6)) * PU);
+        ag.sprite.legR.setAttribute('y', (-3 + (s > 0 ? 0.6 : 0)) * PU);
+        ag.sprite.armL.setAttribute('y', (-8 + (s > 0 ? 0.5 : 0)) * PU);
+        ag.sprite.armR.setAttribute('y', (-8 + (s > 0 ? 0 : 0.5)) * PU);
+      } else {
+        ag.sprite.legL.setAttribute('y', -3 * PU);
+        ag.sprite.legR.setAttribute('y', -3 * PU);
+        ag.sprite.armL.setAttribute('y', -8 * PU);
+        ag.sprite.armR.setAttribute('y', -8 * PU);
+      }
+      // 폴짝 (클릭)
+      if (ag.jump) {
+        var e = (now - ag.jump) / 700;
+        if (e >= 1) { ag.jump = 0; ag.sprite.g.removeAttribute('transform'); }
+        else {
+          var hop = Math.abs(Math.sin(e * Math.PI * 2)) * 10 * (1 - e);
+          ag.sprite.g.setAttribute('transform', 'translate(0,' + px(-hop) + ')');
+        }
+      }
+      // 말풍선 유지시간이 지나면 살짝 흐리게
+      if (ag.bub.getAttribute('opacity') !== '0' && ag.bubbleText && now - ag.bubbleAt > ag.bubbleHold) {
+        ag.bub.setAttribute('opacity', 0);
+        ag.bubbleText = '';
+      }
+      think(ag, now);
+    }
+
+    // 캐릭터·가구 깊이 정렬 (걷는 사람만)
+    var dirty = false;
+    for (var k = 0; k < sim.agents.length; k++) if (sim.agents[k].dirty) { dirty = true; break; }
+    if (dirty) {
+      for (var a2 = 0; a2 < sim.agents.length; a2++) {
+        var ag2 = sim.agents[a2];
+        if (!ag2.dirty) continue;
+        ag2.dirty = false;
+        var item = null;
+        for (var q = 0; q < sim.items.length; q++) if (sim.items[q].ag === ag2) { item = sim.items[q]; break; }
+        if (item) item.d = ag2.pos.u + ag2.pos.v;
+      }
+      sim.items.sort(function (x, y) { return x.d - y.d; });
+      var frag = doc.createDocumentFragment();
+      for (var z = 0; z < sim.items.length; z++) frag.appendChild(sim.items[z].node);
+      sim.world.appendChild(frag);
+    }
+    // 승인 대기 배지 시계
+    if (now - (sim.badgeAt || 0) > 1000) {
+      sim.badgeAt = now;
+      updateBadges();
+    }
+  }
+
+  /* --------------------------------------------------------------- 배지 */
+  function updateBadges() {
+    if (!sim.badge) return;
+    var n = sim.approval;
+    sim.badgeText.textContent = '대표실 · 승인 대기 ' + n;
+    sim.badge.setAttribute('opacity', n > 0 ? 1 : 0.62);
+    sim.badgeRect.setAttribute('fill', n > 0 ? '#fff0f0' : '#f4f6f8');
+    sim.badgeRect.setAttribute('stroke', n > 0 ? 'rgba(224,80,80,.55)' : 'rgba(120,130,140,.35)');
+  }
+
+  /* ----------------------------------------------------------- 화면 조립 */
+  function buildPlan(svg, snap) {
+    doc = svg.ownerDocument;
+    stopLoop();
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    svg.setAttribute('class', 'iso-office');
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+
+    sim.svg = svg;
+    sim.snap = snap;
+    sim.agents = []; sim.byMid = {}; sim.items = []; sim.roomLabels = {};
+    sim.mountTime = performance.now();
+
+    // 배경
+    var bg = el('g', { 'class': 'bg' }, svg);
+    el('ellipse', { cx: 0, cy: 300, rx: 720, ry: 330, fill: '#8fb6d8', opacity: 0.10 }, bg);
+
+    var world = el('g', { 'class': 'world' }, svg);
+    sim.world = world;
+    drawFloor(world);
+    drawRugs(world);
+    drawWalls(world);
+    drawPartitions(world);
+    sim.labelLayer = el('g', { 'class': 'labels' }, svg);
+    sim.tagLayer = el('g', { 'class': 'tags' }, svg);
+    sim.bubbleLayer = el('g', { 'class': 'bubbles' }, svg);
+    drawFurniture();
+
+    ROOMS.forEach(roomLabel);
+
+    // 승인 대기 배지 (대표실 위)
+    sim.badge = el('g', { 'class': 'approval' }, svg);
+    var bp = proj(8.6, 0.2, 3.9);
+    sim.badge.setAttribute('transform', 'translate(' + px(bp[0]) + ',' + px(bp[1]) + ')');
+    sim.badgeRect = el('rect', { x: -62, y: -14, width: 124, height: 21, rx: 10.5, fill: '#fff', stroke: 'rgba(0,0,0,.15)' }, sim.badge);
+    sim.badgeText = text(sim.badge, '대표실 · 승인 대기 0', { x: 0, y: 1, 'text-anchor': 'middle', 'font-size': 9.4, 'font-weight': 800, fill: '#b4392f', 'font-family': FONT });
+
+    // 사람 배치
+    var members = (snap.members || []);
+    var used = {};
+    members.forEach(function (m) {
+      var rid = roomIdOf(m.mid);
+      if (!rid) {
+        // 모르는 사람은 3F(스튜디오) 대신 QA실 빈 자리로
+        rid = 'qa';
+      }
+      var room = ROOM_BY_ID[rid];
+      used[rid] = used[rid] || 0;
+      var seat = null;
+      if (room.seats && room.seats.length) {
+        var raw = room.seats[used[rid] % room.seats.length];
+        seat = { u: raw[0], v: raw[1] };
+      }
+      if (!seat) {
+        // 자리 없는 방(회의실)은 원탁 주변
+        seat = meetingSpot(used[rid]);
+      }
+      // 좌석이 모자라면 방 안에 흩어 세운다
+      if (used[rid] >= (room.seats ? Math.max(1, room.seats.length) : 1)) {
+        var k = used[rid] - (room.seats ? room.seats.length : 0);
+        seat = { u: room.u0 + 1.1 + (k % 2) * 1.1, v: room.v1 - 1.1 - Math.floor(k / 2) * 1.0 };
+      }
+      used[rid]++;
+      var ag = makeAgent(m, room, seat);
+      ag.slot = rid;
+      ag.homeRoom = rid;
+      // 자리 없는 방(회의실/응접실)은 서 있는 자세
+      if (!room.desk) ag.standing = true;
+      ag.nextThink = performance.now() + 1200 + Math.random() * 3000;
+    });
+
+    // 좌석이 없는 방(회의실)에 사람이 있으면 원탁에 앉힌다
+    sim.items.sort(function (a, b) { return a.d - b.d; });
+    sim.items.forEach(function (it) { if (!it.ag) world.appendChild(it.node); else world.appendChild(it.node); });
+
+    // viewBox
+    var xs = [], ys = [];
+    [[-0.6, -0.6, 3.9], [18.6, -0.6, 3.9], [18.6, 18.6, 0], [-0.6, 18.6, 0], [0, 0, 3.9], [18, 18, 0]].forEach(function (c) {
+      var p = proj(c[0], c[1], c[2]);
+      xs.push(p[0]); ys.push(p[1]);
+    });
+    var minX = Math.min.apply(null, xs) - 16, maxX = Math.max.apply(null, xs) + 16;
+    var minY = Math.min.apply(null, ys) - 12, maxY = Math.max.apply(null, ys) + 12;
+    svg.setAttribute('viewBox', [px(minX), px(minY), px(maxX - minX), px(maxY - minY)].join(' '));
+    sim.vb = [minX, minY, maxX - minX, maxY - minY];
+
+    applySnapshot(snap);
+    // 방 클릭 → 방 상세 (캐릭터 클릭은 stopPropagation 으로 먼저 끝난다)
+    svg.addEventListener('click', function (ev) {
+      if (!svg.getScreenCTM) return;
+      var pt2 = svg.createSVGPoint();
+      pt2.x = ev.clientX; pt2.y = ev.clientY;
+      var q = pt2.matrixTransform(svg.getScreenCTM().inverse());
+      var u = (q.x / HALF + q.y / QUART) / 2;
+      var v = (q.y / QUART - q.x / HALF) / 2;
+      var rid = roomAt(u, v);
+      if (rid && sim.onRoomTap) sim.onRoomTap(rid);
+    });
+    resume();
+  }
+
+  function applySnapshot(snap) {
+    sim.snap = snap;
+    var appr = snap.approvals || {};
+    sim.approval = Number(appr.pending || 0);
+    sim.approvalReview = Number(appr.review || 0);
+    var now = performance.now();
+    (snap.members || []).forEach(function (m) {
+      var ag = sim.byMid[m.mid];
+      if (!ag) return;
+      var prev = ag.status;
+      ag.m = m;
+      ag.status = m.status || 'idle';
+      ag.dot.setAttribute('fill', statusColor(ag.status));
+      ag.node.setAttribute('data-status', ag.status);
+      if (prev !== ag.status) ag.nextThink = now + 400 + Math.random() * 1200;
+    });
+    // 방별 인원·상태 요약
+    sim.roomStats = {};
+    ROOMS.forEach(function (r) {
+      sim.roomStats[r.id] = { total: 0, working: 0, idle: 0, off: 0 };
+    });
+    (snap.members || []).forEach(function (m) {
+      var rid = roomIdOf(m.mid);
+      if (!rid || !sim.roomStats[rid]) return;
+      var s = sim.roomStats[rid];
+      s.total++;
+      if (m.status === 'working') s.working++;
+      else if (m.status === 'idle') s.idle++;
+      else if (m.status === 'off' || m.status === 'none') s.off++;
+    });
+    updateBadges();
+  }
+
+  function select(mid) {
+    sim.selected = mid;
+    for (var i = 0; i < sim.agents.length; i++) {
+      var ag = sim.agents[i];
+      ag.node.classList.toggle('pick', ag.mid === mid);
+      ag.node.classList.toggle('dim', !!mid && ag.mid !== mid);
+    }
+  }
+  function selectRoom(rid) {
+    sim.selectedRoom = rid;
+    if (!sim.roomPick) {
+      sim.roomPick = poly(sim.svg, [[0, 0, 0.02], [0, 0, 0.02], [0, 0, 0.02], [0, 0, 0.02]], 'rgba(255,220,120,.18)', { stroke: '#f0b64a', 'stroke-width': 2, 'stroke-dasharray': '6 4', opacity: 0 });
+      sim.roomPick.style.pointerEvents = 'none';
+    }
+    var r = ROOM_BY_ID[rid];
+    if (!r) { sim.roomPick.setAttribute('opacity', 0); return; }
+    sim.roomPick.setAttribute('points', pts([[r.u0 + 0.08, r.v0 + 0.08, 0.02], [r.u1 - 0.08, r.v0 + 0.08, 0.02], [r.u1 - 0.08, r.v1 - 0.08, 0.02], [r.u0 + 0.08, r.v1 - 0.08, 0.02]]));
+    sim.roomPick.setAttribute('opacity', 1);
+  }
+
+  function pause() { stopLoop(); }
+  function resumePublic() { resume(); }
+
+  var Office = {
+    plan: function (svg, snap) { buildPlan(svg, snap); },
+    updatePlan: function (snap) { applySnapshot(snap); },
+    select: select,
+    selectRoom: selectRoom,
+    pause: pause,
+    resume: resumePublic,
+    ROOMS: ROOMS,
+    roomOf: roomIdOf,
+    aliasOf: aliasOf,
+    statusColor: statusColor,
+    permission: function (seat) { return PERMISSION[seat] || PERMISSION['실무']; },
+    roomStats: function () { return sim.roomStats; },
+    onTap: function (fn) { sim.onTap = fn; },
+    onRoomTap: function (fn) { sim.onRoomTap = fn; },
+    /* 명단용 작은 초상 (픽셀 얼굴) */
+    avatar: function (m, size, status) {
+      size = size || 34;
+      var color = (m && m.color) || '#9fb3c8';
+      var hair = HAIR[(Object.keys(HOME).indexOf(m && m.mid) + 3) % HAIR.length];
+      var st = statusColor(status || (m && m.status));
+      var s = '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" class="av" aria-hidden="true" shape-rendering="crispEdges">';
+      s += '<rect x="0" y="0" width="24" height="24" rx="7" fill="' + shade(color, 0.55) + '"/>';
+      s += '<rect x="7" y="5" width="10" height="10" fill="#f4d3b3"/>';
+      s += '<rect x="7" y="5" width="2" height="10" fill="#e6c09c"/>';
+      s += '<rect x="6" y="3" width="12" height="3" fill="' + hair + '"/>';
+      s += '<rect x="6" y="5" width="1" height="4" fill="' + hair + '"/><rect x="17" y="5" width="1" height="4" fill="' + hair + '"/>';
+      s += '<rect x="9" y="9" width="2" height="2" fill="#2f3540"/><rect x="13" y="9" width="2" height="2" fill="#2f3540"/>';
+      s += '<rect x="10" y="13" width="4" height="1" fill="#c98b7a"/>';
+      s += '<rect x="7" y="15" width="10" height="5" fill="' + color + '"/>';
+      s += '<rect x="7" y="15" width="10" height="1" fill="' + shade(color, 1.2) + '"/>';
+      s += '<circle cx="19" cy="19" r="3" fill="' + st + '" stroke="#0b1220" stroke-width="1"/>';
+      s += '</svg>';
+      return s;
+    }
+  };
+  root.GoOffice = Office;
+  if (typeof document !== 'undefined' && document.addEventListener) {
+    // 탭이 뒤로 가면 루프를 멈추고, 돌아오면 다시 켠다 (PC CPU·GPU 부하 방지)
+    document.addEventListener('visibilitychange', function () {
+      if (!sim.svg) return;
+      if (document.hidden) stopLoop(); else resume();
+    });
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports = Office;
+})(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this));
+
+</script>
+<script>
+"use strict";
+const BOOT = {"snapshot": {"schema": 2, "demo": true, "generated_at": "2026-12-15T20:14:24+09:00", "generated_at_label": "2026-12-15 20:14:24 · 샘플", "company": "고도리프렌즈 AI 오피스", "subtitle": "GoDoori Friends · Doori AI Agent Office", "root": "(샘플 화면)", "floors": [{"level": 4, "id": "hq", "name": "본사·검수보안실", "theme": "amber", "tag": "HQ · AUDIT", "mission": "전사 감사 · 보안 · 품질 검수", "agents": [{"id": "spam_cleaner", "name": "스팸 1시간 클리너", "role": "YouTube 댓글 광고 자동 정리", "emoji": "🧹", "floor": 4, "status": "working", "status_label": "댓글 훑는 중", "gauge": 100, "gauge_label": "오늘 27 / 목표 10건", "today_count": 27, "today_label": "오늘 삭제 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": "2026-12-15T20:14:24+09:00", "detail": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "sources": [], "has_data": true}, {"id": "qc_crosscheck", "name": "이중 검수 ①원문 대조", "role": "초고 vs 원문 수치·고유명사 대조", "emoji": "🔍", "floor": 4, "status": "working", "status_label": "수정 지시 1건", "gauge": 100, "gauge_label": "오늘 12 / 목표 8건", "today_count": 12, "today_label": "오늘 대조 목표", "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "sources": [], "has_data": true}, {"id": "publisher_gate", "name": "이중 검수 ②발행 승인", "role": "발행인 승인 대기 · 반려 처리", "emoji": "🛡️", "floor": 4, "status": "working", "status_label": "승인 대기 3편", "gauge": 100, "gauge_label": "오늘 9 / 목표 8건", "today_count": 9, "today_label": "오늘 승인 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십"], "sources": [], "has_data": true}], "members": [{"mid": "godori_hq", "char": "godori", "name": "고도리", "role": "감사실장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#f5c33b", "accent": "#fff0b8", "face": "monocle", "look": "cap", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "jini_hq", "char": "jini", "name": "지니", "role": "총괄 PM", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#f78fb8", "accent": "#ffd9e9", "face": "fairy", "look": "crown", "kind": "char", "status": "working", "status_label": "전 층 지휘 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["일하는 사람 18명 · 노는 사람 10명", "일감 배정 검토 중 · 도리님 보고 준비"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, {"mid": "codex_hq", "char": "codex", "name": "코덱스", "role": "수석 검수관", "seat": "검수", "seat_label": "검수", "floor": 4, "color": "#3cc8b4", "accent": "#c8fff4", "face": "visor", "look": "headset", "kind": "char", "status": "working", "status_label": "승인 대기 3편", "has_data": true, "gauge": 100, "today": 36, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 78, "speech": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십", "스팸 27건 정리 · 확인 412건"], "alert": "", "task": "승인 대기 3편", "agents": ["publisher_gate", "spam_cleaner"]}, {"mid": "spambot_hq", "char": "spambot", "name": "스팸 클리너", "role": "스팸 1시간 클리너", "seat": "실무", "seat_label": "실무", "floor": 4, "color": "#9aa3af", "accent": "#e3e8ee", "face": "visor", "look": "bot", "kind": "bot", "status": "working", "status_label": "댓글 훑는 중", "has_data": true, "gauge": 100, "today": 27, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner"]}, {"mid": "guard_hq", "char": "guard", "name": "보안 감시관", "role": "보안 감시관", "seat": "실무", "seat_label": "실무", "floor": 4, "color": "#6b7f93", "accent": "#cdd8e3", "face": "visor", "look": "guardcap", "kind": "char", "status": "working", "status_label": "댓글 훑는 중", "has_data": true, "gauge": 100, "today": 27, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner"]}, {"mid": "strategy_hq", "char": "strategy", "name": "전략실장", "role": "전략실장", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#8b9dc3", "accent": "#dde5f5", "face": "glasses", "look": "tie", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"]}, {"mid": "finance_hq", "char": "finance", "name": "재무실장", "role": "재무실장", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#c2b280", "accent": "#f0e8c8", "face": "monocle", "look": "vest", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 40, "today": 0, "success_rate": null, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "2시간 전", "score": 42, "speech": ["이번 달 토큰 비용 0원 유지", "다음 점검: 내일 09:00"], "alert": "", "task": "수익·비용 점검 (토큰 0원)", "agents": []}], "working": 5, "idle": 0, "idle_names": [], "errors": 0, "online": 7, "gauge": 91, "today": 48, "share": 17, "supervisor": {"mid": "godori_hq", "name": "고도리", "char": "godori", "role": "감사실장 · 감독관"}, "member_count": 7, "seats": {"실무": 2, "검수": 1, "감독": 4}}, {"level": 3, "id": "studio", "name": "영상·음악·크리에이터 스튜디오", "theme": "violet", "tag": "STUDIO", "mission": "영상 렌더 · 더빙 · 음원 매칭", "agents": [{"id": "video_team", "name": "Wan 2.1 영상팀", "role": "ComfyUI 영상 렌더 큐", "emoji": "🎬", "floor": 3, "status": "idle", "status_label": "렌더 대기", "gauge": 66, "gauge_label": "오늘 2 / 목표 3건", "today_count": 2, "today_label": "오늘 렌더 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "sources": [], "has_data": true}, {"id": "voice_team", "name": "Chatterbox 음성팀", "role": "로컬 더빙 · 보이스 클로닝", "emoji": "🎙️", "floor": 3, "status": "idle", "status_label": "대기", "gauge": 100, "gauge_label": "오늘 4 / 목표 3건", "today_count": 4, "today_label": "오늘 더빙 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "sources": [], "has_data": true}, {"id": "sound_team", "name": "음원 매칭팀", "role": "트렌드 음원 발굴·매칭", "emoji": "🎵", "floor": 3, "status": "idle", "status_label": "음원 대기", "gauge": 100, "gauge_label": "오늘 12 / 목표 10건", "today_count": 12, "today_label": "오늘 음원 목표", "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "sources": [], "has_data": true}], "members": [{"mid": "hana_st", "char": "hana", "name": "서하나", "role": "뷰티 크리에이터", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#e9a0a8", "accent": "#ffd9c9", "face": "sparkle", "look": "ponytail", "kind": "char", "status": "idle", "status_label": "렌더 대기", "has_data": true, "gauge": 66, "today": 2, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 63, "speech": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "alert": "", "task": "오늘 완성 2편 · 큐 1편", "agents": ["video_team"]}, {"mid": "sohee_st", "char": "sohee", "name": "김소희", "role": "서촌 감성 크리에이터", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#a9bda4", "accent": "#e7efdc", "face": "calm", "look": "beret", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "alert": "", "task": "더빙 4개 생성 · 한국어·베트남어", "agents": ["voice_team"]}, {"mid": "wan_st", "char": "wan", "name": "Wan 2.1 영상팀", "role": "Wan 2.1 영상팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#a78bfa", "accent": "#e8dcff", "face": "visor", "look": "bot", "kind": "bot", "status": "idle", "status_label": "렌더 대기", "has_data": true, "gauge": 66, "today": 2, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 63, "speech": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "alert": "", "task": "오늘 완성 2편 · 큐 1편", "agents": ["video_team"]}, {"mid": "chatter_st", "char": "chatter", "name": "Chatterbox 음성팀", "role": "Chatterbox 음성팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#f0a5d0", "accent": "#ffe0f2", "face": "visor", "look": "bot", "kind": "bot", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "alert": "", "task": "더빙 4개 생성 · 한국어·베트남어", "agents": ["voice_team"]}, {"mid": "sound_st", "char": "sound", "name": "음원 매칭팀", "role": "음원 매칭팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#62c9a7", "accent": "#d6f5ea", "face": "happy", "look": "headphones", "kind": "char", "status": "idle", "status_label": "음원 대기", "has_data": true, "gauge": 100, "today": 12, "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "alert": "", "task": "후보 음원 12개 수집", "agents": ["sound_team"]}, {"mid": "claude_st", "char": "claude", "name": "클로드", "role": "영상 검수관", "seat": "검수", "seat_label": "검수", "floor": 3, "color": "#e07a5f", "accent": "#ffd8c9", "face": "glasses", "look": "glasses", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "godori_st", "char": "godori", "name": "고도리", "role": "최종 감독관", "seat": "감독", "seat_label": "감독", "floor": 3, "color": "#f5c33b", "accent": "#fff0b8", "face": "monocle", "look": "cap", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 100, "today": 9, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 76, "speech": ["⚠️ 노는 직원 5명 감지 → 일감 배정 필요", "대상: 서하나, 김소희 외 3명"], "alert": "⚠️ 노는 직원 5명 감지 → 일감 배정 필요", "task": "승인 대기 3편", "agents": ["publisher_gate"]}], "working": 2, "idle": 5, "idle_names": ["서하나", "김소희", "Wan 2.1 영상팀", "Chatterbox 음성팀", "음원 매칭팀"], "errors": 0, "online": 7, "gauge": 90, "today": 18, "share": 7, "supervisor": {"mid": "godori_st", "name": "고도리", "char": "godori", "role": "최종 감독관"}, "member_count": 7, "seats": {"실무": 5, "검수": 1, "감독": 1}}, {"level": 2, "id": "marketing", "name": "마케팅·트렌드실", "theme": "cyan", "tag": "MARKETING", "mission": "셀럽 추적 · 트렌드 분석 · 배포", "agents": [{"id": "celebrity_tracker", "name": "15명 셀럽 트래커", "role": "@risabae 등 15채널 쇼츠 추적", "emoji": "🛰️", "floor": 2, "status": "working", "status_label": "채널 수집 중", "gauge": 100, "gauge_label": "15채널 · 168건 수집", "today_count": 168, "today_label": "오늘 채널 점검", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "sources": [], "has_data": true}, {"id": "trend_analyst", "name": "트렌드 분석팀", "role": "급상승 키워드·음원 리포트", "emoji": "📈", "floor": 2, "status": "idle", "status_label": "리포트 최신", "gauge": 100, "gauge_label": "오늘 34 / 목표 25건", "today_count": 34, "today_label": "오늘 키워드 목표", "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "sources": [], "has_data": true}], "members": [{"mid": "jini_mk", "char": "jini", "name": "지니", "role": "부서장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 2, "color": "#f78fb8", "accent": "#ffd9e9", "face": "fairy", "look": "crown", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["⚠️ 노는 직원 3명 감지 → 일감 배정 필요", "대상: 트렌드 분석팀, A/B 실험팀 외 1명"], "alert": "⚠️ 노는 직원 3명 감지 → 일감 배정 필요", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, {"mid": "tracker_mk", "char": "tracker", "name": "15명 셀럽 트래커", "role": "15명 셀럽 트래커", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#22a7d6", "accent": "#d3effa", "face": "visor", "look": "bot", "kind": "bot", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"]}, {"mid": "trend_mk", "char": "trend", "name": "트렌드 분석팀", "role": "트렌드 분석팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#40bfe0", "accent": "#dcf4fb", "face": "glasses", "look": "cap", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"]}, {"mid": "ab_mk", "char": "ab", "name": "A/B 실험팀", "role": "A/B 실험팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#ffb703", "accent": "#ffe9b8", "face": "sharp", "look": "goggles", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"]}, {"mid": "aside_mk", "char": "aside", "name": "어사이드", "role": "배포팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#9b7ff0", "accent": "#ded2ff", "face": "sharp", "look": "headphones", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 75, "today": 3, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 67, "speech": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "alert": "", "task": "발행 3편 커밋 · 대기 1편", "agents": ["news_publisher"]}, {"mid": "claude_mk", "char": "claude", "name": "클로드", "role": "트렌드 검증", "seat": "검수", "seat_label": "검수", "floor": 2, "color": "#e07a5f", "accent": "#ffd8c9", "face": "glasses", "look": "glasses", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "codex_mk", "char": "codex", "name": "코덱스", "role": "교차 검수관", "seat": "검수", "seat_label": "검수", "floor": 2, "color": "#3cc8b4", "accent": "#c8fff4", "face": "visor", "look": "headset", "kind": "char", "status": "working", "status_label": "승인 대기 3편", "has_data": true, "gauge": 100, "today": 9, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 76, "speech": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십"], "alert": "", "task": "승인 대기 3편", "agents": ["publisher_gate"]}], "working": 4, "idle": 3, "idle_names": ["트렌드 분석팀", "A/B 실험팀", "어사이드"], "errors": 0, "online": 7, "gauge": 96, "today": 202, "share": 73, "supervisor": {"mid": "jini_mk", "name": "지니", "char": "jini", "role": "부서장 · 감독관"}, "member_count": 7, "seats": {"실무": 4, "검수": 2, "감독": 1}}, {"level": 1, "id": "newsroom", "name": "도리 뉴스 편집국", "theme": "emerald", "tag": "NEWSROOM", "mission": "수집 · 교열 · 검수 · 발행", "agents": [{"id": "cyber_reporter", "name": "사이버 가공 기자", "role": "해외 뉴스 → 한국어·베트남어 재작성", "emoji": "🖋️", "floor": 1, "status": "working", "status_label": "기사 쓰는 중", "gauge": 100, "gauge_label": "오늘 4 / 목표 4건", "today_count": 4, "today_label": "오늘 초고 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "sources": [], "has_data": true}, {"id": "news_publisher", "name": "도리뉴스 발행팀", "role": "초고 → vinacrypto 저장소 반영", "emoji": "📰", "floor": 1, "status": "idle", "status_label": "대기", "gauge": 75, "gauge_label": "오늘 3 / 목표 4건", "today_count": 3, "today_label": "오늘 발행 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "sources": [], "has_data": true}], "members": [{"mid": "roach_news", "char": "roach", "name": "퀴벌레", "role": "편집장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 1, "color": "#8a6b4f", "accent": "#d9c3a8", "face": "bug", "look": "bug", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["⚠️ 노는 직원 2명 감지 → 일감 배정 필요", "대상: 꼬까신, 브로니"], "alert": "⚠️ 노는 직원 2명 감지 → 일감 배정 필요", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, {"mid": "shiba1_news", "char": "shiba", "name": "슈퍼시바", "role": "슈퍼시바 1 · 이슈 헌터", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#e0a96a", "accent": "#ffe8c8", "face": "dog", "look": "ears", "kind": "char", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"]}, {"mid": "shiba2_news", "char": "shiba", "name": "슈퍼시바", "role": "슈퍼시바 2 · 이슈 헌터", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#e0a96a", "accent": "#ffe8c8", "face": "dog", "look": "ears", "kind": "char", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"]}, {"mid": "bitsy_news", "char": "bitsy", "name": "빛슝이", "role": "빛슝이 · 베트남 데스크", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#5fcdf0", "accent": "#d6f6ff", "face": "star", "look": "antenna", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"]}, {"mid": "kkokasin_news", "char": "kkokasin", "name": "꼬까신", "role": "꼬까신 · 마켓 데스크", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#77c26a", "accent": "#ffe9a8", "face": "happy", "look": "shoes", "kind": "char", "status": "idle", "status_label": "음원 대기", "has_data": true, "gauge": 100, "today": 12, "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "alert": "", "task": "후보 음원 12개 수집", "agents": ["sound_team"]}, {"mid": "buddy_news", "char": "buddy", "name": "부들이", "role": "부들이 · 베트남어 교열", "seat": "검수", "seat_label": "검수", "floor": 1, "color": "#b6d7a8", "accent": "#e6f5dc", "face": "calm", "look": "leaf", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"]}, {"mid": "sasha_news", "char": "sasha", "name": "샤샤", "role": "샤샤 · 원문 대조 검수", "seat": "검수", "seat_label": "검수", "floor": 1, "color": "#f2b8c6", "accent": "#ffe3ea", "face": "sharp", "look": "bob", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "brony_news", "char": "brony", "name": "브로니", "role": "브로니 · 발행", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#c9a227", "accent": "#fff2c2", "face": "glasses", "look": "tie", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 75, "today": 3, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 67, "speech": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "alert": "", "task": "발행 3편 커밋 · 대기 1편", "agents": ["news_publisher"]}, {"mid": "cyber_news", "char": "cyber", "name": "사이버 가공 기자", "role": "사이버 가공 기자", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#7dd3fc", "accent": "#dff4ff", "face": "visor", "look": "press", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"]}], "working": 7, "idle": 2, "idle_names": ["꼬까신", "브로니"], "errors": 0, "online": 9, "gauge": 97, "today": 7, "share": 3, "supervisor": {"mid": "roach_news", "name": "퀴벌레", "char": "roach", "role": "편집장 · 감독관"}, "member_count": 9, "seats": {"실무": 6, "검수": 2, "감독": 1}}], "agents": {"spam_cleaner": {"id": "spam_cleaner", "name": "스팸 1시간 클리너", "role": "YouTube 댓글 광고 자동 정리", "emoji": "🧹", "floor": 4, "status": "working", "status_label": "댓글 훑는 중", "gauge": 100, "gauge_label": "오늘 27 / 목표 10건", "today_count": 27, "today_label": "오늘 삭제 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": "2026-12-15T20:14:24+09:00", "detail": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "sources": [], "has_data": true}, "qc_crosscheck": {"id": "qc_crosscheck", "name": "이중 검수 ①원문 대조", "role": "초고 vs 원문 수치·고유명사 대조", "emoji": "🔍", "floor": 4, "status": "working", "status_label": "수정 지시 1건", "gauge": 100, "gauge_label": "오늘 12 / 목표 8건", "today_count": 12, "today_label": "오늘 대조 목표", "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "sources": [], "has_data": true}, "publisher_gate": {"id": "publisher_gate", "name": "이중 검수 ②발행 승인", "role": "발행인 승인 대기 · 반려 처리", "emoji": "🛡️", "floor": 4, "status": "working", "status_label": "승인 대기 3편", "gauge": 100, "gauge_label": "오늘 9 / 목표 8건", "today_count": 9, "today_label": "오늘 승인 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십"], "sources": [], "has_data": true}, "video_team": {"id": "video_team", "name": "Wan 2.1 영상팀", "role": "ComfyUI 영상 렌더 큐", "emoji": "🎬", "floor": 3, "status": "idle", "status_label": "렌더 대기", "gauge": 66, "gauge_label": "오늘 2 / 목표 3건", "today_count": 2, "today_label": "오늘 렌더 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "sources": [], "has_data": true}, "voice_team": {"id": "voice_team", "name": "Chatterbox 음성팀", "role": "로컬 더빙 · 보이스 클로닝", "emoji": "🎙️", "floor": 3, "status": "idle", "status_label": "대기", "gauge": 100, "gauge_label": "오늘 4 / 목표 3건", "today_count": 4, "today_label": "오늘 더빙 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "sources": [], "has_data": true}, "sound_team": {"id": "sound_team", "name": "음원 매칭팀", "role": "트렌드 음원 발굴·매칭", "emoji": "🎵", "floor": 3, "status": "idle", "status_label": "음원 대기", "gauge": 100, "gauge_label": "오늘 12 / 목표 10건", "today_count": 12, "today_label": "오늘 음원 목표", "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "sources": [], "has_data": true}, "celebrity_tracker": {"id": "celebrity_tracker", "name": "15명 셀럽 트래커", "role": "@risabae 등 15채널 쇼츠 추적", "emoji": "🛰️", "floor": 2, "status": "working", "status_label": "채널 수집 중", "gauge": 100, "gauge_label": "15채널 · 168건 수집", "today_count": 168, "today_label": "오늘 채널 점검", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "sources": [], "has_data": true}, "trend_analyst": {"id": "trend_analyst", "name": "트렌드 분석팀", "role": "급상승 키워드·음원 리포트", "emoji": "📈", "floor": 2, "status": "idle", "status_label": "리포트 최신", "gauge": 100, "gauge_label": "오늘 34 / 목표 25건", "today_count": 34, "today_label": "오늘 키워드 목표", "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "sources": [], "has_data": true}, "cyber_reporter": {"id": "cyber_reporter", "name": "사이버 가공 기자", "role": "해외 뉴스 → 한국어·베트남어 재작성", "emoji": "🖋️", "floor": 1, "status": "working", "status_label": "기사 쓰는 중", "gauge": 100, "gauge_label": "오늘 4 / 목표 4건", "today_count": 4, "today_label": "오늘 초고 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "sources": [], "has_data": true}, "news_publisher": {"id": "news_publisher", "name": "도리뉴스 발행팀", "role": "초고 → vinacrypto 저장소 반영", "emoji": "📰", "floor": 1, "status": "idle", "status_label": "대기", "gauge": 75, "gauge_label": "오늘 3 / 목표 4건", "today_count": 3, "today_label": "오늘 발행 목표", "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금 전", "next_run_at": null, "detail": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "sources": [], "has_data": true}}, "members": [{"mid": "godori_hq", "char": "godori", "name": "고도리", "role": "감사실장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#f5c33b", "accent": "#fff0b8", "face": "monocle", "look": "cap", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "jini_hq", "char": "jini", "name": "지니", "role": "총괄 PM", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#f78fb8", "accent": "#ffd9e9", "face": "fairy", "look": "crown", "kind": "char", "status": "working", "status_label": "전 층 지휘 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["일하는 사람 18명 · 노는 사람 10명", "일감 배정 검토 중 · 도리님 보고 준비"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, {"mid": "codex_hq", "char": "codex", "name": "코덱스", "role": "수석 검수관", "seat": "검수", "seat_label": "검수", "floor": 4, "color": "#3cc8b4", "accent": "#c8fff4", "face": "visor", "look": "headset", "kind": "char", "status": "working", "status_label": "승인 대기 3편", "has_data": true, "gauge": 100, "today": 36, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 78, "speech": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십", "스팸 27건 정리 · 확인 412건"], "alert": "", "task": "승인 대기 3편", "agents": ["publisher_gate", "spam_cleaner"]}, {"mid": "spambot_hq", "char": "spambot", "name": "스팸 클리너", "role": "스팸 1시간 클리너", "seat": "실무", "seat_label": "실무", "floor": 4, "color": "#9aa3af", "accent": "#e3e8ee", "face": "visor", "look": "bot", "kind": "bot", "status": "working", "status_label": "댓글 훑는 중", "has_data": true, "gauge": 100, "today": 27, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner"]}, {"mid": "guard_hq", "char": "guard", "name": "보안 감시관", "role": "보안 감시관", "seat": "실무", "seat_label": "실무", "floor": 4, "color": "#6b7f93", "accent": "#cdd8e3", "face": "visor", "look": "guardcap", "kind": "char", "status": "working", "status_label": "댓글 훑는 중", "has_data": true, "gauge": 100, "today": 27, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner"]}, {"mid": "strategy_hq", "char": "strategy", "name": "전략실장", "role": "전략실장", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#8b9dc3", "accent": "#dde5f5", "face": "glasses", "look": "tie", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"]}, {"mid": "finance_hq", "char": "finance", "name": "재무실장", "role": "재무실장", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#c2b280", "accent": "#f0e8c8", "face": "monocle", "look": "vest", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 40, "today": 0, "success_rate": null, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "2시간 전", "score": 42, "speech": ["이번 달 토큰 비용 0원 유지", "다음 점검: 내일 09:00"], "alert": "", "task": "수익·비용 점검 (토큰 0원)", "agents": []}, {"mid": "hana_st", "char": "hana", "name": "서하나", "role": "뷰티 크리에이터", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#e9a0a8", "accent": "#ffd9c9", "face": "sparkle", "look": "ponytail", "kind": "char", "status": "idle", "status_label": "렌더 대기", "has_data": true, "gauge": 66, "today": 2, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 63, "speech": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "alert": "", "task": "오늘 완성 2편 · 큐 1편", "agents": ["video_team"]}, {"mid": "sohee_st", "char": "sohee", "name": "김소희", "role": "서촌 감성 크리에이터", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#a9bda4", "accent": "#e7efdc", "face": "calm", "look": "beret", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "alert": "", "task": "더빙 4개 생성 · 한국어·베트남어", "agents": ["voice_team"]}, {"mid": "wan_st", "char": "wan", "name": "Wan 2.1 영상팀", "role": "Wan 2.1 영상팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#a78bfa", "accent": "#e8dcff", "face": "visor", "look": "bot", "kind": "bot", "status": "idle", "status_label": "렌더 대기", "has_data": true, "gauge": 66, "today": 2, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 63, "speech": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "alert": "", "task": "오늘 완성 2편 · 큐 1편", "agents": ["video_team"]}, {"mid": "chatter_st", "char": "chatter", "name": "Chatterbox 음성팀", "role": "Chatterbox 음성팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#f0a5d0", "accent": "#ffe0f2", "face": "visor", "look": "bot", "kind": "bot", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "alert": "", "task": "더빙 4개 생성 · 한국어·베트남어", "agents": ["voice_team"]}, {"mid": "sound_st", "char": "sound", "name": "음원 매칭팀", "role": "음원 매칭팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#62c9a7", "accent": "#d6f5ea", "face": "happy", "look": "headphones", "kind": "char", "status": "idle", "status_label": "음원 대기", "has_data": true, "gauge": 100, "today": 12, "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "alert": "", "task": "후보 음원 12개 수집", "agents": ["sound_team"]}, {"mid": "claude_st", "char": "claude", "name": "클로드", "role": "영상 검수관", "seat": "검수", "seat_label": "검수", "floor": 3, "color": "#e07a5f", "accent": "#ffd8c9", "face": "glasses", "look": "glasses", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "godori_st", "char": "godori", "name": "고도리", "role": "최종 감독관", "seat": "감독", "seat_label": "감독", "floor": 3, "color": "#f5c33b", "accent": "#fff0b8", "face": "monocle", "look": "cap", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 100, "today": 9, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 76, "speech": ["⚠️ 노는 직원 5명 감지 → 일감 배정 필요", "대상: 서하나, 김소희 외 3명"], "alert": "⚠️ 노는 직원 5명 감지 → 일감 배정 필요", "task": "승인 대기 3편", "agents": ["publisher_gate"]}, {"mid": "jini_mk", "char": "jini", "name": "지니", "role": "부서장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 2, "color": "#f78fb8", "accent": "#ffd9e9", "face": "fairy", "look": "crown", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["⚠️ 노는 직원 3명 감지 → 일감 배정 필요", "대상: 트렌드 분석팀, A/B 실험팀 외 1명"], "alert": "⚠️ 노는 직원 3명 감지 → 일감 배정 필요", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, {"mid": "tracker_mk", "char": "tracker", "name": "15명 셀럽 트래커", "role": "15명 셀럽 트래커", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#22a7d6", "accent": "#d3effa", "face": "visor", "look": "bot", "kind": "bot", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"]}, {"mid": "trend_mk", "char": "trend", "name": "트렌드 분석팀", "role": "트렌드 분석팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#40bfe0", "accent": "#dcf4fb", "face": "glasses", "look": "cap", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"]}, {"mid": "ab_mk", "char": "ab", "name": "A/B 실험팀", "role": "A/B 실험팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#ffb703", "accent": "#ffe9b8", "face": "sharp", "look": "goggles", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"]}, {"mid": "aside_mk", "char": "aside", "name": "어사이드", "role": "배포팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#9b7ff0", "accent": "#ded2ff", "face": "sharp", "look": "headphones", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 75, "today": 3, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 67, "speech": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "alert": "", "task": "발행 3편 커밋 · 대기 1편", "agents": ["news_publisher"]}, {"mid": "claude_mk", "char": "claude", "name": "클로드", "role": "트렌드 검증", "seat": "검수", "seat_label": "검수", "floor": 2, "color": "#e07a5f", "accent": "#ffd8c9", "face": "glasses", "look": "glasses", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "codex_mk", "char": "codex", "name": "코덱스", "role": "교차 검수관", "seat": "검수", "seat_label": "검수", "floor": 2, "color": "#3cc8b4", "accent": "#c8fff4", "face": "visor", "look": "headset", "kind": "char", "status": "working", "status_label": "승인 대기 3편", "has_data": true, "gauge": 100, "today": 9, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 76, "speech": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십"], "alert": "", "task": "승인 대기 3편", "agents": ["publisher_gate"]}, {"mid": "roach_news", "char": "roach", "name": "퀴벌레", "role": "편집장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 1, "color": "#8a6b4f", "accent": "#d9c3a8", "face": "bug", "look": "bug", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["⚠️ 노는 직원 2명 감지 → 일감 배정 필요", "대상: 꼬까신, 브로니"], "alert": "⚠️ 노는 직원 2명 감지 → 일감 배정 필요", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, {"mid": "shiba1_news", "char": "shiba", "name": "슈퍼시바", "role": "슈퍼시바 1 · 이슈 헌터", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#e0a96a", "accent": "#ffe8c8", "face": "dog", "look": "ears", "kind": "char", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"]}, {"mid": "shiba2_news", "char": "shiba", "name": "슈퍼시바", "role": "슈퍼시바 2 · 이슈 헌터", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#e0a96a", "accent": "#ffe8c8", "face": "dog", "look": "ears", "kind": "char", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"]}, {"mid": "bitsy_news", "char": "bitsy", "name": "빛슝이", "role": "빛슝이 · 베트남 데스크", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#5fcdf0", "accent": "#d6f6ff", "face": "star", "look": "antenna", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"]}, {"mid": "kkokasin_news", "char": "kkokasin", "name": "꼬까신", "role": "꼬까신 · 마켓 데스크", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#77c26a", "accent": "#ffe9a8", "face": "happy", "look": "shoes", "kind": "char", "status": "idle", "status_label": "음원 대기", "has_data": true, "gauge": 100, "today": 12, "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "alert": "", "task": "후보 음원 12개 수집", "agents": ["sound_team"]}, {"mid": "buddy_news", "char": "buddy", "name": "부들이", "role": "부들이 · 베트남어 교열", "seat": "검수", "seat_label": "검수", "floor": 1, "color": "#b6d7a8", "accent": "#e6f5dc", "face": "calm", "look": "leaf", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"]}, {"mid": "sasha_news", "char": "sasha", "name": "샤샤", "role": "샤샤 · 원문 대조 검수", "seat": "검수", "seat_label": "검수", "floor": 1, "color": "#f2b8c6", "accent": "#ffe3ea", "face": "sharp", "look": "bob", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"]}, {"mid": "brony_news", "char": "brony", "name": "브로니", "role": "브로니 · 발행", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#c9a227", "accent": "#fff2c2", "face": "glasses", "look": "tie", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 75, "today": 3, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 67, "speech": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "alert": "", "task": "발행 3편 커밋 · 대기 1편", "agents": ["news_publisher"]}, {"mid": "cyber_news", "char": "cyber", "name": "사이버 가공 기자", "role": "사이버 가공 기자", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#7dd3fc", "accent": "#dff4ff", "face": "visor", "look": "press", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"]}], "ranking": [{"mid": "tracker_mk", "char": "tracker", "name": "15명 셀럽 트래커", "role": "15명 셀럽 트래커", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#22a7d6", "accent": "#d3effa", "face": "visor", "look": "bot", "kind": "bot", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"], "roles": ["15명 셀럽 트래커"], "floors": [2], "rank": 1, "floor_label": "2F", "evaluation": {"level": "mvp", "badge": "🏆 MVP", "advice": "", "reason": "오늘 업무 기여도 1위."}, "badge": "🏆 MVP", "badge_level": "mvp", "replace_advice": "", "badge_reason": "오늘 업무 기여도 1위."}, {"mid": "shiba1_news", "char": "shiba", "name": "슈퍼시바", "role": "슈퍼시바 1 · 이슈 헌터", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#e0a96a", "accent": "#ffe8c8", "face": "dog", "look": "ears", "kind": "char", "status": "working", "status_label": "채널 수집 중", "has_data": true, "gauge": 100, "today": 168, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 90, "speech": ["15채널 점검 · 영상 168건 수집", "사이클 #128 · 리사배 쇼츠 포함"], "alert": "", "task": "채널 수집 중", "agents": ["celebrity_tracker"], "roles": ["슈퍼시바 1 · 이슈 헌터", "슈퍼시바 2 · 이슈 헌터"], "floors": [1], "rank": 2, "floor_label": "1F", "evaluation": {"level": "ace", "badge": "⭐ 핵심 에이스", "advice": "", "reason": "상위 3위 — 핵심 전력."}, "badge": "⭐ 핵심 에이스", "badge_level": "ace", "replace_advice": "", "badge_reason": "상위 3위 — 핵심 전력."}, {"mid": "jini_hq", "char": "jini", "name": "지니", "role": "총괄 PM", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#f78fb8", "accent": "#ffd9e9", "face": "fairy", "look": "crown", "kind": "char", "status": "working", "status_label": "전 층 지휘 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["일하는 사람 18명 · 노는 사람 10명", "일감 배정 검토 중 · 도리님 보고 준비"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"], "roles": ["총괄 PM", "부서장 · 감독관"], "floors": [4, 2], "rank": 3, "floor_label": "4F · 2F", "evaluation": {"level": "ace", "badge": "⭐ 핵심 에이스", "advice": "", "reason": "상위 3위 — 핵심 전력."}, "badge": "⭐ 핵심 에이스", "badge_level": "ace", "replace_advice": "", "badge_reason": "상위 3위 — 핵심 전력."}, {"mid": "roach_news", "char": "roach", "name": "퀴벌레", "role": "편집장 · 감독관", "seat": "감독", "seat_label": "감독", "floor": 1, "color": "#8a6b4f", "accent": "#d9c3a8", "face": "bug", "look": "bug", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["⚠️ 노는 직원 2명 감지 → 일감 배정 필요", "대상: 꼬까신, 브로니"], "alert": "⚠️ 노는 직원 2명 감지 → 일감 배정 필요", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"], "roles": ["편집장 · 감독관"], "floors": [1], "rank": 4, "floor_label": "1F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "codex_hq", "char": "codex", "name": "코덱스", "role": "수석 검수관", "seat": "검수", "seat_label": "검수", "floor": 4, "color": "#3cc8b4", "accent": "#c8fff4", "face": "visor", "look": "headset", "kind": "char", "status": "working", "status_label": "승인 대기 3편", "has_data": true, "gauge": 100, "today": 36, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 78, "speech": ["승인 대기 3편 · 오늘 승인 9편", "다음 승인: 스텔라 재단 파트너십", "스팸 27건 정리 · 확인 412건"], "alert": "", "task": "승인 대기 3편", "agents": ["publisher_gate", "spam_cleaner"], "roles": ["수석 검수관", "교차 검수관"], "floors": [4, 2], "rank": 5, "floor_label": "4F · 2F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "ab_mk", "char": "ab", "name": "A/B 실험팀", "role": "A/B 실험팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#ffb703", "accent": "#ffe9b8", "face": "sharp", "look": "goggles", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"], "roles": ["A/B 실험팀"], "floors": [2], "rank": 6, "floor_label": "2F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "strategy_hq", "char": "strategy", "name": "전략실장", "role": "전략실장", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#8b9dc3", "accent": "#dde5f5", "face": "glasses", "look": "tie", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"], "roles": ["전략실장"], "floors": [4], "rank": 7, "floor_label": "4F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "trend_mk", "char": "trend", "name": "트렌드 분석팀", "role": "트렌드 분석팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#40bfe0", "accent": "#dcf4fb", "face": "glasses", "look": "cap", "kind": "char", "status": "idle", "status_label": "리포트 최신", "has_data": true, "gauge": 100, "today": 34, "success_rate": 97.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["급상승 키워드 34개 분석", "음원 후보 12개 · 쇼츠 31편"], "alert": "", "task": "급상승 키워드 34개 분석", "agents": ["trend_analyst"], "roles": ["트렌드 분석팀"], "floors": [2], "rank": 8, "floor_label": "2F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "guard_hq", "char": "guard", "name": "보안 감시관", "role": "보안 감시관", "seat": "실무", "seat_label": "실무", "floor": 4, "color": "#6b7f93", "accent": "#cdd8e3", "face": "visor", "look": "guardcap", "kind": "char", "status": "working", "status_label": "댓글 훑는 중", "has_data": true, "gauge": 100, "today": 27, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner"], "roles": ["보안 감시관"], "floors": [4], "rank": 9, "floor_label": "4F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "spambot_hq", "char": "spambot", "name": "스팸 클리너", "role": "스팸 1시간 클리너", "seat": "실무", "seat_label": "실무", "floor": 4, "color": "#9aa3af", "accent": "#e3e8ee", "face": "visor", "look": "bot", "kind": "bot", "status": "working", "status_label": "댓글 훑는 중", "has_data": true, "gauge": 100, "today": 27, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 77, "speech": ["스팸 27건 정리 · 확인 412건", "다음 정각 재검사 · 백엔드 API"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner"], "roles": ["스팸 1시간 클리너"], "floors": [4], "rank": 10, "floor_label": "4F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "godori_st", "char": "godori", "name": "고도리", "role": "최종 감독관", "seat": "감독", "seat_label": "감독", "floor": 3, "color": "#f5c33b", "accent": "#fff0b8", "face": "monocle", "look": "cap", "kind": "char", "status": "working", "status_label": "유휴 감시 중", "has_data": true, "gauge": 100, "today": 9, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 76, "speech": ["⚠️ 노는 직원 5명 감지 → 일감 배정 필요", "대상: 서하나, 김소희 외 3명"], "alert": "⚠️ 노는 직원 5명 감지 → 일감 배정 필요", "task": "승인 대기 3편", "agents": ["publisher_gate"], "roles": ["최종 감독관"], "floors": [3], "rank": 11, "floor_label": "3F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "kkokasin_news", "char": "kkokasin", "name": "꼬까신", "role": "꼬까신 · 마켓 데스크", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#77c26a", "accent": "#ffe9a8", "face": "happy", "look": "shoes", "kind": "char", "status": "idle", "status_label": "음원 대기", "has_data": true, "gauge": 100, "today": 12, "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "alert": "", "task": "후보 음원 12개 수집", "agents": ["sound_team"], "roles": ["꼬까신 · 마켓 데스크"], "floors": [1], "rank": 12, "floor_label": "1F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "sound_st", "char": "sound", "name": "음원 매칭팀", "role": "음원 매칭팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#62c9a7", "accent": "#d6f5ea", "face": "happy", "look": "headphones", "kind": "char", "status": "idle", "status_label": "음원 대기", "has_data": true, "gauge": 100, "today": 12, "success_rate": 96.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["후보 음원 12개 수집", "1위: electronic pop · 68초"], "alert": "", "task": "후보 음원 12개 수집", "agents": ["sound_team"], "roles": ["음원 매칭팀"], "floors": [3], "rank": 13, "floor_label": "3F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "chatter_st", "char": "chatter", "name": "Chatterbox 음성팀", "role": "Chatterbox 음성팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#f0a5d0", "accent": "#ffe0f2", "face": "visor", "look": "bot", "kind": "bot", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "alert": "", "task": "더빙 4개 생성 · 한국어·베트남어", "agents": ["voice_team"], "roles": ["Chatterbox 음성팀"], "floors": [3], "rank": 14, "floor_label": "3F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "sohee_st", "char": "sohee", "name": "김소희", "role": "서촌 감성 크리에이터", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#a9bda4", "accent": "#e7efdc", "face": "calm", "look": "beret", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["더빙 4개 생성 · 한국어·베트남어", "Chatterbox · 음색 다듬는 중"], "alert": "", "task": "더빙 4개 생성 · 한국어·베트남어", "agents": ["voice_team"], "roles": ["서촌 감성 크리에이터"], "floors": [3], "rank": 15, "floor_label": "3F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "buddy_news", "char": "buddy", "name": "부들이", "role": "부들이 · 베트남어 교열", "seat": "검수", "seat_label": "검수", "floor": 1, "color": "#b6d7a8", "accent": "#e6f5dc", "face": "calm", "look": "leaf", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"], "roles": ["부들이 · 베트남어 교열"], "floors": [1], "rank": 16, "floor_label": "1F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "bitsy_news", "char": "bitsy", "name": "빛슝이", "role": "빛슝이 · 베트남 데스크", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#5fcdf0", "accent": "#d6f6ff", "face": "star", "look": "antenna", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"], "roles": ["빛슝이 · 베트남 데스크"], "floors": [1], "rank": 17, "floor_label": "1F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "cyber_news", "char": "cyber", "name": "사이버 가공 기자", "role": "사이버 가공 기자", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#7dd3fc", "accent": "#dff4ff", "face": "visor", "look": "press", "kind": "char", "status": "working", "status_label": "기사 쓰는 중", "has_data": true, "gauge": 100, "today": 4, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 75, "speech": ["qwen2.5 기사 작성 · 초고 4편", "해외 RSS 9건 중 4건 채택"], "alert": "", "task": "기사 쓰는 중", "agents": ["cyber_reporter"], "roles": ["사이버 가공 기자"], "floors": [1], "rank": 18, "floor_label": "1F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "sasha_news", "char": "sasha", "name": "샤샤", "role": "샤샤 · 원문 대조 검수", "seat": "검수", "seat_label": "검수", "floor": 1, "color": "#f2b8c6", "accent": "#ffe3ea", "face": "sharp", "look": "bob", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"], "roles": ["샤샤 · 원문 대조 검수"], "floors": [1], "rank": 19, "floor_label": "1F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "claude_st", "char": "claude", "name": "클로드", "role": "영상 검수관", "seat": "검수", "seat_label": "검수", "floor": 3, "color": "#e07a5f", "accent": "#ffd8c9", "face": "glasses", "look": "glasses", "kind": "char", "status": "working", "status_label": "수정 지시 1건", "has_data": true, "gauge": 100, "today": 12, "success_rate": 91.7, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 74, "speech": ["원문 대조 12편 · 통과 11", "XRP ETF 기사 수치 재확인"], "alert": "", "task": "수정 지시 1건", "agents": ["qc_crosscheck"], "roles": ["영상 검수관", "트렌드 검증"], "floors": [3, 2], "rank": 20, "floor_label": "3F · 2F", "evaluation": {"level": "normal", "badge": "", "advice": "", "reason": ""}, "badge": "", "badge_level": "normal", "replace_advice": "", "badge_reason": ""}, {"mid": "brony_news", "char": "brony", "name": "브로니", "role": "브로니 · 발행", "seat": "실무", "seat_label": "실무", "floor": 1, "color": "#c9a227", "accent": "#fff2c2", "face": "glasses", "look": "tie", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 75, "today": 3, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 67, "speech": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "alert": "", "task": "발행 3편 커밋 · 대기 1편", "agents": ["news_publisher"], "roles": ["브로니 · 발행"], "floors": [1], "rank": 21, "floor_label": "1F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "aside_mk", "char": "aside", "name": "어사이드", "role": "배포팀", "seat": "실무", "seat_label": "실무", "floor": 2, "color": "#9b7ff0", "accent": "#ded2ff", "face": "sharp", "look": "headphones", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 75, "today": 3, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 67, "speech": ["발행 3편 커밋 · 대기 1편", "vinacrypto 저장소 반영"], "alert": "", "task": "발행 3편 커밋 · 대기 1편", "agents": ["news_publisher"], "roles": ["배포팀"], "floors": [2], "rank": 22, "floor_label": "2F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "wan_st", "char": "wan", "name": "Wan 2.1 영상팀", "role": "Wan 2.1 영상팀", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#a78bfa", "accent": "#e8dcff", "face": "visor", "look": "bot", "kind": "bot", "status": "idle", "status_label": "렌더 대기", "has_data": true, "gauge": 66, "today": 2, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 63, "speech": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "alert": "", "task": "오늘 완성 2편 · 큐 1편", "agents": ["video_team"], "roles": ["Wan 2.1 영상팀"], "floors": [3], "rank": 23, "floor_label": "3F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "hana_st", "char": "hana", "name": "서하나", "role": "뷰티 크리에이터", "seat": "실무", "seat_label": "실무", "floor": 3, "color": "#e9a0a8", "accent": "#ffd9c9", "face": "sparkle", "look": "ponytail", "kind": "char", "status": "idle", "status_label": "렌더 대기", "has_data": true, "gauge": 66, "today": 2, "success_rate": 100.0, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 63, "speech": ["오늘 완성 2편 · 큐 1편", "Wan 2.1 I2V 14B · 대기 중"], "alert": "", "task": "오늘 완성 2편 · 큐 1편", "agents": ["video_team"], "roles": ["뷰티 크리에이터"], "floors": [3], "rank": 24, "floor_label": "3F", "evaluation": {"level": "idle", "badge": "💤 유휴", "advice": "", "reason": "지금 놀고 있음 — 일감 배정 대상."}, "badge": "💤 유휴", "badge_level": "idle", "replace_advice": "", "badge_reason": "지금 놀고 있음 — 일감 배정 대상."}, {"mid": "finance_hq", "char": "finance", "name": "재무실장", "role": "재무실장", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#c2b280", "accent": "#f0e8c8", "face": "monocle", "look": "vest", "kind": "char", "status": "idle", "status_label": "대기", "has_data": true, "gauge": 40, "today": 0, "success_rate": null, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "2시간 전", "score": 42, "speech": ["이번 달 토큰 비용 0원 유지", "다음 점검: 내일 09:00"], "alert": "", "task": "수익·비용 점검 (토큰 0원)", "agents": [], "roles": ["재무실장"], "floors": [4], "rank": 25, "floor_label": "4F", "evaluation": {"level": "risk", "badge": "⚠️ 저성과 · AI 교체 검토", "advice": "모델 업그레이드 또는 프롬프트 교체", "reason": "업무 지수 42점 — 하위권."}, "badge": "⚠️ 저성과 · AI 교체 검토", "badge_level": "risk", "replace_advice": "모델 업그레이드 또는 프롬프트 교체", "badge_reason": "업무 지수 42점 — 하위권."}], "pm": {"mid": "jini_hq", "char": "jini", "name": "지니", "role": "총괄 PM", "seat": "감독", "seat_label": "감독", "floor": 4, "color": "#f78fb8", "accent": "#ffd9e9", "face": "fairy", "look": "crown", "kind": "char", "status": "working", "status_label": "전 층 지휘 중", "has_data": true, "gauge": 94, "today": 275, "success_rate": 98.5, "last_activity": "2026-12-15T20:14:24+09:00", "last_activity_label": "방금", "score": 84, "speech": ["일하는 사람 18명 · 노는 사람 10명", "일감 배정 검토 중 · 도리님 보고 준비"], "alert": "", "task": "댓글 훑는 중", "agents": ["spam_cleaner", "qc_crosscheck", "publisher_gate", "video_team", "voice_team", "sound_team", "celebrity_tracker", "trend_analyst", "cyber_reporter", "news_publisher"]}, "management": {"idle_total": 10, "supervisors": [{"floor": 4, "floor_name": "본사·검수보안실", "mid": "godori_hq", "name": "고도리", "char": "godori", "idle_count": 0, "idle_names": [], "not_connected": 0, "alert": ""}, {"floor": 3, "floor_name": "영상·음악·크리에이터 스튜디오", "mid": "godori_st", "name": "고도리", "char": "godori", "idle_count": 5, "idle_names": ["서하나", "김소희", "Wan 2.1 영상팀", "Chatterbox 음성팀", "음원 매칭팀"], "not_connected": 0, "alert": "⚠️ 노는 직원 5명 감지 → 일감 배정 필요 (서하나, 김소희, Wan 2.1 영상팀 외 2명)"}, {"floor": 2, "floor_name": "마케팅·트렌드실", "mid": "jini_mk", "name": "지니", "char": "jini", "idle_count": 3, "idle_names": ["트렌드 분석팀", "A/B 실험팀", "어사이드"], "not_connected": 0, "alert": "⚠️ 노는 직원 3명 감지 → 일감 배정 필요 (트렌드 분석팀, A/B 실험팀, 어사이드)"}, {"floor": 1, "floor_name": "도리 뉴스 편집국", "mid": "roach_news", "name": "퀴벌레", "char": "roach", "idle_count": 2, "idle_names": ["꼬까신", "브로니"], "not_connected": 0, "alert": "⚠️ 노는 직원 2명 감지 → 일감 배정 필요 (꼬까신, 브로니)"}], "recommendations": [{"mid": "hana_st", "name": "서하나", "role": "뷰티 크리에이터", "floor": 3, "floor_name": "영상·음악·크리에이터 스튜디오", "task": "서하나 겨울 B-roll 3컷 예비 생성", "reason": "3F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "sohee_st", "name": "김소희", "role": "서촌 감성 크리에이터", "floor": 3, "floor_name": "영상·음악·크리에이터 스튜디오", "task": "베트남어 더빙 B버전 2편 예비 제작", "reason": "3F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "wan_st", "name": "Wan 2.1 영상팀", "role": "Wan 2.1 영상팀", "floor": 3, "floor_name": "영상·음악·크리에이터 스튜디오", "task": "서하나 겨울 B-roll 3컷 예비 생성", "reason": "3F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "chatter_st", "name": "Chatterbox 음성팀", "role": "Chatterbox 음성팀", "floor": 3, "floor_name": "영상·음악·크리에이터 스튜디오", "task": "쇼츠 인트로 음성 3종 녹음", "reason": "3F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "sound_st", "name": "음원 매칭팀", "role": "음원 매칭팀", "floor": 3, "floor_name": "영상·음악·크리에이터 스튜디오", "task": "겨울 감성 BGM 후보 10곡 수집", "reason": "3F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "trend_mk", "name": "트렌드 분석팀", "role": "트렌드 분석팀", "floor": 2, "floor_name": "마케팅·트렌드실", "task": "경쟁 채널 급상승 키워드 교차 분석", "reason": "2F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "ab_mk", "name": "A/B 실험팀", "role": "A/B 실험팀", "floor": 2, "floor_name": "마케팅·트렌드실", "task": "경쟁 채널 급상승 키워드 교차 분석", "reason": "2F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "aside_mk", "name": "어사이드", "role": "배포팀", "floor": 2, "floor_name": "마케팅·트렌드실", "task": "지난주 발행 12편 태그 정리", "reason": "2F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "kkokasin_news", "name": "꼬까신", "role": "꼬까신 · 마켓 데스크", "floor": 1, "floor_name": "도리 뉴스 편집국", "task": "겨울 감성 BGM 후보 10곡 수집", "reason": "1F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}, {"mid": "brony_news", "name": "브로니", "role": "브로니 · 발행", "floor": 1, "floor_name": "도리 뉴스 편집국", "task": "보류 초고 2편 발행 준비", "reason": "1F · 마지막 작업 0분 전", "priority": 2, "idle_minutes": 0}], "team": ["지니", "전략실장", "고도리"]}, "approvals": {"pending": 3, "review": 1, "label": "대표실 · 승인 대기 3", "waiters": ["codex_hq", "godori_st"]}, "experiments": [{"id": "vi_subs", "title": "베트남어 자막 확장", "stage": "유지", "verdict": "🔥 대박 유지", "metric": "시청시간 2.1배", "owner": "빛슝이 · 부들이", "since": "2026-12-10", "note": "27편 확장 후 유지 결정"}, {"id": "hana_mood", "title": "서하나 7~10초 무드 릴스", "stage": "테스트", "verdict": "🧪 테스트 진행 중", "metric": "D+2 · 조회 12.4만", "owner": "서하나 · Wan 2.1", "since": "2026-12-13", "note": "무음·트렌딩 음원 조합"}, {"id": "jp_subs", "title": "일본어 자막·썸네일 14편", "stage": "유지", "verdict": "🔥 유지", "metric": "CTR 6.8%", "owner": "클로드 · 고도리", "since": "2026-12-13", "note": "14편 업로드 완료"}, {"id": "thumb_ab", "title": "쇼츠 썸네일 A/B", "stage": "롤백", "verdict": "↩️ 롤백", "metric": "CTR -0.9%p", "owner": "클로드 · A/B 실험팀", "since": "2026-12-12", "note": "기존 썸네일로 복귀"}, {"id": "beauty_16", "title": "글로벌 뷰티 후보 16~20 탐색", "stage": "제안", "verdict": "💡 다음 테스트 후보", "metric": "제안", "owner": "경영팀 · 셀럽 트래커", "since": "2026-12-14", "note": "주간 1회 테스트 제안"}], "experiment_summary": {"유지": 2, "테스트": 1, "롤백": 1, "제안": 1}, "experiment_source": "demo", "totals": {"work": 275, "mvp": "tracker_mk", "idle": 10}, "summary": {"working": 5, "errors": 0, "online": 10, "total": 10, "people": 30, "working_people": 18, "idle_people": 10, "deleted_today": 27, "deleted_total": 1284, "drafts_today": 4, "next_spam_run": "2026-12-15T20:14:24+09:00", "next_news_run": "2026-12-15T20:14:24+09:00", "trend_last_success": "2026-12-15T20:14:24+09:00"}, "schedules": {"spam_cleaner": {"every": "1시간", "task_name": "DooriArk_SpamCleaner_Hourly", "installed": true, "next_run_at": "2026-12-15T20:14:24+09:00"}, "news_reporter": {"every": "6시간", "task_name": "DooriArk_NewsReporter_6h", "installed": true, "next_run_at": "2026-12-15T20:14:24+09:00"}, "trend_worker": {"every": "4시간", "task_name": "DooriArk_LocalTrend_OnLogon", "installed": true, "next_run_at": "2026-12-15T20:14:24+09:00"}}}, "refresh_seconds": 5, "demo": true, "static": true};
+let STATE = BOOT.snapshot || {};
+const REFRESH = Math.max(2, BOOT.refresh_seconds || 5);
+const POLL = !BOOT.demo && !BOOT.static;
+let PICKED = null;      // 선택한 직원 mid
+let ROOM = null;        // 선택한 방 id
+let mounted = false;
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const num = (n) => (n == null ? "-" : Number(n).toLocaleString("ko-KR"));
+const pad = (n) => String(n).padStart(2, "0");
+const G = () => window.GoOffice || null;
+
+function clockTick(){
+  const d = new Date();
+  $("clock").textContent = pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
+}
+setInterval(clockTick, 1000); clockTick();
+
+function memberOf(mid){ return (STATE.members || []).find((m) => m.mid === mid) || null; }
+function roomOf(mid){ const g = G(); return g ? g.roomOf(mid) : null; }
+function roomMeta(id){ const g = G(); return g ? (g.ROOMS || []).find((r) => r.id === id) || null : null; }
+function alias(m){ const g = G(); if (!g) return (m && m.name) || "-"; return g.aliasOf(m); }
+function roomName(id){ const r = roomMeta(id); return r ? r.name : "-"; }
+function avatar(m, size, status){ const g = G(); return g ? g.avatar(m, size || 36, status) : ""; }
+function liveColor(s){ const g = G(); return g ? g.statusColor(s) : "#9aa3af"; }
+
+/* ---------------- KPI ---------------- */
+function renderKpis(){
+  const s = STATE.summary || {};
+  const ap = STATE.approvals || {};
+  $("kpis").innerHTML = `
+    <div class="kpi work"><div class="k">지금 일하는 사람</div><div class="v">${num(s.working_people)}<small>/ ${num(s.people)}명</small></div></div>
+    <div class="kpi appr"><div class="k">도리님 결재 대기</div><div class="v">${num(ap.pending)}<small>건 · 검수 ${num(ap.review)}</small></div></div>
+    <div class="kpi idle"><div class="k">노는 사람</div><div class="v">${num(s.idle_people)}<small>명 · 일감 ${num(((STATE.management||{}).recommendations||[]).length)}건</small></div></div>
+    <div class="kpi done"><div class="k">오늘 처리한 일</div><div class="v">${num((STATE.totals||{}).work)}<small>건</small></div></div>`;
+}
+
+/* ---------------- 방 목록 ---------------- */
+function roomMembers(id){
+  return (STATE.members || []).filter((m) => roomOf(m.mid) === id);
+}
+function renderRail(){
+  const g = G();
+  if (!g) return;
+  const rooms = g.ROOMS || [];
+  $("rail").innerHTML = `<div class="lbl">OFFICE · 9 ROOMS</div>` + rooms.map((r) => {
+    const ms = roomMembers(r.id);
+    const working = ms.filter((m) => m.status === "working").length;
+    const today = ms.reduce((a, m) => a + (Number(m.today) || 0), 0);
+    return `<button class="tab ${ROOM === r.id ? "on" : ""}" data-room="${r.id}" style="--acc:${r.accent}">
+      <span class="n"><i></i>${esc(r.name)}</span>
+      <span class="m"><span>${ms.length}명 · 일 ${working}</span><span>${num(today)}건</span></span>
+    </button>`;
+  }).join("");
+  $("rail").querySelectorAll("[data-room]").forEach((b) => b.addEventListener("click", () => {
+    ROOM = (ROOM === b.dataset.room) ? null : b.dataset.room;
+    PICKED = null;
+    if (G()) { G().select(null); G().selectRoom(ROOM); }
+    renderAll();
+  }));
+}
+
+/* ---------------- 씬 ---------------- */
+function renderScene(){
+  const svg = $("scene");
+  if (!G()) { svg.outerHTML = '<div class="empty">씬 엔진을 불러오지 못했습니다(office_iso.js).</div>'; return; }
+  if (!mounted) { G().plan(svg, STATE); mounted = true; }
+  else { G().updatePlan(STATE); }
+  G().select(PICKED);
+  G().selectRoom(ROOM);
+}
+
+function renderSceneTop(){
+  const s = STATE.summary || {};
+  const ap = STATE.approvals || {};
+  const pills = [];
+  if (ap.pending > 0) pills.push(`<span class="pill warn">대표실 · 승인 대기 ${num(ap.pending)}</span>`);
+  else pills.push(`<span class="pill ok">대표실 · 승인 대기 0</span>`);
+  pills.push(`<span class="pill">일하는 사람 ${num(s.working_people)} / ${num(s.people)}명</span>`);
+  if (ROOM) pills.push(`<span class="pill">${esc(roomName(ROOM))} · ${roomMembers(ROOM).length}명</span>`);
+  $("scene-top").innerHTML = pills.map((p) => p).join("") + `<span class="spacer"></span>`;
+  $("scene-foot").innerHTML = `
+    <span class="pill">● 일하는 중</span><span class="pill">● 대기</span><span class="pill">● 연결 없음</span>
+    <span class="spacer"></span>
+    <span class="pill">캐릭터·방을 누르면 상세</span>
+    <span class="pill">${esc(STATE.generated_at_label || "")}</span>`;
+}
+
+/* ---------------- 선택 상세 ---------------- */
+function renderPick(){
+  const box = $("pick-sec");
+  const g = G();
+  if (PICKED) {
+    const m = memberOf(PICKED);
+    if (!m) { box.innerHTML = ""; return; }
+    const rid = roomOf(m.mid);
+    const rm = roomMeta(rid) || { name: "-" };
+    const perm = g ? g.permission(m.seat) : "";
+    const st = m.status || "off";
+    box.innerHTML = `
+      <div class="card-pick" style="border-color:${m.color}77;background:radial-gradient(120% 140% at 0% 0%, ${m.color}22, rgba(16,26,43,.92) 62%)">
+        <div class="t" style="color:${m.color}">선택한 직원 · ${esc(rm.name)}</div>
+        <div class="row">${avatar(m, 54, st)}
+          <div><div class="nm">${esc(alias(m))}</div><div class="rl">${esc(m.role)} · ${esc(rm.name)}</div></div>
+          <div class="sc"><b>${m.score || 0}</b><span>업무 지수</span></div>
+        </div>
+        <div class="kv">
+          <span>직급 · ${esc(m.seat_label || m.seat || "실무")}</span>
+          <span>오늘 ${num(m.today)}건</span>
+          <span>완료율 ${m.gauge == null ? "-" : m.gauge + "%"}</span>
+          <span>성공률 ${m.success_rate == null ? "-" : m.success_rate + "%"}</span>
+          <span class="${st === "working" ? "warn" : ""}">● ${esc(m.status_label || "대기")}</span>
+        </div>
+        <div class="taskbox"><div class="tt">${esc((m.speech || []).join(" · ") || m.task || "대기 중")}</div>
+          <div class="rr">권한: ${esc(perm)}</div>
+          <div class="rr">담당 워커: ${esc((m.agents || []).join(", ") || "연결 없음")} · 최근 ${esc(m.last_activity_label || "-")}</div></div>
+      </div>`;
+    return;
+  }
+  if (ROOM) {
+    const rm = roomMeta(ROOM) || { name: "-", tag: "", accent: "#3fb6d8" };
+    const ms = roomMembers(ROOM);
+    const working = ms.filter((m) => m.status === "working").length;
+    const today = ms.reduce((a, m) => a + (Number(m.today) || 0), 0);
+    box.innerHTML = `
+      <div class="card-pick" style="border-color:${rm.accent}66;background:radial-gradient(120% 140% at 0% 0%, ${rm.accent}22, rgba(16,26,43,.92) 62%)">
+        <div class="t" style="color:${rm.accent}">선택한 방</div>
+        <div class="row"><div style="font-size:26px">🏷️</div>
+          <div><div class="nm">${esc(rm.name)}</div><div class="rl">${esc(rm.tag)} · ${ms.length}명</div></div>
+          <div class="sc"><b>${today}</b><span>오늘 처리</span></div></div>
+        <div class="kv"><span>일하는 중 ${working}명</span><span>노는 중 ${ms.filter((m) => m.status === "idle").length}명</span>
+          <span>연결 없음 ${ms.filter((m) => m.status === "off").length}명</span></div>
+        <div class="taskbox"><div class="tt">${ms.slice(0, 4).map((m) => esc(alias(m))).join(" · ") || "배치된 인원 없음"}</div>
+          <div class="rr">방을 다시 누르면 선택이 풀립니다.</div></div>
+      </div>`;
+    return;
+  }
+  const top = (STATE.ranking || [])[0];
+  if (!top || !(STATE.summary || {}).online) {
+    box.innerHTML = '<div class="empty">오늘 업무 기록이 아직 없습니다 — 워커를 한 번 실행해 주세요.</div>';
+    return;
+  }
+  box.innerHTML = `
+    <div class="card-pick">
+      <div class="t" style="color:#ffd98a">TODAY MVP · 업무 기여도 1위</div>
+      <div class="row">${avatar(top, 52, top.status)}
+        <div><div class="nm">${esc(top.name)}</div><div class="rl">${esc((top.roles || [top.role])[0])} · ${esc(top.floor_label || "")}</div></div>
+        <div class="sc"><b>${top.score || 0}</b><span>업무 지수</span></div></div>
+      <div class="kv"><span>오늘 ${num(top.today)}건</span><span>성공률 ${top.success_rate == null ? "-" : top.success_rate + "%"}</span><span>🏆 MVP</span></div>
+      <div class="taskbox"><div class="tt">${esc((top.speech || [])[0] || top.status_label)}</div><div class="rr">${esc(top.badge_reason || "")}</div></div>
+    </div>`;
+}
+
+/* ---------------- 조직도 ---------------- */
+function renderRoster(){
+  const box = $("roster");
+  const list = ROOM ? roomMembers(ROOM) : (STATE.members || []);
+  if (!list.length) { box.innerHTML = '<div class="empty">이 방에 배치된 직원이 없습니다.</div>'; return; }
+  box.innerHTML = list.map((m) => `
+    <div class="mcard ${PICKED === m.mid ? "on" : ""}" data-mid="${esc(m.mid)}">
+      ${avatar(m, 36, m.status)}
+      <div style="min-width:0">
+        <div class="nm">${esc(alias(m))}</div>
+        <div class="rl">${esc(m.role)}</div>
+      </div>
+      <div class="ft"><span class="st ${esc(m.status)}">${esc(m.status_label || "대기")}</span>
+        <span>${num(m.today)}건</span><span class="score">${esc(roomName(roomOf(m.mid)))}</span></div>
+    </div>`).join("");
+  box.querySelectorAll("[data-mid]").forEach((c) => c.addEventListener("click", () => pick(c.dataset.mid)));
+}
+
+function pick(mid){
+  PICKED = (PICKED === mid) ? null : mid;
+  ROOM = PICKED ? roomOf(PICKED) : ROOM;
+  if (G()) { G().select(PICKED); G().selectRoom(ROOM); }
+  renderAll();
+  if (PICKED) {
+    const ag = document.querySelector(`.agent[data-mid="${PICKED}"]`);
+    if (ag && ag.scrollIntoView) { /* 위치 유지 */ }
+  }
+}
+
+/* ---------------- 랭킹 · 경영 · 실험 ---------------- */
+function renderRank(){
+  const rows = STATE.ranking || [];
+  $("rank-sec").innerHTML = `
+    <div class="sec-h"><span class="ico">🏆</span><h2>업무 기여도 랭킹</h2><span class="n">${rows.length}명 · 0~100점</span></div>
+    <div class="ranklist">${rows.map((r) => {
+      const c = r.color || "#3fb6d8";
+      const cls = r.rank === 1 ? "top1" : r.rank === 2 ? "top2" : r.rank === 3 ? "top3" : "";
+      return `<div class="rank-row ${cls}">
+        <div class="no">${r.rank}</div>
+        <div>${avatar(r, 30, r.status)}</div>
+        <div style="min-width:0">
+          <div class="nm">${esc(r.name)} ${r.floor_label ? `<span class="fl">${esc(r.floor_label)}</span>` : ""}
+            ${r.badge ? `<span class="badge ${esc(r.badge_level)}">${esc(r.badge)}</span>` : ""}</div>
+          <div class="rl">${esc((r.roles || [r.role]).join(" · "))}</div>
+          <div class="bar" style="--c:${c}"><i style="width:${Math.max(2, Math.min(100, r.score || 0))}%"></i></div>
+        </div>
+        <div class="sc">${r.score || 0}</div>
+      </div>`;
+    }).join("")}</div>`;
+}
+
+function renderMgmt(){
+  const mg = STATE.management || {};
+  const sups = mg.supervisors || [];
+  const recs = mg.recommendations || [];
+  const alerts = sups.filter((s) => s.alert);
+  $("mgmt-sec").innerHTML = `
+    <div class="sec-h"><span class="ico">🧠</span><h2>경영팀 일감 배정</h2><span class="n">지니 · 전략실장 · 고도리</span></div>
+    ${(STATE.summary || {}).online
+      ? (alerts.length ? alerts.map((s) => `<div class="alert">${esc(s.alert)}<br><b>${s.floor}F 감독관 ${esc(s.name)}</b> → 경영팀 확인</div>`).join("")
+        : '<div class="alert" style="border-color:rgba(50,198,154,.35);background:rgba(50,198,154,.08);color:#9ff0c9">✅ 지금 노는 직원이 없습니다.</div>')
+      : '<div class="alert" style="border-color:rgba(148,163,184,.35);background:rgba(148,163,184,.08);color:#c3d0e0">연결된 워커 기록이 아직 없습니다. <b>run_once.bat</b> 을 한 번 돌리면 여기가 채워집니다.</div>'}
+    ${recs.length ? recs.slice(0, 3).map((r) => `
+      <div class="rec"><div class="h">${esc(r.name)}<span class="fl">${r.floor}F · ${esc(r.role)}</span></div>
+        <div class="t">→ <b>${esc(r.task)}</b></div><div class="r">${esc(r.reason)}</div></div>`).join("")
+      : '<div class="empty">배정할 일감이 없습니다.</div>'}`;
+}
+
+function renderExp(){
+  const rows = STATE.experiments || [];
+  const sum = STATE.experiment_summary || {};
+  const cls = (st) => st === "유지" ? "keep" : st === "테스트" ? "test" : st === "롤백" ? "roll" : "idea";
+  $("exp-sec").innerHTML = `
+    <div class="sec-h"><span class="ico">🧪</span><h2>실험 보드</h2><span class="n">${STATE.experiment_source === "file" ? "경영팀 기록" : "기본 기록"}</span></div>
+    <div class="exp-sum"><span>🔥 유지 ${sum["유지"] || 0}</span><span>🧪 테스트 ${sum["테스트"] || 0}</span><span>↩️ 롤백 ${sum["롤백"] || 0}</span><span>💡 제안 ${sum["제안"] || 0}</span></div>
+    <div class="exp">${rows.map((e) => `
+      <div class="ecard ${cls(e.stage)}"><div class="h">${esc(e.title)}<span class="stage">${esc(e.stage || "")}</span></div>
+        <div class="v">${esc(e.verdict || "")}</div>
+        <div class="m">${esc(e.metric || "")} · ${esc(e.owner || "")}</div></div>`).join("")}</div>`;
+}
+
+function renderFoot(){
+  const s = STATE.schedules || {};
+  const inst = (o) => o && o.installed === true ? "등록" : o && o.installed === false ? "미등록" : "확인불가";
+  $("foot").innerHTML = `
+    <span>기준 ${esc(STATE.generated_at_label || "")}</span>
+    <span>스팸 클리너 ${inst(s.spam_cleaner)} · 뉴스 ${inst(s.news_reporter)} · 트렌드 ${inst(s.trend_worker)}</span>`;
+}
+
+/* ---------------- 렌더 ---------------- */
+function renderAll(){
+  $("demo-badge").style.display = STATE.demo ? "inline-block" : "none";
+  // 정적 스냅숏(파일 한 장)에는 서버 주소가 없으니 링크를 감춘다
+  if (BOOT.static) { ["json-btn", "text-btn"].forEach((id) => { const el = $(id); if (el) el.style.display = "none"; }); }
+  renderKpis(); renderRail(); renderScene(); renderSceneTop(); renderRoster(); renderPick(); renderRank(); renderMgmt(); renderExp(); renderFoot();
+}
+
+$("refresh").addEventListener("click", () => { mounted = false; renderAll(); if (POLL) refresh(); });
+
+/* ---------------- 폴링 ---------------- */
+let timer = null, inFlight = false;
+async function refresh(){
+  if (inFlight || !POLL) return;
+  inFlight = true;
+  try {
+    const res = await fetch("/api/state", { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    STATE = await res.json();
+    renderAll();
+    setLive("ok", "실시간");
+  } catch (e) { setLive("warn", "연결 끊김"); }
+  finally { inFlight = false; schedule(); }
+}
+function schedule(){
+  if (!POLL) return;
+  if (timer) clearTimeout(timer);
+  timer = setTimeout(() => { if (document.hidden) { schedule(); return; } refresh(); }, REFRESH * 1000);
+}
+function setLive(mode, label){
+  const d = $("live-dot");
+  if (d) d.className = "dot " + (mode === "ok" ? "" : mode);
+  $("live-text").textContent = label;
+}
+
+if (window.GoOffice) {
+  window.GoOffice.onTap((mid) => pick(mid));
+  window.GoOffice.onRoomTap((id) => { ROOM = id; PICKED = null; if (G()) { G().select(null); G().selectRoom(ROOM); } renderAll(); });
+}
+renderAll();
+if (POLL) refresh(); else setLive("off", BOOT.demo ? "샘플 애니메이션" : "정적 스냅숏");
+</script>
+</body>
+</html>
