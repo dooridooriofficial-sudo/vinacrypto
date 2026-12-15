@@ -120,6 +120,55 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "ca-voi-nap-135000-btc-len-san-trong-13-ngay-ky-luc",
+    "image": "/thumbs/ca-voi-nap-135000-btc-len-san-trong-13-ngay-ky-luc.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Cá voi nạp 135.000 BTC lên sàn chỉ trong 13 ngày đầu tháng 12, gần gấp đôi kỷ lục cũ",
+    "excerpt": "Lượng Bitcoin cá voi đưa lên sàn trong nửa đầu tháng 12 cao nhất từ trước tới nay, ba ngày nạp nhiều nhất năm đều rơi vào tháng này. Nhưng ở thị trường giao ngay, lực mua chủ động cũng đang quay lại.",
+    "summary": ["Từ 1 đến 13/12, cá voi Bitcoin nạp 135.000 BTC lên sàn, gần gấp đôi kỷ lục 68.000 BTC hồi tháng 2.", "Ba ngày nạp nhiều nhất năm (6/12, 5/12, 12/12) cộng lại 64.600 BTC, khoảng 48% tổng của tháng.", "Tuần 5–11/12, khối lượng mua chủ động trên thị trường giao ngay nhiều hơn bán chủ động 33.161 BTC."],
+    "body": [
+      {
+        "p": [
+          "Trong lúc Bitcoin trượt về vùng 45.000 USD, các ví lớn đang đẩy coin lên sàn với tốc độ chưa từng thấy. Theo CryptoQuant, từ ngày 1 đến 13/12, lượng BTC cá voi nạp lên sàn giao dịch đạt 135.000 BTC, cao nhất từ trước tới nay và gần gấp đôi kỷ lục cũ 68.000 BTC lập hồi tháng 2. Nếu tính BTC ở mức 46.000 USD, số coin này trị giá khoảng 6,21 tỷ USD.",
+          "Cả ba ngày cá voi nạp nhiều nhất trong năm đều nằm trong tháng 12: ngày 6/12 với 22.700 BTC, ngày 5/12 với 21.200 BTC và ngày 12/12 với 20.700 BTC. Riêng ba ngày này đã chiếm 64.600 BTC, khoảng 48% tổng lượng nạp của tháng.",
+          "Thông thường, việc cá voi chuyển BTC từ ví riêng lên sàn được đọc là tín hiệu áp lực bán đang tăng, nhất là khi giá đang giảm, vì lượng coin có thể bị tung ra thị trường tăng lên và biến động giá dễ mạnh hơn. Tuy vậy, nạp lên sàn không đồng nghĩa với bán: dòng coin lớn cũng có thể đến từ việc sàn sắp xếp lại ví nội bộ, dùng dịch vụ lưu ký hay chuyển tài sản làm ký quỹ cho giao dịch phái sinh.",
+          "Áp lực vẫn hiện rõ trên bảng giá. Sáng 15/12, BTC có lúc xuống 45.565 USD, thấp nhất trong một tuần, còn hợp đồng mở của hợp đồng tương lai vĩnh cửu trên các sàn giảm 3,92% trong một giờ, còn khoảng 19,33 tỷ USD.",
+          "Ở chiều ngược lại, thị trường giao ngay đang có người bắt đáy. Trong tuần 5–11/12, khối lượng khớp lệnh do bên mua chủ động nhiều hơn bên bán 33.161 BTC, trái hẳn với tuần trước đó khi bên bán áp đảo 6.762 BTC. Woo Min-kyu, cây bút cộng tác của CryptoQuant, cho rằng lực mua giao ngay ở vùng giá thấp có thể hấp thụ một phần áp lực bán, nhưng vì BTC chưa giữ được trên 50.000 USD nên vẫn chưa thể nói thị trường đã tạo đáy."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Cá voi", "On-chain", "CryptoQuant"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1179190" }
+  },
+  {
+    "slug": "zama-dua-ma-hoa-dong-hinh-len-testnet-bnb-chain",
+    "image": "/thumbs/zama-dua-ma-hoa-dong-hinh-len-testnet-bnb-chain.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Zama đưa mã hóa đồng hình lên testnet BNB Chain… stablecoin BEP-20 giấu số dư, mainnet dự kiến năm 2027",
+    "excerpt": "Sau Ethereum, giao thức mã hóa đồng hình hoàn toàn Zama đã tích hợp xong với testnet BNB Smart Chain. Ứng dụng đầu tiên nhắm tới thanh toán stablecoin, trả lương và quản lý ngân quỹ doanh nghiệp.",
+    "summary": ["Zama hoàn tất tích hợp với testnet BNB Smart Chain và lên kế hoạch ra mainnet năm 2027.", "Nhà phát triển có thể tạo stablecoin BEP-20 bảo mật, tương thích chuẩn ERC-7984, bằng Solidity và SDK quen thuộc.", "Địa chỉ và thời điểm giao dịch vẫn kiểm chứng được, còn số dư và số tiền chuyển được mã hóa."],
+    "body": [
+      {
+        "p": [
+          "Quyền riêng tư trên BNB Chain vừa có thêm một bước tiến cụ thể. Zama, giao thức mã hóa đồng hình hoàn toàn (FHE), đã mở rộng hỗ trợ từ Ethereum sang testnet BNB Smart Chain, đồng thời lên kế hoạch đưa lên mainnet vào năm 2027.",
+          "Các ứng dụng đầu tiên Zama nhắm tới gồm thanh toán bằng stablecoin, trả lương và quản lý ngân quỹ doanh nghiệp, những lĩnh vực mà số tiền giao dịch thường cần được giữ kín thay vì hiển thị công khai trên blockchain.",
+          "Về kỹ thuật, nhà phát triển có thể dùng đúng Solidity và bộ SDK như khi làm trên Ethereum để tạo stablecoin BEP-20 dạng bảo mật, tương thích với chuẩn ERC-7984. Cách làm này giữ cho địa chỉ người dùng và thời điểm giao dịch vẫn kiểm chứng được, nhưng số dư và số tiền chuyển thì được mã hóa. Khi cần, quyền xem có thể được cấp trong một khoảng thời gian cho bên kiểm toán hoặc đơn vị tương tự.",
+          "Zama không phải cái tên mới với BNB Chain. Trong sách trắng về quyền riêng tư công bố trong tháng này, BNB Chain đã nhắc tới Zama là đơn vị cung cấp công nghệ mã hóa đồng hình hoàn toàn."
+        ]
+      }
+    ],
+    "tags": ["BNB Chain", "Zama", "Quyền riêng tư", "Stablecoin"],
+    "coins": ["BNB"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126631" }
+  },
   // C41 (2026-12-15 17:52 KST) 1) The Block — BTC 44,044 USD 9일 최저·ETF 3일 연속 순유출
   {
     "slug": "bitcoin-lui-ve-44044-usd-thap-nhat-9-ngay-etf-rut-rong-3-phien",
