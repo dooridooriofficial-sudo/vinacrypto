@@ -110,6 +110,17 @@ OVERRIDES = {
     "chi-so-so-hai-tham-lam-crypto-xuong-8-thap-hon-thoi-ftx": "2-korea-drain",
 }
 
+# 고급 사양(코인 로고 엠블럼) 썸네일 — premium-thumbs.py 가 만든 기사.
+# 이 스크립트를 다시 돌려도 이 기사들의 썸네일은 건드리지 않는다(덮어쓰면 로고가 사라진다).
+PREMIUM = {
+    "shibarium-shib-io-shibariumscan-cloudflare-outage-chain-healthy",
+    "shibarium-website-explorer-down-cloudflare-dev-says-chain-fine-ja",
+    "shibarium-wangzhan-liulanqi-cloudflare-guzhang-lian-shang-zhengchang-zh-tw",
+    "stellar-stablecoin-ky-luc-572-trieu-usd-usdc-pyusd",
+    "stellar-stablecoin-record-572-million-usdc-pyusd-ja",
+    "stellar-wendingbi-chuang-572-million-meiyuan-jilu-zh-tw",
+}
+
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.
 RULES = [
     ("quantum", ["luong-tu", "quantum", "hau-luong-tu", "thuat-toan-luong-tu"]),
@@ -179,6 +190,9 @@ def main() -> int:
     made = 0
     for slug, image in rows:
         name = os.path.basename(image)
+        if slug in PREMIUM:
+            print(f"{slug[:52]:<52} {'고급(premium)':<22} {'건너뜀':<16} -> {name}")
+            continue
         theme = classify(slug)
         art = art_for(slug, theme, last_used)
         src = os.path.join(ART_DIR, art + ".jpg")

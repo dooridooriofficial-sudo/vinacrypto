@@ -120,6 +120,227 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C45 (2026-12-15 20:50 GST) — 시바리움 웹·익스플로러 Cloudflare 장애(12/12)·개발자 "체인 정상" (3개 언어)
+  {
+    "slug": "shibarium-shib-io-shibariumscan-cloudflare-outage-chain-healthy",
+    "image": "/thumbs/shibarium-shib-io-shibariumscan-cloudflare-outage-chain-healthy.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Shibarium mất shib.io và Shibariumscan vì Cloudflare… dev khẳng định chuỗi vẫn chạy, không phải sập mạng",
+    "excerpt": "Ngày 12/12, website shib.io, trang tài liệu và explorer Shibariumscan không truy cập được vì Cloudflare không tới được server gốc. Nhà phát triển Mazrael nói block, validator và checkpoint vẫn bình thường, explorer có lại ngay trong ngày.",
+    "summary": [
+      "Ngày 12/12, shib.io, trang tài liệu dự án và Shibariumscan mất kết nối do Cloudflare không tới được server gốc; explorer trở lại trong cùng ngày.",
+      "Nhà phát triển Mazrael khẳng định Shibarium vẫn tạo block, validator và checkpoint khỏe mạnh — sự cố nằm ở lớp web, không phải ở chuỗi.",
+      "Số giao dịch 24 giờ trên Shibarium ghi nhận 404; các hợp đồng ERC-4337 và nền tảng Eternity Hub vẫn chạy trên chuỗi."
+    ],
+    "body": [
+      {
+        "p": [
+          "Ngày 12/12, người dùng Shiba Inu không mở được shib.io, trang tài liệu của dự án và explorer Shibariumscan. Nguyên nhân được nhà phát triển lâu năm của hệ sinh thái là Mazrael nêu trong một bài đăng cùng ngày: Cloudflare không tới được server gốc của các trang này. Ông cũng chia sẻ link explorer, bridge, stake, claim và trang tình trạng riêng để người dùng tra cứu trong lúc chờ.",
+          "Trong bài đăng, Mazrael viết Shibarium không gặp vấn đề gì: block, validator và checkpoint đều khỏe mạnh. Đây là điểm cần tách rõ, vì một trang web hay explorer dừng hoạt động chỉ chặn đường vào dữ liệu, còn chuỗi phía sau vẫn có thể đang chạy. Explorer Shibariumscan sau đó hoạt động trở lại trong ngày 12/12, lỗi Cloudflare trước đó không còn hiển thị.",
+          "Số liệu đi kèm lại cho thấy mức sử dụng mạng ở mức thấp: tổng giao dịch 24 giờ ghi nhận 404. Con số này tính cả ngày chứ không riêng khoảng thời gian gián đoạn, nên không đủ để nói sự cố web có làm giảm hoạt động hay không."
+        ]
+      },
+      {
+        "p": [
+          "Song song với sự cố, mảng hạ tầng của hệ sinh thái vẫn có thêm phần mới. Ngày 28/11, Mazrael ra mắt Eternity Hub, nền tảng on-chain cho game thẻ Shiba Eternity, và đưa 448.907 thẻ do người chơi giành được lên chuỗi. Bản ghi chú cập nhật sau đó bổ sung Shadow Santa, một boss cốt truyện giới hạn thời gian trong chế độ chơi có AI.",
+          "Ngày 8/12, ông nói đang đặt nền cho tài khoản thông minh, riêng tư và an toàn lượng tử trên Shibarium, dẫn các phiên bản ERC-4337 EntryPoint 0.6, 0.7 và 0.8. EntryPoint 0.7, bản mà các bản demo tài khoản hậu lượng tử trên Ethereum dùng, đã có sẵn trên Shibarium. Chuỗi này cũng đã có opcode Cancun, hỗ trợ ghép cặp BN254 cho chứng minh không tiết lộ thông tin, các factory CreateX và Arachnid, cùng hợp đồng PoseidonT3 và PoseidonT4 đã xác minh tại địa chỉ Ethereum tương ứng; Shibarium dùng chain ID 109.",
+          "Với người dùng, việc cần theo dõi là thời gian hoạt động của shib.io và explorer, số giao dịch hằng ngày sau khi trang trở lại, và các bản cập nhật hợp đồng mà Mazrael công bố. Các bước chuyển tài sản qua bridge vẫn nên kiểm tra trên trang tình trạng trước khi ký giao dịch."
+        ]
+      }
+    ],
+    "tags": ["Shibarium", "SHIB", "Cloudflare"],
+    "coins": ["SHIB"],
+    "author": "market",
+    "source": { "name": "U.Today (13/12/2026)", "url": "https://u.today/shiba-inu-developer-addresses-shibarium-website-outage-is-network-safe" }
+  },
+  {
+    "slug": "shibarium-website-explorer-down-cloudflare-dev-says-chain-fine-ja",
+    "image": "/thumbs/shibarium-website-explorer-down-cloudflare-dev-says-chain-fine-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Shibarium、公式サイトとエクスプローラーがCloudflare障害で停止…開発者「チェーンは正常」",
+    "excerpt": "12月12日、shib.ioとドキュメント、ShibariumscanがCloudflareからオリジンサーバーに到達できず閲覧不能になった。開発者のMazrael氏はブロック生成・バリデータ・チェックポイントに異常はないと説明し、エクスプローラーは同日中に復旧した。",
+    "summary": [
+      "12月12日、shib.io・ドキュメント・ShibariumscanがCloudflare経由で接続できなくなり、エクスプローラーは同日中に復旧した。",
+      "開発者のMazrael氏は、ブロック生成・バリデータ・チェックポイントはいずれも健全で、障害はWeb側だと説明した。",
+      "直近24時間の取引数は404件。ERC-4337のスマートアカウント基盤とEternity Hubはオンチェーンで稼働を続けている。"
+    ],
+    "body": [
+      {
+        "p": [
+          "12月12日、Shiba Inuの利用者はshib.io、プロジェクトのドキュメント、ブロックエクスプローラーのShibariumscanを開けなくなった。理由について、エコシステムで長く開発を担うMazrael氏が同日の投稿で説明した。Cloudflareがこれらのサイトのオリジンサーバーに到達できず、同氏はエクスプローラーやブリッジ、ステーク、クレーム、稼働状況の各ページへの代替リンクを併せて示した。",
+          "同氏は投稿で、Shibarium自体に問題はなく、ブロック、バリデータ、チェックポイントはいずれも健全だと述べた。ここは分けて見る必要がある。サイトやエクスプローラーが止まってもデータへの入り口が塞がるだけで、背後のチェーンは動き続けていることがある。Shibariumscanは同日中に復旧し、それまで表示されていたCloudflareのエラーも消えた。",
+          "一方で利用状況の数字は低い水準にある。直近24時間の取引数は404件だった。この数字は丸1日分であり、障害の時間帯だけを切り出したものではないため、Web側の停止が利用を減らしたかどうかまでは分からない。"
+        ]
+      },
+      {
+        "p": [
+          "障害とは別に、基盤の整備は続いている。Mazrael氏は11月28日、カードゲームShiba Eternity向けのオンチェーンプラットフォームEternity Hubを公開し、プレイヤーが獲得した44万8,907枚のカードをShibarium上に移した。その後のパッチノートでは、AI対戦モードに期間限定のストーリーボス「Shadow Santa」を追加している。",
+          "12月8日の投稿では、Shibariumにスマートアカウント、プライバシー、量子耐性アカウントの土台を敷いていると説明し、ERC-4337 EntryPointの0.6、0.7、0.8を挙げた。イーサリアムのポスト量子アカウントのデモが使うEntryPoint 0.7はすでにShibariumで稼働している。Cancunのオペコード、ゼロ知識証明向けのBN254ペアリング、CreateXとArachnidのファクトリー、イーサリアム上のアドレスで検証済みのPoseidonT3とPoseidonT4も揃う。ShibariumのチェーンIDは109だ。",
+          "利用者にとっての確認点は、shib.ioとエクスプローラーの稼働状況、復旧後の1日あたり取引数、そしてMazrael氏が公表するコントラクト更新だ。ブリッジで資産を移す前に、稼働状況のページで状態を見てから署名するのが安全である。"
+        ]
+      }
+    ],
+    "tags": ["Shibarium", "SHIB", "Cloudflare"],
+    "coins": ["SHIB"],
+    "author": "market",
+    "source": { "name": "U.Today (2026-12-13)", "url": "https://u.today/shiba-inu-developer-addresses-shibarium-website-outage-is-network-safe" }
+  },
+  {
+    "slug": "shibarium-wangzhan-liulanqi-cloudflare-guzhang-lian-shang-zhengchang-zh-tw",
+    "image": "/thumbs/shibarium-wangzhan-liulanqi-cloudflare-guzhang-lian-shang-zhengchang-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Shibarium 官網與區塊瀏覽器因 Cloudflare 故障離線…開發者：鏈本身運作正常",
+    "excerpt": "12 月 12 日，shib.io、官方文件與 Shibariumscan 因 Cloudflare 無法連到來源伺服器而無法開啟。開發者 Mazrael 表示區塊、驗證者與檢查點都正常，瀏覽器已於同日恢復。",
+    "summary": [
+      "12 月 12 日 shib.io、文件與 Shibariumscan 無法連線，原因是 Cloudflare 到不了來源伺服器；瀏覽器當天恢復。",
+      "開發者 Mazrael 說明 Shibarium 的區塊、驗證者與檢查點皆正常，問題出在網站層而非鏈上。",
+      "近 24 小時交易數為 404 筆；ERC-4337 智慧帳戶基礎與 Eternity Hub 仍在鏈上運作。"
+    ],
+    "body": [
+      {
+        "p": [
+          "12 月 12 日，Shiba Inu 使用者無法開啟 shib.io、專案文件與區塊瀏覽器 Shibariumscan。長期參與生態開發的 Mazrael 在同日發文說明原因：Cloudflare 無法連到這些網站的來源伺服器。他同時附上瀏覽器、跨鏈橋、質押、領取與狀態頁面的替代連結，供使用者在等待期間查詢。",
+          "他在文中強調 Shibarium 本身沒有問題，區塊、驗證者與檢查點都維持正常。這一點需要分開看：網站或瀏覽器停擺只會擋住資料入口，背後的鏈可能仍在運作。Shibariumscan 隨後在同一天恢復，原本顯示的 Cloudflare 錯誤也消失。",
+          "使用量的數字則偏低。近 24 小時的鏈上交易數為 404 筆。這個數字涵蓋完整一天，並非只計算斷線時段，因此無法判斷網站中斷是否讓使用量下滑。"
+        ]
+      },
+      {
+        "p": [
+          "與故障同時，底層建設仍在推進。Mazrael 於 11 月 28 日推出卡牌遊戲 Shiba Eternity 的鏈上平台 Eternity Hub，把玩家獲得的 448,907 張卡牌搬到 Shibarium。之後的更新說明加入期間限定的故事頭目 Shadow Santa，放在 AI 對戰模式中。",
+          "12 月 8 日的發文提到，團隊正為 Shibarium 鋪設智慧、隱私與抗量子帳戶的基礎，並列出 ERC-4337 EntryPoint 0.6、0.7、0.8 三個版本。以太坊抗量子帳戶示範所用的 EntryPoint 0.7 已在 Shibarium 上線。鏈上另有 Cancun 操作碼、供零知識證明使用的 BN254 配對、CreateX 與 Arachnid 工廠，以及在以太坊對應位址完成驗證的 PoseidonT3 與 PoseidonT4。Shibarium 的鏈 ID 為 109。",
+          "對使用者來說，接下來要留意 shib.io 與瀏覽器的可用性、恢復後的每日交易數，以及 Mazrael 公布的合約更新。若要透過跨鏈橋移動資產，先到狀態頁確認再簽署交易較為穩妥。"
+        ]
+      }
+    ],
+    "tags": ["Shibarium", "SHIB", "Cloudflare"],
+    "coins": ["SHIB"],
+    "author": "market",
+    "source": { "name": "U.Today (2026-12-13)", "url": "https://u.today/shiba-inu-developer-addresses-shibarium-website-outage-is-network-safe" }
+  },
+  // C45 (2026-12-15 20:50 GST) — 스텔라 스테이블코인 공급 사상 최대 5억7,200만 달러(DefiLlama, 12/15) 3개 언어
+  {
+    "slug": "stellar-stablecoin-ky-luc-572-trieu-usd-usdc-pyusd",
+    "image": "/thumbs/stellar-stablecoin-ky-luc-572-trieu-usd-usdc-pyusd.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Stablecoin trên Stellar lập kỷ lục 572 triệu USD… USDC và PYUSD kéo thanh khoản lên đỉnh mới",
+    "excerpt": "Dữ liệu DefiLlama cho thấy tổng cung stablecoin trên Stellar đạt 572,0 triệu USD ngày 15/12, đỉnh mới trong chuỗi số liệu từ tháng 5/2022. USDC thêm 48,8 triệu USD trong một tuần, PYUSD tăng khoảng 2,5 lần.",
+    "summary": [
+      "Tổng stablecoin trên Stellar đạt 572,0 triệu USD ngày 15/12, tăng 18,6% trong tuần từ 482,1 triệu USD ngày 8/12 và là mức cao nhất trong chuỗi dữ liệu DefiLlama từ tháng 5/2022.",
+      "USDC tăng 48,8 triệu USD lên 428,2 triệu USD, riêng khoảng 35,3 triệu USD vào trong 24 giờ; PYUSD từ 26,7 triệu USD lên 68,0 triệu USD.",
+      "XLM giao dịch quanh 0,119 USD, giảm 2,2% trong 24 giờ; lượng stablecoin tăng không đồng nghĩa nhu cầu nắm giữ XLM tăng theo."
+    ],
+    "body": [
+      {
+        "p": [
+          "Tổng cung stablecoin trên mạng Stellar đạt 572,0 triệu USD vào ngày 15/12, theo dữ liệu DefiLlama mà BSCN kiểm tra. Đây là đỉnh của chuỗi số liệu Stellar mà DefiLlama ghi từ tháng 5/2022.",
+          "Một tuần trước, ngày 8/12, con số này là 482,1 triệu USD, tức tăng 18,6%. Đỉnh trước đó là 563,5 triệu USD ghi nhận ngày 11/12. So với cùng ngày năm ngoái, 15/12/2025, mạng lưới giữ 217,2 triệu USD stablecoin, tức hiện tại đã hơn gấp đôi."
+        ]
+      },
+      {
+        "p": [
+          "Hai loại tiền đô la làm gần như toàn bộ phần tăng. USDC do Circle phát hành tăng từ 379,4 triệu USD lên 428,2 triệu USD trong tuần, thêm 48,8 triệu USD. Phần lớn đến trong ngày cuối: USDC ở mức 392,9 triệu USD ngày 14/12, nghĩa là khoảng 35,3 triệu USD vào trong 24 giờ.",
+          "PayPal USD bổ sung phần còn lại. Cung PYUSD trên Stellar tăng từ 26,7 triệu USD ngày 8/12 lên 68,0 triệu USD ngày 11/12, khoảng 2,5 lần, và giữ nguyên từ đó.",
+          "Kiểm tra trực tiếp trên sổ cái Stellar, USDC đang lưu hành khoảng 439,4 triệu USD trên tài khoản thường, hợp đồng thông minh và bể thanh khoản, với 2.649.282 tài khoản được cấp quyền nắm giữ. Các stablecoin khác gần như không đổi: MoneyGram USD và YLDS của Figure mỗi loại khoảng 25,4 triệu USD, EUR CoinVertible 16,1 triệu euro, EURC 4,2 triệu euro, AUDD 1,8 triệu đô la Australia. Dữ liệu không cho biết ai là bên đúc số token mới."
+        ]
+      },
+      {
+        "p": [
+          "Giá XLM đứng quanh 0,119 USD lúc 12:15 UTC ngày 15/12, giảm 2,2% trong 24 giờ, vốn hóa khoảng 4,23 tỷ USD theo CoinGecko. Kỷ lục stablecoin xuất hiện ba ngày sau khi có báo cáo tổng cung stablecoin trên Stellar tăng 146,6 triệu USD trong 30 ngày, và sau báo cáo của BlackRock ghi nhận Stellar nắm khoảng 10% thị trường tài sản thực được token hóa trị giá 31 tỷ USD.",
+          "Điều cần theo dõi là tổng cung này có giữ được mức mới hay quay lại vùng cũ, và dòng tiền đô la mới đến từ đối tác nào. Stablecoin tăng giúp mạng có thêm thanh khoản định danh bằng đô la cho thanh toán và quyết toán, nhưng người dùng vẫn có thể chuyển stablecoin mà không cần giữ nhiều XLM."
+        ]
+      }
+    ],
+    "tags": ["Stellar", "Stablecoin", "USDC"],
+    "coins": ["XLM"],
+    "author": "market",
+    "source": { "name": "BSCN (15/12/2026)", "url": "https://bsc.news/news/stellar-stablecoins-record-572-million" }
+  },
+  {
+    "slug": "stellar-stablecoin-record-572-million-usdc-pyusd-ja",
+    "image": "/thumbs/stellar-stablecoin-record-572-million-usdc-pyusd-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "ステラのステーブルコイン供給が過去最高5億7,200万ドル…USDCとPYUSDが押し上げ",
+    "excerpt": "DefiLlamaのデータで、ステラ上のステーブルコイン供給が12月15日に5億7,200万ドルとなり、2022年5月以降の最高を更新した。USDCは1週間で4,880万ドル増え、PYUSDは約2.5倍になった。",
+    "summary": [
+      "ステラのステーブルコイン供給は12月15日に5億7,200万ドルへ増え、1週間で18.6%増、DefiLlamaのステラ系列で2022年5月以来の最高値となった。",
+      "USDCは4,880万ドル増の4億2,820万ドル、直近24時間だけで約3,530万ドル流入。PYUSDは2,670万ドルから6,800万ドルへ増えた。",
+      "XLMは0.119ドル前後で24時間に2.2%下落。ステーブルコインの増加はXLMの保有需要の増加を意味しない。"
+    ],
+    "body": [
+      {
+        "p": [
+          "ステラ上のステーブルコイン供給は12月15日に5億7,200万ドルに達した。BSCNがDefiLlamaのデータを確認したもので、同社のステラ系列で2022年5月の集計開始以降の最高値にあたる。",
+          "1週間前の12月8日は4億8,210万ドルだったため、伸びは18.6%になる。直前の高値は12月11日の5億6,350万ドル。前年同日の2025年12月15日は2億1,720万ドルで、1年で2倍を超えた。"
+        ]
+      },
+      {
+        "p": [
+          "増加分のほとんどは2種類のドル建てトークンによる。Circle発行のUSDCは1週間で3億7,940万ドルから4億2,820万ドルへ4,880万ドル増えた。伸びの大半は直近に入っており、12月14日の時点で3億9,290万ドルだったことから、24時間ほどで約3,530万ドルが流入した計算になる。",
+          "残りを埋めたのがPayPal USDだ。ステラ上のPYUSDは12月8日の2,670万ドルから12月11日には6,800万ドルへ約2.5倍になり、その後は水準を保っている。",
+          "ステラの台帳を直接確認すると、USDCは通常口座、スマートコントラクト、流動性プールを合わせて約4億3,940万ドルが流通し、保有を許可された口座は264万9,282件だった。他のステーブルコインはほぼ動いていない。MoneyGram USDとFigureのYLDSがそれぞれ約2,540万ドル、EUR CoinVertibleが1,610万ユーロ、EURCが420万ユーロ、AUDDが180万豪ドルとなる。新規発行分を誰が鋳造したかはデータに出ていない。"
+        ]
+      },
+      {
+        "p": [
+          "XLMは12月15日12時15分UTC時点で0.119ドル前後、24時間で2.2%下落し、時価総額は約42億3,000万ドル（CoinGecko）。今回の記録は、ステラのステーブルコイン供給が30日間で1億4,660万ドル増えたという3日前の報道に続くもので、ブラックロックの報告書がステラを310億ドル規模のトークン化資産市場の約10%と位置づけたことにも連なる。",
+          "見るべき点は、この供給が新しい水準を保つのか、元の範囲に戻るのか、そして新しいドル資金がどのパートナーから来たのかだ。ステーブルコインの増加は決済や決済網のためのドル流動性を厚くするが、利用者は多くのXLMを保有しなくてもステーブルコインを送れる。"
+        ]
+      }
+    ],
+    "tags": ["ステラ", "ステーブルコイン", "USDC"],
+    "coins": ["XLM"],
+    "author": "market",
+    "source": { "name": "BSCN (2026-12-15)", "url": "https://bsc.news/news/stellar-stablecoins-record-572-million" }
+  },
+  {
+    "slug": "stellar-wendingbi-chuang-572-million-meiyuan-jilu-zh-tw",
+    "image": "/thumbs/stellar-wendingbi-chuang-572-million-meiyuan-jilu-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Stellar 穩定幣規模創新高 5.72 億美元…USDC 與 PYUSD 推升",
+    "excerpt": "DefiLlama 數據顯示，Stellar 上的穩定幣供給在 12 月 15 日達到 5.72 億美元，是 2022 年 5 月以來最高。USDC 一週增加 4,880 萬美元，PYUSD 約成長 2.5 倍。",
+    "summary": [
+      "Stellar 穩定幣供給 12 月 15 日達 5.72 億美元，一週增加 18.6%，為 DefiLlama 統計自 2022 年 5 月以來最高。",
+      "USDC 增加 4,880 萬美元至 4.282 億美元，其中約 3,530 萬美元在近 24 小時流入；PYUSD 從 2,670 萬美元增至 6,800 萬美元。",
+      "XLM 報約 0.119 美元，24 小時下跌 2.2%；穩定幣增加不等於 XLM 持有需求同步上升。"
+    ],
+    "body": [
+      {
+        "p": [
+          "Stellar 上的穩定幣總供給在 12 月 15 日達到 5.72 億美元。BSCN 核對 DefiLlama 數據後指出，這是該平台 Stellar 系列自 2022 年 5 月開始統計以來的最高值。",
+          "12 月 8 日為 4.821 億美元，一週增加 18.6%。前一高點是 12 月 11 日的 5.635 億美元。與去年同日的 2025 年 12 月 15 日相比，當時網絡僅有 2.172 億美元，一年間成長超過一倍。"
+        ]
+      },
+      {
+        "p": [
+          "增加的金額幾乎全由兩種美元代幣貢獻。Circle 發行的 USDC 一週從 3.794 億美元升至 4.282 億美元，增加 4,880 萬美元，其中多數集中在最後一天：12 月 14 日為 3.929 億美元，等於約 3,530 萬美元在 24 小時內流入。",
+          "其餘由 PayPal USD 補上。Stellar 上的 PYUSD 從 12 月 8 日的 2,670 萬美元升至 12 月 11 日的 6,800 萬美元，約 2.5 倍，之後維持在該水準。",
+          "直接查看 Stellar 帳本，USDC 在一般帳戶、智慧合約與流動性池合計約 4.394 億美元流通，獲授權持有的帳戶為 264 萬 9,282 個。其他穩定幣幾乎沒有變動：MoneyGram USD 與 Figure 的 YLDS 各約 2,540 萬美元，EUR CoinVertible 1,610 萬歐元，EURC 420 萬歐元，AUDD 180 萬澳元。數據未顯示新增代幣由誰鑄造。"
+        ]
+      },
+      {
+        "p": [
+          "XLM 在 12 月 15 日 12:15 UTC 報約 0.119 美元，24 小時下跌 2.2%，市值約 42.3 億美元（CoinGecko）。這次新高出現在 Stellar 穩定幣供給 30 天增加 1.466 億美元的報導三天之後，也接在貝萊德報告指 Stellar 佔 310 億美元代幣化資產市場約一成之後。",
+          "接下來要觀察的是這個水位能否維持、新的美元資金來自哪些合作方。穩定幣增加會讓網絡多一層美元流動性，用於支付與清算，但使用者轉帳穩定幣時並不需要持有大量 XLM。"
+        ]
+      }
+    ],
+    "tags": ["Stellar", "穩定幣", "USDC"],
+    "coins": ["XLM"],
+    "author": "market",
+    "source": { "name": "BSCN (2026-12-15)", "url": "https://bsc.news/news/stellar-stablecoins-record-572-million" }
+  },
   // C44 (2026-12-16 01:10 KST) — Ledger 공식 기술 포스트모템(12/15): cx_bn_rng() 난수 편향·영향 8개 앱 확정 3개 언어
   {
     "slug": "bao-cao-ky-thuat-ledger-ham-so-ngau-nhien-lech-6-bit-cuoi-taproot",
