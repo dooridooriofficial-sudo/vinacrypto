@@ -121,6 +121,126 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy",
+    "image": "/thumbs/23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "23.100 Bitcoin ngủ hơn 15 năm đổi chỗ trong 30 ngày… gấp 10 lần kỷ lục trước đó",
+    "excerpt": "Galaxy Research cho biết 23.100 BTC nằm im trên 15 năm đã di chuyển trong 30 ngày tính đến 14/12, gấp 10 lần kỷ lục 30 ngày cũ. Lượng coin ngủ từ 5 năm trở lên cũng lập đỉnh mới với 128.773 BTC.",
+    "summary": [
+      "Galaxy Research ngày 15/12 cho biết 23.100 BTC ngủ ít nhất 15 năm đã đổi địa chỉ trong 30 ngày tính đến 14/12, gấp 10 lần kỷ lục 30 ngày trước đó.",
+      "20.250 BTC trong số này đến từ 405 phần thưởng đào năm 2009–2010; tổng lượng coin ngủ từ 5 năm trở lên di chuyển là 128.773 BTC, cao nhất từng ghi nhận.",
+      "Galaxy quy dòng chảy cho việc chuyển sang địa chỉ không lộ khóa công khai; tỷ lệ nguồn cung dễ bị tấn công lượng tử ước tính giảm từ 36% xuống 33%."
+    ],
+    "body": [
+      {
+        "p": [
+          "Lượng Bitcoin nằm im từ hơn 15 năm đang di chuyển với tốc độ chưa từng thấy. Galaxy Research ngày 15/12 cho biết 23.100 BTC thuộc nhóm này đã đổi địa chỉ trong 30 ngày tính đến hết ngày 14/12, gấp 10 lần kỷ lục 30 ngày trước đó.",
+          "Phân tích loại trừ lượng coin đang nằm trong các sàn giao dịch và công ty lưu ký đã nhận diện. Cùng báo cáo, 128.773 BTC nằm im từ 5 năm trở lên cũng di chuyển, mức cao nhất Galaxy từng ghi nhận.",
+          "Phần lớn coin rời ví là coin đào từ những block đầu tiên. Trong 23.100 BTC ngủ trên 15 năm, 20.250 BTC đến từ 405 phần thưởng đào trong hai năm 2009 và 2010. Loại địa chỉ thời đó để lộ khóa công khai ngay trên chuỗi, nên khóa riêng có thể bị suy ra nếu có máy tính lượng tử đủ mạnh.",
+          "Galaxy giải thích dòng chảy chủ yếu bằng bảo mật. Theo báo cáo, các đợt chuyển nằm trong xu hướng đưa Bitcoin sang những địa chỉ ít phơi nhiễm với rủi ro mật mã, khi lo ngại về trí tuệ nhân tạo và điện toán lượng tử gia tăng. Binance và Coinbase cũng đã chuyển dự trữ sang địa chỉ chưa lộ khóa công khai như biện pháp phòng ngừa.",
+          "Làn sóng này chạy rõ hơn từ đầu tháng 12. Sau khuyến cáo ngày 2/12 của Cơ quan An ninh Mỹ (NSA) về an toàn mật mã, ít nhất 5 chủ thể đã chuyển 604.431 BTC khỏi các địa chỉ dùng lại sang địa chỉ mới chưa lộ khóa công khai. Galaxy ước tính những đợt chuyển này cùng các đợt trước đã đưa tỷ lệ nguồn cung Bitcoin có thể bị tấn công bằng máy tính lượng tử từ 36% xuống 33%.",
+          "Trước đó, báo cáo ngày 11/12 của Galaxy ghi nhận 19.860 BTC từ 397 phần thưởng đào thời đầu do một thợ đào duy nhất chuyển đi, và không thấy bằng chứng chuyển lên sàn giao dịch. Galaxy cho rằng thợ đào đã đưa coin sang “các kiểu địa chỉ nâng cấp không lộ khóa công khai”. Phần lớn coin thời đầu vẫn nằm ở địa chỉ cũ, nên điều cần theo dõi là tốc độ chuyển sang địa chỉ kháng lượng tử và việc có đợt nào trong số đó xuất hiện trên sàn hay không."
+        ]
+      }
+    ],
+    "tags": [
+      "Bitcoin",
+      "Galaxy Research",
+      "on-chain",
+      "lượng tử"
+    ],
+    "coins": [
+      "BTC"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Cointelegraph (15/12/2026)",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
+    }
+  },
+  {
+    "slug": "23100-btc-15nen-kyuumin-30nichi-idou-galaxy-ja",
+    "image": "/thumbs/23100-btc-15nen-kyuumin-30nichi-idou-galaxy-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "15年以上眠っていたビットコイン、30日で2万3,100BTCが移動…従来の記録の10倍",
+    "excerpt": "Galaxy Researchは、15年以上動いていなかったビットコイン2万3,100BTCが12月14日までの30日間に移動し、従来の30日記録の10倍になったと発表した。5年以上休眠していたBTCの移動も12万8,773BTCと過去最高になった。",
+    "summary": [
+      "Galaxy Researchは12月15日、15年以上休眠していたビットコイン2万3,100BTCが12月14日までの30日間にオンチェーンで移動し、従来の30日記録の10倍になったと発表した。",
+      "このうち2万250BTCは2009〜2010年に採掘された405件のブロック報酬に由来する。5年以上休眠していたBTCの移動は12万8,773BTCで過去最高。",
+      "Galaxyは、AIと量子コンピューティングの進歩を背景に公開鍵が露出していないアドレスへ移す動きが広がったと説明。量子攻撃に脆弱な供給の比率は36%から33%に下がったと推定した。"
+    ],
+    "body": [
+      {
+        "p": [
+          "15年以上動いていなかったビットコインが、かつてない速さで動いている。Galaxy Researchは12月15日、こうしたBTCのうち2万3,100BTCが12月14日までの30日間にオンチェーンでアドレスを移したと発表した。従来の30日記録の10倍になる。",
+          "集計は、取引所やカストディアンと特定された保有分を除いた数字だ。同じ報告では、5年以上休眠していたBTCの移動も12万8,773BTCに達し、こちらもGalaxyの集計で過去最高になった。",
+          "動いたコインの多くは最初期に採掘されたものだ。15年以上休眠していた2万3,100BTCのうち、2万250BTCは2009年と2010年に得られた405件のブロック報酬に由来する。当時のアドレスは公開鍵がブロックチェーン上に露出しており、十分な性能の量子コンピューターがあれば秘密鍵を導ける可能性があるとされる。",
+          "Galaxyはこの流れを、売りではなくセキュリティ上の移転として説明している。報告は、AIと量子コンピューティングの進歩への懸念を背景に、暗号上のリスクを減らしたアドレスへビットコインを移す動きが広がっていると記した。バイナンスやコインベースも、予防措置として公開鍵が露出していないアドレスへ保有分を移し始めた。",
+          "動きが目立つようになったのは12月初めからだ。12月2日に米国家安全保障局（NSA）が暗号セキュリティに関する注意喚起を出した後、少なくとも5つの主体が60万4,431BTCを再利用アドレスから公開鍵の露出がない新しいアドレスへ移した。Galaxyは、こうした移転により、量子攻撃に脆弱と見なされる供給の比率が36%から33%へ下がったと推定した。",
+          "12月11日の報告では、初期の採掘報酬397件に由来する1万9,860BTCが単一のマイナーによって移され、取引所への送金を示す証拠は見つからなかったとしている。Galaxyはこのマイナーが「公開鍵が露出していないアップグレード済みのアドレス種別」へ移したとみる。初期のコインの大半はまだ古いアドレスに残っており、量子耐性アドレスへの移行がどこまで進むか、移したコインが取引所に現れるかが次の焦点になる。"
+        ]
+      }
+    ],
+    "tags": [
+      "ビットコイン",
+      "Galaxy Research",
+      "オンチェーン",
+      "耐量子"
+    ],
+    "coins": [
+      "BTC"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Cointelegraph (2026-12-15)",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
+    }
+  },
+  {
+    "slug": "23100-btc-15nian-chenshui-30tian-yidong-galaxy-zh-tw",
+    "image": "/thumbs/23100-btc-15nian-chenshui-30tian-yidong-galaxy-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "沉睡逾 15 年的比特幣，30 天內移動 23,100 枚…為舊紀錄的 10 倍",
+    "excerpt": "Galaxy Research 指出，休眠超過 15 年的比特幣在截至 12 月 14 日的 30 天內有 23,100 枚移動，是先前 30 天紀錄的 10 倍；休眠 5 年以上的比特幣移動量也以 128,773 枚創新高。",
+    "summary": [
+      "Galaxy Research 12 月 15 日指出，休眠至少 15 年的比特幣有 23,100 枚在截至 12 月 14 日的 30 天內移動，是前一個 30 天紀錄的 10 倍。",
+      "其中 20,250 枚來自 2009 至 2010 年挖出的 405 筆區塊獎勵；休眠 5 年以上的比特幣移動量達 128,773 枚，同樣創新高。",
+      "Galaxy 將這波移動歸因於轉往未暴露公鑰的地址，以降低加密風險；量子攻擊可及的供給占比估計由 36% 降至 33%。"
+    ],
+    "body": [
+      {
+        "p": [
+          "沉睡超過 15 年的比特幣，正以史無前例的速度移動。Galaxy Research 12 月 15 日指出，這類比特幣有 23,100 枚在截至 12 月 14 日的 30 天內完成鏈上轉移，是先前 30 天紀錄的 10 倍。",
+          "這項統計排除了已被識別為交易所與託管機構的持倉。同一份報告顯示，休眠 5 年以上的比特幣移動量達 128,773 枚，同樣寫下 Galaxy 統計以來的新高。",
+          "移動的幣多數來自最早期的挖礦。休眠 15 年以上的 23,100 枚中，有 20,250 枚出自 2009 與 2010 年的 405 筆區塊獎勵。當時的地址會把公鑰直接暴露在鏈上，若量子電腦性能足夠，理論上可從公鑰推回私鑰。",
+          "Galaxy 把這波流動定位為安全因素，而非賣出。報告指出，隨著市場對 AI 與量子運算進步的疑慮升高，比特幣正被移往加密風險較低的地址；幣安與 Coinbase 也以防範為由，把持倉轉往未暴露公鑰的地址。",
+          "這股趨勢在 12 月初變得明顯。美國國家安全局（NSA）12 月 2 日就密碼安全發布警示後，至少 5 個主體把 604,431 枚比特幣從重複使用的地址移到未暴露公鑰的新地址。Galaxy 估計，這些轉移使被視為量子攻擊可及的供給比重由 36% 降到 33%。",
+          "12 月 11 日的報告則記錄，397 筆早期挖礦獎勵中的 19,860 枚比特幣由單一礦工移出，並未發現轉入交易所的證據，Galaxy 認為該礦工是轉往「未暴露公鑰的升級地址類型」。早期幣多數仍留在舊地址，接下來要看的是轉往抗量子地址的速度，以及是否有幣出現在交易所。"
+        ]
+      }
+    ],
+    "tags": [
+      "比特幣",
+      "Galaxy Research",
+      "鏈上數據",
+      "抗量子"
+    ],
+    "coins": [
+      "BTC"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Cointelegraph (2026-12-15)",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
+    }
+  },
+  {
     "slug": "thuong-nghi-si-blumenthal-yeu-cau-ripple-giai-trinh-khoan-tai-tro-phong-tiec-nha-trang",
     "image": "/thumbs/thuong-nghi-si-blumenthal-yeu-cau-ripple-giai-trinh-khoan-tai-tro-phong-tiec-nha-trang.jpg",
     "locale": "vi",

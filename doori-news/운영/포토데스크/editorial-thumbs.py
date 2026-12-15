@@ -126,6 +126,10 @@ PREMIUM = {
     "bitcoin-lo-thuc-hien-607-nhat-11-nam-ppi-thang-11",
     "bitcoin-loss-supply-607-11-year-high-ppi-ja",
     "bitcoin-kuisun-chicang-607-11-nian-xingao-ppi-zh-tw",
+    # C48 (2026-12-16): 15년 이상 휴면 BTC 30일 23,100 BTC 사상 최대 이동(Galaxy) — 양자 보안 이전 아트 + BTC 엠블럼
+    "23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy",
+    "23100-btc-15nen-kyuumin-30nichi-idou-galaxy-ja",
+    "23100-btc-15nian-chenshui-30tian-yidong-galaxy-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.

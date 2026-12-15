@@ -64,6 +64,8 @@ LAYOUTS = {
     "default_btc": {"art": "l8-1", "emblem": (0.745, 0.455, 470), "grade": 0.60},
     # BTC · 손실 물량 11년 최고 + 매크로 충격: 노을 진 수면 위에 무너진 금괴(하락) 아트 + BTC 엠블럼(우)
     "btc_loss": {"art": "vi-sNZgkC8QBGI", "emblem": (0.745, 0.455, 470), "grade": 0.60},
+    # BTC · 15년 휴면 코인 사상 최대 이동 + 양자 보안 이전: 양자 회로에 균열 간 금화 아트(우) + BTC 엠블럼(좌)
+    "btc_dormant": {"art": "1-quantum", "emblem": (0.230, 0.447, 455), "grade": 0.45},
 }
 
 # 기사 slug 별 구도 고정
@@ -94,6 +96,13 @@ SLUGS = {
         {"coin": "btc", "layout": "btc_loss"},
     "bitcoin-kuisun-chicang-607-11-nian-xingao-ppi-zh-tw":
         {"coin": "btc", "layout": "btc_loss"},
+    # C48 (2026-12-16) — 15년 이상 휴면 BTC 30일 23,100 BTC 사상 최대 이동: 양자 회로 아트 + BTC 엠블럼
+    "23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy":
+        {"coin": "btc", "layout": "btc_dormant"},
+    "23100-btc-15nen-kyuumin-30nichi-idou-galaxy-ja":
+        {"coin": "btc", "layout": "btc_dormant"},
+    "23100-btc-15nian-chenshui-30tian-yidong-galaxy-zh-tw":
+        {"coin": "btc", "layout": "btc_dormant"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]
@@ -179,8 +188,13 @@ def compose(art: str, logo: Image.Image, center, diameter: int, tint, out_path: 
 
     # 1) 접지 그림자 — 엠블럼 실루엣을 검게 굽고 크게 번지게 (스튜디오 바닥)
     sil = Image.new("RGBA", em.size, (0, 0, 0, 0))
-    sil.putalpha(em.split()[3].point(lambda v: int(v * 0.55)).filter(ImageFilter.GaussianBlur(26)))
-    base_rgba.alpha_composite(sil, (box[0] + 4, box[1] + 30))
+    sil.putalpha(em.split()[3].point(lambda v: int(v * 0.55)))
+    # 번짐이 캔버스 경계에서 잘리면 엠블럼 둘레에 사각 테두리가 남는다 → 여백을 두고 번지게 한다
+    pad = int(diameter * 0.45)
+    big = Image.new("RGBA", (em.size[0] + 2 * pad, em.size[1] + 2 * pad), (0, 0, 0, 0))
+    big.paste(sil, (pad, pad))
+    big = big.filter(ImageFilter.GaussianBlur(26))
+    base_rgba.alpha_composite(big, (box[0] + 4 - pad, box[1] + 30 - pad))
 
     # 2) 림라이트 — 테두리 고리만, 좌상단에서 빛이 스치는 방향
     alpha = em.split()[3]
