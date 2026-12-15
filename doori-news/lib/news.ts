@@ -120,6 +120,127 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C44 (2026-12-16 01:10 KST) — Ledger 공식 기술 포스트모템(12/15): cx_bn_rng() 난수 편향·영향 8개 앱 확정 3개 언어
+  {
+    "slug": "bao-cao-ky-thuat-ledger-ham-so-ngau-nhien-lech-6-bit-cuoi-taproot",
+    "image": "/thumbs/bao-cao-ky-thuat-ledger-ham-so-ngau-nhien-lech-6-bit-cuoi-taproot.jpg",
+    "locale": "vi",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Báo cáo kỹ thuật Ledger: 6 bit cuối của số ngẫu nhiên luôn là 000001… khóa Taproot có thể bị dựng lại từ chữ ký cũ",
+    "excerpt": "Ledger ngày 15/12 công bố báo cáo kỹ thuật về lỗ hổng Taproot: hàm cx_bn_rng() trong Ledger OS trả về số ngẫu nhiên bị lệch, và tám ứng dụng dùng chữ ký Schnorr ở chế độ nonce ngẫu nhiên nằm trong danh sách bị ảnh hưởng.",
+    "summary": [
+      "Hàm cx_bn_rng() trong Ledger OS để 24 byte thấp nhất bằng 0, nên mọi kết quả đều có 6 bit cuối là 000001.",
+      "Tám ứng dụng bị ảnh hưởng: Bitcoin Taproot (bản 2.5.1 trở về trước, 2.2.9 trên Nano S), Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi và Solar.",
+      "Cụm từ khôi phục, chip tạo số ngẫu nhiên phần cứng và giao thức blockchain không bị ảnh hưởng; bản vá phát hành ngày 11/12."
+    ],
+    "body": [
+      {
+        "p": [
+          "Ngày 15/12, Ledger công bố báo cáo kỹ thuật giải thích vì sao khóa riêng của một số người dùng Bitcoin Taproot có thể bị dựng lại chỉ từ những chữ ký đã nằm công khai trên blockchain. Theo báo cáo, lỗi nằm ở cx_bn_rng(), hàm cấp số ngẫu nhiên cho các ứng dụng trong Ledger OS: sáu bit thấp nhất của mọi kết quả luôn giống nhau là 000001. Trên X cùng ngày, hãng ví phần cứng viết: \"Với đủ số chữ ký từ cùng một địa chỉ, kẻ tấn công có thể dựng lại khóa riêng.\"",
+          "Cơ chế lỗi nằm ở cách hàm này lấp đầy con số trước khi rút gọn. Với đường cong 256 bit, hàm cần 40 byte ngẫu nhiên, nhưng bộ xử lý số lớn cấp phát theo từng khối 32 byte nên 40 byte bị làm tròn thành một số 64 byte. Hàm ghi 40 byte ngẫu nhiên vào phần cao và để nguyên 24 byte thấp ở giá trị 0. Bước rút gọn sau đó chạy trên cả số 64 byte theo modulo n-1 rồi cộng 1; vì n-1 của secp256k1 chia hết cho 64, kết quả luôn là bội số của 64 cộng 1, tức sáu bit cuối cố định 000001."
+        ]
+      },
+      {
+        "p": [
+          "Phần lớn chức năng bên trong hệ điều hành không bị ảnh hưởng vì số ngẫu nhiên ở đó chỉ dùng để che một phép tính trung gian. Ngoại lệ là những ứng dụng ký bằng chữ ký Schnorr ở chế độ nonce ngẫu nhiên, nơi SDK lấy thẳng kết quả của cx_bn_rng() làm nonce, khiến chữ ký trở nên đoán được một phần và mỗi chữ ký rò rỉ một ít thông tin về khóa riêng.",
+          "Báo cáo xác nhận tám ứng dụng thuộc diện này: Bitcoin Taproot, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi và Solar. Với Bitcoin, các bản ứng dụng từ 2.5.1 trở về trước trên mọi thiết bị, và bản 2.2.9 trên Nano S, là những bản có chữ ký đi qua hàm bị lỗi. Cụm từ khôi phục bí mật, chip tạo số ngẫu nhiên thật của thiết bị và bản thân các giao thức blockchain không bị ảnh hưởng, theo báo cáo.",
+          "Ledger cho biết đã sửa hàm này trong bản cập nhật Ledger OS phát hành ngày 11/12, cùng các ứng dụng mới trên toàn bộ thiết bị gồm cả Nano S đã ngừng sản xuất. Bản sửa ghi ngẫu nhiên vào toàn bộ 64 byte thay vì 40 byte. Trước đó, ứng dụng Bitcoin phiên bản 2.6.0 ra ngày 12/11 đã chuyển sang nonce tổng hợp theo khuyến nghị BIP-340 và kiểm tra chữ ký trước khi gửi, nên đường tấn công vào Taproot đã bị chặn trước khi lỗi được báo. Hãng nhấn mạnh bản 2.6.0 \"không phải để đối phó sự cố này\" mà là bước gia cố chung làm trước khi biết về độ lệch."
+        ]
+      },
+      {
+        "p": [
+          "Báo cáo không nêu số tiền đã bị lấy. Ledger cho biết đang phối hợp với các công ty điều tra và theo dõi dòng tiền on-chain để giám sát số tài sản liên quan và \"thực hiện các bước có thể để đóng băng khi khả thi\". Hãng cảm ơn nhà phát triển Robert Clarke, Galaxy Research và cựu giám đốc điều hành Mt. Gox Mark Karpelès, người công bố phân tích riêng về độ lệch này.",
+          "Với người dùng, khuyến nghị là cập nhật Ledger OS, cài lại ứng dụng thiết bị rồi chuyển tài sản khỏi những khóa đã từng ký giao dịch. Ai đã gửi Bitcoin từ tài khoản Taproot, địa chỉ bắt đầu bằng bc1p, bằng ứng dụng Bitcoin cũ hơn 2.6.0, hoặc dùng một trong bảy ứng dụng còn lại, đều được xếp vào diện cần chuyển. Lựa chọn Ledger ưu tiên là ví mới tạo từ cụm từ khôi phục 24 từ; mức tối thiểu là chuyển sang tài khoản khác hoặc địa chỉ Native SegWit (bc1q). Người giữ Ordinals, Inscriptions hoặc Runes nên chuyển nhóm tài sản đó trước bằng ví hỗ trợ Ordinals để tránh mất hẳn.",
+          "Từ nay, hãng cho biết sẽ chạy kiểm định thống kê định kỳ trên mọi hàm cấp số ngẫu nhiên trong Ledger OS và công bố kết quả cùng mỗi bản phát hành, đồng thời đưa link đánh giá bảo mật độc lập vào ghi chú phát hành khi có. Địa chỉ Taproot đã ký giao dịch trước bản vá vẫn nằm trong diện phơi nhiễm, nên việc chuyển tài sản là bước tiếp theo mà người dùng cần tự làm."
+        ]
+      }
+    ],
+    "tags": ["Ledger", "Bitcoin", "Taproot", "Bảo mật ví"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt", "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps" }
+  },
+  {
+    "slug": "ledger-taproot-8-app-random-nonce-bias-ja",
+    "image": "/thumbs/ledger-taproot-8-app-random-nonce-bias-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "レジャーの乱数関数に偏り、下位6ビットは常に000001…タップルートの秘密鍵が署名から復元可能に、影響アプリは8本",
+    "excerpt": "レジャーは12月15日、タップルートの鍵漏えい問題に関する技術報告書を公開した。原因はLedger OSの乱数関数cx_bn_rng()の偏りで、ランダムノンス方式のシュノア署名を使う8本のアプリが影響を受けた。",
+    "summary": [
+      "Ledger OSのcx_bn_rng()は下位24バイトを0のまま扱うため、出力の下位6ビットが常に000001になっていた。",
+      "影響はビットコインタップルート（2.5.1以前、Nano Sは2.2.9）に加え、Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solarの計8本。",
+      "リカバリーフレーズ、ハードウェア乱数生成器、ブロックチェーンのプロトコル自体は影響を受けていない。修正は12月11日に配信。"
+    ],
+    "body": [
+      {
+        "p": [
+          "レジャーは12月15日、一部のビットコインタップルート利用者の秘密鍵が、すでにブロックチェーン上で公開されている署名だけから復元できた理由を説明する技術報告書を公開した。原因はLedger OSがアプリに乱数を渡す関数cx_bn_rng()にあり、返り値の下位6ビットが常に000001で固定されていた。同社はXで「同じアドレスから十分な数の署名が集まれば、攻撃者は秘密鍵を復元できる」と説明している。",
+          "偏りは、関数が作業用の数をどの程度まで乱数で埋めるかにあった。256ビットの曲線では40バイトの乱数が必要だが、大きな数を扱う内部処理は32バイト単位で領域を確保するため、40バイトの要求は64バイトに切り上げられる。関数は40バイトを上位側に書き込み、下位24バイトは新規確保時の0のまま残した。続く還元処理は64バイト全体に対して法n-1で行い、最後に1を足す。secp256k1ではn-1が64で割り切れるため、結果は常に64の倍数に1を足した値、つまり下位6ビットが000001となる。",
+          "OS内部のほとんどの用途では乱数は中間計算を隠すためだけに使われ、最終結果では打ち消される。例外はランダムノンス方式のシュノア署名で、SDKがcx_bn_rng()の出力をそのまま署名用ノンスとして使っていた。このため署名は一部予測可能になり、1回の署名ごとに秘密鍵の情報が少しずつ漏れた。"
+        ]
+      },
+      {
+        "p": [
+          "報告書が影響を受けたと確定したのは8本のアプリで、ビットコインタップルートのほか、Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solarが名指しされた。ビットコインでは、Nano Sを除く全製品でアプリ2.5.1以前、Nano Sで2.2.9が該当する。リカバリーフレーズ、デバイスのハードウェア真性乱数生成器（TRNG）、ブロックチェーンのプロトコル自体は影響を受けていないとしている。",
+          "レジャーは12月11日、販売終了したNano Sを含む全デバイス向けにLedger OSとデバイスアプリの修正版を配信した。修正後は作業用の数の64バイトすべてを乱数で埋める。その前の11月12日に配信されたビットコインアプリ2.6.0は、BIP-340の推奨に沿って合成ノンスを導入し、送信前に署名を検証していたため、タップルートへの攻撃経路は問題の報告前にふさがっていた。同社はこの更新が「今回の問題への対応ではなく」、偏りを知る前に行った実装の改善だったと強調した。"
+        ]
+      },
+      {
+        "p": [
+          "報告書は盗まれた金額には触れていない。レジャーはオンチェーン調査と資金追跡の企業と協力し、関連資金を監視して「可能な場合は凍結するための措置」を取ると説明した。開発者のロバート・クラーク氏、ギャラクシー・リサーチ、そして独自に偏りの分析を公開したMt.Gox元CEOのマーク・カルペレス氏への謝意も記している。",
+          "利用者への案内は、Ledger OSとデバイスアプリを更新したうえで、過去に署名した鍵から資金を移すことだ。bc1pで始まるタップルート口座から2.6.0より前のビットコインアプリで送金したことがある人、または残り7本の影響アプリを使う人は移行が必要になる。同社がまず勧めるのは24語のリカバリーフレーズから作った新しいウォレットで、最低限でも別の口座かNative SegWit（bc1q）アドレスへの移動とする。オーディナルズ、インスクリプション、ルーンを保有する人は、対応ウォレットを使ってそれらを先に移すよう求めている。",
+          "今後はLedger OSで乱数を返すすべての関数に定期的な統計検定をかけ、リリースごとに結果を公開する。第三者の独立したセキュリティ評価へのリンクも、入手できればリリースノートに載せる方針だ。修正前に署名したタップルートのアドレスは依然として露出したままで、資金の移動は利用者自身が進める作業として残っている。"
+        ]
+      }
+    ],
+    "tags": ["レジャー", "ビットコイン", "タップルート", "ウォレットセキュリティ"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt", "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps" }
+  },
+  {
+    "slug": "ledger-taproot-luanyuan-hanshu-pianyi-8-ge-yingyong-zh-tw",
+    "image": "/thumbs/ledger-taproot-luanyuan-hanshu-pianyi-8-ge-yingyong-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-15",
+    "kind": "news",
+    "title": "Ledger 公布 Taproot 漏洞技術報告：亂數函式末 6 位固定為 000001…8 款 App 受影響、私鑰可由舊簽章還原",
+    "excerpt": "Ledger 12 月 15 日發布技術報告，說明 Taproot 私鑰外洩的根因是 Ledger OS 亂數函式 cx_bn_rng() 出現偏差。除比特幣 Taproot 外，另有 7 款採隨機 nonce 模式 Schnorr 簽章的 App 受影響。",
+    "summary": [
+      "Ledger OS 的 cx_bn_rng() 讓最低 24 位元組維持為 0，因此每次輸出的最低 6 位元固定是 000001。",
+      "受影響的 8 款 App 為比特幣 Taproot（2.5.1 以前版本，Nano S 為 2.2.9）、Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi 與 Solar。",
+      "恢復助記詞、硬體真隨機數產生器與區塊鏈協定本身都不受影響，修補程式已於 12 月 11 日發布。"
+    ],
+    "body": [
+      {
+        "p": [
+          "Ledger 於 12 月 15 日發布技術報告，說明為何部分比特幣 Taproot 使用者的私鑰，只靠區塊鏈上已公開的簽章就可能被還原。報告指出問題出在 Ledger OS 提供亂數給 App 的函式 cx_bn_rng()：每次回傳值的最低 6 位元都是 000001。該公司在 X 上表示：「只要同一個地址累積足夠的簽章，攻擊者就能還原私鑰。」",
+          "偏差來自函式填滿運算數的方式。以 256 位元曲線計算，函式需要 40 位元組亂數，但大數運算介面以 32 位元組為單位配置記憶體，40 位元組因此被進位成 64 位元組。函式把 40 位元組寫進高位，低位的 24 位元組則維持配置時的 0。接著的縮減步驟對整個 64 位元組以 n-1 取模再加 1；secp256k1 的 n-1 可被 64 整除，結果必定是 64 的倍數加 1，最低 6 位元就固定為 000001。",
+          "在作業系統內部，多數用途只是用亂數遮蔽中間運算，最後會在結果中抵消，因此沒有影響。例外是採隨機 nonce 模式的 Schnorr 簽章：開發套件直接把 cx_bn_rng() 的輸出當成簽章 nonce，讓簽章在某種程度上可被預測，每簽一次就外洩一點私鑰資訊。"
+        ]
+      },
+      {
+        "p": [
+          "報告確認共有 8 款 App 受影響：比特幣 Taproot，加上 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi 與 Solar。比特幣方面，Nano S 以外的所有產品在 App 2.5.1 及更早版本簽出的簽章會經過有問題的函式，Nano S 則是 2.2.9。恢復助記詞、裝置內的硬體真隨機數產生器（TRNG）以及區塊鏈協定本身都不受影響。",
+          "Ledger 表示已於 12 月 11 日推出 Ledger OS 更新，並同步在所有裝置（含已停產的 Nano S）發布新版 App。修正後會把 64 位元組全部填滿亂數。早在 11 月 12 日推出的比特幣 App 2.6.0，就已依 BIP-340 建議改用合成 nonce 並在送出前驗證簽章，因此在漏洞被回報前就擋住 Taproot 的攻擊路徑。該公司強調，2.6.0「並非為了回應這次事件」，而是在得知偏差之前所做的實作強化。"
+        ]
+      },
+      {
+        "p": [
+          "報告沒有說明被盜金額。Ledger 表示正與鏈上調查與資金追蹤公司合作，監控相關資金並「在可行時採取凍結等一切可能措施」。報告也感謝開發者 Robert Clarke、Galaxy Research，以及自行公開偏差分析的 Mt. Gox 前執行長 Mark Karpelès。",
+          "對使用者的建議是：更新 Ledger OS、重新安裝裝置 App，然後把資金移出曾經簽過交易的私鑰。曾用 2.6.0 以前的比特幣 App 從 bc1p 開頭的 Taproot 帳戶轉出比特幣，或使用其餘 7 款受影響 App 的人，都屬於需要搬遷的範圍。Ledger 首選做法是以新的 24 字恢復助記詞建立錢包；最低限度也要轉到另一個帳戶或 Native SegWit（bc1q）地址。持有 Ordinals、Inscriptions 或 Runes 的人，應先用支援 Ordinals 的錢包把這些資產移走，以免永久遺失。",
+          "今後 Ledger 將對 Ledger OS 中所有提供亂數的函式定期做統計檢定，並在每次版本發布時公布結果，也會在發布說明中加入第三方獨立安全評估的連結。修補前已簽過交易的 Taproot 地址仍處於曝險狀態，資金搬遷仍是用戶要自行完成的一步。"
+        ]
+      }
+    ],
+    "tags": ["Ledger", "比特幣", "Taproot", "錢包安全"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Decrypt", "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps" }
+  },
   {
     "slug": "ca-voi-nap-135000-btc-len-san-trong-13-ngay-ky-luc",
     "image": "/thumbs/ca-voi-nap-135000-btc-len-san-trong-13-ngay-ky-luc.jpg",

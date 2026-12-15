@@ -71,6 +71,10 @@ POOLS = {
 # 특정 기사는 주제와 상관없이 이 아트로 고정 (같은 사건을 다룬 3개 언어 기사가 같은 그림을 쓰도록).
 # slug 전체가 정확히 같을 때만 적용합니다 — 비슷한 slug 가 엉뚱한 그림을 받지 않게.
 OVERRIDES = {
+    # C44 (2026-12-16 01:10 KST): Ledger 공식 기술 포스트모템 3개 언어 = 사이버 위협 아트 한 장
+    "bao-cao-ky-thuat-ledger-ham-so-ngau-nhien-lech-6-bit-cuoi-taproot": "ja-tax-2",
+    "ledger-taproot-8-app-random-nonce-bias-ja": "ja-tax-2",
+    "ledger-taproot-luanyuan-hanshu-pianyi-8-ge-yingyong-zh-tw": "ja-tax-2",
     # C41 (2026-12-15 17:52 KST): BTC 44,044 USD·ETF 3일 순유출 3개 언어 = 하락 아트 한 장
     "bitcoin-lui-ve-44044-usd-thap-nhat-9-ngay-etf-rut-rong-3-phien": "vi-sNZgkC8QBGI",
     "bitcoin-44044-dollar-9-day-low-etf-outflows-three-days-ja": "vi-sNZgkC8QBGI",
