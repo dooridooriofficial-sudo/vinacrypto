@@ -134,6 +134,10 @@ PREMIUM = {
     "ceo-ripple-brad-garlinghouse-bi-thuong-vien-my-dieu-tra-khoan-5-trieu-usd",
     "ripple-ceo-garlinghouse-us-jouiin-chousa-500man-dollar-kifu-ja",
     "ripple-zhixingzhang-garlinghouse-mei-senyuan-diaocha-500wan-juanzhu-zh-tw",
+    # C53 (2026-12-16): Franklin Templeton, XRPL·Stellar 지원 스테이블코인 준비금 MMF — 금고 아트 + XLM·XRP 두 엠블럼
+    "franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar",
+    "franklin-templeton-stablecoin-junbi-mmf-sec-todoke-xrp-ledger-stellar-ja",
+    "franklin-templeton-stablecoin-zhunbeijin-huobi-shichang-jijin-sec-xrp-ledger-stellar-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.

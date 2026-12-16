@@ -120,6 +120,127 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C53 (2026-12-16 19:36 KST) — Franklin Templeton, 스테이블코인 준비금 MMF SEC 등록(XRPL·Stellar·Ethereum, Times Tabloid 09:00 UTC) 3개 언어
+  {
+    "slug": "franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar",
+    "image": "/thumbs/franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Franklin Templeton lập quỹ dự trữ stablecoin trên blockchain… XRP Ledger tối thiểu 500 USD, Stellar là mạng chính",
+    "excerpt": "Công ty quản lý 1,6 nghìn tỷ USD nộp hồ sơ lên SEC ngày 14/12 cho quỹ Franklin OnChain Stablecoin Reserves Money Market Fund. Quỹ đầu tư vào trái phiếu kho bạc ngắn hạn và repo qua đêm, không nắm giữ XRP.",
+    "summary": [
+      "Franklin Templeton, công ty quản lý khoảng 1,6 nghìn tỷ USD tài sản, đã nộp hồ sơ đăng ký với SEC ngày 14/12 cho quỹ Franklin OnChain Stablecoin Reserves Money Market Fund.",
+      "Quỹ đầu tư vào trái phiếu kho bạc Mỹ ngắn hạn, hợp đồng mua lại qua đêm có tài sản bảo đảm là trái phiếu kho bạc và tiền mặt, hướng tới giá trị 1 USD ổn định và được thiết kế để nắm giữ tài sản làm dự trữ cho stablecoin thanh toán.",
+      "Stellar là mạng chính; XRP Ledger và Ethereum mở cho một số tài khoản theo yêu cầu. Mức đầu tư tối thiểu ban đầu là 20 USD trên Stellar, 500 USD trên XRP Ledger và 5 triệu USD trên Ethereum."
+    ],
+    "body": [
+      {
+        "p": [
+          "Franklin Templeton, công ty quản lý khoảng 1,6 nghìn tỷ USD tài sản, vừa nộp lên Ủy ban Chứng khoán và Giao dịch Mỹ (SEC) hồ sơ đăng ký một quỹ thị trường tiền tệ trên blockchain mang tên Franklin OnChain Stablecoin Reserves Money Market Fund. Hồ sơ được nộp ngày 14/12, với Stellar, Ethereum và XRP Ledger là các mạng được hỗ trợ.",
+          "Theo bản cáo bạch, quỹ được thiết kế để nắm giữ tài sản làm dự trữ bảo chứng cho các stablecoin thanh toán. Danh mục gồm trái phiếu kho bạc Mỹ ngắn hạn, hợp đồng mua lại (repo) qua đêm có tài sản bảo đảm là trái phiếu kho bạc và tiền mặt. Mục tiêu là giữ giá trị cổ phần ổn định ở mức 1 USD đồng thời tạo thu nhập.",
+          "Ngày 15/12, tài khoản X @BankXRP đăng hình ảnh hồ sơ mới nhất và nêu các chi tiết đáng chú ý: XRP Ledger là mạng được nêu tên với mức đầu tư tối thiểu 500 USD, Stellar là mạng chính với mức tối thiểu 20 USD, còn Ethereum cần 5 triệu USD. Bài đăng cũng cho biết quỹ không nắm giữ XRP và giới hạn ở khách hàng tổ chức. Bản cáo bạch viết Ethereum và XRP Ledger sẽ được mở cho một số tài khoản khi có yêu cầu và tùy điều kiện, trong khi Stellar đóng vai trò mạng blockchain chính.",
+          "Các mức tối thiểu này có thể thay đổi, vì cáo bạch cho phép Franklin Templeton điều chỉnh mức đầu tư tối thiểu. Với XRP, quỹ không dùng XRP làm tài sản đầu tư, nhưng nhà đầu tư dùng ví tự quản được chấp thuận phải giữ đủ XRP để trả phí giao dịch trên mạng. Việc thêm XRP Ledger vào danh sách mạng của một quỹ lớn có thể tạo thêm hoạt động trên XRPL khi các tổ chức tìm hiểu sản phẩm quỹ thị trường tiền tệ đã token hóa.",
+          "Hồ sơ hiện vẫn là tài liệu đăng ký trước khi có hiệu lực; dự kiến có hiệu lực 75 ngày sau ngày nộp, tùy quy trình xét duyệt của SEC. Với XRP Ledger và Stellar, điều cần theo dõi là quỹ có được chấp thuận hay không, quy mô huy động bao nhiêu và bao nhiêu tổ chức chọn từng mạng để nắm giữ phần dự trữ stablecoin."
+        ]
+      }
+    ],
+    "tags": [
+      "Franklin Templeton",
+      "XRP Ledger",
+      "Stellar",
+      "Stablecoin"
+    ],
+    "coins": [
+      "XRP",
+      "XLM"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (16/12/2026)",
+      "url": "https://timestabloid.com/franklin-templeton-has-fresh-news-for-xrp-army/"
+    }
+  },
+  {
+    "slug": "franklin-templeton-stablecoin-junbi-mmf-sec-todoke-xrp-ledger-stellar-ja",
+    "image": "/thumbs/franklin-templeton-stablecoin-junbi-mmf-sec-todoke-xrp-ledger-stellar-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "フランクリン・テンプルトン、ステーブルコイン準備金向けMMFをSECに登録申請…XRP Ledgerとステラが対応ネットワークに",
+    "excerpt": "運用資産1.6兆ドル規模のフランクリン・テンプルトンが12月14日、ステーブルコインの準備金を想定したオンチェーン型マネーマーケットファンドの登録文書をSECに提出した。ステラが主軸で、XRP Ledgerとイーサリアムは条件を満たす一部口座向け。最低投資額はステラ20ドル、XRP Ledger 500ドル、イーサリアム500万ドル。",
+    "summary": [
+      "運用資産約1.6兆ドルのフランクリン・テンプルトンが12月14日、SECに「Franklin OnChain Stablecoin Reserves Money Market Fund」の登録文書を提出した。",
+      "同ファンドは短期米国債、米国債担保のオーバーナイト・レポ、現金に投資し、1ドルの安定した価格と収益の両立を目指す。決済用ステーブルコインの準備金となる資産の保有を想定する。",
+      "ステラが主なブロックチェーンで、XRP Ledgerとイーサリアムは要請に応じて一部の口座に提供される。最低投資額はステラ20ドル、XRP Ledger 500ドル、イーサリアム500万ドルで、変更される可能性がある。"
+    ],
+    "body": [
+      {
+        "p": [
+          "運用資産約1.6兆ドルを預かるフランクリン・テンプルトンが、ステーブルコインの準備金を想定したオンチェーン型マネーマーケットファンドの登録文書を米証券取引委員会（SEC）に提出した。ファンド名は「Franklin OnChain Stablecoin Reserves Money Market Fund」で、提出日は12月14日。対応ネットワークにはステラ、イーサリアム、XRP Ledgerが挙がっている。",
+          "目論見書によると、ファンドは決済用ステーブルコインの裏付けとなる準備金を保有するための設計で、短期の米国債、米国債を担保とするオーバーナイト・レポ取引、現金に投資する。1口あたり1ドルの価格を安定して維持しつつ、収益を生むことを目指す。",
+          "暗号資産の投稿者BankXRP（@BankXRP）は12月15日、Xに登録文書の画像を投稿し、XRP Ledgerが名指しされたネットワークの一つだと指摘した。同氏によると、最低投資額はステラが20ドル、XRP Ledgerが500ドル、イーサリアムが500万ドル。ファンドはXRPを保有せず、機関投資家向けに限られるという。目論見書はステラを主要なブロックチェーンと位置づけ、イーサリアムとXRP Ledgerは要請に応じて条件を満たす一部の口座で利用できるとしている。",
+          "最低投資額は今後変わる可能性がある。目論見書には、フランクリン・テンプルトンが最低投資額を調整できるとある。XRPについて、ファンドは投資対象としてXRPを保有しないが、承認された自己管理ウォレットを使う投資家は、ネットワークの取引手数料を払う分のXRPを用意しておく必要がある。機関がトークン化されたマネーマーケット商品を検討するなかで、XRP Ledger上の取引が増える可能性がある。",
+          "登録文書は発効前の段階で、提出から75日後に発効する案となっており、SECの審査を経る。XRP Ledgerとステラにとっては、ファンドが実際に発効するか、資金規模がどれだけになるか、どちらのネットワークが準備金の保有先に選ばれるかが焦点になる。"
+        ]
+      }
+    ],
+    "tags": [
+      "フランクリン・テンプルトン",
+      "XRP Ledger",
+      "ステラ",
+      "ステーブルコイン"
+    ],
+    "coins": [
+      "XRP",
+      "XLM"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (2026-12-16)",
+      "url": "https://timestabloid.com/franklin-templeton-has-fresh-news-for-xrp-army/"
+    }
+  },
+  {
+    "slug": "franklin-templeton-stablecoin-zhunbeijin-huobi-shichang-jijin-sec-xrp-ledger-stellar-zh-tw",
+    "image": "/thumbs/franklin-templeton-stablecoin-zhunbeijin-huobi-shichang-jijin-sec-xrp-ledger-stellar-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "富蘭克林坦伯頓向 SEC 申請穩定幣準備金貨幣市場基金…XRP Ledger、Stellar 入列，最低投資 500 美元",
+    "excerpt": "管理資產約 1.6 兆美元的富蘭克林坦伯頓 12 月 14 日向 SEC 提交 Franklin OnChain Stablecoin Reserves Money Market Fund 註冊文件，以 Stellar 為主要網路，XRP Ledger 與以太坊提供給符合條件的特定帳戶。最低投資額為 Stellar 20 美元、XRP Ledger 500 美元、以太坊 500 萬美元。",
+    "summary": [
+      "管理資產約 1.6 兆美元的富蘭克林坦伯頓 12 月 14 日向 SEC 提交「Franklin OnChain Stablecoin Reserves Money Market Fund」註冊文件。",
+      "基金投資短期美國公債、以公債為擔保的隔夜附買回協議與現金，目標是維持 1 美元的穩定淨值並創造收益，設計用來持有支付型穩定幣的準備資產。",
+      "Stellar 為主要區塊鏈，XRP Ledger 與以太坊供符合條件並提出申請的帳戶使用；最低投資額分別為 20 美元、500 美元與 500 萬美元，日後可能調整。"
+    ],
+    "body": [
+      {
+        "p": [
+          "管理資產約 1.6 兆美元的富蘭克林坦伯頓（Franklin Templeton）已向美國證券交易委員會（SEC）提交一檔鏈上貨幣市場基金的註冊文件，名稱為「Franklin OnChain Stablecoin Reserves Money Market Fund」。文件於 12 月 14 日提交，支援的網路包括 Stellar、以太坊與 XRP Ledger。",
+          "公開說明書指出，該基金設計用來持有支付型穩定幣的準備資產，投資標的為短期美國公債、以美國公債擔保的隔夜附買回協議（repo）及現金，目標是在維持每單位 1 美元穩定價格的同時創造收益。",
+          "加密貨幣帳號 BankXRP（@BankXRP）12 月 15 日在 X 貼出註冊文件圖片，點出 XRP Ledger 是文件列名的網路之一。貼文指出，最低投資額為 Stellar 20 美元、XRP Ledger 500 美元、以太坊 500 萬美元，基金不持有 XRP，且僅限機構參與。說明書則寫明 Stellar 是主要區塊鏈，以太坊與 XRP Ledger 依申請提供給符合條件的部分帳戶。",
+          "最低投資門檻並非固定，說明書保留富蘭克林坦伯頓調整最低投資額的空間。至於 XRP，基金並不把 XRP 當作投資標的持有，但使用經核准自託管錢包的投資人，仍需保留足夠的 XRP 支付網路交易手續費。隨著機構探索代幣化的貨幣市場商品，XRP Ledger 上的活動可能隨之增加。",
+          "該文件仍屬尚未生效的註冊文件，擬於提交後 75 日生效，仍須經 SEC 審查程序。對 XRP Ledger 與 Stellar 而言，後續要看的是基金是否獲准生效、資金規模有多大，以及機構選擇在哪條網路上持有穩定幣準備金。"
+        ]
+      }
+    ],
+    "tags": [
+      "富蘭克林坦伯頓",
+      "XRP Ledger",
+      "Stellar",
+      "穩定幣"
+    ],
+    "coins": [
+      "XRP",
+      "XLM"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (2026-12-16)",
+      "url": "https://timestabloid.com/franklin-templeton-has-fresh-news-for-xrp-army/"
+    }
+  },
   {
     "slug": "ki-young-ju-day-bitcoin-chu-ky-nay-quanh-40000-usd-xau-nhat-30000",
     "image": "/thumbs/ki-young-ju-day-bitcoin-chu-ky-nay-quanh-40000-usd-xau-nhat-30000.jpg",

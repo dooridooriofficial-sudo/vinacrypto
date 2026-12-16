@@ -68,6 +68,9 @@ LAYOUTS = {
     "btc_dormant": {"art": "1-quantum", "emblem": (0.230, 0.447, 455), "grade": 0.45},
     # XRP · 미 상원 조사·백악관 연회장 기부 소명: 금빛 인장과 문서 아트(좌) + XRP 엠블럼(우)
     "xrp_senate": {"art": "ja-mm-2", "emblem": (0.745, 0.455, 470), "grade": 0.60},
+    # C53 (2026-12-16) — Franklin Templeton 스테이블코인 준비금 MMF(XRPL·Stellar): 금고 아트 + 흰 XLM(주력, 우)·XRP(보조, 좌) 두 엠블럼
+    "xrp_xlm_ft_reserve": {"art": "ja-mm-1", "grade": 0.55,
+        "emblems": [("xlm", (0.755, 0.455, 430)), ("xrp", (0.30, 0.60, 250))]},
 }
 
 # 기사 slug 별 구도 고정
@@ -112,6 +115,13 @@ SLUGS = {
         {"coin": "xrp", "layout": "xrp_senate"},
     "ripple-zhixingzhang-garlinghouse-mei-senyuan-diaocha-500wan-juanzhu-zh-tw":
         {"coin": "xrp", "layout": "xrp_senate"},
+    # C53 (2026-12-16) — Franklin Templeton, XRPL·Stellar 지원 스테이블코인 준비금 MMF: 금고 아트 + XLM·XRP 두 엠블럼
+    "franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar":
+        {"coin": "xlm", "layout": "xrp_xlm_ft_reserve"},
+    "franklin-templeton-stablecoin-junbi-mmf-sec-todoke-xrp-ledger-stellar-ja":
+        {"coin": "xlm", "layout": "xrp_xlm_ft_reserve"},
+    "franklin-templeton-stablecoin-zhunbeijin-huobi-shichang-jijin-sec-xrp-ledger-stellar-zh-tw":
+        {"coin": "xlm", "layout": "xrp_xlm_ft_reserve"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]
@@ -180,18 +190,18 @@ def emblem_layer(logo: Image.Image, diameter: int) -> Image.Image:
     return logo.resize((diameter, diameter), Image.LANCZOS)
 
 
-def compose(art: str, logo: Image.Image, center, diameter: int, tint, out_path: str,
-            grade: float = 0.6) -> None:
-    base = grade_background(os.path.join(ART_DIR, art + ".jpg"), tint, grade)
+def place_emblem(base: Image.Image, coin: str, center, diameter: int) -> Image.Image:
+    """베이스 위에 코인 엠블럼 하나(백라이트·접지 그림자·림라이트·본체)를 올린다."""
+    tint = COINS[coin]["tint"]
     cx, cy = int(W * center[0]), int(H * center[1])
 
     # 브랜드 색 백라이트 (로고 뒤 스포트라이트)
-    base = add_glow(base, (cx, cy), diameter * 1.35, tint, 0.55)
+    base = add_glow(base.convert("RGB"), (cx, cy), diameter * 1.35, tint, 0.55)
     # 바닥 반사광
     base = add_glow(base, (cx, int(cy + diameter * 0.72)), diameter * 0.95,
                     tuple(int(c * 0.75) for c in tint), 0.30)
 
-    em = emblem_layer(logo, diameter)
+    em = emblem_layer(load_logo(coin), diameter)
     box = (cx - diameter // 2, cy - diameter // 2)
     base_rgba = base.convert("RGBA")
 
@@ -219,8 +229,16 @@ def compose(art: str, logo: Image.Image, center, diameter: int, tint, out_path: 
 
     # 3) 로고 본체 (벡터 렌더 원본 — 확대해도 선명)
     base_rgba.alpha_composite(em, box)
+    return base_rgba
 
-    out = base_rgba.convert("RGB")
+
+def compose(art: str, emblems, out_path: str, grade: float = 0.6) -> None:
+    """emblems: [(coin, (중심x, 중심y), 지름), ...] — 여러 코인을 한 장에 얹을 수 있다."""
+    base = grade_background(os.path.join(ART_DIR, art + ".jpg"), COINS[emblems[0][0]]["tint"], grade)
+    for coin, center, diameter in emblems:
+        base = place_emblem(base, coin, center, diameter)
+
+    out = base.convert("RGB")
 
     # 5) 필름 그레인 + 아주 얇은 상단 하이라이트
     arr = np.asarray(out).astype(np.float32)
@@ -249,10 +267,14 @@ def main() -> int:
     layout = LAYOUTS[cfg.get("layout", f"default_{coin}" if f"default_{coin}" in LAYOUTS else "default_btc")] \
         if (cfg.get("layout") or f"default_{coin}" in LAYOUTS) else {"art": "l8-1", "emblem": (0.745, 0.455, 470), "grade": 0.6}
     art = args.art or layout["art"]
-    emblem = tuple(float(v) for v in args.emblem.split(",")) if args.emblem else layout["emblem"]
+    if layout.get("emblems") and not args.emblem:
+        emblems = [(c, (e[0], e[1]), int(e[2])) for c, e in layout["emblems"]]
+    else:
+        emblem = tuple(float(v) for v in args.emblem.split(",")) if args.emblem else layout["emblem"]
+        emblems = [(coin, (emblem[0], emblem[1]), int(emblem[2]))]
     out = args.out or os.path.join(THUMB_DIR, args.slug + ".jpg")
 
-    compose(art, load_logo(coin), (emblem[0], emblem[1]), int(emblem[2]), COINS[coin]["tint"], out, layout["grade"])
+    compose(art, emblems, out, layout["grade"])
     return 0
 
 
