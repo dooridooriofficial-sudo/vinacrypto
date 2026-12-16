@@ -120,6 +120,30 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "ki-young-ju-day-bitcoin-chu-ky-nay-quanh-40000-usd-xau-nhat-30000",
+    "image": "/thumbs/ki-young-ju-day-bitcoin-chu-ky-nay-quanh-40000-usd-xau-nhat-30000.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Ki Young Ju: đáy Bitcoin chu kỳ này quanh 40.000 USD, kịch bản xấu nhất 30.000 USD… 'thấp hơn nữa có thể là đường về 0'",
+    "excerpt": "CEO CryptoQuant áp mức chiết khấu so với giá thực hiện từng thấy ở các thị trường gấu trước để ước tính đáy. Mô hình dựa trên vốn hóa thực hiện của CryptoQuant cũng cho đường giá dưới quanh 40.000 USD.",
+    "summary": ["Ki Young Ju (CryptoQuant) cho rằng đáy của đợt giảm này có thể quanh 40.000 USD.", "Nếu lặp lại mức chiết khấu so với giá thực hiện lớn nhất kể từ 2012, giá có thể xuống 30.000 USD, ông gọi đây là kịch bản xấu nhất.", "Ông nói dưới mức đó Bitcoin có thể đi vào đường về 0, nhưng không cho rằng điều đó sẽ xảy ra."],
+    "body": [
+      {
+        "p": [
+          "Ki Young Ju, CEO của CryptoQuant, vừa đưa ra con số cụ thể cho câu hỏi cả thị trường đang hỏi: đáy ở đâu. Trên X ngày 16/12, ông cho biết mình đang nhìn thị trường \"thận trọng hơn\", và ước tính đáy của chu kỳ giảm lần này nằm quanh 40.000 USD.",
+          "Cách tính của ông dựa vào giá thực hiện (realized price), tức giá vốn bình quân của toàn bộ BTC, tính theo giá tại thời điểm mỗi đồng coin di chuyển on-chain lần cuối. Ở các thị trường gấu trước, giá Bitcoin từng rơi xuống dưới giá thực hiện một khoảng nhất định. Áp mức chênh lệch đó vào chu kỳ này, vùng 40.000 USD có thể là đáy. Còn nếu lặp lại mức chiết khấu sâu nhất kể từ năm 2012, giá có thể lùi về 30.000 USD.",
+          "Mô hình dự báo giá dựa trên vốn hóa thực hiện (realized cap) của CryptoQuant cũng cho tín hiệu tương tự. Trên biểu đồ, giá BTC thực tế đã đi xuống trong năm nay và thu hẹp khoảng cách với đường giá dưới do mô hình tính ra, đường này đang ở khoảng 40.000 USD, gần với ước tính đáy của Ki Young Ju.",
+          "Ông gọi 30.000 USD là \"kịch bản xấu nhất\" và nói nếu giá còn thấp hơn, Bitcoin có thể bước vào con đường về 0 USD. Dù vậy, ông cho rằng tình huống đó khó thành hiện thực, và nhấn mạnh Bitcoin đã tới gần đáy."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Ki Young Ju", "CryptoQuant", "Giá thực hiện"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1179738" }
+  },
   // C51 (2026-12-16 15:36 KST) — 리플 CEO 미 상원 조사(백악관 연회장 기부 소명, Times Tabloid 06:00 UTC) 3개 언어
   {
     "slug": "ceo-ripple-brad-garlinghouse-bi-thuong-vien-my-dieu-tra-khoan-5-trieu-usd",
