@@ -120,6 +120,54 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "bnb-standard-giu-515544-bnb-them-tai-san-dam-bao-khi-gia-giam",
+    "image": "/thumbs/bnb-standard-giu-515544-bnb-them-tai-san-dam-bao-khi-gia-giam.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "BNB Standard giữ hơn 515.000 BNB, phải nộp thêm 32.300 BNB thế chấp khi giá giảm",
+    "excerpt": "Lượng BNB của công ty niêm yết trên Nasdaq không đổi so với quý trước, nhưng giá đi xuống buộc họ bổ sung tài sản đảm bảo cho khoản vay 20 triệu USD.",
+    "summary": ["Cuối tháng 10, BNB Standard nắm 515.544 BNB, không đổi so với quý trước.", "Công ty đã thế chấp 44.198 BNB, rồi nộp thêm 32.300 BNB khi giá trị tài sản đảm bảo xuống dưới mức cam kết.", "Tính đến 14/12, tài sản thế chấp là 76.498 BNB cho dư nợ 20 triệu USD; HĐQT đã duyệt staking tối đa 375.000 BNB."],
+    "body": [
+      {
+        "p": [
+          "BNB Standard, công ty niêm yết trên Nasdaq, vừa công bố báo cáo kết quả kinh doanh ngày 15/12. Theo đó, tính đến cuối tháng 10, công ty nắm giữ 515.544 BNB, đúng bằng con số của quý trước.",
+          "Điểm đáng để mắt là khoản vay. Trong quý, BNB Standard đã đem 44.198 BNB làm tài sản thế chấp cho khoản vay. Sau đó giá BNB liên tục đi xuống, khiến giá trị tài sản đảm bảo thấp hơn mức đã cam kết, và công ty phải nộp thêm 32.300 BNB. Tính đến ngày 14/12, tổng tài sản thế chấp là 76.498 BNB, trong khi dư nợ vay là 20 triệu USD.",
+          "Song song, công ty đang chuẩn bị cho BNB \"làm việc\". Tháng trước, hội đồng quản trị BNB Standard đã phê duyệt staking tối đa 375.000 BNB. Trước khi bắt đầu, công ty được cho là đang làm việc với đối tác bên ngoài để vận hành node xác thực riêng."
+        ]
+      }
+    ],
+    "tags": ["BNB", "BNB Standard", "Nasdaq", "Staking"],
+    "coins": ["BNB"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126711" }
+  },
+  {
+    "slug": "bitcoin-giam-22-6-mot-tuan-nhung-nha-dau-tu-ca-nhan-mua-nhieu-nhat-3-thang",
+    "image": "/thumbs/bitcoin-giam-22-6-mot-tuan-nhung-nha-dau-tu-ca-nhan-mua-nhieu-nhat-3-thang.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Bitcoin rơi 22,6% trong một tuần, nhà đầu tư cá nhân trên Paybis lại mua nhiều nhất 3 tháng",
+    "excerpt": "Dữ liệu từ sàn Paybis cho thấy số lệnh mua tăng 13,5% so với bình thường và khách mua lần đầu tăng gần 20%, trong khi quỹ ETF Bitcoin ở Mỹ bị rút 1,8 tỷ USD cùng tuần.",
+    "summary": ["Tuần 30/11–6/12, số lệnh mua trên Paybis cao hơn 13,5% so với trung bình 11 tuần trước, mức cao nhất từ tháng 9.", "BTC giảm 22,6% (từ 60.013 xuống 46.429 USD) nhưng số lệnh mua BTC tăng 16,9% so với tuần trước; khách mua lần đầu tăng 19,7%.", "Cùng tuần, các ETF Bitcoin spot tại Mỹ mất 1,8 tỷ USD vốn ròng, mức rút theo tuần lớn thứ hai từ trước tới nay."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin lao dốc, nhưng khách hàng cá nhân trên sàn Paybis lại mua nhiều hơn. Theo dữ liệu giao dịch nội bộ mà sàn Paybis công bố ngày 16/12, trong tuần từ 30/11 đến 6/12, số lệnh mua tài sản số trên sàn cao hơn 13,5% so với mức trung bình của cùng thứ trong tuần ở 11 tuần trước đó. Đây là tuần mua sôi động nhất trong toàn bộ dữ liệu từ tháng 9 đến tháng 12, vượt kỷ lục cũ (tuần 26/10–1/11) 6,1%.",
+          "Paybis chọn so với mức trung bình 11 tuần (7/9–22/11) thay vì tuần liền trước, vì tuần đó rơi vào kỳ nghỉ Lễ Tạ ơn nên giao dịch thấp. Nếu so với tuần trước, số lệnh mua tăng 14,57%.",
+          "Giá và sức mua đi ngược chiều rõ rệt. Trong tuần đó, Bitcoin giảm 22,6%, từ 60.013 USD xuống 46.429 USD, nhưng số lệnh mua BTC trên Paybis lại tăng 16,9% so với tuần trước. Ethereum giảm 13,5% nhưng lệnh mua tăng 19,9%; Solana giảm 14,3%, lệnh mua tăng 11,1%; BNB giảm 17,4%, lệnh mua tăng 16,8%. Riêng XRP giảm 18,1% nhưng lệnh mua chỉ nhích 0,6%.",
+          "Ngay cả những ngày giá rơi mạnh nhất (3–5/12), sức mua vẫn trên mức bình thường. Từ 30/11 đến 10/12, số lệnh mua vượt mức trung bình theo thứ suốt 11 ngày liên tiếp, kể cả ngày 4/12 khi đà giảm rõ nhất. Khách hàng mua lần đầu tăng 19,7% so với tuần trước, và 13 trên 15 thị trường chính được phân tích có sức mua cao hơn bình thường; Đan Mạch (+85,3%) và Phần Lan (+81,5%) dẫn đầu, Mỹ cao hơn mức thường 7,4%.",
+          "Dòng tiền tổ chức thì đi hướng khác: cùng tuần, nhà đầu tư đã rút ròng 1,8 tỷ USD khỏi các ETF Bitcoin spot tại Mỹ, mức rút theo tuần lớn thứ hai từ trước tới nay. \"Mua đều đặn và bắt đáy là hai hành vi khác nhau. Dữ liệu cho thấy đây là mua đều đặn\", Paul Afshar, giám đốc marketing của Paybis, nói, đồng thời thừa nhận sàn không xác định được số tiền thực tế người dùng bỏ ra hay mục đích mua."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Nhà đầu tư cá nhân", "Paybis", "ETF"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1179783" }
+  },
   // C53 (2026-12-16 19:36 KST) — Franklin Templeton, 스테이블코인 준비금 MMF SEC 등록(XRPL·Stellar·Ethereum, Times Tabloid 09:00 UTC) 3개 언어
   {
     "slug": "franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar",
