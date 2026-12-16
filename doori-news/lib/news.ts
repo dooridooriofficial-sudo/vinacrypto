@@ -120,6 +120,145 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C55 (2026-12-16 23:38 KST) — Tsinghua Kaiyi Zhang · OpenAI Codex ECDLP 논문(Lean 4 검증·The Block/Cointelegraph 16/12) 3개 언어
+{
+    "slug": "codex-openai-tham-gia-viet-nghien-cuu-tien-bo-ly-thuyet-pha-mat-ma-duong-cong-elliptic-bitcoin",
+    "image": "/thumbs/codex-openai-tham-gia-viet-nghien-cuu-tien-bo-ly-thuyet-pha-mat-ma-duong-cong-elliptic-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Codex của OpenAI tham gia viết nghiên cứu tuyên bố tiến bộ lý thuyết phá mật mã đường cong elliptic của Bitcoin…chưa thực tế với khóa 256-bit",
+    "excerpt": "Bài báo ngày 16/12 của nhà nghiên cứu Đại học Thanh Hoa Kaiyi Zhang đề xuất thuật toán cổ điển giải bài toán logarit rời rạc đường cong elliptic (ECDLP), không cần máy lượng tử. Các nhà mật mã học nói chi phí lý thuyết còn cao hơn hàng triệu lần tấn công hiện có.",
+    "summary": [
+      "Nhà nghiên cứu Kaiyi Zhang của Đại học Thanh Hoa công bố bài báo ngày 16/12 đề xuất thuật toán cổ điển giải bài toán logarit rời rạc đường cong elliptic (ECDLP) mà không cần máy tính lượng tử.",
+      "Zhang nói Codex của OpenAI đóng góp đáng kể vào thuật toán và bài viết; đến bản này chưa có phần nào vừa được kiểm tra vừa được con người hiểu.",
+      "Matt Corallo gọi đây là \"vết nứt lý thuyết rất đáng kể\", còn Tim Ruffing và Alfred Menezes ước tính phương pháp mới còn kém tấn công hiện có hàng triệu lần và chỉ nhỉnh hơn Pollard rho trên đường cong lớn hơn 20.000 bit."
+    ],
+    "body": [
+      {
+        "p": [
+          "Ngày 16/12, bài nghiên cứu ghi tên nhà nghiên cứu Kaiyi Zhang của Đại học Thanh Hoa (Trung Quốc) tuyên bố đạt tiến bộ lý thuyết trong việc giải bài toán logarit rời rạc đường cong elliptic (ECDLP), một trong những bài toán làm nên độ an toàn cho chữ ký giao dịch Bitcoin. Cách làm này là thuật toán cổ điển, không cần tới máy tính lượng tử.",
+          "Đi từ lý thuyết sang thực tế, thuật toán đó có nghĩa là suy khóa riêng từ khóa công khai của người dùng, đủ để kẻ tấn công chiếm tiền. Nhưng nhà mật mã học kiêm đối tác nghiên cứu của 1kx Wei Dai viết trên X: \"Đây chưa phải một cuộc phá thực tế!\". Ông đặt kết quả cạnh một bài báo công bố ngày 28/10: cả hai đề xuất thuật toán dưới mũ (subexponential), tức công sức tìm khóa riêng tăng chậm hơn khi khóa lớn ra so với tấn công thông thường; bài tháng 10 có điều kiện, còn cách của Zhang cải thiện thêm thời gian chạy lý thuyết.",
+          "Zhang cho biết Codex, công cụ lập trình của OpenAI, đóng góp đáng kể vào phần thiết kế thuật toán, lập luận toán học, thí nghiệm và viết bài. Hơn hai tiếng trước đó, ông công bố một bài liên quan chứa chứng minh rằng một thuật toán khác cũng giải được bài toán này trong thời gian dưới mũ. Ông dùng Lean 4, công cụ kiểm tra lỗi logic của chứng minh toán học, để xác minh kết quả; nhưng ước lượng chính xác hơn về thời gian chạy của thuật toán mới chưa được kiểm tra đầy đủ bằng Lean. \"Ở bản này, chưa có phần nào vừa được kiểm tra vừa được con người hiểu\", Zhang viết."
+        ]
+      },
+      {
+        "p": [
+          "Nhà phát triển Bitcoin Core Matt Corallo gọi nghiên cứu là \"một vết nứt lý thuyết rất đáng kể trong lớp giáp của mật mã đường cong elliptic\", nhưng nói phương pháp này cần nhiều công sức hơn tấn công tốt nhất hiện biết nhắm vào đường cong 256-bit và không phải mối lo trực tiếp với Bitcoin. Ông nói thêm: \"Kiểu giảm độ phức tạp thuật toán này thường là bước đầu tiên của những cuộc tấn công tệ hơn nhiều\", đồng thời cho rằng không có lý do gì để nối bài báo với các điểm yếu mà OpenAI và Anthropic công bố đầu tháng 12.",
+          "Nhà mật mã học Tim Ruffing nói ngày 16/12 rằng một số ước tính ban đầu về thời gian chạy chỉ tính một phần phép tính cần thiết, và lưu ý đánh giá sơ bộ của ông dựa một phần vào một mô hình AI. Ông ước tính sau đó rằng cách mới chỉ vượt thuật toán Pollard rho hiện có trên những đường cong lớn hơn 20.000 bit, và nhiều khả năng phải trên 100.000 bit. CEO Helius Mert Mumtaz gọi đây là thuật toán \"thiên hà\" và \"hoàn toàn không thực tế\" vì sẽ cần \"nhiều nguyên tử hơn cả vũ trụ\".",
+          "Nhà mật mã học Alfred Menezes ước tính trên LinkedIn rằng chi phí tính toán lý thuyết của phương pháp mới cao hơn hàng triệu lần tấn công tổng quát hiện có nhắm vào Bitcoin, trước khi tính thêm các yếu tố tính toán khác. Công ty vận hành sàn Upbit là Dunamu ước tính ngày 16/12 rằng cần khoảng 279 nghìn tỷ năm để tìm lại một khóa riêng Bitcoin bằng 1 triệu GPU cao cấp của Nvidia chạy đồng thời hết công suất.",
+          "Điểm thú vị nằm ở những khóa lớn hơn: tăng kích thước đường cong từ lâu là cách làm cho tấn công đắt lên theo cấp số nhân, nên nếu toán học của Zhang đứng vững, mức an toàn tăng thêm có thể nhỏ hơn mức tưởng. Menezes nói vẫn có chỗ để cải thiện thuật toán, có thể làm nó mạnh hơn với đường cong 256-bit mà Bitcoin đang dùng.",
+          "Trong lúc đó, sau khi Ruffing kêu gọi thay đường cong 256-bit secp256k1 ngày 12/12, các nhà phát triển đã xem xét phương án 521-bit P-521; tuần trước một nhóm 10 nhà phát triển công bố đề xuất đưa P-521 đi cùng SHRINCS, lược đồ chữ ký hậu lượng tử dựa trên hàm băm, và SHRINCS được gán số BIP-363 ngày 14/12. Đồng sáng lập Lightning Labs Olaoluwa Osuntokun ngày 15/12 giới thiệu thư viện phần mềm thử nghiệm đưa nhiều chuẩn ví và chữ ký Bitcoin sang phương án 521-bit, còn nhóm 9 nhà phát triển gồm Corallo và Ruffing đặt mục tiêu có bộ đề xuất trước cuối tháng 1/2027. Việc cần theo dõi là bản kiểm tra Lean đầy đủ cho ước lượng thời gian chạy, và liệu các nhà mật mã học có rút ngắn thêm được thuật toán hay không."
+        ]
+      }
+    ],
+    "tags": [
+      "Bitcoin",
+      "ECDLP",
+      "Lean 4",
+      "mật mã đường cong elliptic"
+    ],
+    "coins": [
+      "BTC"
+    ],
+    "author": "market",
+    "source": {
+      "name": "The Block · Cointelegraph (16/12/2026)",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+    }
+  },
+{
+    "slug": "openai-codex-bunsho-sanka-bitcoin-daenkyokusen-angou-riron-shinten-256bit-ken-mada-genjitsuteki-de-nai-ja",
+    "image": "/thumbs/openai-codex-bunsho-sanka-bitcoin-daenkyokusen-angou-riron-shinten-256bit-ken-mada-genjitsuteki-de-nai-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "OpenAIのCodexが執筆に参加した論文、ビットコインの楕円曲線暗号に理論的進展を主張…256ビット鍵にはまだ非現実的",
+    "excerpt": "清華大学のKaiyi Zhang氏が12月16日付で公表した論文は、量子コンピューターなしで楕円曲線離散対数問題（ECDLP）を解く古典的アルゴリズムを提案した。暗号研究者らは、理論上の計算コストが既存の攻撃より数百万倍高く、ビットコインへの直接の脅威ではないとしている。",
+    "summary": [
+      "清華大学の研究員Kaiyi Zhang氏が12月16日付の論文で、量子コンピューターを使わずに楕円曲線離散対数問題（ECDLP）を解く古典的アルゴリズムを提案した。",
+      "Zhang氏は、OpenAIのコーディングツールCodexがアルゴリズムの設計や論文執筆に大きく貢献したと説明。この版では、検証と人間による理解の両方を満たした部分はないという。",
+      "Bitcoin Core開発者のMatt Corallo氏は「楕円曲線暗号の鎧に生じた非常に大きな理論的亀裂」と評価したが、暗号研究者のTim Ruffing氏やAlfred Menezes氏の試算では既存の攻撃より数百万倍非効率で、2万ビット超の曲線でなければPollard rho法も上回らない。"
+    ],
+    "body": [
+      {
+        "p": [
+          "12月16日付の論文で、中国・清華大学の研究員Kaiyi Zhang氏は、ビットコインの取引署名の安全性を支える数学的問題の一つである楕円曲線離散対数問題（ECDLP）を解く新しい方法を主張した。古典的アルゴリズムで、量子コンピューターは必要としない。",
+          "これが現実になれば、公開鍵から秘密鍵を割り出し、攻撃者が資金を使えるようになる。暗号研究者で1kxのリサーチパートナーを務めるWei Dai氏はXで「これはまだ実用的な突破ではない！」と投稿。10月28日に公開された先行論文と比べ、どちらも鍵が大きくなるほど解読の手間の伸びが従来の攻撃より緩やかになる準指数アルゴリズムを提案していると説明し、10月の結果は条件付きだったのに対し、Zhang氏の方法は理論上の実行時間をさらに改善したとしている。",
+          "Zhang氏によると、OpenAIのコーディングツールCodexがアルゴリズムの設計、数学的な議論、実験、論文の執筆に大きく寄与した。同氏はその2時間余り前に、別のアルゴリズムでも同じ問題を準指数時間で解けることを示す証明を含む関連論文も公表している。証明の論理的な誤りを検査するLean 4で結果を検証したが、新しいアルゴリズムの実行時間についてより精密な見積もりはLeanで完全には検証されていないという。「この版の時点で、検証と人間による理解の両方を満たした部分はない」とZhang氏は書いた。"
+        ]
+      },
+      {
+        "p": [
+          "Bitcoin Coreの開発者Matt Corallo氏はこの研究を「楕円曲線暗号の鎧に生じた非常に大きな理論的亀裂」と評した。ただし、提案された方法は256ビット曲線に対する最良の既存攻撃より多くの計算を要し、ビットコインへの直接の懸念ではないと述べている。「この種のアルゴリズムの複雑さの低下は、しばしばはるかに強力な攻撃への第一歩になる」とも語り、12月初旬にOpenAIとAnthropicが公表した弱点と結び付ける理由はないと付け加えた。",
+          "暗号研究者のTim Ruffing氏は12月16日、初期の実行時間の見積もりは必要な計算の一部しか数えていないと指摘し、自身の予備的評価はAIモデルに一部頼っていると注意を促した。その後の試算では、新しい方法が既存のPollard rho法を上回るのは2万ビットより大きい楕円曲線、おそらくは10万ビットを大きく超える曲線に限られるとした。HeliusのCEO Mert Mumtaz氏は「銀河」規模のアルゴリズムであり「完全に非現実的」、「宇宙より多くの原子が必要」だと述べた。",
+          "暗号研究者Alfred Menezes氏はLinkedInで、新しい方法の理論上の計算コストは他の計算要因を除いても既存の汎用攻撃の数百万倍だと見積もった。取引所Upbitを運営するDunamuは12月16日、Nvidiaの高性能GPU 100万基を同時に最大能力で動かしても、ビットコインの秘密鍵1つを復元するには約279兆年かかるとの試算を示した。",
+          "Zhang氏の研究で注目されるのはもっと大きな鍵への影響だ。楕円曲線のサイズを大きくすることは従来、攻撃コストを指数関数的に引き上げる方法だったが、Zhang氏の数学が正しければ、サイズを大きくして得られる安全性の上積みは従来の想定より小さくなる可能性がある。Menezes氏は、アルゴリズムには改善の余地があり、ビットコインが使う256ビット曲線に対してより効果的になるかもしれないと述べている。",
+          "ビットコインは256ビットの曲線secp256k1を使っており、Ruffing氏は12月12日に置き換えを求め、開発者は521ビットの代替案P-521を検討している。先週、10人のビットコイン開発者がP-521と、楕円曲線ではなく暗号学的ハッシュに依拠する耐量子署名方式SHRINCSを組み合わせる提案を公表し、SHRINCSには12月14日にBIP-363が割り当てられた。Lightning Labsの共同創業者Olaoluwa Osuntokun氏は12月15日、広く使われるビットコインのウォレットや署名規格を521ビット案に適応させる実験的なソフトウェアライブラリを公開した。Corallo氏とRuffing氏を含む9人のビットコイン開発者は今月初旬、楕円曲線暗号だけに依存せずに取引できる提案を2027年1月末までにまとめる目標を示している。今後は、実行時間の見積もりについてのLeanによる完全な検証と、暗号研究者がアルゴリズムをさらに短縮できるかが焦点となる。"
+        ]
+      }
+    ],
+    "tags": [
+      "ビットコイン",
+      "ECDLP",
+      "Codex",
+      "楕円曲線暗号"
+    ],
+    "coins": [
+      "BTC"
+    ],
+    "author": "market",
+    "source": {
+      "name": "The Block · Cointelegraph (2026-12-16)",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+    }
+  },
+{
+    "slug": "codex-openai-canyu-zhuanxie-lunwen-bitcoin-tuoyuan-quxian-mima-lilun-tupo-256wei-jinyao-reng-buqieshiji-zh-tw",
+    "image": "/thumbs/codex-openai-canyu-zhuanxie-lunwen-bitcoin-tuoyuan-quxian-mima-lilun-tupo-256wei-jinyao-reng-buqieshiji-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "OpenAI Codex 參與撰寫的論文宣稱比特幣橢圓曲線密碼學理論突破…對 256 位元金鑰仍不切實際",
+    "excerpt": "中國清華大學研究員 Kaiyi Zhang 12 月 16 日發表的論文，提出不靠量子電腦、以古典演算法解橢圓曲線離散對數問題（ECDLP）的方法。密碼學家指出，其理論成本仍比現有攻擊高出數百萬倍，對比特幣不是直接威脅。",
+    "summary": [
+      "清華大學研究員 Kaiyi Zhang 在 12 月 16 日發表的論文中，提出以古典演算法解橢圓曲線離散對數問題（ECDLP）的方法，不需量子電腦。",
+      "Zhang 表示 OpenAI 的程式工具 Codex 對演算法設計與論文撰寫貢獻很大；此版本中尚無任何部分同時經過檢查並被人類理解。",
+      "Bitcoin Core 開發者 Matt Corallo 稱其為「橢圓曲線密碼學盔甲上非常重大的理論裂縫」，但密碼學家 Tim Ruffing 與 Alfred Menezes 估計其成本仍比現有攻擊高數百萬倍，且只在超過 20,000 位元的曲線才勝過 Pollard rho。"
+    ],
+    "body": [
+      {
+        "p": [
+          "12 月 16 日發表的論文中，中國清華大學研究員 Kaiyi Zhang 宣稱在解橢圓曲線離散對數問題（ECDLP）上取得理論進展，這是保護比特幣交易簽章安全的數學問題之一。這是一種古典演算法，不需要量子電腦。",
+          "若這項結果成真，意味著可以從公開金鑰推回私鑰，讓攻擊者動用他人的資金。密碼學家、1kx 研究合夥人 Wei Dai 在 X 寫道：「這還不是實際的突破！」他把這篇結果與 10 月 28 日公開的先前論文相比：兩者都提出準指數（subexponential）演算法，也就是金鑰越大，推回私鑰所需工作量的成長比傳統攻擊更慢；10 月的結果是有條件的，而 Zhang 的方法進一步改善了理論執行時間。",
+          "Zhang 表示，OpenAI 的程式工具 Codex 對演算法的設計、數學論證、實驗與論文撰寫都有重大貢獻。就在兩個多小時前，他也發表了一篇相關論文，證明另一種演算法同樣能在準指數時間內解出這個問題。他使用檢查數學證明邏輯錯誤的 Lean 4 驗證結果；不過新演算法執行時間更精確的估計，尚未在 Lean 中完成完整驗證。「就這個版本而言，沒有任何部分同時經過檢查並被人類理解，」Zhang 寫道。"
+        ]
+      },
+      {
+        "p": [
+          "Bitcoin Core 開發者 Matt Corallo 稱這項研究是「橢圓曲線密碼學盔甲上非常重大的理論裂縫」，但他表示此方法所需的計算量仍高於目前針對 256 位元曲線的最佳攻擊，並非比特幣的直接威脅。「這種演算法複雜度的降低，往往是大得多攻擊的第一步，」他說；他也認為沒有理由把此事與 OpenAI 和 Anthropic 月初公布的弱點連在一起。",
+          "密碼學家 Tim Ruffing 12 月 16 日指出，部分最初的執行時間估計只算到了所需計算的一部分，並提醒他的初步評估有一部分依賴 AI 模型。他之後估計，新方法只會在大於 20,000 位元的橢圓曲線上勝過現有的 Pollard rho 演算法，而且很可能要遠超過 100,000 位元。Helius 執行長 Mert Mumtaz 稱這是一個「銀河級」的演算法，「完全不切實際」，因為將需要「比宇宙還多的原子」。",
+          "密碼學家 Alfred Menezes 在 LinkedIn 估計，即使不計其他計算因素，新方法的理論計算成本仍比現有對比特幣的通用攻擊高出數百萬倍；Upbit 營運商 Dunamu 12 月 16 日估計，同時全力運轉 100 萬顆 Nvidia 高階 GPU，要復原一個比特幣私鑰約需 279 兆年。",
+          "Zhang 的研究有意思的地方在於更大的金鑰：長久以來，加大橢圓曲線是把攻擊成本指數級拉高的方法，若 Zhang 的數學成立，增大金鑰帶來的安全增益可能比原本以為的小。Menezes 表示演算法仍有改進空間，或許能對比特幣使用的 256 位元曲線更有效。",
+          "比特幣目前使用 256 位元的 secp256k1 曲線，Ruffing 在 12 月 12 日呼籲開發者更換，開發者正評估 521 位元的替代方案 P-521；上週 10 位比特幣開發者發表提案，把 P-521 與依賴雜湊而非橢圓曲線的後量子簽章方案 SHRINCS 並用，SHRINCS 於 12 月 14 日獲配 BIP-363 編號。Lightning Labs 共同創辦人 Olaoluwa Osuntokun 12 月 15 日公開一套實驗性軟體函式庫，把多項常用的比特幣錢包與簽章標準改接到 521 位元方案。包括 Corallo 與 Ruffing 在內的 9 位比特幣開發者本月稍早表示，目標在 2027 年 1 月底前草擬一套提案，讓使用者不必只依賴橢圓曲線密碼學也能交易。接下來要看的是 Lean 對執行時間估計的完整驗證，以及密碼學家能否再把演算法縮短。"
+        ]
+      }
+    ],
+    "tags": [
+      "比特幣",
+      "ECDLP",
+      "Codex",
+      "橢圓曲線密碼學"
+    ],
+    "coins": [
+      "BTC"
+    ],
+    "author": "market",
+    "source": {
+      "name": "The Block · Cointelegraph (2026-12-16)",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+    }
+  },
   {
     "slug": "bnb-standard-giu-515544-bnb-them-tai-san-dam-bao-khi-gia-giam",
     "image": "/thumbs/bnb-standard-giu-515544-bnb-them-tai-san-dam-bao-khi-gia-giam.jpg",

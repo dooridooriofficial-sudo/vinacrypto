@@ -74,6 +74,8 @@ LAYOUTS = {
     # C54 (2026-12-16) — Grayscale 양자 준비도 비교 차트: 양자 회로·균열 금화 아트 + XRP(주력, 좌상)·BTC(보조, 하단 중앙) 두 엠블럼
     "xrp_btc_quantum": {"art": "1-quantum", "grade": 0.58,
         "emblems": [("xrp", (0.245, 0.435, 400)), ("btc", (0.465, 0.765, 200))]},
+    # C55 (2026-12-16) — OpenAI Codex·칭화대 ECDLP 논문: AI 두뇌 아트(좌) + BTC 엠블럼(우)
+    "btc_ai_ecdlp": {"art": "tyKBM7mp9a8-1", "emblem": (0.745, 0.455, 470), "grade": 0.60},
 }
 
 # 기사 slug 별 구도 고정
@@ -132,6 +134,13 @@ SLUGS = {
         {"coin": "xrp", "layout": "xrp_btc_quantum"},
     "grayscale-kangliangzi-zhunbeidu-tubiao-xrp-ledger-2027-bitcoin-tian-zh-tw":
         {"coin": "xrp", "layout": "xrp_btc_quantum"},
+    # C55 (2026-12-16) — OpenAI Codex·칭화대 ECDLP 논문: AI 두뇌 아트 + BTC 엠블럼
+    "codex-openai-tham-gia-viet-nghien-cuu-tien-bo-ly-thuyet-pha-mat-ma-duong-cong-elliptic-bitcoin":
+        {"coin": "btc", "layout": "btc_ai_ecdlp"},
+    "openai-codex-bunsho-sanka-bitcoin-daenkyokusen-angou-riron-shinten-256bit-ken-mada-genjitsuteki-de-nai-ja":
+        {"coin": "btc", "layout": "btc_ai_ecdlp"},
+    "codex-openai-canyu-zhuanxie-lunwen-bitcoin-tuoyuan-quxian-mima-lilun-tupo-256wei-jinyao-reng-buqieshiji-zh-tw":
+        {"coin": "btc", "layout": "btc_ai_ecdlp"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]

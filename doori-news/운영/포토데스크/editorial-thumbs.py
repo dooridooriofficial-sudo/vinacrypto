@@ -142,6 +142,10 @@ PREMIUM = {
     "grayscale-bang-xep-hang-san-sang-luong-tu-xrp-ledger-2027-bitcoin-de-xuat",
     "grayscale-ryoushi-taisaku-hikaku-chart-xrp-ledger-2027-bitcoin-teian-ja",
     "grayscale-kangliangzi-zhunbeidu-tubiao-xrp-ledger-2027-bitcoin-tian-zh-tw",
+    # C55 (2026-12-16): OpenAI Codex·칭화대 ECDLP 논문 — AI 두뇌 아트 + BTC 엠블럼
+    "codex-openai-tham-gia-viet-nghien-cuu-tien-bo-ly-thuyet-pha-mat-ma-duong-cong-elliptic-bitcoin",
+    "openai-codex-bunsho-sanka-bitcoin-daenkyokusen-angou-riron-shinten-256bit-ken-mada-genjitsuteki-de-nai-ja",
+    "codex-openai-canyu-zhuanxie-lunwen-bitcoin-tuoyuan-quxian-mima-lilun-tupo-256wei-jinyao-reng-buqieshiji-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.
