@@ -120,6 +120,54 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  {
+    "slug": "blackrock-robert-mitchnick-nhu-cau-etf-bitcoin-manh-hon-du-kien",
+    "image": "/thumbs/blackrock-robert-mitchnick-nhu-cau-etf-bitcoin-manh-hon-du-kien.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Người đứng đầu mảng tài sản số BlackRock: nhu cầu ETF Bitcoin mạnh hơn dự kiến, có người đổi cả BTC sang cổ phần IBIT",
+    "excerpt": "Robert Mitchnick cho biết dù Bitcoin chuyển từ thị trường bò sang gấu, lượng tiền rút khỏi ETF vẫn nhỏ so với quy mô quỹ, vì nhà đầu tư ETF có xu hướng nắm giữ dài hạn.",
+    "summary": ["Robert Mitchnick (BlackRock) nói nhu cầu của tổ chức và cố vấn tài sản với ETF Bitcoin, Ethereum giao ngay mạnh hơn nhiều so với dự kiến.", "Theo ông, khi thị trường chuyển sang giảm, tỷ lệ tiền rút ra vẫn nhỏ so với quy mô quỹ.", "Một số nhà đầu tư đổi một phần hoặc toàn bộ BTC đang giữ sang cổ phần IBIT vì lý do lưu ký, bảo mật và dễ dùng làm tài sản thế chấp."],
+    "body": [
+      {
+        "p": [
+          "Robert Mitchnick, giám đốc toàn cầu mảng tài sản số của BlackRock, cho biết nhu cầu đầu tư của giới tổ chức vào ETF Bitcoin giao ngay đã vượt kỳ vọng. Ông chia sẻ điều này khi tham gia một podcast ngày 16/12 (giờ Mỹ).",
+          "\"Sau khi ETF Bitcoin và Ethereum giao ngay ra mắt, nhu cầu từ các tổ chức và cố vấn quản lý tài sản mạnh hơn rất nhiều so với dự kiến\", ông nói, và cho biết xu hướng này đã kéo dài nhiều năm.",
+          "Theo Mitchnick, ngay cả khi Bitcoin chuyển từ thị trường tăng sang thị trường giảm, tỷ lệ tiền rút ra so với quy mô quỹ vẫn nhỏ. Ông cho rằng đó là kết quả của việc nhà đầu tư ETF có xu hướng nắm giữ dài hạn.",
+          "Ông cũng cho biết có nhà đầu tư đem một phần hoặc toàn bộ lượng Bitcoin đang giữ đổi sang cổ phần iShares Bitcoin Trust (IBIT), ETF Bitcoin giao ngay của BlackRock. \"Lý do chính là lưu ký và bảo mật tài sản\", Mitchnick giải thích, đồng thời cho biết việc cổ phần ETF dễ đem đi cầm cố khi cần vay tiền cũng góp phần nâng nhu cầu."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "BlackRock", "IBIT", "ETF"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126734" }
+  },
+  {
+    "slug": "citi-vang-huong-loi-khi-bitcoin-giam-nhung-kha-nang-phong-ho-chua-chac",
+    "image": "/thumbs/citi-vang-huong-loi-khi-bitcoin-giam-nhung-kha-nang-phong-ho-chua-chac.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Citi: vàng có thể hưởng lợi khi crypto lao dốc, nhưng chưa chắc là tấm khiên cho nhà đầu tư Bitcoin",
+    "excerpt": "Từ khi xuất hiện cảnh báo máy tính lượng tử, Bitcoin giảm khoảng 33% còn vàng tăng 5%. Chiến lược gia Citi cho rằng mối liên hệ giữa hai tài sản trong quá khứ vẫn yếu.",
+    "summary": ["Từ khi có cảnh báo lượng tử đe dọa mật mã blockchain, BTC giảm khoảng 33%, vàng tăng 5%.", "Kenny Hu (Citi) cho rằng làn sóng bán do rủi ro riêng của crypto có thể kích thích nhu cầu vàng, nhưng tương quan hai tài sản trước nay yếu.", "Fed thắt chặt, USD mạnh và bán tháo diện rộng có thể kéo cả vàng lẫn Bitcoin đi xuống."],
+    "body": [
+      {
+        "p": [
+          "Đợt giảm vừa qua cho thấy Bitcoin và vàng không đi cùng một nhịp. Theo số liệu được công bố ngày 16/12 (giờ Mỹ), kể từ khi xuất hiện cảnh báo máy tính lượng tử có thể đe dọa bảo mật của mật mã blockchain, Bitcoin đã giảm khoảng 33%, trong khi vàng tăng 5%.",
+          "Kenny Hu, chiến lược gia của Citi, đánh giá rằng làn sóng bán xuất phát từ các rủi ro riêng của thị trường crypto có thể kích thích nhu cầu với vàng. Nhưng ông cũng lưu ý mối tương quan giữa hai tài sản trong quá khứ khá yếu: chưa có bằng chứng cho thấy cứ Bitcoin giảm là vàng tăng một cách nhất quán. Chính sách tiền tệ thắt chặt của Fed, đồng USD mạnh và các đợt bán tháo trên toàn thị trường tài chính đều có thể gây áp lực giảm lên cả hai.",
+          "Citi cũng lưu ý tới khả năng lo ngại về độ an toàn của mật mã trước sự phát triển của AI sẽ làm tăng nhu cầu vàng vật chất. Trước đó, ngày 7/12, Bloomberg đưa tin rằng trong nhóm khách hàng quản lý tài sản của Citi, ngày càng nhiều người muốn giữ vàng thật thay vì các sản phẩm tài chính gắn với vàng vì lo rủi ro an ninh mạng.",
+          "Dù vậy, theo Citi, khó có thể khẳng định xu hướng chuộng tài sản vật chất sẽ đẩy giá vàng lên hay bù được khoản lỗ trên crypto. Trong các giao dịch gần nhất được dẫn ra, vàng giảm 2,5% còn Bitcoin giảm 4,9%, cho thấy cả hai cùng suy yếu."
+        ]
+      }
+    ],
+    "tags": ["Vàng", "Citi", "Bitcoin", "Phòng hộ"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126749" }
+  },
   // C56 (2026-12-17 01:38 KST) — Fintertech(다이와증권 80%·크레디트세종 20%) XRP 담보 엔화 대출 개시(12/01) · BSCN 12/15 X 게시물 3개 언어
 {
     "slug": "fintertech-nhan-xrp-lam-the-chap-vay-yen-nhat-toi-500-trieu-yen",
