@@ -47,7 +47,7 @@ W, H = 1600, 900
 COINS = {
     "shib": {"file": "shib-1200.png", "tint": (255, 138, 30), "recolor": None},
     "xlm": {"file": "xlm-white-1200.png", "tint": (140, 96, 255), "recolor": None},
-    "xrp": {"file": "xrp-1200.png", "tint": (40, 170, 220), "recolor": None},
+    "xrp": {"file": "xrp-white-1200.png", "tint": (40, 170, 220), "recolor": None},
     "btc": {"file": "btc-1200.png", "tint": (247, 147, 26), "recolor": None},
     "eth": {"file": "eth-1200.png", "tint": (120, 140, 255), "recolor": None},
     "bnb": {"file": "bnb-1200.png", "tint": (240, 185, 11), "recolor": None},
@@ -66,6 +66,8 @@ LAYOUTS = {
     "btc_loss": {"art": "vi-sNZgkC8QBGI", "emblem": (0.745, 0.455, 470), "grade": 0.60},
     # BTC · 15년 휴면 코인 사상 최대 이동 + 양자 보안 이전: 양자 회로에 균열 간 금화 아트(우) + BTC 엠블럼(좌)
     "btc_dormant": {"art": "1-quantum", "emblem": (0.230, 0.447, 455), "grade": 0.45},
+    # XRP · 미 상원 조사·백악관 연회장 기부 소명: 금빛 인장과 문서 아트(좌) + XRP 엠블럼(우)
+    "xrp_senate": {"art": "ja-mm-2", "emblem": (0.745, 0.455, 470), "grade": 0.60},
 }
 
 # 기사 slug 별 구도 고정
@@ -103,6 +105,13 @@ SLUGS = {
         {"coin": "btc", "layout": "btc_dormant"},
     "23100-btc-15nian-chenshui-30tian-yidong-galaxy-zh-tw":
         {"coin": "btc", "layout": "btc_dormant"},
+    # C51 (2026-12-16) — Ripple CEO 상원 조사(백악관 연회장 기부 소명): 인장·문서 아트 + XRP 엠블럼
+    "ceo-ripple-brad-garlinghouse-bi-thuong-vien-my-dieu-tra-khoan-5-trieu-usd":
+        {"coin": "xrp", "layout": "xrp_senate"},
+    "ripple-ceo-garlinghouse-us-jouiin-chousa-500man-dollar-kifu-ja":
+        {"coin": "xrp", "layout": "xrp_senate"},
+    "ripple-zhixingzhang-garlinghouse-mei-senyuan-diaocha-500wan-juanzhu-zh-tw":
+        {"coin": "xrp", "layout": "xrp_senate"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]

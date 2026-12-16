@@ -120,6 +120,127 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C51 (2026-12-16 15:36 KST) — 리플 CEO 미 상원 조사(백악관 연회장 기부 소명, Times Tabloid 06:00 UTC) 3개 언어
+  {
+    "slug": "ceo-ripple-brad-garlinghouse-bi-thuong-vien-my-dieu-tra-khoan-5-trieu-usd",
+    "image": "/thumbs/ceo-ripple-brad-garlinghouse-bi-thuong-vien-my-dieu-tra-khoan-5-trieu-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "CEO Ripple bị Thượng viện Mỹ điều tra… đòi hồ sơ nội bộ về khoản 5 triệu USD cho phòng tiệc Nhà Trắng",
+    "excerpt": "Thượng nghị sĩ Richard Blumenthal ngày 14/12 yêu cầu Brad Garlinghouse nộp email nội bộ, nêu rõ người duyệt khoản đóng góp cho dự án phòng tiệc Nhà Trắng và liệu công ty có kỳ vọng lợi ích kinh doanh hay không. Hạn trả lời là 4/1/2027.",
+    "summary": [
+      "Thượng nghị sĩ Richard Blumenthal gửi thư ngày 14/12 cho CEO Ripple Brad Garlinghouse, yêu cầu nộp tài liệu về khoản đóng góp cho dự án phòng tiệc của Tổng thống Trump trước ngày 4/1/2027.",
+      "Ông yêu cầu cung cấp email nội bộ, người phê duyệt khoản đóng góp và thông tin về việc Ripple có kỳ vọng được hưởng lợi kinh doanh hay không; khoản đóng góp được báo cáo là 5 triệu USD.",
+      "Thư tương tự đã gửi tới 26 lãnh đạo doanh nghiệp và nhà tài trợ, trong đó có CEO Coinbase Brian Armstrong; ông Blumenthal là thành viên cấp cao phía đảng Dân chủ tại Tiểu ban Thường trực Điều tra (PSI) của Thượng viện."
+    ],
+    "body": [
+      {
+        "p": [
+          "CEO Ripple Brad Garlinghouse đang bị Thượng viện Mỹ điều tra liên quan đến khoản đóng góp của công ty cho dự án phòng tiệc ở Nhà Trắng của Tổng thống Donald Trump.",
+          "Ngày 15/12, nhà phân tích crypto Diana (@InvestWithD) đăng lên X bức thư của Thượng nghị sĩ Richard Blumenthal. Bức thư đề ngày 14/12 yêu cầu Garlinghouse cung cấp các trao đổi nội bộ của công ty, chi tiết về người đã phê duyệt khoản đóng góp, và thông tin về việc Ripple có kỳ vọng được hưởng lợi ích kinh doanh từ dự án hay không. Hạn trả lời là ngày 4/1/2027. Trong bài đăng, Diana viết: \"Brad Garlinghouse đang bị điều tra vì khoản đóng góp của Ripple cho phòng tiệc Nhà Trắng của Trump\", và cho biết phía điều tra đòi các trao đổi nội bộ của Ripple, người đã cho phép khoản đóng góp và liệu nó có mang lại lợi ích cho công ty hay không.",
+          "Ông Blumenthal là thành viên cấp cao phía đảng Dân chủ tại Tiểu ban Thường trực Điều tra (PSI) của Thượng viện Mỹ. Cuộc điều tra của ông xoay quanh các khoản tài trợ doanh nghiệp cho phòng tiệc Nhà Trắng, nhằm làm rõ liệu các công ty có đóng tiền để đổi lấy sự đối xử thuận lợi từ chính quyền hay không. Trong thư, ông nhắc đến văn bản trao đổi trước đó ngày 24/10/2025 về khoản đóng góp của Ripple, gửi không lâu sau buổi gala nhà tài trợ Nhà Trắng mà Ripple được mời tham dự, và nói những thông tin công ty đã cung cấp làm nảy sinh thêm câu hỏi về thời điểm, hoàn cảnh và mục đích của khoản tiền.",
+          "Thượng nghị sĩ muốn Garlinghouse chỉ ra tất cả những người đã kêu gọi Ripple đóng góp, gồm cả những cá nhân đứng ra chuyển tiền. Ông cũng yêu cầu xác định các nhân viên, quản lý, thành viên hội đồng quản trị và đại diện của Ripple tham gia quyết định có đóng góp hay không và đóng bao nhiêu. Danh sách tài liệu gồm email nội bộ, các trao đổi và hồ sơ bàn về số tiền, tác động tiềm tàng đến hoạt động kinh doanh và dự thảo phát ngôn công khai của Ripple, cùng liên lạc với người môi giới gây quỹ và các cá nhân liên quan dự án phòng tiệc.",
+          "Khoản đóng góp được báo cáo là 5 triệu USD. Không riêng Ripple, tổng cộng 26 lãnh đạo doanh nghiệp và nhà tài trợ đã nhận yêu cầu tương tự, trong đó có CEO Coinbase Brian Armstrong. Về phía chính quyền, Garlinghouse trước đây có quan hệ gần gũi với ông Trump: tháng 1/2025, không lâu trước lễ nhậm chức, ông và Giám đốc pháp lý của Ripple Stuart Alderoty đã ăn tối cùng tổng thống đắc cử, và ngày 8/1 ông đăng ảnh cuộc gặp, gọi đó là khởi đầu mạnh mẽ cho năm 2025. Tháng 8/2025, ông dự một cuộc gặp tại Nhà Trắng với các lãnh đạo ngành crypto và tài chính, nơi ông Trump tự giới thiệu ông là CEO Ripple và cảm ơn vì đã đến dự. Cùng tháng đó, SEC và Ripple cùng rút kháng cáo, khép lại vụ kiện dân sự kéo dài.",
+          "Cuộc điều tra của Quốc hội đặt thêm một lớp giám sát lên quan hệ giữa Ripple và Washington. Mốc cần theo dõi là ngày 4/1/2027, khi Ripple phải nộp câu trả lời và tài liệu cho tiểu ban; phản hồi của các công ty trong số 26 bên nhận thư sẽ cho biết làn sóng chất vấn này dừng ở mức yêu cầu thông tin hay mở rộng thành điều tra chính thức."
+        ]
+      }
+    ],
+    "tags": [
+      "Ripple",
+      "Brad Garlinghouse",
+      "Quốc hội Mỹ",
+      "Nhà Trắng"
+    ],
+    "coins": [
+      "XRP"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (16/12/2026)",
+      "url": "https://timestabloid.com/ripple-ceo-is-under-investigation-should-xrp-army-worry-details/"
+    }
+  },
+  {
+    "slug": "ripple-ceo-garlinghouse-us-jouiin-chousa-500man-dollar-kifu-ja",
+    "image": "/thumbs/ripple-ceo-garlinghouse-us-jouiin-chousa-500man-dollar-kifu-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "リップルCEO、米上院の調査対象に…ホワイトハウス宴会場への500万ドル寄付で内部資料の提出要求",
+    "excerpt": "米上院のリチャード・ブルーメンソール議員は12月14日付の書簡で、リップルCEOのブラッド・ガーリングハウス氏に、トランプ大統領のホワイトハウス宴会場計画への寄付をめぐる内部資料と回答を求めた。期限は2027年1月4日。",
+    "summary": [
+      "米上院のリチャード・ブルーメンソール議員は12月14日付の書簡で、リップルCEOブラッド・ガーリングハウス氏に対し、トランプ大統領のホワイトハウス宴会場計画への同社の寄付について回答と資料の提出を求めた。期限は2027年1月4日。",
+      "内部メールや寄付を承認した人物、寄付で事業上の見返りを期待していたかどうかの説明を求めている。寄付額は500万ドルと報じられている。",
+      "同様の書簡はコインベースCEOのブライアン・アームストロング氏を含む26の企業首脳・寄付者に送られた。"
+    ],
+    "body": [
+      {
+        "p": [
+          "リップルCEOのブラッド・ガーリングハウス氏が、米国議会上院の調査対象になった。同社によるドナルド・トランプ大統領のホワイトハウス宴会場（ボールルーム）計画への寄付が発端だ。",
+          "暗号資産アナリストのダイアナ氏（@InvestWithD）は12月15日、リチャード・ブルーメンソール上院議員の書簡をXに投稿した。書簡は12月14日付で、ガーリングハウス氏に対し、社内のやり取り、寄付を承認した人物の詳細、そしてこの計画を支援することでリップルが事業上の利益を期待していたかどうかを示す情報を求めた。回答期限は2027年1月4日。投稿でダイアナ氏は「ブラッド・ガーリングハウス氏がリップルの寄付をめぐり調査を受けている」と述べ、上院側がリップルの内部のやり取りや寄付を承認した人物、寄付が同社の利益になったかを求めていると説明した。",
+          "ブルーメンソール氏は上院の常設調査小委員会（PSI）で民主党側の最上位メンバー（ランキングメンバー）を務めている。同氏の調査は企業からホワイトハウス宴会場計画への寄付を対象とし、見返りに政権から有利な扱いを受けるための寄付だったかどうかを明らかにしようとしている。書簡では、リップルが招かれたホワイトハウスの寄付者ガラの直後でもある2025年10月24日付の以前のやり取りに触れ、同社がすでに提供した情報から寄付の時期、状況、目的について新たな疑問が生じたとしている。",
+          "上院議員は、リップルへの寄付を働きかけた人物全員と、送金を仲介した人物の特定を求めた。寄付の可否と金額を決めたリップルの従業員、幹部、取締役、代理人の特定も求める。対象には、寄付額、事業への影響の見込み、リップルが予定していた公開声明についての社内メールや記録、資金集めの仲介役や宴会場計画の関係者との連絡も含まれる。",
+          "寄付額は500万ドルと報じられている。同じ書簡はコインベースCEOのブライアン・アームストロング氏を含む26の企業トップと寄付者にも送られ、調査は企業による政治的な寄付を広く対象にしている。ガーリングハウス氏はこれまでトランプ政権と近い関係にあった。2025年1月、就任直前のトランプ氏と夕食をともにした際は、1月8日に写真を投稿し、2025年の力強いスタートだと表現した。同年8月にはホワイトハウスで開かれた暗号資産・金融業界の幹部との集まりに出席し、トランプ氏が自らリップルのCEOとして紹介して出席に感謝した。同じ2025年8月、SECとリップルは双方の上訴を取り下げ、長引いた民事訴訟を終えた。",
+          "これまでリップルとワシントンの関係は、SEC訴訟の終結やホワイトハウスへの出入りに表れていた。今回の書簡は、寄付と見返りの有無という別の論点を議会の場に持ち込む。まずは2027年1月4日までにリップルが求められた資料と回答を提出するかが焦点になる。"
+        ]
+      }
+    ],
+    "tags": [
+      "リップル",
+      "ガーリングハウス",
+      "米上院",
+      "ホワイトハウス"
+    ],
+    "coins": [
+      "XRP"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (2026-12-16)",
+      "url": "https://timestabloid.com/ripple-ceo-is-under-investigation-should-xrp-army-worry-details/"
+    }
+  },
+  {
+    "slug": "ripple-zhixingzhang-garlinghouse-mei-senyuan-diaocha-500wan-juanzhu-zh-tw",
+    "image": "/thumbs/ripple-zhixingzhang-garlinghouse-mei-senyuan-diaocha-500wan-juanzhu-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Ripple 執行長遭美國參院調查…白宮宴會廳 500 萬美元捐款，被要求交出內部文件",
+    "excerpt": "美國參議員 Richard Blumenthal 12 月 14 日致函 Ripple 執行長 Brad Garlinghouse，要求就川普總統白宮宴會廳計畫的捐款提交內部資料並回覆，期限為 2027 年 1 月 4 日。",
+    "summary": [
+      "美國參議員 Richard Blumenthal 12 月 14 日致函 Ripple 執行長 Brad Garlinghouse，要求就川普總統白宮宴會廳計畫的捐款提出說明與內部資料，期限為 2027 年 1 月 4 日。",
+      "信中要求提供內部郵件、核准捐款的人員，以及 Ripple 是否期待從中獲得商業利益的相關資訊；報導指出的捐款金額為 500 萬美元。",
+      "同樣的信函也寄給包括 Coinbase 執行長 Brian Armstrong 在內的 26 位企業領袖與捐款者。"
+    ],
+    "body": [
+      {
+        "p": [
+          "Ripple 執行長 Brad Garlinghouse 成為美國國會參議院的調查對象，起點是該公司對川普總統白宮宴會廳（ballroom）計畫的捐款。",
+          "加密貨幣分析師 Diana（@InvestWithD）12 月 15 日在 X 上公布了參議員 Richard Blumenthal 的信函。信函日期為 12 月 14 日，要求 Garlinghouse 提供公司內部的往來紀錄、核准捐款的人員身分，以及 Ripple 是否因為支持該計畫而期待商業利益的資料。回覆期限為 2027 年 1 月 4 日。Diana 在貼文中寫道，Garlinghouse 因為 Ripple 對川普白宮宴會廳的捐款而遭到調查，參院調查方要求 Ripple 的內部通訊、核准捐款的人，以及這筆捐款是否讓公司受益。",
+          "Blumenthal 是參院常設調查小組委員會（PSI）的民主黨首席委員（Ranking Member）。這項調查針對企業對白宮宴會廳計畫的捐款，釐清企業是否以金錢換取政府的優待。信中提及 2025 年 10 月 24 日針對 Ripple 捐款的先前信件，時間點就在 Ripple 受邀出席白宮捐款人晚宴之後不久。他表示，Ripple 已提供的資料讓捐款的時機、情境與目的產生更多疑問。",
+          "這名參議員要求 Garlinghouse 指明所有向 Ripple 募款的人士，包括協助轉帳的人；也要指出決定是否捐款、捐款多少的 Ripple 員工、高層、董事與代理人。信中也要求提供討論捐款金額、可能商業影響、Ripple 擬議公開聲明的內部電子郵件、通訊與紀錄，以及與募款中介人和宴會廳計畫相關人士的往來。",
+          "據報導，這筆捐款金額為 500 萬美元。收到同樣信函的共有 26 位企業領袖與捐款者，其中包括 Coinbase 執行長 Brian Armstrong，顯示調查範圍涵蓋更廣泛的企業捐款。Garlinghouse 過去與川普政府關係密切：2025 年 1 月、川普就職前不久，他與 Ripple 法務長 Stuart Alderoty 曾與川普當選人共進晚餐；Garlinghouse 在 1 月 8 日分享合照，形容這是 2025 年的強勢開局。同年 8 月，他出席白宮一場加密貨幣與金融業高層聚會，川普親自介紹他是 Ripple 執行長並感謝他出席。2025 年 8 月，SEC 與 Ripple 也共同撤回上訴，結束了這起民事訴訟。",
+          "過去 Ripple 與華府的關係，主要表現在 SEC 訴訟落幕與進出白宮。如今這封信把另一個問題帶到檯面上：國會要查企業捐款是否換來政府優待。接下來要看 Ripple 是否在 2027 年 1 月 4 日期限前提交資料與答覆。"
+        ]
+      }
+    ],
+    "tags": [
+      "Ripple",
+      "Garlinghouse",
+      "美國參院",
+      "白宮"
+    ],
+    "coins": [
+      "XRP"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (2026-12-16)",
+      "url": "https://timestabloid.com/ripple-ceo-is-under-investigation-should-xrp-army-worry-details/"
+    }
+  },
   {
     "slug": "metaplanet-da-chuyen-52-bitcoin-sang-coinbase-prime-gap-3-lan-han-muc-ban",
     "image": "/thumbs/metaplanet-da-chuyen-52-bitcoin-sang-coinbase-prime-gap-3-lan-han-muc-ban.jpg",

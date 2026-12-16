@@ -130,6 +130,10 @@ PREMIUM = {
     "23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy",
     "23100-btc-15nen-kyuumin-30nichi-idou-galaxy-ja",
     "23100-btc-15nian-chenshui-30tian-yidong-galaxy-zh-tw",
+    # C51 (2026-12-16): 리플 CEO 미 상원 조사(백악관 연회장 기부 소명) — 고급 XRP 엠블럼 썸네일
+    "ceo-ripple-brad-garlinghouse-bi-thuong-vien-my-dieu-tra-khoan-5-trieu-usd",
+    "ripple-ceo-garlinghouse-us-jouiin-chousa-500man-dollar-kifu-ja",
+    "ripple-zhixingzhang-garlinghouse-mei-senyuan-diaocha-500wan-juanzhu-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.
