@@ -120,6 +120,133 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C56 (2026-12-17 01:38 KST) — Fintertech(다이와증권 80%·크레디트세종 20%) XRP 담보 엔화 대출 개시(12/01) · BSCN 12/15 X 게시물 3개 언어
+{
+    "slug": "fintertech-nhan-xrp-lam-the-chap-vay-yen-nhat-toi-500-trieu-yen",
+    "image": "/thumbs/fintertech-nhan-xrp-lam-the-chap-vay-yen-nhat-toi-500-trieu-yen.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "XRP thành tài sản thế chấp vay yên Nhật…Fintertech mở khoản vay tới 500 triệu yen",
+    "excerpt": "Từ 1/12, Fintertech (liên doanh của Tập đoàn Chứng khoán Daiwa và Credit Saison) nhận XRP làm vật bảo đảm cho khoản vay bằng yen, từ 50 triệu đến 500 triệu yen, lãi suất thực tế 4,0–6,8%/năm, chỉ dành cho doanh nghiệp và hộ kinh doanh.",
+    "summary": [
+      "Ngày 1/12, Fintertech tại Tokyo bắt đầu nhận XRP đem cầm cố cho dịch vụ cho vay bằng yen; theo khảo sát của chính công ty, đây là lần đầu tại Nhật.",
+      "Khoản vay dành cho doanh nghiệp và hộ kinh doanh cá nhân, từ 50 triệu đến 500 triệu yen, lãi suất thực tế 4,0–6,8%/năm, tỷ lệ cho vay trên giá trị tài sản 30% trong khi BTC và ETH là 50%.",
+      "Ngày 15/12, tài khoản BSCN (@BSCNews) đăng trên X về diễn biến này, kèm số liệu 75 triệu USD XRP giao dịch trong 24 giờ tại Hàn Quốc."
+    ],
+    "body": [
+      {
+        "p": [
+          "Ngày 1/12, Fintertech – công ty liên doanh tại Tokyo do Tập đoàn Chứng khoán Daiwa nắm 80% và Credit Saison nắm 20% – bắt đầu nhận XRP đem cầm cố trong dịch vụ cho vay tài sản số, qua đó khách hàng vay được yen mà không phải bán lượng XRP đang giữ. Theo khảo sát của chính công ty tính đến ngày 30/11, đây là lần đầu một đơn vị cho vay đã đăng ký hoạt động tại Nhật cung cấp khoản vay bằng yen nhận XRP đứng bảo đảm.",
+          "Điều kiện mở đầu: người vay là doanh nghiệp và hộ kinh doanh cá nhân, không gồm khách hàng cá nhân; số tiền từ 50 triệu đến 500 triệu yen; lãi suất thực tế 4,0–6,8%/năm; không cần người bảo lãnh; kỳ hạn 1 năm, có thể gia hạn và trả toàn bộ trong kỳ. Tỷ lệ cho vay trên giá trị tài sản đảm bảo của XRP là 30%, thấp hơn 50% mà Fintertech áp cho BTC và ETH ở cùng chương trình dành cho doanh nghiệp, nơi mức vay tối thiểu là 5 triệu yen và lãi suất 4,0–8,0%/năm.",
+          "Fintertech cho biết XRP là tài sản mã hóa được nắm giữ nhiều thứ hai tại Nhật xét theo giá trị, dẫn số liệu tháng 8/2026 của Hiệp hội Giao dịch Tài sản Mã hóa Nhật Bản (JVCEA), và nhiều khách hàng đã đề nghị bổ sung XRP vào danh mục tài sản đảm bảo. Với mức 30%, để vay đủ 500 triệu yen, khách hàng cần thế chấp lượng XRP trị giá khoảng 1,67 tỷ yen, tức nhiều hơn khoảng 66,7% so với trường hợp dùng BTC hay ETH, theo cách tính của Bitcoinist."
+        ]
+      },
+      {
+        "p": [
+          "Ngày 15/12, tài khoản BSCN (@BSCNews) đăng trên X rằng XRP đang lan rộng ở châu Á, kèm hai con số: Hàn Quốc giao dịch 75 triệu USD XRP trong 24 giờ, nhiều hơn Ethereum, và doanh nghiệp tại Nhật có thể vay tới 500 triệu yen khi thế chấp XRP. Ba tài khoản @lluciano_btc, @mananbnb và @mjb38 phản hồi bài đăng; @mjb38 tách hai thị trường thành thanh khoản giao dịch ở Hàn Quốc và kênh vay vốn doanh nghiệp ở Nhật.",
+          "Với người nắm XRP, điểm mới nằm ở chỗ đồng coin có thêm một đường ra tiền mà không cần bán: XRP đem thế chấp bị khóa trong suốt kỳ hạn vay, khác với trường hợp chỉ chuyển qua một giao dịch thanh toán. Mức 30% là con số thận trọng của bên cho vay trước biến động giá, nên dư địa vay trên mỗi đồng XRP thấp hơn BTC và ETH. Fintertech nói sẽ xem xét hạ mức vay tối thiểu theo nhu cầu khách hàng; số liệu JVCEA quý tới và việc có thêm công ty Nhật nào mở sản phẩm tương tự là hai điểm để theo dõi."
+        ]
+      }
+    ],
+    "tags": [
+      "XRP",
+      "Nhật Bản",
+      "Cho vay thế chấp"
+    ],
+    "coins": [
+      "XRP"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Fintertech (thông cáo 1/12/2026) · Times Tabloid (16/12/2026)",
+      "url": "https://timestabloid.com/xrp-is-taking-over-asia-heres-what-just-happened-in-japan/"
+    }
+  },
+{
+    "slug": "fintertech-xrp-tanpo-en-shakkin-saikou-5oku-en-ja",
+    "image": "/thumbs/fintertech-xrp-tanpo-en-shakkin-saikou-5oku-en-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "XRPを担保に円建て融資…Fintertech、法人向けに最大5億円・金利4.0〜6.8%で開始",
+    "excerpt": "大和証券グループとクレディセゾンの合弁会社Fintertechが12月1日、XRPを担保にした円建て融資の取り扱いを始めた。法人・個人事業者向けに5,000万円から5億円、実質年率4.0〜6.8%、担保掛目は30%で、BTC・ETHの50%より低い。",
+    "summary": [
+      "大和証券グループとクレディセゾンが共同出資するFintertechが12月1日、XRPを担保にした円建て融資の提供を始めた。同社の調査では国内の貸金業登録事業者で初となる。",
+      "対象は法人と個人事業者で、5,000万円から最大5億円、実質年率4.0〜6.8%。担保掛目はXRPが30%で、BTC・ETHの50%を下回る。",
+      "BSCN（@BSCNews）は12月15日のXへの投稿で、韓国で24時間に7,500万ドル相当のXRPが取引されイーサリアムを上回ったことと合わせて紹介した。"
+    ],
+    "body": [
+      {
+        "p": [
+          "12月1日、大和証券グループ本社が80%、クレディセゾンが20%を出資するFintertech（東京都千代田区）は、暗号資産を担保に円を借りられる「デジタルアセット担保ローン」の担保対象にXRPを加えた。保有するXRPを売らずに円を調達できる。同社が11月30日時点で調べた範囲では、国内の貸金業登録事業者がXRPを担保に円建てで融資するのは初めてだとしている。",
+          "XRPを担保とする融資の条件は、対象が法人と個人事業者で、個人向けローンや不動産購入者向けローンは含まない。融資額は5,000万円から最大5億円、実質年率4.0〜6.8%、保証人は不要。契約期間は1年で更新でき、期中の全額返済も可能。返済は元利一括で、延滞損害金は年率15.0%、担保にしたXRPそのもので弁済することもできる。担保掛目は30%で、同事業の法人向けローンでBTCとETHに適用する50%を下回る。BTCとETHの法人向け融資は500万円から最大5億円、実質年率4.0〜8.0%で、こちらは個人向けと不動産購入者向けの商品でも担保に使える。",
+          "FintertechはXRPを加えた理由として、XRPが日本国内で保有金額が2番目に多い暗号資産であることを挙げ、日本暗号資産取引業協会（JVCEA）の2026年8月の統計情報を引いている。顧客から担保対象への追加を求める声が多数あったという。担保掛目30%では、5億円を借りるには時価で約16億7,000万円分のXRPを差し入れる計算になり、BTCやETHで同じ金額を借りる場合より約66.7%多い担保が必要になる。"
+        ]
+      },
+      {
+        "p": [
+          "BSCN（@BSCNews）は12月15日、XにXRPがアジアで広がっていると投稿し、韓国で24時間に7,500万ドル相当のXRPが取引されてイーサリアムを上回ったこと、日本では企業がXRPを担保に最大5億円を借りられることを並べた。投稿には@lluciano_btc、@mananbnb、@mjb38の各アカウントが反応し、@mjb38は韓国を取引の流動性、日本を企業の資金調達の窓口として二つを分けて捉えた。",
+          "XRPを持つ人にとっての変化は、売らずに資金を出せる経路が一つ増えたことにある。担保に出したXRPは返済まで拘束され、支払いに一度使われて終わるのとは違う。掛目30%は価格変動に備えた貸し手側の保守的な設定で、1XRPあたりで借りられる額はBTCやETHより小さくなる。同社は顧客の要望を見て最低融資額の引き下げも検討するとしている。次の四半期のJVCEA統計と、同じ商品を出す国内事業者が続くかが次に見る点になる。"
+        ]
+      }
+    ],
+    "tags": [
+      "XRP",
+      "日本",
+      "担保融資"
+    ],
+    "coins": [
+      "XRP"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Fintertech（2026年12月1日発表）· Times Tabloid（2026年12月16日）",
+      "url": "https://timestabloid.com/xrp-is-taking-over-asia-heres-what-just-happened-in-japan/"
+    }
+  },
+{
+    "slug": "fintertech-xrp-danbao-riyuan-daikuan-5yi-riyuan-zh-tw",
+    "image": "/thumbs/fintertech-xrp-danbao-riyuan-daikuan-5yi-riyuan-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "XRP 可作擔保借日圓…Fintertech 開放法人最高 5 億日圓貸款、年利率 4.0–6.8%",
+    "excerpt": "大和證券集團與 Credit Saison 合資的 Fintertech 自 12 月 1 日起接受 XRP 作為日圓貸款的擔保品，對象為法人與個人事業主，金額 5,000 萬至 5 億日圓，實質年利率 4.0–6.8%，擔保成數 30%，低於 BTC、ETH 的 50%。",
+    "summary": [
+      "大和證券集團與 Credit Saison 合資的 Fintertech 於 12 月 1 日起把 XRP 納入日圓貸款的擔保資產；依該公司調查，這是日本註冊貸金業者首例。",
+      "對象為法人與個人事業主，金額 5,000 萬至 5 億日圓，實質年利率 4.0–6.8%，不需保證人，擔保成數 30%，低於 BTC、ETH 的 50%。",
+      "BSCN（@BSCNews）12 月 15 日在 X 發文，同時提到韓國 24 小時內交易 7,500 萬美元 XRP、超過以太幣。"
+    ],
+    "body": [
+      {
+        "p": [
+          "12 月 1 日，由大和證券集團總社出資 80%、Credit Saison 出資 20% 的 Fintertech（東京千代田區）在「數位資產擔保貸款」中新增 XRP 為擔保資產，讓持有人不必賣出 XRP 就能借到日圓。依該公司截至 11 月 30 日的自行調查，這是日本註冊貸金業者首次提供以 XRP 為擔保的日圓融資。",
+          "XRP 擔保貸款的條件為：對象限法人與個人事業主，不含個人消費貸款與不動產購買者貸款；金額 5,000 萬日圓起、最高 5 億日圓；實質年利率 4.0–6.8%；不需保證人；契約期 1 年、可續約、期中可全額還款；本息一次清償，逾期違約金年率 15.0%，也可以用擔保的 XRP 抵償。擔保成數為 30%，低於同方案法人貸款給 BTC、ETH 的 50%；BTC、ETH 的法人貸款為 500 萬至 5 億日圓、實質年利率 4.0–8.0%，個人與不動產購買者貸款也接受這兩種資產。",
+          "Fintertech 說明新增 XRP 的理由是，XRP 是日本國內按市值計算持有量第二大的加密資產，引用日本加密資產交易業協會（JVCEA）2026 年 8 月的統計，並表示許多客戶要求把它加入擔保資產。以 30% 的擔保成數計算，要借滿 5 億日圓，需提供市價約 16.7 億日圓的 XRP，比用 BTC 或 ETH 借同樣金額多出約 66.7%。"
+        ]
+      },
+      {
+        "p": [
+          "BSCN（@BSCNews）12 月 15 日在 X 發文稱 XRP 正在亞洲擴張，並列出兩項數據：韓國 24 小時內成交 7,500 萬美元的 XRP、超過以太幣；日本企業可用 XRP 作擔保借到最高 5 億日圓。@lluciano_btc、@mananbnb、@mjb38 等帳號在貼文下回應，@mjb38 把韓國視為交易流動性、日本視為企業籌資管道，將兩者分開來看。",
+          "對 XRP 持有者而言，變化在於多了一條不賣幣就能取得資金的路。作為擔保的 XRP 在還款前會被鎖住，與只是在支付中經過一次不同。30% 的成數是貸方為價格波動留出的保守設定，每一枚 XRP 能借到的金額因此低於 BTC 與 ETH。Fintertech 表示會視客戶需求檢討調降最低貸款金額；下一季的 JVCEA 統計，以及是否有其他日本業者跟進同類商品，是接下來要看的兩件事。"
+        ]
+      }
+    ],
+    "tags": [
+      "XRP",
+      "日本",
+      "擔保貸款"
+    ],
+    "coins": [
+      "XRP"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Fintertech（2026 年 12 月 1 日發布）· Times Tabloid（2026 年 12 月 16 日）",
+      "url": "https://timestabloid.com/xrp-is-taking-over-asia-heres-what-just-happened-in-japan/"
+    }
+  },
   // C55 (2026-12-16 23:38 KST) — Tsinghua Kaiyi Zhang · OpenAI Codex ECDLP 논문(Lean 4 검증·The Block/Cointelegraph 16/12) 3개 언어
 {
     "slug": "codex-openai-tham-gia-viet-nghien-cuu-tien-bo-ly-thuyet-pha-mat-ma-duong-cong-elliptic-bitcoin",

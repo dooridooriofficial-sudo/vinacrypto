@@ -146,6 +146,10 @@ PREMIUM = {
     "codex-openai-tham-gia-viet-nghien-cuu-tien-bo-ly-thuyet-pha-mat-ma-duong-cong-elliptic-bitcoin",
     "openai-codex-bunsho-sanka-bitcoin-daenkyokusen-angou-riron-shinten-256bit-ken-mada-genjitsuteki-de-nai-ja",
     "codex-openai-canyu-zhuanxie-lunwen-bitcoin-tuoyuan-quxian-mima-lilun-tupo-256wei-jinyao-reng-buqieshiji-zh-tw",
+    # C56 (2026-12-17): Fintertech XRP 담보 엔화 대출(일본) — 금고 아트 + XRP 엠블럼
+    "fintertech-nhan-xrp-lam-the-chap-vay-yen-nhat-toi-500-trieu-yen",
+    "fintertech-xrp-tanpo-en-shakkin-saikou-5oku-en-ja",
+    "fintertech-xrp-danbao-riyuan-daikuan-5yi-riyuan-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.

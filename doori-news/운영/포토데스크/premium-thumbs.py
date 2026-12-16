@@ -76,6 +76,8 @@ LAYOUTS = {
         "emblems": [("xrp", (0.245, 0.435, 400)), ("btc", (0.465, 0.765, 200))]},
     # C55 (2026-12-16) — OpenAI Codex·칭화대 ECDLP 논문: AI 두뇌 아트(좌) + BTC 엠블럼(우)
     "btc_ai_ecdlp": {"art": "tyKBM7mp9a8-1", "emblem": (0.745, 0.455, 470), "grade": 0.60},
+    # C56 (2026-12-17) — Fintertech XRP 담보 엔화 대출(일본): 금고 문·금화 아트(좌) + XRP 엠블럼(우)
+    "xrp_ja_collateral": {"art": "ja-mm-3", "emblem": (0.760, 0.440, 460), "grade": 0.55},
 }
 
 # 기사 slug 별 구도 고정
@@ -141,6 +143,13 @@ SLUGS = {
         {"coin": "btc", "layout": "btc_ai_ecdlp"},
     "codex-openai-canyu-zhuanxie-lunwen-bitcoin-tuoyuan-quxian-mima-lilun-tupo-256wei-jinyao-reng-buqieshiji-zh-tw":
         {"coin": "btc", "layout": "btc_ai_ecdlp"},
+    # C56 (2026-12-17) — Fintertech XRP 담보 엔화 대출(일본): 금고 아트 + XRP 엠블럼
+    "fintertech-nhan-xrp-lam-the-chap-vay-yen-nhat-toi-500-trieu-yen":
+        {"coin": "xrp", "layout": "xrp_ja_collateral"},
+    "fintertech-xrp-tanpo-en-shakkin-saikou-5oku-en-ja":
+        {"coin": "xrp", "layout": "xrp_ja_collateral"},
+    "fintertech-xrp-danbao-riyuan-daikuan-5yi-riyuan-zh-tw":
+        {"coin": "xrp", "layout": "xrp_ja_collateral"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]
