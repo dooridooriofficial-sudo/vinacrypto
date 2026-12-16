@@ -120,6 +120,133 @@ export const NEWS_TEXT: Record<Locale, NewsText> = {
 export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
+  // C54 (2026-12-16 21:39 KST) — Grayscale Research 양자 준비도 비교 차트(NEAR·Algorand·Sui·Stellar·Bittensor 라이브 / XRPL·ETH·TRON·SOL 2027 목표 / BTC 제안 단계, Times Tabloid 12:00 UTC) 3개 언어
+  {
+    "slug": "grayscale-bang-xep-hang-san-sang-luong-tu-xrp-ledger-2027-bitcoin-de-xuat",
+    "image": "/thumbs/grayscale-bang-xep-hang-san-sang-luong-tu-xrp-ledger-2027-bitcoin-de-xuat.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Grayscale: 5 mạng đã có ví kháng lượng tử, XRP Ledger nhắm 2027 còn Bitcoin vẫn ở bước đề xuất",
+    "excerpt": "Bảng so sánh ngày 14/12 của Grayscale Research chia các mạng blockchain theo hai mục bảo vệ ví và bảo vệ trình xác thực. Stellar đã có chữ ký kháng lượng tử cho tài khoản hợp đồng thông minh, XRP Ledger đang thử nghiệm với mục tiêu 2027.",
+    "summary": [
+      "Grayscale Research công bố ngày 14/12 bảng so sánh các mạng blockchain lớn đã chuẩn bị tới đâu cho máy tính lượng tử, xét riêng bảo vệ ví và bảo vệ trình xác thực.",
+      "NEAR, Algorand, Sui, Stellar và Bittensor đã có hỗ trợ ví kháng lượng tử đang chạy; Ethereum, TRON, Solana và XRP Ledger đặt mục tiêu trong 2027; Bitcoin, Cardano, BNB Chain và Avalanche còn ở bước đề xuất.",
+      "Ripple từng nhắm mục tiêu sẵn sàng lượng tử hoàn toàn vào 2028, nhưng đầu tháng 12 CEO Brad Garlinghouse nói 2028 là quá muộn và đưa bảo vệ lượng tử thành ưu tiên hàng đầu cho 2027."
+    ],
+    "body": [
+      {
+        "p": [
+          "Ngày 14/12, Grayscale Research công bố một bảng đánh giá xem các mạng blockchain lớn đã chuẩn bị tới đâu cho máy tính lượng tử, tách riêng phần bảo vệ ví và phần bảo vệ trình xác thực (validator). Bảng chia các mạng thành ba nhóm: đã chạy, đang thử nghiệm với mốc thời gian cụ thể, và còn ở bước đề xuất.",
+          "Nhóm đã chạy gồm năm mạng. NEAR mở tài khoản kháng lượng tử dạng tự chọn (opt-in) từ tháng 7/2026, Algorand tiếp theo vào tháng 8, Sui có hỗ trợ trong tháng 12, còn Bittensor cũng ở dạng tự chọn. Stellar được ghi nhận với chữ ký kháng lượng tử dành cho tài khoản hợp đồng thông minh. Ngày 14/12, tài khoản X của Cointelegraph đăng bảng này và nêu rằng năm blockchain đã có hỗ trợ ví kháng lượng tử trong khi Bitcoin dừng ở bước đề xuất.",
+          "Ở nhóm thử nghiệm, Ethereum đang chạy thử nâng cấp ví và trình xác thực với mục tiêu cuối 2027. TRON đặt mốc quý I/2027, Solana nhắm tháng 3/2027 cho phần ví. Cardano, BNB Chain và Avalanche mới có đề xuất đang được xem xét.",
+          "Với Bitcoin, phần bảo vệ ví vẫn nằm ở bước đề xuất: các nhà phát triển chia sẻ bản thiết kế nháp trong tháng 12 và dự kiến công bố thêm đề xuất vào tháng 1/2027. Cơ chế đào proof-of-work của Bitcoin không dựa trên chữ ký số, nên phần phải chuẩn bị cho máy tính lượng tử chủ yếu là ví của người dùng.",
+          "XRP Ledger đang thử nghiệm cả bảo vệ ví và bảo vệ trình xác thực, hai phần đều hướng tới 2027. Lộ trình của Ripple gồm thử chữ ký số mới, nâng cấp trình xác thực và ký kết hợp (hybrid signing); công ty cũng làm việc với Project Eleven, đơn vị chuyên về an toàn lượng tử, để tìm cách bảo vệ tài khoản trên XRPL. Một tính năng đã có giúp việc chuyển đổi bớt trở ngại là xoay khóa gốc của ledger: người giữ tài khoản thay được khóa mật mã mà không phải đổi địa chỉ ví.",
+          "Tháng 4, Ripple đặt mục tiêu sẵn sàng lượng tử hoàn toàn vào 2028. Đến đầu tháng 12, sau khuyến cáo ngày 2/12 của NSA, cơ quan an ninh Hoa Kỳ, về việc đẩy nhanh chuyển hệ mật mã sang loại chống được máy tính lượng tử, CEO Brad Garlinghouse nói 2028 không còn đủ sớm và đưa bảo vệ lượng tử thành ưu tiên hàng đầu cho 2027. Khuyến cáo đó đi cùng một đợt bán tháo, khi Bitcoin mất hơn 14% và XRP xuống dưới 0,85 USD. Việc cần theo dõi là các thử nghiệm của XRP Ledger có lên mainnet trong 2027 hay không, và nhóm năm mạng đã chạy có thêm mạng nào."
+        ]
+      }
+    ],
+    "tags": [
+      "Grayscale",
+      "XRP Ledger",
+      "Bitcoin",
+      "mật mã hậu lượng tử"
+    ],
+    "coins": [
+      "XRP",
+      "BTC",
+      "XLM"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (16/12/2026)",
+      "url": "https://timestabloid.com/grayscale-reveals-xrp-bitcoin-and-other-chains-quantum-readiness/"
+    }
+  },
+  {
+    "slug": "grayscale-ryoushi-taisaku-hikaku-chart-xrp-ledger-2027-bitcoin-teian-ja",
+    "image": "/thumbs/grayscale-ryoushi-taisaku-hikaku-chart-xrp-ledger-2027-bitcoin-teian-ja.jpg",
+    "locale": "ja",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "グレースケール、量子耐性の比較チャート公開…5チェーンはウォレット稼働済み、XRP Ledgerは2027年目標、ビットコインは提案段階",
+    "excerpt": "グレースケール・リサーチが12月14日に公表したチャートは、主要ブロックチェーンの量子コンピューターへの備えをウォレット保護とバリデータ保護に分けて比較した。ステラはスマートコントラクト口座向けの量子耐性署名に対応し、XRP Ledgerは2027年を目標に試験中。",
+    "summary": [
+      "グレースケール・リサーチは12月14日、主要ブロックチェーンの量子コンピューターへの備えを、ウォレット保護とバリデータ保護に分けて比較したチャートを公表した。",
+      "NEAR、アルゴランド、スイ、ステラ、ビットテンサーは量子耐性ウォレットのサポートが稼働中。イーサリアム、TRON、ソラナ、XRP Ledgerは2027年内の目標を掲げ、ビットコイン、カルダノ、BNBチェーン、アバランチは提案段階にある。",
+      "リップルは2028年の完全対応を目標としていたが、12月初旬にブラッド・ガーリングハウスCEOが2028年では遅すぎると述べ、量子対策を2027年の最優先課題に置いた。"
+    ],
+    "body": [
+      {
+        "p": [
+          "グレースケール・リサーチは12月14日、主要ブロックチェーンが量子コンピューターにどこまで備えているかを比べたチャートを公表した。ウォレットの保護とバリデータの保護を分けて評価し、すでに稼働しているネットワーク、時期を決めて試験中のネットワーク、提案段階にとどまるネットワークの三つに分けている。",
+          "稼働済みは5チェーン。NEARは2026年7月にオプトイン方式の量子耐性アカウントを導入し、8月にアルゴランド、12月にスイが続いた。ビットテンサーもオプトインで提供し、ステラはスマートコントラクト口座向けの量子耐性署名に対応する。コインテレグラフのXアカウントは12月14日、このチャートを画像付きで投稿し、5チェーンが量子耐性ウォレットを稼働させる一方でビットコインは提案段階にとどまると伝えた。",
+          "試験中のグループでは、イーサリアムが2027年末を目標にウォレットとバリデータのアップグレードを試している。TRONは2027年第1四半期、ソラナは2027年3月のウォレット対応を目標に置く。カルダノ、BNBチェーン、アバランチは提案の検討段階にある。",
+          "ビットコインのウォレット保護は提案段階だ。開発陣は12月に設計草案を共有し、2027年1月に追加の提案を公表する予定という。ビットコインのプルーフ・オブ・ワークによる採掘はデジタル署名に依存しないため、量子コンピューターへの備えが要るのは主に利用者のウォレットになる。",
+          "XRP Ledgerはウォレットとバリデータの両方で量子耐性の保護を試験しており、いずれも2027年を目標とする。リップルのロードマップには新しいデジタル署名の試験、バリデータの更新、ハイブリッド署名が含まれる。同社は量子セキュリティ企業のプロジェクト・イレブンとも協力し、XRPLのアカウントを守る方法を探っている。移行を後押しする既存機能がレジャー標準の鍵ローテーションで、アカウント保有者はウォレットアドレスを変えずに暗号鍵を差し替えられる。",
+          "リップルは4月の時点で2028年までの完全な量子対応を目標にしていた。だが12月初旬、米国家安全保障局（NSA）が12月2日に量子耐性暗号への移行を加速するよう求めた勧告を受けて、ガーリングハウスCEOは2028年では早くないとし、量子保護を2027年の最優先課題に据えた。この勧告は市場の急落と重なり、ビットコインは14%超下落し、XRPは0.85ドルを割り込んだ。今後はXRP Ledgerの試験が2027年中にメインネットへ移るか、稼働済みの5チェーンにどれだけ追加されるかが焦点になる。"
+        ]
+      }
+    ],
+    "tags": [
+      "グレースケール",
+      "XRP Ledger",
+      "ビットコイン",
+      "耐量子暗号"
+    ],
+    "coins": [
+      "XRP",
+      "BTC",
+      "XLM"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (2026-12-16)",
+      "url": "https://timestabloid.com/grayscale-reveals-xrp-bitcoin-and-other-chains-quantum-readiness/"
+    }
+  },
+  {
+    "slug": "grayscale-kangliangzi-zhunbeidu-tubiao-xrp-ledger-2027-bitcoin-tian-zh-tw",
+    "image": "/thumbs/grayscale-kangliangzi-zhunbeidu-tubiao-xrp-ledger-2027-bitcoin-tian-zh-tw.jpg",
+    "locale": "zh-tw",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Grayscale 公布抗量子準備度圖表…5 條鏈錢包已上線，XRP Ledger 瞄準 2027 年、比特幣仍在提案階段",
+    "excerpt": "Grayscale Research 12 月 14 日公布的圖表，把主要區塊鏈對量子電腦的準備度分成錢包保護與驗證者保護兩部分比較。Stellar 已為智慧合約帳戶提供抗量子簽章，XRP Ledger 正測試並以 2027 年為目標。",
+    "summary": [
+      "Grayscale Research 12 月 14 日公布圖表，比較主要區塊鏈對量子電腦的準備程度，分為錢包保護與驗證者保護兩項。",
+      "NEAR、Algorand、Sui、Stellar 與 Bittensor 的抗量子錢包支援已上線；以太坊、TRON、Solana 與 XRP Ledger 以 2027 年為目標；比特幣、Cardano、BNB Chain、Avalanche 仍在提案階段。",
+      "Ripple 原本把完全抗量子準備訂在 2028 年，12 月初執行長 Brad Garlinghouse 表示 2028 年不夠早，把量子保護列為 2027 年最優先事項。"
+    ],
+    "body": [
+      {
+        "p": [
+          "Grayscale Research 12 月 14 日公布一張比較圖表，評估主要區塊鏈面對量子電腦的準備程度，把錢包保護與驗證者（validator）保護分開來看。圖表將各網路分成三類：已經上線、訂出時間表正在測試，以及仍在提案階段。",
+          "已上線的有五條鏈。NEAR 在 2026 年 7 月推出可選擇加入（opt-in）的抗量子帳戶，Algorand 於 8 月跟進，Sui 在 12 月上線，Bittensor 同樣採選擇加入。Stellar 則是為智慧合約帳戶提供抗量子簽章。Cointelegraph 的 X 帳號 12 月 14 日貼出這張圖表，並提到已有五條區塊鏈上線抗量子錢包支援，比特幣仍停留在提案階段。",
+          "測試中的網路由以太坊帶頭，目標在 2027 年底完成錢包與驗證者升級。TRON 訂在 2027 年第一季，Solana 的錢包支援目標是 2027 年 3 月。Cardano、BNB Chain 與 Avalanche 的提案仍在評估中。",
+          "比特幣的錢包保護還在提案階段。開發者在 12 月分享了設計草案，並計畫在 2027 年 1 月再公布進一步提案。比特幣的工作量證明挖礦不依賴數位簽章，因此抗量子準備主要落在使用者錢包。",
+          "XRP Ledger 正在測試錢包與驗證者兩邊的抗量子保護，兩者都以 2027 年為目標。Ripple 的路線圖包括測試新的數位簽章、驗證者升級與混合簽章，公司也和量子安全業者 Project Eleven 合作，尋找保護 XRPL 帳戶的方式。帳本原生的金鑰輪替功能可支援轉換，帳戶持有人能在不更改錢包地址的情況下更換密碼金鑰。",
+          "Ripple 在 4 月時把完全抗量子準備的目標設在 2028 年。到了 12 月初，在美國國家安全局（NSA）12 月 2 日建議加速轉向抗量子密碼之後，Garlinghouse 表示 2028 年已經不夠早，把量子保護列為 2027 年最優先事項。這項建議公布時市場同步重挫，比特幣跌逾 14%，XRP 跌破 0.85 美元。接下來要看的是 XRP Ledger 的測試是否在 2027 年內進入主網，以及已上線的五條鏈會不會再增加。"
+        ]
+      }
+    ],
+    "tags": [
+      "Grayscale",
+      "XRP Ledger",
+      "比特幣",
+      "抗量子密碼"
+    ],
+    "coins": [
+      "XRP",
+      "BTC",
+      "XLM"
+    ],
+    "author": "market",
+    "source": {
+      "name": "Times Tabloid (2026-12-16)",
+      "url": "https://timestabloid.com/grayscale-reveals-xrp-bitcoin-and-other-chains-quantum-readiness/"
+    }
+  },
   // C53 (2026-12-16 19:36 KST) — Franklin Templeton, 스테이블코인 준비금 MMF SEC 등록(XRPL·Stellar·Ethereum, Times Tabloid 09:00 UTC) 3개 언어
   {
     "slug": "franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar",
