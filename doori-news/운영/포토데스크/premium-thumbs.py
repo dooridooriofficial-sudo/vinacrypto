@@ -71,6 +71,9 @@ LAYOUTS = {
     # C53 (2026-12-16) — Franklin Templeton 스테이블코인 준비금 MMF(XRPL·Stellar): 금고 아트 + 흰 XLM(주력, 우)·XRP(보조, 좌) 두 엠블럼
     "xrp_xlm_ft_reserve": {"art": "ja-mm-1", "grade": 0.55,
         "emblems": [("xlm", (0.755, 0.455, 430)), ("xrp", (0.30, 0.60, 250))]},
+    # C54 (2026-12-16) — Grayscale 양자 준비도 비교 차트: 양자 회로·균열 금화 아트 + XRP(주력, 좌상)·BTC(보조, 하단 중앙) 두 엠블럼
+    "xrp_btc_quantum": {"art": "1-quantum", "grade": 0.58,
+        "emblems": [("xrp", (0.245, 0.435, 400)), ("btc", (0.465, 0.765, 200))]},
 }
 
 # 기사 slug 별 구도 고정
@@ -122,6 +125,13 @@ SLUGS = {
         {"coin": "xlm", "layout": "xrp_xlm_ft_reserve"},
     "franklin-templeton-stablecoin-zhunbeijin-huobi-shichang-jijin-sec-xrp-ledger-stellar-zh-tw":
         {"coin": "xlm", "layout": "xrp_xlm_ft_reserve"},
+    # C54 (2026-12-16) — Grayscale 양자 준비도 비교 차트: XRP 주력·BTC 보조 두 엠블럼
+    "grayscale-bang-xep-hang-san-sang-luong-tu-xrp-ledger-2027-bitcoin-de-xuat":
+        {"coin": "xrp", "layout": "xrp_btc_quantum"},
+    "grayscale-ryoushi-taisaku-hikaku-chart-xrp-ledger-2027-bitcoin-teian-ja":
+        {"coin": "xrp", "layout": "xrp_btc_quantum"},
+    "grayscale-kangliangzi-zhunbeidu-tubiao-xrp-ledger-2027-bitcoin-tian-zh-tw":
+        {"coin": "xrp", "layout": "xrp_btc_quantum"},
 }
 
 COIN_WORDS = ["shib", "doge", "xlm", "stellar", "xrp", "ripple", "btc", "bitcoin", "eth", "bnb", "trx"]

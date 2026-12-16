@@ -138,6 +138,10 @@ PREMIUM = {
     "franklin-templeton-lap-quy-du-tru-stablecoin-xrp-ledger-stellar",
     "franklin-templeton-stablecoin-junbi-mmf-sec-todoke-xrp-ledger-stellar-ja",
     "franklin-templeton-stablecoin-zhunbeijin-huobi-shichang-jijin-sec-xrp-ledger-stellar-zh-tw",
+    # C54 (2026-12-16): Grayscale 양자 준비도 비교 차트 — 양자 회로 아트 + XRP(주력)·BTC(보조) 두 엠블럼
+    "grayscale-bang-xep-hang-san-sang-luong-tu-xrp-ledger-2027-bitcoin-de-xuat",
+    "grayscale-ryoushi-taisaku-hikaku-chart-xrp-ledger-2027-bitcoin-teian-ja",
+    "grayscale-kangliangzi-zhunbeidu-tubiao-xrp-ledger-2027-bitcoin-tian-zh-tw",
 }
 
 # 순서가 중요합니다: 위에서부터 먼저 맞는 주제를 씁니다.
