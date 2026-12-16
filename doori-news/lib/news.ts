@@ -121,6 +121,54 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "metaplanet-da-chuyen-52-bitcoin-sang-coinbase-prime-gap-3-lan-han-muc-ban",
+    "image": "/thumbs/metaplanet-da-chuyen-52-bitcoin-sang-coinbase-prime-gap-3-lan-han-muc-ban.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "Metaplanet đã đưa 52% kho Bitcoin sang Coinbase Prime… gấp 3,3 lần hạn mức bán từng công bố",
+    "excerpt": "Thêm 8.410 BTC được chuyển trong hai ngày, nâng tổng lượng BTC Metaplanet nạp ròng vào nền tảng tổ chức của Coinbase từ 3/12 lên 21.900 BTC. Công ty chưa nói sẽ bán hay không.",
+    "summary": ["Từ 14/12, Metaplanet chuyển thêm 8.410 BTC (khoảng 384,5 triệu USD) sang Coinbase Prime trong hai ngày.", "Tổng lượng nạp ròng từ 3/12 lên 21.900 BTC, khoảng 52% trong số khoảng 41.900 BTC công ty công bố.", "Con số này gấp 3,3 lần mức bán tối đa khoảng 6.600 BTC (15%) mà Metaplanet nêu ngày 4/12."],
+    "body": [
+      {
+        "p": [
+          "Mới hai ngày trước, lượng Bitcoin Metaplanet đưa sang Coinbase Prime là khoảng một phần ba. Giờ đã là hơn một nửa. Theo hãng phân tích on-chain Kairos Research và một số nguồn khác, từ ngày 14/12, chỉ trong hai ngày công ty Nhật Bản này đã chuyển thêm 8.410 BTC, trị giá khoảng 384,5 triệu USD theo giá lúc chuyển, vào nền tảng dành cho nhà đầu tư tổ chức của Coinbase.",
+          "Cộng dồn từ ngày 3/12, lượng BTC Metaplanet nạp ròng vào Coinbase Prime đã lên 21.900 BTC, tương đương khoảng 52% trong tổng số khoảng 41.900 BTC mà công ty công bố nắm giữ.",
+          "Điều khiến thị trường chú ý là quy mô so với kế hoạch đã nói. Ngày 4/12, Metaplanet cho biết có thể bán tối đa 15% lượng Bitcoin nắm giữ, tức khoảng 6.600 BTC theo số liệu công bố khi đó. Lượng đã chuyển sang Coinbase Prime đến nay gấp 3,3 lần hạn mức này; nếu giả định giá BTC ở mức 45.000 USD, giá trị vào khoảng 985,5 triệu USD.",
+          "Coinbase Prime cung cấp dịch vụ lưu ký, giao dịch và huy động vốn cho tổ chức, nên về thực chất Metaplanet đã đưa hơn nửa kho BTC tới nơi có thể đổi ra tiền mặt nhanh khi cần.",
+          "Dù vậy, công ty chưa chính thức xác nhận có bán số BTC này hay không. Trước đây, khi có những đợt chuyển lớn tương tự, Metaplanet giải thích đó là để lưu ký tài sản. Hồi tháng 8, công ty cũng từng chuyển một lượng lớn BTC vào đúng địa chỉ nạp Coinbase Prime này, và số coin đó sau đó không bị bán mà quay về ví của Metaplanet."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Metaplanet", "Coinbase Prime", "Lưu ký"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1179585" }
+  },
+  {
+    "slug": "ki-young-ju-don-bay-hop-dong-vinh-cuu-bitcoin-ve-muc-truoc-etf",
+    "image": "/thumbs/ki-young-ju-don-bay-hop-dong-vinh-cuu-bitcoin-ve-muc-truoc-etf.jpg",
+    "locale": "vi",
+    "date": "2026-12-16",
+    "kind": "news",
+    "title": "CEO CryptoQuant Ki Young Ju: đòn bẩy trên hợp đồng vĩnh cửu Bitcoin đã về mức trước khi có ETF giao ngay",
+    "excerpt": "Theo Ki Young Ju, phần đòn bẩy dư thừa tích tụ sau khi ETF Bitcoin giao ngay ra đời nay đã được xả hết.",
+    "summary": ["Ki Young Ju, CEO CryptoQuant, cho biết mức đòn bẩy trên thị trường hợp đồng tương lai vĩnh cửu BTC đã giảm về mức trước khi có ETF giao ngay.", "Ông cho rằng đòn bẩy dư thừa tích tụ do các giao dịch kiếm lời lớn bằng đòn bẩy sau khi ETF ra đời.", "Nhận định được đưa ra trên X ngày 15/12."],
+    "body": [
+      {
+        "p": [
+          "Ki Young Ju, CEO của CryptoQuant, viết trên X ngày 15/12 rằng mức đòn bẩy trên thị trường hợp đồng tương lai vĩnh cửu Bitcoin đã giảm về ngang thời điểm trước khi ETF Bitcoin giao ngay ra mắt.",
+          "Theo ông, sau khi ETF giao ngay xuất hiện, nhiều nhà giao dịch đã dùng đòn bẩy để tìm kiếm lợi nhuận lớn, khiến đòn bẩy quá mức dồn lại trên thị trường vĩnh cửu. \"Giờ phần đòn bẩy đó đã được giải tỏa về mức trước khi có ETF giao ngay\", ông viết.",
+          "Ông không đưa ra dự báo giá trong nhận định này. Đòn bẩy thấp hơn thường có nghĩa là thị trường ít bị cuốn vào các chuỗi thanh lý dây chuyền, nhưng tự nó không cho biết giá sẽ đi theo hướng nào."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Ki Young Ju", "CryptoQuant", "Phái sinh"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126679" }
+  },
+  {
     "slug": "23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy",
     "image": "/thumbs/23100-bitcoin-ngu-15-nam-di-chuyen-ky-luc-30-ngay-galaxy.jpg",
     "locale": "vi",
