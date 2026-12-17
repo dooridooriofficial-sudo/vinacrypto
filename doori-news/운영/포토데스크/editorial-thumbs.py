@@ -243,4 +243,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    raise SystemExit("중단된 도구입니다 (2026-12-18). 기사 이미지는 운영/포토데스크/cover.py 하나로만 만듭니다.")
     raise SystemExit(main())
