@@ -121,6 +121,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "evernorth-vuot-500-trieu-xrp-bat-dau-sinh-loi-cung-ripple-coinbase",
+    "image": "/thumbs/evernorth-vuot-500-trieu-xrp-bat-dau-sinh-loi-cung-ripple-coinbase.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Evernorth vượt 500 triệu XRP, bắt đầu đem kho XRP đi sinh lời cùng Ripple, Coinbase, Kraken và BitGo",
+    "excerpt": "Công ty dự trữ XRP niêm yết trên Nasdaq muốn kiếm thu nhập bằng USD từ một phần tài sản, để giảm áp lực phải bán XRP lấy vốn hoạt động. Bước tiếp theo là cho vay trên XRP Ledger nếu đề xuất XLS-66 được thông qua.",
+    "summary": ["Theo công bố ngày 15/12, tính đến 30/11 kho XRP của Evernorth vượt 501 triệu XRP, mua thêm khoảng 25 triệu XRP sau khi lên Nasdaq.", "Đối tác vận hành đầu tiên gồm Ripple, Coinbase, Kraken và BitGo; công ty cũng xem xét chiến lược phái sinh.", "Evernorth muốn dùng kho XRP để cho vay trên XRP Ledger khi đề xuất XLS-66 được validator thông qua; đến 14/12 đề xuất này chưa được duyệt."],
+    "body": [
+      {
+        "p": [
+          "Evernorth Holdings, công ty dự trữ XRP niêm yết trên Nasdaq, đã nâng kho XRP lên hơn 500 triệu XRP và chuyển sang giai đoạn mới: cho tài sản \"làm việc\". Trong công bố ngày 15/12, công ty cho biết tính đến 30/11, lượng XRP trong kho đã vượt 501 triệu, trong đó khoảng 25 triệu XRP được mua thêm sau khi lên sàn Nasdaq.",
+          "Số XRP này do công ty con Pathfinder Digital Assets quản lý. Evernorth sở hữu 71,8% Pathfinder, nên phần XRP thực sự thuộc về Evernorth vào khoảng 360 triệu.",
+          "Ý tưởng là đem một phần kho XRP đi tạo thu nhập bằng USD, để giảm áp lực phải bán XRP lấy tiền vận hành. Các đối tác vận hành đầu tiên được chọn là Ripple, Coinbase, Kraken và BitGo. Phần XRP nắm giữ cốt lõi vẫn nằm trong hệ thống lưu ký tổ chức, chỉ một phần được đưa đi sinh lời. Evernorth cũng đang xem xét chiến lược dùng phái sinh, nhằm thu phần bù biến động trong khi vẫn giữ mức tiếp xúc với giá XRP. Công ty thừa nhận một số hợp đồng có thể giới hạn phần lãi khi giá tăng hoặc gây lỗ.",
+          "\"Hồi tháng 10, chúng tôi đã nói sẽ mở rộng lượng XRP nắm giữ và bắt đầu vận hành ngân quỹ ngay trong quý này. Công việc đang tiến triển suôn sẻ\", Hugo Jean-Devaux, giám đốc đầu tư của Evernorth, cho biết.",
+          "Bước tiếp theo là cho vay trên XRP Ledger. Evernorth dự định đưa tài sản ngân quỹ vào hoạt động cho vay khi đề xuất nâng cấp giao thức cho vay XLS-66 được các validator chấp thuận. Tuy nhiên, tính đến ngày 14/12, đề xuất này vẫn chưa được thông qua, nên việc có triển khai hay không và khi nào vẫn chưa chắc chắn."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Evernorth", "Ripple", "XRP Ledger"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126784" }
+  },
+  {
+    "slug": "vi-nghi-cua-strategy-chuyen-26967-btc-co-phieu-mstr-thap-nhat-52-tuan",
+    "image": "/thumbs/vi-nghi-cua-strategy-chuyen-26967-btc-co-phieu-mstr-thap-nhat-52-tuan.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Ví được cho là của Strategy chuyển 26.967 BTC, cổ phiếu MSTR rơi xuống đáy 52 tuần",
+    "excerpt": "Khoảng 1,18 tỷ USD Bitcoin rời một ví được gắn nhãn Strategy, nhưng coin đi sang ví mới chứ không lên sàn. Một giả thuyết là Coinbase đang sắp xếp lại ví lưu ký.",
+    "summary": ["Ngày 16/12, 26.967 BTC (khoảng 1,18 tỷ USD) rời một ví được Arkham gắn nhãn Strategy, tương đương khoảng 3,2% lượng BTC công ty nắm.", "Coin chuyển sang địa chỉ mới, chưa có dấu hiệu bán; có giả thuyết liên quan tới việc Coinbase Prime sắp xếp lại ví lưu ký.", "MSTR đóng cửa giảm 5,51% còn 53,63 USD, có lúc xuống 51,65 USD, đáy 52 tuần; giá BTC lúc chuyển thấp hơn giá vốn bình quân 75.392 USD khoảng 42%."],
+    "body": [
+      {
+        "p": [
+          "Một lượng Bitcoin lớn vừa rời khỏi ví được cho là của Strategy, và chỉ riêng nghi vấn đó đã đủ kéo cổ phiếu công ty xuống. Theo Lookonchain, ngày 16/12, 26.967 BTC, khoảng 1,18 tỷ USD theo giá lúc đó, đã được chuyển ra từ một ví mà Arkham Intelligence xếp vào nhóm thuộc Strategy. Con số này bằng khoảng 3,2% trong 853.500 BTC công ty nắm giữ tính đến 13/12.",
+          "Dù vậy, chưa có dấu hiệu nào cho thấy số BTC này bị bán. Coin được chuyển sang một địa chỉ mới chứ không nạp thẳng lên sàn, và cũng chưa xác nhận được chủ thực sự của ví là Strategy. CoinNess nêu khả năng giao dịch liên quan tới việc Coinbase Prime sắp xếp lại các ví lưu ký. Thực tế, cùng ngày 16/12, Coinbase cho biết đã bắt đầu chuyển tài sản giữa các ví Bitcoin của chính mình như một phần trong lộ trình ứng phó rủi ro máy tính lượng tử.",
+          "Thị trường vẫn phản ứng mạnh. Cổ phiếu Strategy (MSTR) đóng cửa giảm 5,51% còn 53,63 USD trên Nasdaq, có lúc xuống 51,65 USD, thấp nhất 52 tuần, và là phiên giảm thứ ba liên tiếp từ 14/12. Cùng ngày, S&P 500 và Nasdaq Composite lại tăng lần lượt 1,15% và 1,48%.",
+          "Đợt giảm này cũng khiến khoảng cách giữa giá thị trường và giá vốn Bitcoin của Strategy nới rộng thêm. Theo hồ sơ gửi SEC ngày 14/12, tính đến 13/12, công ty đã chi tổng cộng 64,35 tỷ USD mua Bitcoin với giá bình quân 75.392 USD; giá BTC lúc ví chuyển coin thấp hơn mức này khoảng 42%. Từ 7 đến 13/12, Strategy mua thêm 500 BTC với giá bình quân 47.590 USD. Cũng trong kỳ đó, công ty bán 5.548.373 cổ phiếu phổ thông, thu 364,9 triệu USD, trong đó 307,2 triệu USD dùng để mua vào STRC, loại cổ phiếu ưu đãi do chính công ty phát hành, và 23,8 triệu USD dùng để mua Bitcoin.",
+          "Strategy và chủ tịch Michael Saylor chưa đưa ra giải thích chính thức về đợt chuyển coin này."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strategy", "MSTR", "Michael Saylor"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1180345" }
+  },
+  {
     "slug": "kalshi-xac-suat-bitcoin-ve-25000-usd-truoc-100000-usd-len-46",
     "image": "/thumbs/kalshi-xac-suat-bitcoin-ve-25000-usd-truoc-100000-usd-len-46.jpg",
     "locale": "vi",
