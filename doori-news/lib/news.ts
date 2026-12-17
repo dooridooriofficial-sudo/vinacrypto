@@ -121,6 +121,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "kalshi-xac-suat-bitcoin-ve-25000-usd-truoc-100000-usd-len-46",
+    "image": "/thumbs/kalshi-xac-suat-bitcoin-ve-25000-usd-truoc-100000-usd-len-46.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Về 25.000 USD hay lấy lại 100.000 USD trước? Trên Kalshi, cửa Bitcoin rơi tiếp đã lên 46–48%",
+    "excerpt": "Chỉ trong năm ngày, xác suất Bitcoin chạm 25.000 USD trước 100.000 USD trên thị trường dự đoán Kalshi tăng khoảng 7 điểm phần trăm. Một hợp đồng khác cho thấy 57–68% khả năng BTC xuống dưới 40.000 USD trước cuối năm.",
+    "summary": ["Ngày 16/12, Kalshi định giá 46–48% khả năng BTC chạm 25.000 USD trước khi chạm 100.000 USD; đến 11/12 con số này còn ở 35–41%.", "Từ khoảng 43.000 USD, BTC cần giảm thêm khoảng 42% để về 25.000 USD, nhưng phải tăng khoảng 133% để lấy lại 100.000 USD.", "Một hợp đồng khác trên Kalshi định giá 57–68% khả năng BTC xuống dưới 40.000 USD trước cuối năm nay."],
+    "body": [
+      {
+        "p": [
+          "Người chơi trên thị trường dự đoán đang chia gần như đôi về tương lai của Bitcoin. Theo CNBC, ngày 16/12 trên Kalshi, xác suất Bitcoin rơi xuống 25.000 USD trước khi lấy lại 100.000 USD được định giá ở mức 46–48%.",
+          "Đây là hợp đồng sự kiện cược xem BTC sẽ chạm mức nào trước, 25.000 USD hay 100.000 USD, có thời hạn tới năm 2027 và tổng khối lượng giao dịch tích lũy đã vượt 230.000 USD. Trên Kalshi, giá của mỗi hợp đồng phản ánh xác suất mà người tham gia kỳ vọng sự kiện xảy ra.",
+          "Tâm lý xoay chiều khá nhanh. Đến ngày 11/12, khả năng chạm 25.000 USD trước chỉ dao động quanh 35–41%. Nhưng khi giá tiếp tục trượt, chỉ sau năm ngày con số này đã tiến sát 50%. Hôm đó BTC giao dịch trong vùng 43.000–44.000 USD: từ mốc 43.000 USD, giá cần giảm thêm khoảng 42% để về 25.000 USD, trong khi phải tăng khoảng 133% mới lấy lại được 100.000 USD.",
+          "Kỳ vọng ngắn hạn cũng nghiêng về phía bi quan. Ở một hợp đồng khác trên Kalshi, khả năng Bitcoin xuống dưới 40.000 USD trước cuối năm nay được định giá 57–68%.",
+          "Việc vốn liên tục rời các ETF Bitcoin spot cũng đang làm áp lực giảm nặng thêm. Những quỹ từng được kỳ vọng mang lại nguồn cầu ổn định từ giới tổ chức nay lại góp phần tăng áp lực bán. CNBC cho rằng hai biến số cần theo dõi là dòng tiền của ETF giao ngay và việc BTC có giữ được mốc hỗ trợ 40.000 USD hay không. Theo CNBC, nếu mốc này thủng, nhu cầu đặt cược vào kịch bản 25.000 USD trên thị trường dự đoán có thể còn tăng thêm."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Kalshi", "Thị trường dự đoán", "CNBC"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블록미디어", "url": "https://www.blockmedia.co.kr/archives/1180237" }
+  },
+  {
+    "slug": "charles-schwab-tho-dao-co-the-quay-lai-bitcoin-sau-2028",
+    "image": "/thumbs/charles-schwab-tho-dao-co-the-quay-lai-bitcoin-sau-2028.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Charles Schwab: cuộc đua AI có thể đẩy thợ đào quay lại với Bitcoin sau năm 2028",
+    "excerpt": "Chiến lược gia Jim Ferraioli cho rằng chip AI ngày càng hiệu quả và cạnh tranh gay gắt có thể làm mảng hạ tầng AI bớt hấp dẫn, khiến các công ty đào coin cân nhắc lại tỷ trọng.",
+    "summary": ["Jim Ferraioli (Charles Schwab) cho rằng sau năm 2028, kinh doanh điện toán AI có thể kém hấp dẫn hơn hiện nay.", "Quý 3, Core Scientific thu 215,4 triệu USD từ cho thuê hạ tầng AI, so với 17,4 triệu USD từ đào Bitcoin.", "Các hợp đồng AI nhiều năm của thợ đào khoảng 150 tỷ USD, là biến số khi muốn điều chỉnh tỷ trọng kinh doanh."],
+    "body": [
+      {
+        "p": [
+          "Thời gian qua, nhiều công ty đào Bitcoin đã chuyển hướng sang cho thuê hạ tầng AI. Nhưng theo Jim Ferraioli, giám đốc chiến lược nghiên cứu tiền số và giao dịch của Charles Schwab, xu hướng này có thể đảo chiều sau năm 2028. \"Hiệu suất chip AI cải thiện và cạnh tranh giữa các công ty AI ngày càng gắt có thể khiến mảng điện toán AI sau năm 2028 kém hấp dẫn hơn bây giờ\", ông nói.",
+          "Ông cho rằng việc chip AI ngày càng tiết kiệm điện cũng sẽ tác động tới chiến lược kinh doanh của các công ty đào coin. Báo cáo AI Index 2026 của Đại học Stanford cho thấy chip AI mới nhất xử lý lượng phép tính gấp khoảng 10 lần so với 10 năm trước với cùng mức điện. Khi nguồn cung năng lực tính toán mở rộng, biên lợi nhuận của kinh doanh hạ tầng AI có thể bị ép.",
+          "Thợ đào lấn sân sang AI vì bài toán lợi nhuận sau halving. Đợt halving tháng 4/2024 đã cắt phần thưởng mỗi khối từ 6,25 BTC xuống 3,125 BTC, và lần halving dự kiến năm 2028 sẽ giảm tiếp còn 1,5625 BTC. Chênh lệch doanh thu cho thấy rõ lựa chọn của họ: quý 3 năm nay, Core Scientific thu 215,4 triệu USD từ dịch vụ lưu trữ thiết bị AI, trong khi doanh thu đào Bitcoin chỉ 17,4 triệu USD.",
+          "Ferraioli cho rằng thợ đào có thể vận hành song song, dùng phần điện dư vào khung giờ nhu cầu AI thấp để đào coin. Có điều, AI và đào Bitcoin dùng hai loại chip khác nhau, nên dù chung hạ tầng điện vẫn phải đầu tư thiết bị riêng. Các hợp đồng dài hạn đã ký cũng là biến số: theo Bernstein Research, tính đến tháng 7, tổng giá trị hợp đồng AI nhiều năm của các công ty đào khoảng 150 tỷ USD, với công suất điện trên 7,5 GW. Tháng trước, Riot Platforms còn ký hợp đồng cho Anthropic thuê toàn bộ khu Corsicana (Texas) trong 15 năm, doanh thu dự kiến khoảng 28 tỷ USD.",
+          "Ông cũng nêu khả năng khi cơn sốt đầu tư AI hạ nhiệt, sự chú ý của thị trường sẽ chuyển sang tài sản số. \"Nếu làn sóng giao dịch AI không còn độc chiếm sự chú ý của thị trường, crypto có thể được hưởng lợi gián tiếp\", ông nói."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Charles Schwab", "Thợ đào", "AI"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "블루밍비트", "url": "https://bloomingbit.io/feed/news/126761" }
+  },
+  {
     "slug": "blackrock-robert-mitchnick-nhu-cau-etf-bitcoin-manh-hon-du-kien",
     "image": "/thumbs/blackrock-robert-mitchnick-nhu-cau-etf-bitcoin-manh-hon-du-kien.jpg",
     "locale": "vi",
