@@ -121,6 +121,83 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "xrpl-alphanet-doi-khoa-6-lan-9-ngay-khong-reset-mang",
+    "image": "/thumbs/xrpl-alphanet-doi-khoa-6-lan-9-ngay-khong-reset-mang.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "XRP Ledger đổi khóa 6 lần trong 9 ngày trên AlphaNet, mạng không phải thiết lập lại…101/102 bài kiểm tra chữ ký đạt",
+    "excerpt": "Quỹ XRP Ledger công bố kết quả thử nghiệm chuyển đổi khóa chống lượng tử: 242.640 sổ cái được xử lý, 4 thuật toán chữ ký được thử, ví Xaman đã ký được giao dịch thanh toán, ứng dụng XRP cho ví Ledger cũng được thử trên trình giả lập.",
+    "summary": ["Trong 9 ngày, khóa của validator và bên phát hành danh sách validator trên AlphaNet được thay 6 lần mà không cần thiết lập lại mạng.", "4 thuật toán chữ ký chống lượng tử được thử: ML-DSA-44, UOV, Falcon-512 và SHRINCS; 101 trên 102 hạng mục kiểm tra chữ ký tài khoản đạt.", "Muốn lên mạng chính, thay đổi vẫn phải qua quy trình sửa đổi giao thức (Amendment) với hơn 80% validator tin cậy ủng hộ trong 2 tuần liên tục."],
+    "body": [
+      {
+        "p": [
+          "Quỹ XRP Ledger vừa khép lại đợt thử nghiệm chuyển đổi khóa mã hóa để chuẩn bị cho kịch bản máy tính lượng tử tấn công blockchain.",
+          "Theo bản cập nhật kỹ thuật công bố ngày 17/12 (giờ địa phương), thử nghiệm diễn ra trên mạng thử AlphaNet. Khóa chính (master key) và khóa ký của các validator cùng bên phát hành danh sách validator được thay lần lượt, tổng cộng 6 lần trong 9 ngày. Suốt thời gian đó mạng xử lý 242.640 sổ cái mà không lần nào phải thiết lập lại.",
+          "Bốn thuật toán chữ ký chống lượng tử được đưa vào thử là ML-DSA-44 (Dilithium), UOV, Falcon-512 và SHRINCS. Chúng dựa trên các nền tảng toán học khác nhau, gồm mạng tinh thể (lattice), đa biến và hàm băm, để kiểm tra khả năng chống chịu trước tấn công lượng tử.",
+          "Quỹ cũng kiểm tra chữ ký ở cấp tài khoản, gồm khóa chính, khóa thường, đa chữ ký và kênh thanh toán. Kết quả 101 trên 102 hạng mục đạt; hạng mục còn lại không qua là do quy tắc giao thức không cho dùng khóa UOV với kênh thanh toán.",
+          "Về phía ví, ngày 16/12 Xaman đã ký giao dịch thanh toán bằng 6 loại khóa trên trình mô phỏng iOS và AlphaNet xác nhận bình thường. Ứng dụng XRP cho ví cứng Ledger cũng được thử với 5 loại khóa trên trình giả lập. Quỹ đang đo thêm tốc độ xử lý, dung lượng lưu trữ và tải mạng của từng thuật toán.",
+          "Đây mới là mạng thử. Để đưa cách mã hóa mới lên mạng chính, XRPL phải qua quy trình sửa đổi giao thức, cần hơn 80% validator tin cậy ủng hộ liên tục 2 tuần. Việc chuyển toàn bộ hệ mã hóa của mạng, từ khóa ký tài khoản người dùng đến khóa liên lạc giữa các máy chủ, vẫn còn ở phía trước."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRPL", "Lượng tử"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1180491" }
+  },
+  {
+    "slug": "hop-dong-mo-bitcoin-ky-luc-80-van-btc-du-gia-giam",
+    "image": "/thumbs/hop-dong-mo-bitcoin-ky-luc-80-van-btc-du-gia-giam.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Giá Bitcoin giảm gần 45% trong quý 4 nhưng hợp đồng mở lại lập kỷ lục khoảng 800.000 BTC",
+    "excerpt": "Tổng hợp đồng mở của hợp đồng tương lai Bitcoin lên khoảng 800.000 BTC, tương đương 36 tỷ USD. Giới phân tích cảnh báo đòn bẩy vẫn ở mức đáng kể dù giá đang đi xuống.",
+    "summary": ["Hợp đồng mở của Bitcoin (vĩnh cửu và tương lai thường cộng lại) đạt khoảng 800.000 BTC, trị giá 36 tỷ USD, mức chưa từng thấy.", "Markus Thielen (10x Research) cảnh báo nếu giá không hồi, chi phí funding tích tụ có thể dẫn tới thanh lý bắt buộc.", "Griffin Ardern (Primal Fund) cho rằng thị trường chưa vào giai đoạn giảm đòn bẩy, bối cảnh giống giai đoạn đầu và giữa đợt giảm năm 2022."],
+    "body": [
+      {
+        "p": [
+          "Giá Bitcoin đã mất gần 45% kể từ đầu quý 4, nhưng lượng vị thế mở trên thị trường phái sinh lại phình lên mức kỷ lục.",
+          "Theo số liệu CoinGlass, tính đến ngày 17/12 (giờ địa phương), tổng hợp đồng mở (OI) của hợp đồng vĩnh cửu và hợp đồng tương lai thường trên Bitcoin vào khoảng 800.000 BTC. Quy ra tiền là khoảng 36 tỷ USD, cũng ở mức kỷ lục.",
+          "Markus Thielen, nhà sáng lập 10x Research, nhận định thị trường ngày càng dễ bị cuốn vào biến động mạnh theo cả hai chiều. Theo ông, vấn đề là đòn bẩy vẫn được giữ ở mức đáng kể dù giá đang xấu đi. \"Đòn bẩy chỉ trụ được khi có đà giá đỡ phía sau\", ông nói, và nếu giá không hồi phục thì chi phí funding sẽ cộng dồn và cuối cùng có thể dẫn tới thanh lý bắt buộc.",
+          "Griffin Ardern, đồng sáng lập kiêm quản lý danh mục tại Primal Fund, chỉ ra hai lý do khiến OI vẫn cao. Một là nhà đầu tư nắm Bitcoin giao ngay dùng hợp đồng tương lai để phòng hộ rủi ro giảm giá. Hai là dòng vốn đầu cơ đang mở vị thế ngược chiều sau đợt giảm vừa rồi.",
+          "\"Không thể nói thị trường đã bước vào giai đoạn giảm đòn bẩy toàn diện\", Ardern nói. Theo ông, rủi ro đang được phân phối lại: một bên trả phí để giảm mức phơi nhiễm, bên kia nhận rủi ro đó để chờ lợi nhuận.",
+          "Ông so sánh tình hình hiện tại với giai đoạn đầu và giữa thị trường giá xuống năm 2022. \"OI giữ ở mức cao trong lúc Bitcoin giảm thường xuất hiện ở đầu và giữa chu kỳ giảm, hơn là ở đáy\", Ardern nói."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Phái sinh", "Hợp đồng mở"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126805" }
+  },
+  {
+    "slug": "bitcoin-thang-12-giam-26-ca-nam-gan-50",
+    "image": "/thumbs/bitcoin-thang-12-giam-26-ca-nam-gan-50.jpg",
+    "locale": "vi",
+    "date": "2026-12-17",
+    "kind": "news",
+    "title": "Bitcoin giảm hơn 26% trong tháng 12, từ đầu năm mất gần 50%…tháng 12 tệ thứ hai từ năm 2010",
+    "excerpt": "Bảng lợi nhuận theo tháng do Bitfinex chia sẻ cho thấy Bitcoin đã giảm 26,23% trong tháng 12 và 49,8% từ đầu năm. Chỉ tháng 12/2013 giảm sâu hơn.",
+    "summary": ["Tính đến sáng 16/12, Bitcoin giảm 26,23% trong tháng 12 và 49,8% từ đầu năm; số liệu chưa chốt vì tháng và năm chưa kết thúc.", "So với 16 lần tháng 12 giai đoạn 2010–2025, đây là mức giảm sâu thứ hai, chỉ sau mức −33,24% của tháng 12/2013.", "Trong 16 lần tháng 12, Bitcoin tăng 8 lần; trung vị lợi nhuận tháng 12 chỉ 2,10%."],
+    "body": [
+      {
+        "p": [
+          "Hy vọng về một đợt hồi cuối năm của Bitcoin đang nhạt dần. Sau khi giảm hơn 23% trong tháng 11, đồng tiền này tiếp tục mất hơn 26% trong tháng 12, kéo lợi nhuận từ đầu năm về gần âm 50%.",
+          "Theo bảng lợi nhuận theo tháng mà sàn Bitfinex chia sẻ trên X ngày 17/12, tính đến sáng 16/12 (giờ địa phương), Bitcoin đã giảm 26,23% trong tháng 12 và 49,8% từ đầu năm. Đây là số liệu tạm tính, chưa phản ánh giá đóng cửa cuối tháng và cuối năm.",
+          "Nhìn lại cả năm, Bitcoin mở đầu bằng hai tháng giảm 10,16% và 14,79%, rồi hồi 1,85% trong tháng 3 và 11,83% trong tháng 4. Tháng 6 lại rơi 20,41%. Tháng 7, 8 và 9 tăng lần lượt 7,27%, 25,05% và 6,37%, nhưng từ tháng 10 chiều giảm quay lại: −7,32%, rồi −23,12% trong tháng 11 và −26,23% trong tháng 12.",
+          "So với lịch sử, mức giảm tháng này rất nổi bật. Trong 16 lần tháng 12 từ 2010 đến 2025, tháng giảm mạnh nhất là tháng 12/2013 với −33,24%. Con số hiện tại đứng ngay sau, dù vẫn có thể thay đổi vì tháng chưa kết thúc.",
+          "Tháng 12 vốn không phải tháng tăng chắc chắn của Bitcoin. Trong 16 lần, có 8 lần đóng cửa tăng, tức xác suất đúng 50%, và trung vị lợi nhuận chỉ 2,10%. Để so sánh, trung vị của tháng 2 là 11,86%, tháng 10 là 10,92%, tháng 4 là 9,70% và tháng 11 là 8,78%, còn tháng 8 và tháng 9 âm 6,50% và 3,08%."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Dữ liệu", "Lợi nhuận theo tháng"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1180391" }
+  },
+  {
     "slug": "evernorth-vuot-500-trieu-xrp-bat-dau-sinh-loi-cung-ripple-coinbase",
     "image": "/thumbs/evernorth-vuot-500-trieu-xrp-bat-dau-sinh-loi-cung-ripple-coinbase.jpg",
     "locale": "vi",
