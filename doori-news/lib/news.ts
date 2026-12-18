@@ -121,6 +121,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "justin-sun-podcast-bitcoin-1-trieu-usd-vang-tuong-lai",
+    "image": "/thumbs/justin-sun-podcast-bitcoin-1-trieu-usd-vang-tuong-lai.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Justin Sun trên podcast When Shift Happens: Bitcoin sẽ lên 1 triệu USD trong 10 năm, thành \"vàng của tương lai\"",
+    "excerpt": "Nhà sáng lập Tron cho rằng khi AI tham gia thị trường tài chính nhiều hơn, nhu cầu với Bitcoin sẽ tăng; theo ông, AI chỉ cần đọc whitepaper và mã nguồn mở là hiểu ngay giá trị của Bitcoin.",
+    "summary": ["Trên podcast When Shift Happens ngày 17/12, Justin Sun cho biết ông tin giá Bitcoin sẽ đạt 1 triệu USD trong 10 năm tới.", "Ông cho rằng Bitcoin đang dần được công nhận là tài sản dự trữ nhưng chưa được xem ngang hàng với vàng; AI tham gia tài chính sẽ kéo nhu cầu lên.", "Theo Sun, crypto là hạ tầng tài chính mở hứng tấn công từ AI sớm nhất; vượt qua được thì sẽ thành hạ tầng tài chính công mạnh nhất."],
+    "body": [
+      {
+        "p": [
+          "Nhà sáng lập Tron (TRX) Justin Sun dự đoán Bitcoin sẽ chạm mốc 1 triệu USD.",
+          "Xuất hiện trên podcast \"When Shift Happens\" ngày 17/12 (giờ Mỹ), Sun nói: \"Bitcoin sẽ là vàng của tương lai\" và \"Tôi tin giá Bitcoin sẽ đạt 1 triệu USD trong 10 năm tới\".",
+          "Theo Sun, Bitcoin đang dần được thừa nhận là tài sản dự trữ, nhưng chưa được đánh giá ngang hàng với vàng. Ông cho rằng khi AI tham gia thị trường tài chính nhiều hơn, nhu cầu với Bitcoin sẽ còn tăng thêm.",
+          "\"AI có thể khó hiểu vì sao con người đầu tư vào vàng, nhưng chỉ cần đọc whitepaper và mã nguồn mở của Bitcoin là nó hiểu ngay giá trị của Bitcoin\", Sun nói. Ông thêm rằng khi máy móc nắm nhiều quyền ra quyết định tài chính hơn, chúng sẽ tin tài sản số hơn hẳn ngân hàng truyền thống.",
+          "Cuối cùng, Sun nhấn mạnh tài sản số là hạ tầng tài chính mở, nơi đầu tiên hứng các đợt tấn công từ AI. \"Nếu ngành crypto chịu được những đợt tấn công đó, nó có thể trở thành hạ tầng tài chính công mạnh nhất\", ông nói."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Justin Sun", "Podcast"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126860" }
+  },
+  {
+    "slug": "cz-usd1-2-ty-usd-doi-sang-bitcoin-phan-bac-tin-ban",
+    "image": "/thumbs/cz-usd1-2-ty-usd-doi-sang-bitcoin-phan-bac-tin-ban.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "CZ thừa nhận đã đổi 2 tỷ USD stablecoin USD1 sang Bitcoin và tài sản khác…nhưng gọi tin \"vừa bán\" là tin giả",
+    "excerpt": "Người phát ngôn của CZ cho biết số USD1 nhận từ quỹ MGX đã được đổi sang Bitcoin và tài sản khác. CZ nói việc đổi diễn ra từ lâu, không phải giao dịch mới.",
+    "summary": ["Theo người phát ngôn, CZ đã đổi khoản USD1 trị giá 2 tỷ USD nhận từ MGX (Abu Dhabi) sang Bitcoin và tài sản khác, trước khi lượng USD1 lưu hành giảm.", "CZ nói ông không giữ stablecoin hay tiền pháp định lâu dài, đã đổi từ lâu và gọi cách đưa tin là \"tin giả\".", "Lượng USD1 lưu hành giảm từ khoảng 5,4 tỷ USD hồi tháng 2 xuống khoảng 2 tỷ USD giữa tháng 12."],
+    "body": [
+      {
+        "p": [
+          "Quanh tin đồn nhà sáng lập Binance Changpeng Zhao (CZ) bán 2 tỷ USD stablecoin USD1 đang có hai cách nói trái ngược. CZ thừa nhận đã đổi tài sản, nhưng phản bác cách diễn giải đây là một vụ bán gần đây.",
+          "Ngày 17/12 (giờ Mỹ), có thông tin dẫn lời người phát ngôn của CZ cho biết ông đã đổi số USD1 trị giá 2 tỷ USD nhận từ công ty đầu tư MGX của Abu Dhabi sang Bitcoin và các tài sản khác. Việc chuyển đổi được cho là diễn ra trước khi lượng USD1 lưu hành giảm gần đây. Thời điểm cụ thể và quy mô mua Bitcoin không được công bố.",
+          "CZ lập tức lên tiếng trên X. Ông nói mình không giữ stablecoin hay tiền pháp định trong thời gian dài, và đã đổi số USD1 nhận được sang tài sản khác từ lâu, nên đây không phải tin mới. \"Bài báo đó là tin giả, kiểu đóng gói câu chuyện điển hình\", CZ viết, và cho rằng nói \"bán\" stablecoin theo nghĩa truyền thống là không phù hợp vì đó \"chỉ là phương tiện thanh toán dùng khi cần\".",
+          "USD1 do World Liberty Financial (WLF), dự án gắn với gia đình Tổng thống Trump, phát hành. Năm 2025, MGX đầu tư 2 tỷ USD vào Binance và thanh toán bằng USD1. Các thông tin về việc Binance tham gia phát triển và quảng bá USD1, cùng việc CZ, người từng nhận tội vi phạm nghĩa vụ chống rửa tiền, được Tổng thống Trump ân xá vào tháng 10/2025, khiến câu chuyện xung đột lợi ích càng bị chú ý.",
+          "Tranh cãi lần này nổ ra đúng lúc lượng USD1 lưu hành giảm mạnh, từ khoảng 5,4 tỷ USD hồi tháng 2 xuống khoảng 2 tỷ USD vào giữa tháng 12. Riêng trong một tháng gần đây, hơn 1 tỷ USD đã được hoàn trả (redeem)."
+        ]
+      }
+    ],
+    "tags": ["CZ", "USD1", "Stablecoin"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1180922" }
+  },
+  {
     "slug": "pieter-wuille-cong-bo-waystone-bitcoin-chong-luong-tu-bo-tripwire",
     "image": "/thumbs/pieter-wuille-cong-bo-waystone-bitcoin-chong-luong-tu-bo-tripwire.jpg",
     "locale": "vi",
