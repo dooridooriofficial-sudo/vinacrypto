@@ -121,6 +121,84 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "pieter-wuille-cong-bo-waystone-bitcoin-chong-luong-tu-bo-tripwire",
+    "image": "/thumbs/pieter-wuille-cong-bo-waystone-bitcoin-chong-luong-tu-bo-tripwire.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Nhà phát triển Bitcoin Core Pieter Wuille công bố đề xuất \"Waystone\" chống lượng tử…bỏ cơ chế Tripwire gây tranh cãi",
+    "excerpt": "Waystone đưa vào loại địa chỉ Bitcoin mới hỗ trợ nhiều kiểu chữ ký, gồm P-521 và chữ ký dựa trên hàm băm SHRINCS, đồng thời bỏ cơ chế vô hiệu hóa chữ ký từng gây tranh cãi.",
+    "summary": ["Ngày 17/12, Pieter Wuille công bố đề xuất Waystone trên diễn đàn Delving Bitcoin, là bản sửa từ đề xuất chung của 10 nhà phát triển hôm 7/12.", "Địa chỉ mới cho phép dùng riêng hoặc kết hợp P-521 và SHRINCS; secp256k1 hiện tại chỉ được dùng khi kết hợp với thuật toán khác.", "Cơ chế Tripwire bị loại bỏ; việc có chuẩn bị chữ ký chống lượng tử làm phương án dự phòng hay không do người dùng tự chọn."],
+    "body": [
+      {
+        "p": [
+          "Các nhà phát triển Bitcoin vừa đưa ra một phương án nâng cấp mạng mới để đối phó với nguy cơ trí tuệ nhân tạo và máy tính lượng tử làm suy yếu hệ mật mã hiện tại.",
+          "Hôm 17/12, Pieter Wuille, nhà phát triển Bitcoin Core, công bố đề xuất cải tổ mật mã mang tên \"Waystone\" trên diễn đàn dành cho nhà phát triển Delving Bitcoin. Đây là bản sửa đổi từ đề xuất chung mà 10 nhà phát triển đưa ra hôm 7/12, sau khi tiếp thu ý kiến cộng đồng.",
+          "Điểm chính của Waystone là một loại địa chỉ Bitcoin mới hỗ trợ nhiều kiểu chữ ký điện tử. Người dùng có thể dùng riêng hoặc kết hợp P-521, một chuẩn mật mã đường cong elliptic có mức bảo mật cao hơn, và SHRINCS, chữ ký dựa trên hàm băm được thiết kế để chịu được tấn công lượng tử. Đường cong secp256k1 mà Bitcoin đang dùng vẫn có thể đi kèm các thuật toán khác, nhưng địa chỉ mới không cho phép chỉ dùng riêng mật mã cũ.",
+          "Các nhà phát triển cũng thiết kế để lượng BTC chuyển sang địa chỉ mới có thể được nhận diện trên blockchain.",
+          "Thay đổi lớn nhất so với bản trước là cơ chế \"Tripwire\" đã bị bỏ. Tripwire là công cụ sẽ vô hiệu hóa các kiểu chữ ký chỉ dựa vào P-521 nếu sau này xuất hiện bằng chứng chuẩn này bị phá, và từng là điểm gây tranh cãi nhất. Thay vào đó, người dùng tự chọn có chuẩn bị chữ ký chống lượng tử làm phương án dự phòng hay không.",
+          "\"Không thể thúc đẩy việc chuyển đổi hệ mật mã nếu thiếu sự đồng thuận của cộng đồng và việc áp dụng trên thực tế\", Wuille giải thích. Theo ông, bản sửa này ưu tiên giảm gánh nặng áp dụng trước mắt, dù việc chuyển sang công nghệ mật mã mạnh hơn sau này có thể phức tạp hơn."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Bitcoin Core", "Waystone"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126849" }
+  },
+  {
+    "slug": "jpmorgan-vi-the-bitcoin-bi-quan-cuc-do-lo-ngai-luong-tu",
+    "image": "/thumbs/jpmorgan-vi-the-bitcoin-bi-quan-cuc-do-lo-ngai-luong-tu.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "JPMorgan: vị thế đầu tư Bitcoin bi quan tới mức cực độ…vị thế bán khống IBIT lên cao kỷ lục",
+    "excerpt": "Nhóm phân tích của Nikolaos Panigirtzoglou cho rằng lo ngại về máy tính lượng tử đang đè lên Bitcoin, thể hiện qua vị thế bán khống ETF, hợp đồng tương lai CME và chỉ báo động lượng.",
+    "summary": ["Vị thế bán khống quỹ ETF Bitcoin giao ngay IBIT của BlackRock lên mức cao kỷ lục; tỷ lệ OI quyền chọn bán trên quyền chọn mua của IBIT đạt đỉnh hồi đầu tháng.", "Chỉ báo động lượng Bitcoin của JPMorgan xuống dưới −2, thấp nhất từ trước đến giờ, khi CTA và nhà đầu tư theo xu hướng tăng vị thế bán.", "JPMorgan đánh giá tích cực việc các nhà phát triển ưu tiên chữ ký chống lượng tử, cho rằng đồng thuận rộng có thể hình thành sau cuối tháng 1/2027."],
+    "body": [
+      {
+        "p": [
+          "Ngân hàng đầu tư JPMorgan cho rằng vị thế và dòng tiền đầu tư vào Bitcoin đang bi quan tới mức cực độ, khi nỗi lo về máy tính lượng tử ngày càng lớn.",
+          "Trong báo cáo ngày 16/12, nhóm phân tích do Nikolaos Panigirtzoglou dẫn dắt cho biết lượng bán khống quỹ ETF Bitcoin giao ngay IBIT của BlackRock đã lên mức cao kỷ lục. Tỷ lệ hợp đồng mở quyền chọn bán so với quyền chọn mua của IBIT cũng chạm đỉnh hồi đầu tháng. Nhóm nghiên cứu coi đây là tín hiệu nỗi lo giá Bitcoin giảm đã lên mức cực đoan hiếm thấy trong lịch sử.",
+          "Trên thị trường tương lai, vị thế giảm giá cũng mở rộng. Theo JPMorgan, mức giảm của chỉ báo định vị hợp đồng tương lai Bitcoin trên sàn CME kể từ đầu tháng có vẻ là lớn nhất từ trước tới nay. Các nhà tư vấn giao dịch hàng hóa (CTA) và nhà đầu tư theo xu hướng tiếp tục tăng vị thế bán, kéo chỉ báo động lượng Bitcoin của ngân hàng xuống dưới −2, mức thấp nhất từng ghi nhận.",
+          "Dòng tiền cũng rời các quỹ ETF giao ngay. Tại Mỹ, nhóm ETF Bitcoin giao ngay bị rút ròng 5 phiên liên tiếp từ 10/12 đến 16/12, tổng cộng khoảng 1,064 tỷ USD, riêng ngày 16/12 khoảng 281,6 triệu USD.",
+          "JPMorgan chỉ ra rằng việc Bitcoin không có tổ chức (foundation) trung tâm hay cơ quan ra quyết định duy nhất đang làm nỗi lo lượng tử lớn thêm. Muốn áp dụng công nghệ chống lượng tử thì cần sự đồng thuận của những người tham gia mạng, nên thị trường lo Bitcoin có thể phản ứng chậm hơn các tài sản số khác.",
+          "Dù vậy, ngân hàng đánh giá tích cực việc các nhà phát triển coi chữ ký chống lượng tử là việc cần làm trước. Hồi đầu tháng, 9 nhà phát triển Bitcoin, trong đó có Pieter Wuille và Matt Corallo, cam kết soạn bản đề xuất sơ bộ trước cuối tháng 1/2027. JPMorgan dự báo đồng thuận rộng về bản nâng cấp có thể hình thành sau mốc này."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "JPMorgan", "IBIT"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126844" }
+  },
+  {
+    "slug": "block-cua-jack-dorsey-dong-y-964-trieu-usd-vi-pham-chong-rua-tien",
+    "image": "/thumbs/block-cua-jack-dorsey-dong-y-964-trieu-usd-vi-pham-chong-rua-tien.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Block của Jack Dorsey chấp nhận trả 964 triệu USD vì lỏng lẻo chống rửa tiền…53% tài khoản Bitcoin lấy mẫu trên Cash App dùng danh tính giả hoặc không xác minh được",
+    "excerpt": "Văn phòng Công tố liên bang khu vực Nam New York cáo buộc Block vi phạm Đạo luật Bảo mật Ngân hàng. Công ty nhận trách nhiệm, trả tổng 964,43 triệu USD và chịu thỏa thuận hoãn truy tố 3 năm.",
+    "summary": ["Block nhận trách nhiệm, chịu phạt 200 triệu USD và tịch thu 764,43 triệu USD, tổng 964,43 triệu USD; trừ khoản 200 triệu USD đã nộp năm ngoái, phần phải trả thêm là 764,43 triệu USD.", "Theo công tố, từ 11/2019 đến 3/2023 Block cắt giảm mạnh các chức năng chống tội phạm tài chính của Cash App.", "Đợt lấy mẫu ngẫu nhiên của Cash App vào tháng 1/2021 cho thấy khoảng 53% tài khoản giao dịch Bitcoin được lấy mẫu dùng danh tính giả hoặc không xác minh được."],
+    "body": [
+      {
+        "p": [
+          "Block, công ty fintech do đồng sáng lập Twitter Jack Dorsey điều hành, đã đồng ý dàn xếp 964 triệu USD với giới chức tư pháp Mỹ vì vi phạm nghĩa vụ chống rửa tiền (AML).",
+          "Hôm 17/12, Văn phòng Công tố liên bang khu vực Nam New York công bố cáo buộc Block vi phạm Đạo luật Bảo mật Ngân hàng (BSA) do không xây dựng và duy trì hệ thống chống rửa tiền hiệu quả. Block nhận trách nhiệm, chịu phạt 200 triệu USD và tịch thu 764,43 triệu USD, tổng cộng 964,43 triệu USD. Nếu trừ khoản 200 triệu USD đã nộp năm ngoái cho vụ việc tương tự, số tiền phải trả thêm là 764,43 triệu USD.",
+          "Hai bên ký thỏa thuận hoãn truy tố (DPA) kéo dài 3 năm. Trong thời gian này, Block phải cải thiện hệ thống chống rửa tiền và báo cáo tiến độ cho Bộ Tư pháp mỗi năm. Nếu đáp ứng đủ điều kiện, công tố sẽ rút cáo buộc.",
+          "Theo công tố, từ tháng 11/2019 đến tháng 3/2023, Block đã cắt giảm mạnh các chức năng chống tội phạm tài chính trên ứng dụng thanh toán Cash App. Công ty bỏ tính năng ngăn các tài khoản bị nghi giao dịch bất hợp pháp đăng ký lại, và không giới hạn số tài khoản một người được mở. Riêng năm 2020, 269.431 tài khoản được mở bằng 2.305 số an sinh xã hội (SSN). Đến cuối quý 2/2021, hơn 250.000 cảnh báo giao dịch bất thường chưa được xem xét.",
+          "Mảng Bitcoin cũng bị quản lý lỏng lẻo. Khi Cash App lấy mẫu ngẫu nhiên các tài khoản giao dịch Bitcoin vào tháng 1/2021, khoảng 53% được mở bằng thông tin danh tính giả hoặc không xác minh được. Từ tháng 1/2022 đến tháng 2/2023, 424 triệu USD, tương đương khoảng 47% giá trị giao dịch Bitcoin giữa người dùng với nhau, liên quan tới khách hàng có tài khoản từng bị đình chỉ hoặc đóng.",
+          "\"Block đã đặt lợi nhuận lên trên nghĩa vụ bảo vệ người dân khỏi tội phạm nghiêm trọng\", Tyson Duva, Trợ lý Tổng chưởng lý phụ trách Vụ Hình sự của Bộ Tư pháp Mỹ, nói."
+        ]
+      }
+    ],
+    "tags": ["Block", "Cash App", "Pháp lý"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126848" }
+  },
+  {
     "slug": "quan-dao-marshall-tra-thu-nhap-co-ban-qua-stellar-usdm1",
     "image": "/thumbs/quan-dao-marshall-tra-thu-nhap-co-ban-qua-stellar-usdm1.jpg",
     "locale": "vi",
