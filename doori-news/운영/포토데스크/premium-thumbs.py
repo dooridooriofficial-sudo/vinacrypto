@@ -215,7 +215,11 @@ def load_logo(coin: str) -> Image.Image:
 
 
 def emblem_layer(logo: Image.Image, diameter: int) -> Image.Image:
-    return logo.resize((diameter, diameter), Image.LANCZOS)
+    # 로고가 캔버스 끝에 닿으면(BTC 원 등) 림라이트·리사이즈에서 가장자리가 평평하게 잘려 보인다 → 투명 여백 3%를 두고 줄인다
+    pad = max(8, int(logo.size[0] * 0.03))
+    framed = Image.new("RGBA", (logo.size[0] + 2 * pad, logo.size[1] + 2 * pad), (0, 0, 0, 0))
+    framed.paste(logo, (pad, pad))
+    return framed.resize((diameter, diameter), Image.LANCZOS)
 
 
 def place_emblem(base: Image.Image, coin: str, center, diameter: int) -> Image.Image:
@@ -260,9 +264,9 @@ def place_emblem(base: Image.Image, coin: str, center, diameter: int) -> Image.I
     return base_rgba
 
 
-def compose(art: str, emblems, out_path: str, grade: float = 0.6) -> None:
-    """emblems: [(coin, (중심x, 중심y), 지름), ...] — 여러 코인을 한 장에 얹을 수 있다."""
-    base = grade_background(os.path.join(ART_DIR, art + ".jpg"), COINS[emblems[0][0]]["tint"], grade)
+def compose(art: str, emblems, out_path: str, grade: float = 0.6, tint_coin: str = "btc") -> None:
+    """emblems: [(coin, (중심x, 중심y), 지름), ...] — 여러 코인을 한 장에 얹을 수 있다. 빈 목록이면 아트만(서브 기사용)."""
+    base = grade_background(os.path.join(ART_DIR, art + ".jpg"), COINS[emblems[0][0] if emblems else tint_coin]["tint"], grade)
     for coin, center, diameter in emblems:
         base = place_emblem(base, coin, center, diameter)
 
@@ -288,6 +292,7 @@ def main() -> int:
     ap.add_argument("--art", help="배경 아트 파일 이름 (아트/ 안, 확장자 없이)")
     ap.add_argument("--emblem", help="엠블럼 위치·크기  x,y,지름  (예: 0.745,0.455,470)")
     ap.add_argument("--out", help="출력 경로 (기본 public/thumbs/<slug>.jpg)")
+    ap.add_argument("--no-emblem", action="store_true", help="로고 없이 아트만 (코인 없는 서브 기사). --logo 는 색감에만 쓰임")
     args = ap.parse_args()
 
     cfg = SLUGS.get(args.slug, {})
@@ -302,7 +307,9 @@ def main() -> int:
         emblems = [(coin, (emblem[0], emblem[1]), int(emblem[2]))]
     out = args.out or os.path.join(THUMB_DIR, args.slug + ".jpg")
 
-    compose(art, emblems, out, layout["grade"])
+    if args.no_emblem:
+        emblems = []
+    compose(art, emblems, out, layout["grade"], coin)
     return 0
 
 

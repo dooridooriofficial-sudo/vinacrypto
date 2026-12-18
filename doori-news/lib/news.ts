@@ -121,6 +121,184 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "clo-ripple-alderoty-paul-barron-giu-o-cung-crypto-thay-tien-mat",
+    "image": "/thumbs/clo-ripple-alderoty-paul-barron-giu-o-cung-crypto-thay-tien-mat.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "CLO Ripple Stuart Alderoty trên kênh Paul Barron: \"Sao không giữ một ổ cứng chứa ít crypto?\"",
+    "excerpt": "Trong cuộc phỏng vấn, Alderoty bàn về nguy cơ AI với hệ thống tài chính, cho biết an toàn trước máy tính lượng tử là ưu tiên lớn của Ripple năm 2027 và tin XRP Ledger có thể là một trong những mạng dẫn đầu trong vấn đề này.",
+    "summary": ["Phản ứng trước một đoạn clip giới chức tài chính khuyên dân giữ tiền mặt dự phòng ở nhà, Alderoty đặt câu hỏi: sao không giữ một ổ cứng chứa crypto?", "Ông nói rủi ro từ AI không chỉ riêng crypto vì tài chính truyền thống cũng dựa vào mật mã; cơ quan Mỹ chưa thấy mối đe dọa tức thời nhưng khuyên các bên chuẩn bị.", "An toàn trước máy tính lượng tử là ưu tiên lớn của Ripple năm 2027; Alderoty tin XRP Ledger có thể là một trong những mạng dẫn đầu."],
+    "body": [
+      {
+        "p": [
+          "Giám đốc pháp lý (CLO) của Ripple Stuart Alderoty vừa có cuộc phỏng vấn trên kênh Paul Barron Network, bàn về nguy cơ từ AI, an ninh tài chính và tương lai của việc ứng dụng crypto.",
+          "Điểm gây chú ý nhất đến khi Paul Barron phát một đoạn clip, trong đó giới chức tài chính khuyên người dân giữ sẵn tiền mặt ở nhà để phòng sự cố công nghệ. Được hỏi về nỗi lo các mối đe dọa liên quan đến AI có thể ảnh hưởng tới tổ chức tài chính, Alderoty đặt câu hỏi ngược lại: \"Nghe một bộ trưởng tài chính nói rằng chúng ta cần giữ những túi tiền mặt dưới nệm, vậy sao không giữ một ổ cứng chứa ít crypto?\". Ông cho rằng cách này có thể an toàn hơn, nhưng không so sánh chi tiết rủi ro của hai cách cất giữ.",
+          "Trước đó, Alderoty nói mối đe dọa khi AI ngày càng mạnh không chỉ nhắm vào ngành crypto, vì các tổ chức tài chính truyền thống cũng dựa vào hệ mật mã có thể gặp thách thức tương tự. Theo ông, các cơ quan Mỹ chưa xác định mối đe dọa tức thời hay trên diện rộng, nhưng đã khuyến khích cả tài chính truyền thống lẫn tài chính phi tập trung chuẩn bị.",
+          "Ông nhấn mạnh Ripple cam kết phát triển giải pháp chống lượng tử và coi an toàn lượng tử là ưu tiên lớn của công ty trong năm 2027. Alderoty tự tin XRP Ledger có thể trở thành một trong những mạng dẫn đầu trong việc xử lý mối lo này, nhờ một số đặc điểm trong công nghệ nền tảng.",
+          "Về giao dịch 24/7, ông cho rằng stablecoin sẽ đóng vai trò thiết yếu vì đây là tiền dưới dạng số nhưng không biến động giá như các crypto khác. Ông cũng nói blockchain giúp các công ty tài chính chuyển tài sản thế chấp hiệu quả hơn và tiếp cận thanh khoản ngoài giờ ngân hàng. Theo Alderoty, khách hàng ngày càng muốn tiếp cận tài sản số qua các tổ chức tài chính quen thuộc, nên ngân hàng sẽ ngày càng cân nhắc cung cấp dịch vụ crypto."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "Phỏng vấn"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/ripple-clo-sat-with-paul-barron-in-an-interview-heres-what-he-said/" }
+  },
+  {
+    "slug": "citi-muc-tieu-bitcoin-72597-usd-etf-2027-khong-co-dong-tien-vao",
+    "image": "/thumbs/citi-muc-tieu-bitcoin-72597-usd-etf-2027-khong-co-dong-tien-vao.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Citi đặt mục tiêu Bitcoin 12 tháng ở 72.597 USD, giả định ETF tài sản số không có dòng tiền ròng nào năm 2027",
+    "excerpt": "Citigroup cho rằng mối đe dọa bảo mật từ máy tính lượng tử cùng AI khiến ETF tài sản số khó hút tiền trong năm tới, đồng thời dự báo môi trường quản lý ở Mỹ kém thuận lợi.",
+    "summary": ["Citi giả định dòng tiền ròng vào ETF tài sản số năm tới bằng 0 USD; mục tiêu 12 tháng: Bitcoin 72.597 USD, Ethereum 2.453 USD.", "Theo Citi, kể cả khi không xảy ra sự cố bảo mật lớn trong ngắn hạn, niềm tin của một số nhà đầu tư tổ chức dường như đã lung lay; dòng tiền sẽ hồi dần khi các công ty tư vấn và môi giới đưa tài sản số vào.", "Citi cho rằng nguy cơ lượng tử có thể làm chậm việc áp dụng stablecoin và token hóa tới nửa đầu năm sau, và môi trường quản lý ở Mỹ sẽ không dễ dàng khi Đảng Dân chủ kiểm soát cả hai viện."],
+    "body": [
+      {
+        "p": [
+          "Ngân hàng đầu tư Citigroup dự báo các quỹ ETF tài sản số sẽ khó hút được dòng tiền đáng kể trong năm tới, do mối đe dọa bảo mật từ máy tính lượng tử và trí tuệ nhân tạo.",
+          "Trong báo cáo công bố ngày 17/12, Citi giả định dòng tiền ròng vào ETF tài sản số năm tới bằng 0 USD. Trên cơ sở đó, ngân hàng đưa ra giá mục tiêu 12 tháng cho Bitcoin là 72.597 USD và cho Ethereum là 2.453 USD.",
+          "\"Ngay cả khi không có sự cố bảo mật lớn nào trong ngắn hạn, niềm tin của một số nhà đầu tư tổ chức dường như đã bị lung lay\", Citi viết. Ngân hàng dự báo dòng tiền sẽ hồi phục từ từ khi các công ty tư vấn đầu tư và công ty chứng khoán dần áp dụng tài sản số.",
+          "Citi cũng cho rằng stablecoin và token hóa vẫn là những ứng dụng chính của blockchain và tài sản số, nhưng \"mối đe dọa từ điện toán lượng tử có thể làm chậm tốc độ áp dụng chúng cho tới nửa đầu năm sau\".",
+          "Về môi trường quản lý tại Mỹ, Citi cũng đưa ra nhận định tiêu cực. Ngân hàng cho rằng khi Đảng Dân chủ nắm cả Thượng viện lẫn Hạ viện, ngành tài sản số sẽ phải đối mặt với môi trường quản lý không dễ thở."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Citi", "Dự báo"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126883" }
+  },
+  {
+    "slug": "justin-sun-podcast-bitcoin-1-trieu-usd-vang-tuong-lai",
+    "image": "/thumbs/justin-sun-podcast-bitcoin-1-trieu-usd-vang-tuong-lai.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Justin Sun trên podcast When Shift Happens: Bitcoin sẽ lên 1 triệu USD trong 10 năm, thành \"vàng của tương lai\"",
+    "excerpt": "Nhà sáng lập Tron cho rằng khi AI tham gia thị trường tài chính nhiều hơn, nhu cầu với Bitcoin sẽ tăng; theo ông, AI chỉ cần đọc whitepaper và mã nguồn mở là hiểu ngay giá trị của Bitcoin.",
+    "summary": ["Trên podcast When Shift Happens ngày 17/12, Justin Sun cho biết ông tin giá Bitcoin sẽ đạt 1 triệu USD trong 10 năm tới.", "Ông cho rằng Bitcoin đang dần được công nhận là tài sản dự trữ nhưng chưa được xem ngang hàng với vàng; AI tham gia tài chính sẽ kéo nhu cầu lên.", "Theo Sun, crypto là hạ tầng tài chính mở hứng tấn công từ AI sớm nhất; vượt qua được thì sẽ thành hạ tầng tài chính công mạnh nhất."],
+    "body": [
+      {
+        "p": [
+          "Nhà sáng lập Tron (TRX) Justin Sun dự đoán Bitcoin sẽ chạm mốc 1 triệu USD.",
+          "Xuất hiện trên podcast \"When Shift Happens\" ngày 17/12 (giờ Mỹ), Sun nói: \"Bitcoin sẽ là vàng của tương lai\" và \"Tôi tin giá Bitcoin sẽ đạt 1 triệu USD trong 10 năm tới\".",
+          "Theo Sun, Bitcoin đang dần được thừa nhận là tài sản dự trữ, nhưng chưa được đánh giá ngang hàng với vàng. Ông cho rằng khi AI tham gia thị trường tài chính nhiều hơn, nhu cầu với Bitcoin sẽ còn tăng thêm.",
+          "\"AI có thể khó hiểu vì sao con người đầu tư vào vàng, nhưng chỉ cần đọc whitepaper và mã nguồn mở của Bitcoin là nó hiểu ngay giá trị của Bitcoin\", Sun nói. Ông thêm rằng khi máy móc nắm nhiều quyền ra quyết định tài chính hơn, chúng sẽ tin tài sản số hơn hẳn ngân hàng truyền thống.",
+          "Cuối cùng, Sun nhấn mạnh tài sản số là hạ tầng tài chính mở, nơi đầu tiên hứng các đợt tấn công từ AI. \"Nếu ngành crypto chịu được những đợt tấn công đó, nó có thể trở thành hạ tầng tài chính công mạnh nhất\", ông nói."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Justin Sun", "Podcast"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126860" }
+  },
+  {
+    "slug": "cz-usd1-2-ty-usd-doi-sang-bitcoin-phan-bac-tin-ban",
+    "image": "/thumbs/cz-usd1-2-ty-usd-doi-sang-bitcoin-phan-bac-tin-ban.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "CZ thừa nhận đã đổi 2 tỷ USD stablecoin USD1 sang Bitcoin và tài sản khác…nhưng gọi tin \"vừa bán\" là tin giả",
+    "excerpt": "Người phát ngôn của CZ cho biết số USD1 nhận từ quỹ MGX đã được đổi sang Bitcoin và tài sản khác. CZ nói việc đổi diễn ra từ lâu, không phải giao dịch mới.",
+    "summary": ["Theo người phát ngôn, CZ đã đổi khoản USD1 trị giá 2 tỷ USD nhận từ MGX (Abu Dhabi) sang Bitcoin và tài sản khác, trước khi lượng USD1 lưu hành giảm.", "CZ nói ông không giữ stablecoin hay tiền pháp định lâu dài, đã đổi từ lâu và gọi cách đưa tin là \"tin giả\".", "Lượng USD1 lưu hành giảm từ khoảng 5,4 tỷ USD hồi tháng 2 xuống khoảng 2 tỷ USD giữa tháng 12."],
+    "body": [
+      {
+        "p": [
+          "Quanh tin đồn nhà sáng lập Binance Changpeng Zhao (CZ) bán 2 tỷ USD stablecoin USD1 đang có hai cách nói trái ngược. CZ thừa nhận đã đổi tài sản, nhưng phản bác cách diễn giải đây là một vụ bán gần đây.",
+          "Ngày 17/12 (giờ Mỹ), có thông tin dẫn lời người phát ngôn của CZ cho biết ông đã đổi số USD1 trị giá 2 tỷ USD nhận từ công ty đầu tư MGX của Abu Dhabi sang Bitcoin và các tài sản khác. Việc chuyển đổi được cho là diễn ra trước khi lượng USD1 lưu hành giảm gần đây. Thời điểm cụ thể và quy mô mua Bitcoin không được công bố.",
+          "CZ lập tức lên tiếng trên X. Ông nói mình không giữ stablecoin hay tiền pháp định trong thời gian dài, và đã đổi số USD1 nhận được sang tài sản khác từ lâu, nên đây không phải tin mới. \"Bài báo đó là tin giả, kiểu đóng gói câu chuyện điển hình\", CZ viết, và cho rằng nói \"bán\" stablecoin theo nghĩa truyền thống là không phù hợp vì đó \"chỉ là phương tiện thanh toán dùng khi cần\".",
+          "USD1 do World Liberty Financial (WLF), dự án gắn với gia đình Tổng thống Trump, phát hành. Năm 2025, MGX đầu tư 2 tỷ USD vào Binance và thanh toán bằng USD1. Các thông tin về việc Binance tham gia phát triển và quảng bá USD1, cùng việc CZ, người từng nhận tội vi phạm nghĩa vụ chống rửa tiền, được Tổng thống Trump ân xá vào tháng 10/2025, khiến câu chuyện xung đột lợi ích càng bị chú ý.",
+          "Tranh cãi lần này nổ ra đúng lúc lượng USD1 lưu hành giảm mạnh, từ khoảng 5,4 tỷ USD hồi tháng 2 xuống khoảng 2 tỷ USD vào giữa tháng 12. Riêng trong một tháng gần đây, hơn 1 tỷ USD đã được hoàn trả (redeem)."
+        ]
+      }
+    ],
+    "tags": ["CZ", "USD1", "Stablecoin"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1180922" }
+  },
+  {
+    "slug": "pieter-wuille-cong-bo-waystone-bitcoin-chong-luong-tu-bo-tripwire",
+    "image": "/thumbs/pieter-wuille-cong-bo-waystone-bitcoin-chong-luong-tu-bo-tripwire.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Nhà phát triển Bitcoin Core Pieter Wuille công bố đề xuất \"Waystone\" chống lượng tử…bỏ cơ chế Tripwire gây tranh cãi",
+    "excerpt": "Waystone đưa vào loại địa chỉ Bitcoin mới hỗ trợ nhiều kiểu chữ ký, gồm P-521 và chữ ký dựa trên hàm băm SHRINCS, đồng thời bỏ cơ chế vô hiệu hóa chữ ký từng gây tranh cãi.",
+    "summary": ["Ngày 17/12, Pieter Wuille công bố đề xuất Waystone trên diễn đàn Delving Bitcoin, là bản sửa từ đề xuất chung của 10 nhà phát triển hôm 7/12.", "Địa chỉ mới cho phép dùng riêng hoặc kết hợp P-521 và SHRINCS; secp256k1 hiện tại chỉ được dùng khi kết hợp với thuật toán khác.", "Cơ chế Tripwire bị loại bỏ; việc có chuẩn bị chữ ký chống lượng tử làm phương án dự phòng hay không do người dùng tự chọn."],
+    "body": [
+      {
+        "p": [
+          "Các nhà phát triển Bitcoin vừa đưa ra một phương án nâng cấp mạng mới để đối phó với nguy cơ trí tuệ nhân tạo và máy tính lượng tử làm suy yếu hệ mật mã hiện tại.",
+          "Hôm 17/12, Pieter Wuille, nhà phát triển Bitcoin Core, công bố đề xuất cải tổ mật mã mang tên \"Waystone\" trên diễn đàn dành cho nhà phát triển Delving Bitcoin. Đây là bản sửa đổi từ đề xuất chung mà 10 nhà phát triển đưa ra hôm 7/12, sau khi tiếp thu ý kiến cộng đồng.",
+          "Điểm chính của Waystone là một loại địa chỉ Bitcoin mới hỗ trợ nhiều kiểu chữ ký điện tử. Người dùng có thể dùng riêng hoặc kết hợp P-521, một chuẩn mật mã đường cong elliptic có mức bảo mật cao hơn, và SHRINCS, chữ ký dựa trên hàm băm được thiết kế để chịu được tấn công lượng tử. Đường cong secp256k1 mà Bitcoin đang dùng vẫn có thể đi kèm các thuật toán khác, nhưng địa chỉ mới không cho phép chỉ dùng riêng mật mã cũ.",
+          "Các nhà phát triển cũng thiết kế để lượng BTC chuyển sang địa chỉ mới có thể được nhận diện trên blockchain.",
+          "Thay đổi lớn nhất so với bản trước là cơ chế \"Tripwire\" đã bị bỏ. Tripwire là công cụ sẽ vô hiệu hóa các kiểu chữ ký chỉ dựa vào P-521 nếu sau này xuất hiện bằng chứng chuẩn này bị phá, và từng là điểm gây tranh cãi nhất. Thay vào đó, người dùng tự chọn có chuẩn bị chữ ký chống lượng tử làm phương án dự phòng hay không.",
+          "\"Không thể thúc đẩy việc chuyển đổi hệ mật mã nếu thiếu sự đồng thuận của cộng đồng và việc áp dụng trên thực tế\", Wuille giải thích. Theo ông, bản sửa này ưu tiên giảm gánh nặng áp dụng trước mắt, dù việc chuyển sang công nghệ mật mã mạnh hơn sau này có thể phức tạp hơn."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Bitcoin Core", "Waystone"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126849" }
+  },
+  {
+    "slug": "jpmorgan-vi-the-bitcoin-bi-quan-cuc-do-lo-ngai-luong-tu",
+    "image": "/thumbs/jpmorgan-vi-the-bitcoin-bi-quan-cuc-do-lo-ngai-luong-tu.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "JPMorgan: vị thế đầu tư Bitcoin bi quan tới mức cực độ…vị thế bán khống IBIT lên cao kỷ lục",
+    "excerpt": "Nhóm phân tích của Nikolaos Panigirtzoglou cho rằng lo ngại về máy tính lượng tử đang đè lên Bitcoin, thể hiện qua vị thế bán khống ETF, hợp đồng tương lai CME và chỉ báo động lượng.",
+    "summary": ["Vị thế bán khống quỹ ETF Bitcoin giao ngay IBIT của BlackRock lên mức cao kỷ lục; tỷ lệ OI quyền chọn bán trên quyền chọn mua của IBIT đạt đỉnh hồi đầu tháng.", "Chỉ báo động lượng Bitcoin của JPMorgan xuống dưới −2, thấp nhất từ trước đến giờ, khi CTA và nhà đầu tư theo xu hướng tăng vị thế bán.", "JPMorgan đánh giá tích cực việc các nhà phát triển ưu tiên chữ ký chống lượng tử, cho rằng đồng thuận rộng có thể hình thành sau cuối tháng 1/2027."],
+    "body": [
+      {
+        "p": [
+          "Ngân hàng đầu tư JPMorgan cho rằng vị thế và dòng tiền đầu tư vào Bitcoin đang bi quan tới mức cực độ, khi nỗi lo về máy tính lượng tử ngày càng lớn.",
+          "Trong báo cáo ngày 16/12, nhóm phân tích do Nikolaos Panigirtzoglou dẫn dắt cho biết lượng bán khống quỹ ETF Bitcoin giao ngay IBIT của BlackRock đã lên mức cao kỷ lục. Tỷ lệ hợp đồng mở quyền chọn bán so với quyền chọn mua của IBIT cũng chạm đỉnh hồi đầu tháng. Nhóm nghiên cứu coi đây là tín hiệu nỗi lo giá Bitcoin giảm đã lên mức cực đoan hiếm thấy trong lịch sử.",
+          "Trên thị trường tương lai, vị thế giảm giá cũng mở rộng. Theo JPMorgan, mức giảm của chỉ báo định vị hợp đồng tương lai Bitcoin trên sàn CME kể từ đầu tháng có vẻ là lớn nhất từ trước tới nay. Các nhà tư vấn giao dịch hàng hóa (CTA) và nhà đầu tư theo xu hướng tiếp tục tăng vị thế bán, kéo chỉ báo động lượng Bitcoin của ngân hàng xuống dưới −2, mức thấp nhất từng ghi nhận.",
+          "Dòng tiền cũng rời các quỹ ETF giao ngay. Tại Mỹ, nhóm ETF Bitcoin giao ngay bị rút ròng 5 phiên liên tiếp từ 10/12 đến 16/12, tổng cộng khoảng 1,064 tỷ USD, riêng ngày 16/12 khoảng 281,6 triệu USD.",
+          "JPMorgan chỉ ra rằng việc Bitcoin không có tổ chức (foundation) trung tâm hay cơ quan ra quyết định duy nhất đang làm nỗi lo lượng tử lớn thêm. Muốn áp dụng công nghệ chống lượng tử thì cần sự đồng thuận của những người tham gia mạng, nên thị trường lo Bitcoin có thể phản ứng chậm hơn các tài sản số khác.",
+          "Dù vậy, ngân hàng đánh giá tích cực việc các nhà phát triển coi chữ ký chống lượng tử là việc cần làm trước. Hồi đầu tháng, 9 nhà phát triển Bitcoin, trong đó có Pieter Wuille và Matt Corallo, cam kết soạn bản đề xuất sơ bộ trước cuối tháng 1/2027. JPMorgan dự báo đồng thuận rộng về bản nâng cấp có thể hình thành sau mốc này."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "JPMorgan", "IBIT"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126844" }
+  },
+  {
+    "slug": "block-cua-jack-dorsey-dong-y-964-trieu-usd-vi-pham-chong-rua-tien",
+    "image": "/thumbs/block-cua-jack-dorsey-dong-y-964-trieu-usd-vi-pham-chong-rua-tien.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Block của Jack Dorsey chấp nhận trả 964 triệu USD vì lỏng lẻo chống rửa tiền…53% tài khoản Bitcoin lấy mẫu trên Cash App dùng danh tính giả hoặc không xác minh được",
+    "excerpt": "Văn phòng Công tố liên bang khu vực Nam New York cáo buộc Block vi phạm Đạo luật Bảo mật Ngân hàng. Công ty nhận trách nhiệm, trả tổng 964,43 triệu USD và chịu thỏa thuận hoãn truy tố 3 năm.",
+    "summary": ["Block nhận trách nhiệm, chịu phạt 200 triệu USD và tịch thu 764,43 triệu USD, tổng 964,43 triệu USD; trừ khoản 200 triệu USD đã nộp năm ngoái, phần phải trả thêm là 764,43 triệu USD.", "Theo công tố, từ 11/2019 đến 3/2023 Block cắt giảm mạnh các chức năng chống tội phạm tài chính của Cash App.", "Đợt lấy mẫu ngẫu nhiên của Cash App vào tháng 1/2021 cho thấy khoảng 53% tài khoản giao dịch Bitcoin được lấy mẫu dùng danh tính giả hoặc không xác minh được."],
+    "body": [
+      {
+        "p": [
+          "Block, công ty fintech do đồng sáng lập Twitter Jack Dorsey điều hành, đã đồng ý dàn xếp 964 triệu USD với giới chức tư pháp Mỹ vì vi phạm nghĩa vụ chống rửa tiền (AML).",
+          "Hôm 17/12, Văn phòng Công tố liên bang khu vực Nam New York công bố cáo buộc Block vi phạm Đạo luật Bảo mật Ngân hàng (BSA) do không xây dựng và duy trì hệ thống chống rửa tiền hiệu quả. Block nhận trách nhiệm, chịu phạt 200 triệu USD và tịch thu 764,43 triệu USD, tổng cộng 964,43 triệu USD. Nếu trừ khoản 200 triệu USD đã nộp năm ngoái cho vụ việc tương tự, số tiền phải trả thêm là 764,43 triệu USD.",
+          "Hai bên ký thỏa thuận hoãn truy tố (DPA) kéo dài 3 năm. Trong thời gian này, Block phải cải thiện hệ thống chống rửa tiền và báo cáo tiến độ cho Bộ Tư pháp mỗi năm. Nếu đáp ứng đủ điều kiện, công tố sẽ rút cáo buộc.",
+          "Theo công tố, từ tháng 11/2019 đến tháng 3/2023, Block đã cắt giảm mạnh các chức năng chống tội phạm tài chính trên ứng dụng thanh toán Cash App. Công ty bỏ tính năng ngăn các tài khoản bị nghi giao dịch bất hợp pháp đăng ký lại, và không giới hạn số tài khoản một người được mở. Riêng năm 2020, 269.431 tài khoản được mở bằng 2.305 số an sinh xã hội (SSN). Đến cuối quý 2/2021, hơn 250.000 cảnh báo giao dịch bất thường chưa được xem xét.",
+          "Mảng Bitcoin cũng bị quản lý lỏng lẻo. Khi Cash App lấy mẫu ngẫu nhiên các tài khoản giao dịch Bitcoin vào tháng 1/2021, khoảng 53% được mở bằng thông tin danh tính giả hoặc không xác minh được. Từ tháng 1/2022 đến tháng 2/2023, 424 triệu USD, tương đương khoảng 47% giá trị giao dịch Bitcoin giữa người dùng với nhau, liên quan tới khách hàng có tài khoản từng bị đình chỉ hoặc đóng.",
+          "\"Block đã đặt lợi nhuận lên trên nghĩa vụ bảo vệ người dân khỏi tội phạm nghiêm trọng\", Tyson Duva, Trợ lý Tổng chưởng lý phụ trách Vụ Hình sự của Bộ Tư pháp Mỹ, nói."
+        ]
+      }
+    ],
+    "tags": ["Block", "Cash App", "Pháp lý"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126848" }
+  },
+  {
     "slug": "quan-dao-marshall-tra-thu-nhap-co-ban-qua-stellar-usdm1",
     "image": "/thumbs/quan-dao-marshall-tra-thu-nhap-co-ban-qua-stellar-usdm1.jpg",
     "locale": "vi",
