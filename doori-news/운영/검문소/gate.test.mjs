@@ -7,7 +7,7 @@ const jpg = (n, w = 1600, h = 900) => Buffer.from([0xff, 0xd8, 0xff, 0xc0, 0, 17
 function site() {
   const r = fs.mkdtempSync(path.join(os.tmpdir(), "gate-"));
   for (const d of ["lib", "public/thumbs", "운영/검문소/검수", "운영/포토데스크/아트"]) fs.mkdirSync(path.join(r, d), { recursive: true });
-  const old = Array.from({ length: 158 }, (_, i) => `old-${i}`);
+  const old = Array.from({ length: 165 }, (_, i) => `old-${i}`);
   const s = { r, arts: [{ slug: "new-a", locale: "vi", body: "본문" }], old };
   s.write = () => fs.writeFileSync(path.join(r, "lib/news.ts"), [...s.arts, ...old.map((slug) => ({ slug, locale: "vi", body: "x" }))].map((a) => `  {\n    "slug": "${a.slug}",\n    "locale": "${a.locale}",\n    "image": "/thumbs/${a.slug}.jpg",\n    "body": "${a.body}"\n  },`).join("\n"));
   s.base = (slugs = old, recentArt = ["art-old"]) => fs.writeFileSync(path.join(r, "운영/검문소/기준선.json"), JSON.stringify({ slugs, recentArt }));

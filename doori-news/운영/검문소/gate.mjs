@@ -12,7 +12,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(process.env.DOORI_GATE_ROOT || path.join(HERE, "..", ".."));
 const DIR = path.join(ROOT, "운영", "검문소");
-const BASELINE_COUNT = 158; // 2026-12-18 기존 기사 수
+const BASELINE_COUNT = 165; // 2026-12-18 도입 때 기존 기사 수 (C64까지)
 const ART_WINDOW = 12; // 최근 이만큼의 사건에서 쓴 배경은 다시 못 쓴다
 const sha = (b) => crypto.createHash("sha256").update(b).digest("hex");
 const readJson = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
