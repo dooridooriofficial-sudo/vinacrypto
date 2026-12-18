@@ -121,6 +121,56 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "clo-ripple-alderoty-paul-barron-giu-o-cung-crypto-thay-tien-mat",
+    "image": "/thumbs/clo-ripple-alderoty-paul-barron-giu-o-cung-crypto-thay-tien-mat.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "CLO Ripple Stuart Alderoty trên kênh Paul Barron: \"Sao không giữ một ổ cứng chứa ít crypto?\"",
+    "excerpt": "Trong cuộc phỏng vấn, Alderoty bàn về nguy cơ AI với hệ thống tài chính, cho biết an toàn trước máy tính lượng tử là ưu tiên lớn của Ripple năm 2027 và tin XRP Ledger có thể là một trong những mạng dẫn đầu trong vấn đề này.",
+    "summary": ["Phản ứng trước một đoạn clip giới chức tài chính khuyên dân giữ tiền mặt dự phòng ở nhà, Alderoty đặt câu hỏi: sao không giữ một ổ cứng chứa crypto?", "Ông nói rủi ro từ AI không chỉ riêng crypto vì tài chính truyền thống cũng dựa vào mật mã; cơ quan Mỹ chưa thấy mối đe dọa tức thời nhưng khuyên các bên chuẩn bị.", "An toàn trước máy tính lượng tử là ưu tiên lớn của Ripple năm 2027; Alderoty tin XRP Ledger có thể là một trong những mạng dẫn đầu."],
+    "body": [
+      {
+        "p": [
+          "Giám đốc pháp lý (CLO) của Ripple Stuart Alderoty vừa có cuộc phỏng vấn trên kênh Paul Barron Network, bàn về nguy cơ từ AI, an ninh tài chính và tương lai của việc ứng dụng crypto.",
+          "Điểm gây chú ý nhất đến khi Paul Barron phát một đoạn clip, trong đó giới chức tài chính khuyên người dân giữ sẵn tiền mặt ở nhà để phòng sự cố công nghệ. Được hỏi về nỗi lo các mối đe dọa liên quan đến AI có thể ảnh hưởng tới tổ chức tài chính, Alderoty đặt câu hỏi ngược lại: \"Nghe một bộ trưởng tài chính nói rằng chúng ta cần giữ những túi tiền mặt dưới nệm, vậy sao không giữ một ổ cứng chứa ít crypto?\". Ông cho rằng cách này có thể an toàn hơn, nhưng không so sánh chi tiết rủi ro của hai cách cất giữ.",
+          "Trước đó, Alderoty nói mối đe dọa khi AI ngày càng mạnh không chỉ nhắm vào ngành crypto, vì các tổ chức tài chính truyền thống cũng dựa vào hệ mật mã có thể gặp thách thức tương tự. Theo ông, các cơ quan Mỹ chưa xác định mối đe dọa tức thời hay trên diện rộng, nhưng đã khuyến khích cả tài chính truyền thống lẫn tài chính phi tập trung chuẩn bị.",
+          "Ông nhấn mạnh Ripple cam kết phát triển giải pháp chống lượng tử và coi an toàn lượng tử là ưu tiên lớn của công ty trong năm 2027. Alderoty tự tin XRP Ledger có thể trở thành một trong những mạng dẫn đầu trong việc xử lý mối lo này, nhờ một số đặc điểm trong công nghệ nền tảng.",
+          "Về giao dịch 24/7, ông cho rằng stablecoin sẽ đóng vai trò thiết yếu vì đây là tiền dưới dạng số nhưng không biến động giá như các crypto khác. Ông cũng nói blockchain giúp các công ty tài chính chuyển tài sản thế chấp hiệu quả hơn và tiếp cận thanh khoản ngoài giờ ngân hàng. Theo Alderoty, khách hàng ngày càng muốn tiếp cận tài sản số qua các tổ chức tài chính quen thuộc, nên ngân hàng sẽ ngày càng cân nhắc cung cấp dịch vụ crypto."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "Phỏng vấn"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/ripple-clo-sat-with-paul-barron-in-an-interview-heres-what-he-said/" }
+  },
+  {
+    "slug": "citi-muc-tieu-bitcoin-72597-usd-etf-2027-khong-co-dong-tien-vao",
+    "image": "/thumbs/citi-muc-tieu-bitcoin-72597-usd-etf-2027-khong-co-dong-tien-vao.jpg",
+    "locale": "vi",
+    "date": "2026-12-18",
+    "kind": "news",
+    "title": "Citi đặt mục tiêu Bitcoin 12 tháng ở 72.597 USD, giả định ETF tài sản số không có dòng tiền ròng nào năm 2027",
+    "excerpt": "Citigroup cho rằng mối đe dọa bảo mật từ máy tính lượng tử cùng AI khiến ETF tài sản số khó hút tiền trong năm tới, đồng thời dự báo môi trường quản lý ở Mỹ kém thuận lợi.",
+    "summary": ["Citi giả định dòng tiền ròng vào ETF tài sản số năm tới bằng 0 USD; mục tiêu 12 tháng: Bitcoin 72.597 USD, Ethereum 2.453 USD.", "Theo Citi, kể cả khi không xảy ra sự cố bảo mật lớn trong ngắn hạn, niềm tin của một số nhà đầu tư tổ chức dường như đã lung lay; dòng tiền sẽ hồi dần khi các công ty tư vấn và môi giới đưa tài sản số vào.", "Citi cho rằng nguy cơ lượng tử có thể làm chậm việc áp dụng stablecoin và token hóa tới nửa đầu năm sau, và môi trường quản lý ở Mỹ sẽ không dễ dàng khi Đảng Dân chủ kiểm soát cả hai viện."],
+    "body": [
+      {
+        "p": [
+          "Ngân hàng đầu tư Citigroup dự báo các quỹ ETF tài sản số sẽ khó hút được dòng tiền đáng kể trong năm tới, do mối đe dọa bảo mật từ máy tính lượng tử và trí tuệ nhân tạo.",
+          "Trong báo cáo công bố ngày 17/12, Citi giả định dòng tiền ròng vào ETF tài sản số năm tới bằng 0 USD. Trên cơ sở đó, ngân hàng đưa ra giá mục tiêu 12 tháng cho Bitcoin là 72.597 USD và cho Ethereum là 2.453 USD.",
+          "\"Ngay cả khi không có sự cố bảo mật lớn nào trong ngắn hạn, niềm tin của một số nhà đầu tư tổ chức dường như đã bị lung lay\", Citi viết. Ngân hàng dự báo dòng tiền sẽ hồi phục từ từ khi các công ty tư vấn đầu tư và công ty chứng khoán dần áp dụng tài sản số.",
+          "Citi cũng cho rằng stablecoin và token hóa vẫn là những ứng dụng chính của blockchain và tài sản số, nhưng \"mối đe dọa từ điện toán lượng tử có thể làm chậm tốc độ áp dụng chúng cho tới nửa đầu năm sau\".",
+          "Về môi trường quản lý tại Mỹ, Citi cũng đưa ra nhận định tiêu cực. Ngân hàng cho rằng khi Đảng Dân chủ nắm cả Thượng viện lẫn Hạ viện, ngành tài sản số sẽ phải đối mặt với môi trường quản lý không dễ thở."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Citi", "Dự báo"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126883" }
+  },
+  {
     "slug": "justin-sun-podcast-bitcoin-1-trieu-usd-vang-tuong-lai",
     "image": "/thumbs/justin-sun-podcast-bitcoin-1-trieu-usd-vang-tuong-lai.jpg",
     "locale": "vi",
