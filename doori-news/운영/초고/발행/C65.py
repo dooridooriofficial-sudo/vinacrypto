@@ -1,0 +1,26 @@
+D="2026-12-19"
+L=[]
+L.append(dict(slug="minimax-atum-li-chi-phi-hack-bitcoin-qua-lon-thi-truong-bi-quan-qua-muc",
+src=("Bloomingbit","https://bloomingbit.io/feed/news/126893"),
+title="Trưởng bộ phận bảo mật MiniMax: cần tính chi phí phá mã, mối đe dọa AI với Bitcoin có thể đang bị thổi phồng",
+excerpt="Trả lời phỏng vấn Tencent Technology, Atum Li cho rằng khi đánh giá nguy cơ với Bitcoin cần tính cả chi phí phá mã: nếu chi phí lớn hơn giá trị số BTC có thể đánh cắp, động lực tấn công của tin tặc sẽ giảm.",
+summary=["Atum Li, trưởng bộ phận bảo mật của công ty AI Trung Quốc MiniMax, nói thị trường chưa tính đủ chi phí để hack Bitcoin.",
+"Ví dụ của ông: nếu một lần phá mã tốn 10 tỷ USD thì dù về lý thuyết làm được, kẻ tấn công cũng có thể khó thu hồi vốn.",
+"Theo Li, vì các thông tin then chốt như chi phí phá mã chưa được công bố, thị trường có thể đang định giá cả kịch bản bi quan có cách phá mã rẻ hơn."],
+p=["Nỗi lo AI đe dọa bảo mật Bitcoin có thể đang bị thị trường thổi phồng, theo trưởng bộ phận bảo mật của một công ty AI Trung Quốc.",
+"Trong cuộc phỏng vấn với Tencent Technology, Atum Li, trưởng bộ phận bảo mật của công ty AI MiniMax, cho rằng thị trường chưa cân nhắc đủ chi phí cần bỏ ra để hack Bitcoin. \"Khi đánh giá mối đe dọa bảo mật với Bitcoin, cần tính đến chi phí phá mã\", ông nói.",
+"Lập luận của Li khá đơn giản: nếu chi phí để tìm ra khóa riêng Bitcoin lớn hơn giá trị số BTC có thể đánh cắp, động lực tấn công của tin tặc sẽ giảm. \"Giả sử mỗi lần phá mã tốn 10 tỷ USD, thì dù về lý thuyết có thể hack được, kẻ tấn công vẫn có thể khó thu hồi chi phí\", ông nói. \"Nếu chi phí tấn công lớn hơn lợi nhuận kỳ vọng, hệ thống đó trước mắt có thể coi là an toàn\".",
+"Li cũng cho rằng sự bất an hiện nay có thể bắt nguồn từ việc thiếu thông tin về năng lực phá mã của AI. \"Hiện các thông tin then chốt như chi phí phá mã chưa được công bố, nên thị trường có thể đang phản ánh vào giá kịch bản bi quan rằng sẽ xuất hiện cách phá mã rẻ hơn và hiệu quả hơn\", ông nhận định."],
+tags=["Bitcoin","MiniMax","Phỏng vấn"],coins=["BTC"]))
+L.append(dict(slug="bitcoin-lo-thuc-hien-rong-30-ngay-149-trieu-btc-lon-nhat-tu-2011",
+src=("Bloomingbit","https://bloomingbit.io/feed/news/126911"),
+title="Lỗ thực hiện ròng 30 ngày của Bitcoin lên khoảng 1,49 triệu BTC, lớn nhất kể từ năm 2011 tính theo đơn vị BTC",
+excerpt="Tính theo đơn vị BTC, mức lỗ ròng đã vượt các mức của tháng 12/2018 và tháng 7/2022, chỉ còn thấp hơn đỉnh 2,12 triệu BTC hồi tháng 11/2011.",
+summary=["Theo CryptoQuant, tính đến 17/12, lỗ thực hiện ròng cộng dồn 30 ngày của Bitcoin tương đương khoảng 1,49 triệu BTC.",
+"Con số này vượt mức 1,31 triệu BTC (12/2018) và 1,19 triệu BTC (7/2022), nhưng vẫn dưới 2,12 triệu BTC của tháng 11/2011.",
+"Chỉ số có thể bị ảnh hưởng bởi việc chuyển coin giữa các ví của cùng một chủ, khi giá vốn được tính lại theo giá lúc chuyển."],
+p=["Khoản lỗ mà người nắm Bitcoin thực sự chốt trong một tháng qua đã lên mức lớn nhất kể từ năm 2011, nếu tính bằng đơn vị BTC.",
+"Theo dữ liệu CryptoQuant, tính đến ngày 17/12, lỗ thực hiện ròng cộng dồn 30 ngày của Bitcoin tương đương khoảng 1,49 triệu BTC. Trên biểu đồ được công bố, con số này vượt cả mức 1,31 triệu BTC hồi tháng 12/2018 và 1,19 triệu BTC hồi tháng 7/2022. Tuy vậy, con số này vẫn chưa bằng mức khoảng 2,12 triệu BTC của tháng 11/2011.",
+"Lãi lỗ thực hiện ròng được tính bằng cách so giá của mỗi đồng coin lúc nó di chuyển trên chuỗi lần này với giá lúc nó di chuyển lần trước, rồi lấy lãi trừ lỗ. Con số 1,49 triệu BTC là phần lỗ vượt lãi, quy ra đơn vị Bitcoin.",
+"Tuy vậy, dữ liệu on-chain có thể bao gồm cả các lần chuyển coin giữa những ví của cùng một chủ. CryptoQuant giải thích trong trường hợp này, giá vốn được tính lại theo giá tại thời điểm chuyển, nên chỉ số vẫn có thể ghi nhận lãi hoặc lỗ dù quyền sở hữu không hề thay đổi."],
+tags=["Bitcoin","On-chain","CryptoQuant"],coins=["BTC"]))
