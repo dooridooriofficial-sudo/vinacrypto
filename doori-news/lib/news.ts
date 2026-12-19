@@ -121,6 +121,85 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "giao-su-cheon-jung-hee-ai-chua-pha-duoc-ma-bitcoin-nhung-can-chuan-bi-la-chan",
+    "image": "/thumbs/giao-su-cheon-jung-hee-ai-chua-pha-duoc-ma-bitcoin-nhung-can-chuan-bi-la-chan.jpg",
+    "locale": "vi",
+    "date": "2026-12-19",
+    "kind": "news",
+    "title": "Giáo sư mật mã Cheon Jung Hee: chưa có đòn AI phá mã nào được xác nhận… nhưng Bitcoin phải dựng lá chắn dự phòng",
+    "excerpt": "Nhà mật mã học hàng đầu Hàn Quốc cho rằng các tuyên bố AI bẻ khóa mật mã chưa được kiểm chứng, song một thuật toán tấn công hiệu quả hơn nhiều không phải điều bất khả thi về mặt toán học.",
+    "summary": ["GS Cheon Jung Hee (ĐH Quốc gia Seoul) nói trong phỏng vấn ngày 18/12 rằng chưa có cuộc tấn công nào bằng AI vào mật mã được xác nhận là thành công.", "Ông ước tính chi phí phá mật mã của Bitcoin ở mức vài nghìn tỷ won, nhưng con số có thể thay đổi mạnh tùy kết quả kiểm chứng các bài báo gần đây.", "Theo ông, tài sản số phụ thuộc vào mật mã nhiều hơn hệ thống truyền thống nên cần một lớp bảo mật dự phòng; giới ngân hàng cũng phải chuẩn bị chống chiếm quyền."],
+    "body": [
+      {
+        "p": [
+          "Lo ngại AI có thể làm sụp đổ hệ thống mật mã hiện đại đang lan rộng, và nền tảng mật mã của Bitcoin cũng bị đặt lên bàn cân. Trong một cuộc phỏng vấn ngày 18/12, giáo sư Cheon Jung Hee, khoa Khoa học Toán học Đại học Quốc gia Seoul và là một trong những nhà mật mã học tiêu biểu của Hàn Quốc, nhận định đến nay chưa có cuộc tấn công nào được xác nhận là thành công. Dù vậy, ông cho rằng việc xuất hiện một thuật toán tấn công hiệu quả hơn nhiều so với hiện nay không phải chuyện bất khả thi về mặt toán học.",
+          "Về các nghiên cứu phá mã gần đây của một số công ty AI Mỹ, ông Cheon tỏ ra thận trọng vì các công ty này chưa công bố cụ thể họ đã thử cách tấn công nào. Với bài báo do sinh viên Đại học Thanh Hoa (Trung Quốc) công bố, ông cho biết tại thời điểm phỏng vấn, ông chưa gặp học giả nào đã kiểm chứng kết quả; bản thân ông cũng mới xem sơ bộ và đang trong giai đoạn đọc kỹ. Theo ông, phần tóm tắt nêu thành quả khá rõ ràng, nhưng kết quả có chính xác hay không, có biến số nào không lộ ra trong quá trình tính toán hay không, vẫn cần kiểm chứng thêm. Giới học thuật có thể có thảo luận rõ ràng hơn sớm nhất vào tuần tới.",
+          "Tuy vậy, ông không coi nhẹ các thành quả này. Trong nghiên cứu toán học, khi mục tiêu được xác định cụ thể thì việc giải quyết bài toán có thể dễ hơn nhiều, và các công ty AI đang trực tiếp nhắm vào bài toán mật mã đường cong elliptic (ECC), loại mật mã mà Bitcoin và Ethereum dùng cho chữ ký điện tử xác nhận giao dịch.",
+          "Ông Cheon so sánh lịch sử của RSA và ECC. RSA dựa vào độ khó của việc phân tích số lớn ra thừa số nguyên tố, và từ khi ra đời, giới toán học liên tục tìm cách giảm khối lượng tính toán, mỗi lần có thuật toán mới thì độ an toàn lại phải đánh giá lại. ECC đi con đường khác: một số kỹ thuật tấn công có nhanh hơn, vài đường cong yếu bị loại khỏi sử dụng, nhưng hiệu quả của thuật toán tấn công cơ bản gần như không đổi so với thời kỳ đầu. Ông cũng nhấn mạnh cần phân biệt phần cứng mạnh lên, giúp làm cùng một phép tính nhanh hơn, với thuật toán tiến bộ, làm thay đổi chính lượng tính toán cần thiết. Nếu một thuật toán tấn công hiệu quả hơn hẳn xuất hiện, giới toán học sẽ không xem đó là chuyện không thể tin nổi, mà là điều tất yếu theo tiến trình lịch sử của mật mã học.",
+          "Với thị trường tài sản số, mối đe dọa gắn liền với bài toán kinh tế. Khi chi phí tấn công giảm đủ thấp, những khoản tài sản lớn sẽ thành mục tiêu, vì giá trị chiếm được vượt chi phí bỏ ra. Giả định các nghiên cứu gần đây là đúng, ông Cheon ước tính thời gian và chi phí để phá mật mã của Bitcoin ở quy mô vài nghìn tỷ won, nhưng nói thêm rằng con số này có thể thay đổi lớn tùy kết quả kiểm chứng.",
+          "Ông cho rằng dù quy mô thật của mối đe dọa còn mơ hồ, vẫn phải chuẩn bị phòng thủ. Ngoài đời thực, sự cố bảo mật vẫn có cách khắc phục sau đó; còn tài sản số chứng minh quyền sở hữu và tính hợp lệ của giao dịch bằng mật mã, nên khi mật mã gặp sự cố, thiệt hại có thể lớn hơn nhiều. Vì thế cần một hệ thống bảo mật dự phòng để vẫn bảo vệ được tài sản nếu một lớp bị phá. Ông cũng đề nghị các ngân hàng và giới tài chính truyền thống hành động để chống việc bị chiếm quyền truy cập.",
+          "Theo ông Cheon, ngành tài sản số từng có cơ hội chuẩn bị từ sớm, điển hình là việc áp dụng PQC, loại mật mã được thiết kế để chịu được tấn công bằng máy tính lượng tử. Khoảng năm 2018, ông nhận đặt hàng nghiên cứu từ Mỹ và đã phát triển một blockchain dựa trên PQC, nhưng dự án sau đó dừng lại. Ông có ấn tượng rằng từ những năm 2020, mối quan tâm tới bảo mật và công nghệ trong mảng blockchain mà ông tiếp xúc đã giảm, khi sự chú ý dồn vào thương mại hóa. Ông còn phân biệt: mật mã tạo thêm giá trị, còn bảo mật là giữ gìn cái đang có, và vấn đề phát sinh ở mật mã thì không thể chỉ vá bằng bảo mật.",
+          "Ông kỳ vọng tranh cãi lần này, nghịch lý thay, sẽ nhắc cộng đồng blockchain nhớ lại tầm quan trọng của bảo mật. Trên thực tế, nhóm nhà phát triển Bitcoin Core và Ethereum Foundation đang tăng tốc nâng cấp lên chuẩn chống lượng tử; ông đánh giá Ethereum Foundation có thái độ rất nghiêm túc trong việc tăng cường mật mã.",
+          "Ở phần cuối, ông giới thiệu mã hóa đồng cấu (homomorphic encryption), lĩnh vực nghiên cứu chính của mình, như lá chắn mới cho thời AI: dữ liệu được tính toán ngay khi còn ở dạng mã hóa, nên nhà cung cấp dịch vụ AI có thể trả lời câu hỏi mà không đọc được nội dung câu hỏi. Ông cho biết công nghệ này đã bước vào giai đoạn thương mại hóa và nhóm của ông có thể xử lý theo thời gian thực các mô hình AI ở một quy mô nhất định trong trạng thái mã hóa. Thông điệp của ông: tranh cãi về khả năng AI phá mã chưa ngã ngũ, nhưng phải dựng hệ thống phòng thủ mới trước khi những công cụ tấn công mạnh hơn xuất hiện."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Phỏng vấn", "Mật mã"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1181501" }
+  },
+  {
+    "slug": "ca-voi-bitcoin-moi-lo-229-cao-hon-dao-gau-2022",
+    "image": "/thumbs/ca-voi-bitcoin-moi-lo-229-cao-hon-dao-gau-2022.jpg",
+    "locale": "vi",
+    "date": "2026-12-19",
+    "kind": "news",
+    "title": "Cá voi Bitcoin mới đang lỗ trung bình 22,9%… nặng hơn cả thị trường gấu 2022 tới 10,5 điểm phần trăm",
+    "excerpt": "Giá vốn trung bình của nhóm cá voi mới là 58.041 USD, trong khi toàn thị trường chỉ lỗ khoảng 3,8% với giá vốn 46.550 USD.",
+    "summary": ["Tính đến ngày 17/12, nhóm cá voi mới (nắm giữ dưới 155 ngày) có giá vốn trung bình 58.041 USD và đang lỗ 22,9%.", "Mức lỗ này cao hơn 10,5 điểm phần trăm so với nhóm tương tự trong thị trường gấu năm 2022.", "Ngược lại, tính chung mọi nhà đầu tư thì mức lỗ chỉ 3,8%, giá mua bình quân 46.550 USD, thấp hơn nhiều so với mức lỗ 33,4% hồi tháng 6/2022."],
+    "body": [
+      {
+        "p": [
+          "Những nhà đầu tư lớn mới vào Bitcoin đang gánh mức lỗ nặng hơn cả thời thị trường gấu năm 2022, theo báo cáo ngày 19/12 của Amr Taha, cộng tác viên nền tảng phân tích CryptoQuant.",
+          "\"Tính đến ngày 17/12, giá mua trung bình của các cá voi Bitcoin mới là 58.041 USD, hiện đang lỗ 22,9%\", Taha viết. \"Mức này cao hơn 10,5 điểm phần trăm so với thời thị trường gấu năm 2022.\" Cá voi mới ở đây là nhóm nhà đầu tư quy mô lớn có thời gian nắm giữ Bitcoin dưới 155 ngày.",
+          "Nhìn rộng ra cả thị trường thì khác hẳn. Cùng thời điểm, mọi nhà đầu tư cộng lại có giá mua bình quân 46.550 USD, tương ứng mức lỗ chỉ 3,8%. Vào tháng 6/2022, con số này từng lên tới 33,4%.",
+          "Theo Taha, các chỉ số định giá của Bitcoin đã giảm về vùng tương tự thị trường gấu 2022, nhưng gánh nặng thua lỗ phân bổ giữa các nhóm nhà đầu tư thì rất khác so với khi đó.",
+          "Chiều tối 19/12, giá Bitcoin đã nhích lên quanh 47.000 USD, cao hơn 5,91% so với 24 giờ trước đó."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Cá voi", "Giá vốn"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126943" }
+  },
+  {
+    "slug": "bob-dong-chuoi-rieng-ngay-20-3-chuyen-token-dao-sang-ethereum",
+    "image": "/thumbs/bob-dong-chuoi-rieng-ngay-20-3-chuyen-token-dao-sang-ethereum.jpg",
+    "locale": "vi",
+    "date": "2026-12-19",
+    "kind": "news",
+    "title": "Layer 2 Bitcoin BOB đóng chuỗi riêng vào 20/3, chuyển token và DAO sang Ethereum để dồn sức cho sàn DEX",
+    "excerpt": "Khối lượng giao dịch của BOB Gateway tăng 30 lần từ tháng 8 và vượt 100 triệu USD lũy kế; token ở ví cá nhân sẽ được chuyển tự động, token đang staking thì không.",
+    "summary": ["Đồng sáng lập Alexei Zamyatin cho biết BOB sẽ chuyển token và DAO sang Ethereum rồi dừng vận hành BOB chain vào ngày 20/3 năm sau.", "Quyết định đến từ thành công của sàn phi tập trung BOB Gateway, nơi phần lớn giao dịch đã diễn ra trên Ethereum.", "Token BOB trong ví cá nhân được chuyển 1:1 sang Ethereum, tổng cung giữ ở 10 tỷ; token đang staking phải tự hủy staking hoặc nhận lại trên Ethereum."],
+    "body": [
+      {
+        "p": [
+          "Dự án layer 2 của Bitcoin BOB sẽ dừng vận hành blockchain riêng và tập trung vào mảng sàn giao dịch phi tập trung (DEX) cho Bitcoin.",
+          "Trong bài đăng blog chính thức ngày 19/12, đồng sáng lập Alexei Zamyatin cho biết dự án dự kiến chuyển token và tổ chức tự trị phi tập trung (DAO) sang Ethereum, sau đó dừng vận hành BOB chain vào ngày 20/3 năm sau.",
+          "Động lực của quyết định là kết quả tốt của BOB Gateway, sàn DEX của dự án. Khối lượng giao dịch trên BOB Gateway đã tăng gấp 30 lần so với tháng 8 và giá trị giao dịch lũy kế vượt 100 triệu USD.",
+          "\"Ban đầu chúng tôi nghĩ hệ sinh thái DeFi của Bitcoin cần một blockchain riêng, nhưng người dùng lại muốn giao dịch Bitcoin trên chính những mạng họ đang dùng\", Zamyatin giải thích. Ông nói thêm phần lớn giao dịch trên BOB Gateway hiện đã đi qua Ethereum, nên khi token và DAO cũng chuyển sang thì không còn lý do để duy trì BOB chain.",
+          "Với người nắm giữ, token BOB nằm trong ví cá nhân thông thường trên BOB chain sẽ được chuyển tự động sang Ethereum với số lượng tương đương, và tổng cung vẫn giữ ở 10 tỷ token. Riêng token đang staking không thuộc diện chuyển tự động: người dùng cần hủy staking trước ngày chuyển, hoặc tự nhận token trên Ethereum sau khi chuỗi ngừng hoạt động."
+        ]
+      }
+    ],
+    "tags": ["Layer 2", "DEX", "Ethereum"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126947" }
+  },
+  {
     "slug": "galaxy-124-trieu-btc-chuyen-noi-bo-thoi-phong-lo-thuc-hien",
     "image": "/thumbs/galaxy-124-trieu-btc-chuyen-noi-bo-thoi-phong-lo-thuc-hien.jpg",
     "locale": "vi",
