@@ -17,6 +17,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: 검문소 (불합격이면 알림도 보내지 않음)
+        run: node doori-news/운영/검문소/gate.mjs
       - name: 새 기사·업무 기록 보내기
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

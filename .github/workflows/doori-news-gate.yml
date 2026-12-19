@@ -1,0 +1,27 @@
+# 검문소: 새 기사가 이미지·검수 규칙을 어기면 빨간불. 이 검사는 AI의 말이 아니라 파일을 본다.
+name: doori-news-gate
+on:
+  push:
+    paths: ["doori-news/**", ".github/workflows/doori-news-gate.yml"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node doori-news/운영/검문소/gate.mjs
+      - run: node --test doori-news/운영/검문소/gate.test.mjs
+      - name: 실제 빌드 (npx 로 우회해도 검문소를 거치는지 포함)
+        working-directory: doori-news
+        env: { NEXT_TELEMETRY_DISABLED: 1 }
+        run: |
+          npm ci
+          npx next build
+          cp lib/news.ts /tmp/news.ts
+          sed -i '0,/quan-dao-marshall/s//gate-test-marshall/' lib/news.ts
+          if npx next build; then echo "검문소가 뚫림"; exit 1; fi
+          cp /tmp/news.ts lib/news.ts
