@@ -121,6 +121,57 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "galaxy-124-trieu-btc-chuyen-noi-bo-thoi-phong-lo-thuc-hien",
+    "image": "/thumbs/galaxy-124-trieu-btc-chuyen-noi-bo-thoi-phong-lo-thuc-hien.jpg",
+    "locale": "vi",
+    "date": "2026-12-19",
+    "kind": "news",
+    "title": "Galaxy: khoảng 1,24 triệu BTC chỉ chuyển ví nội bộ, làm chỉ số on-chain thổi phồng lượng bán và lỗ thực hiện",
+    "excerpt": "Sau khi loại ảnh hưởng của các lần chuyển ví cùng chủ, lỗ thực hiện ngày 16/12 giảm từ 7,69 tỷ USD xuống 1,93 tỷ USD, lỗ cộng dồn từ đầu tháng giảm khoảng 22%.",
+    "summary": ["Galaxy Research ước tính khoảng 1,24 triệu BTC, khoảng 6,1% lượng lưu hành, đã chuyển sang địa chỉ mới của cùng chủ qua 6 đợt lớn từ cuối tháng 10.", "Sau điều chỉnh, lỗ thực hiện ngày 16/12 còn 1,93 tỷ USD thay vì 7,69 tỷ USD; lỗ cộng dồn 1–16/12 còn 50,3 tỷ USD thay vì 64,7 tỷ USD.", "Lượng BTC của nhóm nắm giữ dài hạn giảm khoảng 680.000 BTC kể từ 30/11, thay vì 1,33 triệu BTC như chỉ số gốc."],
+    "body": [
+      {
+        "p": [
+          "Một phần đáng kể lượng bán và lỗ thực hiện mà các chỉ số on-chain ghi nhận gần đây có thể không phải bán thật, theo phân tích mới của Galaxy Research.",
+          "Galaxy theo dõi 6 đợt chuyển ví lớn từ cuối tháng 10 và ước tính khoảng 1,24 triệu BTC đã được chuyển sang địa chỉ mới của chính chủ sở hữu cũ, tương đương khoảng 6,1% lượng Bitcoin lưu hành lúc đó. Theo bảng số liệu được chia sẻ, Binance chuyển 526.428 BTC, Coinbase Custody 429.684 BTC và Upbit 200.940 BTC. Danh sách còn có River, Boerse Stuttgart Digital và một ví được cho là của thợ đào thời kỳ đầu.",
+          "Vấn đề nằm ở cách tính. Một số chỉ số on-chain ước lượng thời gian nắm giữ và giá vốn dựa trên lần di chuyển gần nhất của đồng coin. Vì vậy, chỉ cần một chủ sở hữu đổi địa chỉ để tăng bảo mật, thời gian nắm giữ có thể bị đặt lại về 0 và giá vốn ước tính có thể bị tính lại theo giá lúc chuyển. Kết quả là dữ liệu có thể ghi nhận như thể người nắm giữ dài hạn đã bán hoặc chốt lỗ.",
+          "Khi Galaxy loại ảnh hưởng của các lần chuyển nội bộ, lỗ thực hiện on-chain ngày 16/12 giảm từ 7,69 tỷ USD xuống 1,93 tỷ USD. Lỗ cộng dồn từ ngày 1 đến 16/12 cũng giảm từ 64,7 tỷ USD xuống 50,3 tỷ USD, tức khoảng 22%. Galaxy cho rằng dù sau điều chỉnh mức lỗ vẫn lớn, việc đổi địa chỉ đã thổi phồng đáng kể con số.",
+          "Mức giảm lượng BTC của nhóm nắm giữ dài hạn cũng khác hẳn. Theo chỉ số gốc, lượng này giảm khoảng 1,33 triệu BTC kể từ ngày 30/11, nhưng sau điều chỉnh chỉ còn khoảng 680.000 BTC. Nguyên nhân là các đồng coin nằm yên lâu năm, khi chuyển sang địa chỉ mới, bị xếp lại vào nhóm nắm giữ ngắn hạn.",
+          "Galaxy điều chỉnh bằng cách giữ nguyên thời gian nắm giữ và giá vốn ước tính cho coin chuyển sang địa chỉ mới của cùng chủ, và chỉ tính lãi lỗ theo giá vốn gốc khi có giao dịch tiếp theo được xác định là bán. Thông điệp của Galaxy là khi đọc các dòng tiền on-chain lớn, cần tách bạch giữa chuyển quyền sở hữu thật và chuyển nội bộ để quản lý ví."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Galaxy", "Ví nội bộ"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126920" }
+  },
+  {
+    "slug": "texas-puct-bieu-phi-truyen-tai-moi-tho-dao-bitcoin-trung-tam-du-lieu-ai",
+    "image": "/thumbs/texas-puct-bieu-phi-truyen-tai-moi-tho-dao-bitcoin-trung-tam-du-lieu-ai.jpg",
+    "locale": "vi",
+    "date": "2026-12-19",
+    "kind": "news",
+    "title": "Texas chốt biểu phí truyền tải điện mới cho thợ đào Bitcoin và trung tâm dữ liệu AI…đấu nối từ 75MW phải trả phí tối thiểu 15 năm",
+    "excerpt": "Ủy ban Tiện ích Công cộng Texas (PUCT) đổi cách tính phí truyền tải sang mốc nhu cầu đỉnh của từng tháng trong năm và bác đề nghị của American Bitcoin.",
+    "summary": ["Ngày 18/12, PUCT duyệt quy định mới áp cho thợ đào Bitcoin và trung tâm dữ liệu AI nối vào lưới ERCOT.", "Phí truyền tải sẽ tính theo thời điểm nhu cầu đỉnh của từng tháng trong năm thay vì 4 thời điểm đỉnh mùa hè; đề nghị dùng 8 mốc theo mùa của American Bitcoin bị bác.", "Doanh nghiệp xin đấu nối mới hoặc mở rộng từ 75MW trở lên phải trả phí tối thiểu hằng tháng trong 15 năm, tính trên ít nhất 85% nhu cầu đỉnh theo hợp đồng."],
+    "body": [
+      {
+        "p": [
+          "Cơ quan quản lý bang Texas đã chốt biểu phí truyền tải điện mới nhắm vào các công ty đào Bitcoin và trung tâm dữ liệu AI.",
+          "Ngày 18/12 (giờ địa phương), Ủy ban Tiện ích Công cộng Texas (PUCT) thông qua quy định thay đổi cách tính phí truyền tải và áp phí tối thiểu hằng tháng cho các hộ dùng điện lớn. Đối tượng là thợ đào Bitcoin và trung tâm dữ liệu AI kết nối vào lưới điện do ERCOT vận hành.",
+          "Trước đây, phí truyền tải được tính dựa trên 4 thời điểm nhu cầu đỉnh trong mùa hè. Theo quy định mới, mốc tính là thời điểm nhu cầu đỉnh của từng tháng trong cả năm. American Bitcoin đã đề nghị áp dụng 8 mốc theo mùa thay vì 12 mốc mỗi năm, nhưng ủy ban không chấp nhận.",
+          "\"Kể cả những doanh nghiệp có thể tạm giảm dùng điện cũng phải chia sẻ chi phí xây dựng hạ tầng cung cấp điện\", ủy ban nêu quan điểm.",
+          "Theo quy định mới, doanh nghiệp xin đấu nối mới hoặc mở rộng từ 75 megawatt (MW) trở lên sẽ phải trả phí tối thiểu hằng tháng trong 15 năm. Mức phí tính trên ít nhất 85% nhu cầu đỉnh ghi trong hợp đồng, và vẫn áp dụng như vậy kể cả khi lượng điện dùng thực tế thấp hơn."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Thợ đào", "Texas"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/126923" }
+  },
+  {
     "slug": "minimax-atum-li-chi-phi-hack-bitcoin-qua-lon-thi-truong-bi-quan-qua-muc",
     "image": "/thumbs/minimax-atum-li-chi-phi-hack-bitcoin-qua-lon-thi-truong-bi-quan-qua-muc.jpg",
     "locale": "vi",
