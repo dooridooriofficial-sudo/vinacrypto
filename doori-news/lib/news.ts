@@ -121,6 +121,57 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "brian-armstrong-phan-lon-token-chi-la-dau-co-thu-hieu-qua-la-bitcoin-va-ai",
+    "image": "/thumbs/brian-armstrong-phan-lon-token-chi-la-dau-co-thu-hieu-qua-la-bitcoin-va-ai.jpg",
+    "locale": "vi",
+    "date": "2026-12-21",
+    "kind": "news",
+    "title": "CEO Coinbase Brian Armstrong: \"Phần lớn token chỉ là tiếng ồn và đầu cơ… giai đoạn đó đã qua\"",
+    "excerpt": "Theo Armstrong, thứ thực sự hoạt động là Bitcoin, đồng đô la số, cổ phiếu token hóa giao dịch 24/7, cho vay DeFi tức thì và AI quản lý tiền. Phát biểu được đưa ra khi Coinbase chuyển hướng sang \"tài chính agentic\".",
+    "summary": ["Ngày 20/12, Brian Armstrong viết trên X rằng phần lớn token crypto chỉ là tiếng ồn và đầu cơ, và giai đoạn đó đã kết thúc.", "Ông liệt kê những gì thực sự hoạt động: Bitcoin, đô la số, cổ phiếu token hóa giao dịch 24/7, cho vay DeFi tức thì và AI quản lý tiền.", "Phát biểu có thể gây tranh cãi vì Coinbase vẫn niêm yết nhiều altcoin; khối lượng giao dịch giao ngay của nhà đầu tư cá nhân trên Coinbase quý 3 giảm 59% so với cùng kỳ."],
+    "body": [
+      {
+        "p": [
+          "Brian Armstrong, CEO sàn Coinbase, nhận định thời của những tài sản số sống nhờ nhu cầu đầu cơ mà không có công dụng thực đã hết.",
+          "\"Sự thật khó nghe nhưng cần thừa nhận: phần lớn token crypto chỉ là tiếng ồn và đầu cơ. Giai đoạn đó đã qua\", Armstrong viết trên X ngày 20/12. \"Thứ thực sự hoạt động là Bitcoin, đô la số, cổ phiếu token hóa giao dịch 24/7, cho vay DeFi tức thì và AI quản lý tiền cho bạn. Đó là hệ thống tài chính chúng tôi đang xây dựng.\"",
+          "Nhà đầu tư Bitcoin Anthony Pompliano lên tiếng đồng tình. Hôm 5/5, ông từng cho rằng \"phần lớn ngành tài sản số đã chết và sẽ không quay lại\", và rồi mọi người cũng sẽ nhận ra điều đó.",
+          "Phát biểu khớp với hướng đi mới của Coinbase. Hôm 17/12 (giờ Mỹ), Armstrong tuyên bố Coinbase không còn đơn thuần là công ty tài sản số mà là công ty \"tài chính agentic\" (Agentic Finance), nhắm đưa không chỉ cá nhân, tổ chức mà cả các tác tử AI tự ra quyết định trở thành khách hàng. Trên chặng đường đó, Coinbase ra mắt AgentKit cho tác tử AI có ví tài sản số năm 2024, năm ngoái là giao thức thanh toán x402 cho phép AI tự động trả phí dữ liệu, tài nguyên điện toán bằng stablecoin, rồi \"Coinbase for Agents\" vào tháng 6 năm nay. Tháng 9, dịch vụ này mở rộng sang cổ phiếu và ETF Mỹ.",
+          "Mảng token hóa tài sản thực cũng được đẩy mạnh. Ngày 16/12, Coinbase phát hành token dựa trên 11 quỹ ETF iShares của BlackRock. Tổng giá trị giao dịch trên sàn phi tập trung của các cổ phiếu token hóa phát hành trên Base, mạng layer 2 Ethereum của Coinbase, đã vượt 11 tỷ USD.",
+          "Dù vậy, phát biểu cũng có thể gây tranh cãi. Coinbase vẫn niêm yết nhiều altcoin và kiếm tiền từ phí giao dịch, còn năm ngoái chính Armstrong từng kêu gọi nhìn memecoin bằng con mắt cởi mở. Khối lượng giao dịch tài sản số giao ngay của nhà đầu tư cá nhân trên Coinbase trong quý 3 năm nay cũng giảm 59% so với cùng kỳ, khiến có ý kiến đặt câu hỏi liệu đây là thay đổi nhận thức thật hay lời biện minh cho việc chuyển hướng khi nguồn thu cũ co lại."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Coinbase", "Brian Armstrong"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1181788" }
+  },
+  {
+    "slug": "goldman-sachs-phat-hanh-trai-phieu-gan-ibit-lai-toi-23-nam",
+    "image": "/thumbs/goldman-sachs-phat-hanh-trai-phieu-gan-ibit-lai-toi-23-nam.jpg",
+    "locale": "vi",
+    "date": "2026-12-21",
+    "kind": "news",
+    "title": "Goldman Sachs phát hành trái phiếu gắn với ETF Bitcoin IBIT… lãi tối đa khoảng 23%/năm, có thể mất toàn bộ vốn",
+    "excerpt": "Đợt phát hành 500.000 USD trả 19,167 USD mỗi tháng trên mỗi 1.000 USD mệnh giá khi IBIT giữ từ 50% giá tham chiếu 26,30 USD trở lên; đáo hạn ngày 19/12/2029.",
+    "summary": ["Theo hồ sơ nộp SEC, GS Finance, công ty con của Goldman Sachs, đã phát hành 500.000 USD trái phiếu gắn với ETF loại tự động mua lại sớm, liên kết với IBIT của BlackRock.", "Mỗi tháng IBIT giữ từ 50% giá tham chiếu (26,30 USD) trở lên, nhà đầu tư nhận 19,167 USD trên mỗi 1.000 USD mệnh giá, tương đương tối đa khoảng 23%/năm.", "Nếu không bị mua lại sớm và IBIT kết thúc dưới 50% giá tham chiếu khi đáo hạn, nhà đầu tư có thể lỗ vốn tương ứng mức giảm của IBIT, trường hợp xấu nhất mất toàn bộ."],
+    "body": [
+      {
+        "p": [
+          "Goldman Sachs vừa tung ra một sản phẩm cấu trúc gắn với giá iShares Bitcoin Trust (IBIT), quỹ ETF Bitcoin giao ngay do BlackRock quản lý. Theo hồ sơ nộp lên SEC công bố ngày 21/12, GS Finance, công ty con của Goldman Sachs, cho biết hôm 17/12 đã phát hành tổng cộng 500.000 USD trái phiếu liên kết ETF loại tự động gọi lại sớm (autocallable). Tập đoàn Goldman Sachs bảo lãnh thanh toán, ngày đáo hạn là 19/12/2029.",
+          "Giá tham chiếu được đặt ở 26,30 USD, giá đóng cửa của IBIT ngày 14/12. Vào mỗi ngày quan sát hằng tháng, nếu IBIT còn giữ từ 50% giá tham chiếu trở lên, nhà đầu tư nhận 19,167 USD tiền lãi trên mỗi 1.000 USD mệnh giá, tức 1,9167% mỗi tháng, quy ra năm tối đa khoảng 23%. Tháng nào IBIT rơi xuống dưới một nửa giá tham chiếu thì tháng đó không có lãi.",
+          "Từ tháng 3/2027, vào ngày quan sát mỗi quý, nếu IBIT bằng hoặc cao hơn giá tham chiếu ban đầu, trái phiếu sẽ tự động được mua lại sớm, nhà đầu tư nhận lại vốn gốc cùng tiền lãi của kỳ đó.",
+          "Nếu không bị gọi lại sớm, khi đáo hạn nhà đầu tư nhận đủ gốc nếu giá cuối của IBIT còn từ 50% giá tham chiếu trở lên. Ngược lại, dưới mốc 50%, vốn gốc có thể bị lỗ theo tỷ lệ giảm của IBIT, và trong trường hợp xấu nhất có thể mất toàn bộ khoản đầu tư.",
+          "Trong hồ sơ, Goldman Sachs lưu ý Bitcoin từ trước tới nay biến động giá mạnh hơn các tài sản truyền thống, và vì sản phẩm gắn với một ETF bám theo giá Bitcoin nên rủi ro đầu tư là đáng kể."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Goldman Sachs", "IBIT"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127011" }
+  },
+  {
     "slug": "sandy-kaul-franklin-templeton-50000-giao-dich-blockchain-113-usd-stellar",
     "image": "/thumbs/sandy-kaul-franklin-templeton-50000-giao-dich-blockchain-113-usd-stellar.jpg",
     "locale": "vi",
