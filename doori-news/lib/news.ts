@@ -121,6 +121,82 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "imf-tra-ca-phe-bang-bitcoin-giong-trao-doi-hang-lay-hang",
+    "image": "/thumbs/imf-tra-ca-phe-bang-bitcoin-giong-trao-doi-hang-lay-hang.jpg",
+    "locale": "vi",
+    "date": "2026-12-22",
+    "kind": "news",
+    "title": "Quan chức thống kê IMF trong video: trả tiền cà phê bằng Bitcoin giống đổi hàng lấy hàng",
+    "excerpt": "Hai quan chức Vụ Thống kê IMF giải thích vì sao Bitcoin chưa được xếp là tiền trong số liệu kinh tế vĩ mô. Người ủng hộ Bitcoin phản bác rằng nó đang được dùng thanh toán thật.",
+    "summary": ["Trong một video gần đây của IMF, Phó Vụ trưởng Vụ Thống kê James Tebrake và Phó trưởng ban Padma Hurree Gobin giải thích cách xếp loại Bitcoin trong thống kê.", "Theo bà Gobin, dùng Bitcoin trả tiền cà phê là đổi một tài sản lấy cà phê; dùng được ở một cửa hàng không có nghĩa Bitcoin làm trung gian trao đổi như tiền.", "Phe ủng hộ phản bác: hơn 200 triệu người nắm giữ, hàng chục nghìn cửa hàng nhận thanh toán, Lightning xử lý hàng triệu giao dịch mỗi ngày."],
+    "body": [
+      {
+        "p": [
+          "Các quan chức thống kê của Quỹ Tiền tệ Quốc tế (IMF) ví việc mua cà phê bằng Bitcoin với hình thức đổi hàng lấy hàng. Theo họ, Bitcoin có thể dùng để thanh toán từng giao dịch riêng lẻ, nhưng chưa có chức năng trung gian trao đổi cần thiết để được xếp vào nhóm tiền trong thống kê kinh tế vĩ mô.",
+          "Một bản tin ngày 21/12 (giờ địa phương) cho biết James Tebrake, Phó Vụ trưởng Vụ Thống kê IMF, và Padma Hurree Gobin, Phó trưởng ban tại IMF, đã giải thích cách phân loại Bitcoin trong số liệu thống kê qua một video gần đây của IMF.",
+          "Bà Gobin lấy ví dụ ly cà phê. Nếu cửa hàng nhận Bitcoin, khách có thể trả tiền cà phê bằng Bitcoin. Nhưng bà xem giao dịch đó là đổi tài sản Bitcoin lấy cà phê. Việc dùng được ở một cửa hàng cụ thể là một chuyện, còn đánh giá nó có làm trung gian cho việc trao đổi nhiều loại hàng hóa, dịch vụ như tiền hay không là chuyện khác.",
+          "Ông Tebrake giải thích Bitcoin là tài sản của người nắm giữ nhưng không được ghi là khoản nợ của bất kỳ ai. Tiền gửi ngân hàng vừa là tài sản của người gửi vừa là khoản nợ ngân hàng phải trả. Bản thân Bitcoin không có bên đối ứng nào mang nghĩa vụ chi trả như vậy.",
+          "Bà Gobin cho biết hoạt động xác thực giao dịch của thợ đào được thống kê như sản xuất dịch vụ. Dù thợ đào nhận phần thưởng bằng Bitcoin, bản thân Bitcoin vẫn được xếp vào \"tài sản phi tài chính không do sản xuất\".",
+          "Những người ủng hộ Bitcoin phản bác. Nhà phân tích năng lượng Bitcoin Daniel Batten viết trên mạng xã hội rằng hơn 200 triệu người trên thế giới nắm giữ Bitcoin và hàng chục nghìn cửa hàng nhận thanh toán bằng nó, đồng thời dẫn việc mạng Lightning xử lý hàng triệu khoản thanh toán mỗi ngày. Carol Souza, đồng sáng lập Area Bitcoin, cho rằng vàng cũng không phải khoản nợ của ai mà vẫn được dùng làm tiền suốt thời gian dài, và việc không có bên hứa chi trả chính là ưu điểm của Bitcoin."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "IMF", "Thống kê"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1181943" }
+  },
+  {
+    "slug": "matthew-osborne-ripple-cho-lan-song-ap-dung-so-cai-lai-xrpl",
+    "image": "/thumbs/matthew-osborne-ripple-cho-lan-song-ap-dung-so-cai-lai-xrpl.jpg",
+    "locale": "vi",
+    "date": "2026-12-22",
+    "kind": "news",
+    "title": "Matthew Osborne (Ripple), cựu cán bộ quản lý Ngân hàng Anh: muốn thấy thêm tổ chức dùng sổ cái công khai, gọi chuẩn Basel hiện hành là \"cực kỳ khắt khe\"",
+    "excerpt": "Trong một buổi thảo luận, phụ trách chính sách châu Âu và Anh của Ripple mô tả mô hình sổ cái lai: mạng công khai kết hợp vùng cấp phép do đơn vị được quản lý vận hành.",
+    "summary": ["Matthew Osborne, phụ trách chính sách châu Âu và Anh của Ripple, từng là cán bộ quản lý tại Ngân hàng Anh, nói ông muốn thấy nhiều tổ chức dùng sổ cái công khai và vùng cấp phép hơn trong năm tới.", "Ông gọi chuẩn hiện hành của Ủy ban Basel về rủi ro tài sản token hóa của ngân hàng là \"cực kỳ khắt khe\" và kêu gọi sửa theo hướng tương xứng.", "Đoạn phát biểu được tài khoản Crypto Eri chia sẻ ngày 20/12, gắn với bản sửa đổi Confidential Transfers của XRPL đang mở bỏ phiếu."],
+    "body": [
+      {
+        "p": [
+          "Matthew Osborne, phụ trách chính sách châu Âu và Anh của Ripple, từng là cán bộ quản lý tại Ngân hàng Anh (BoE), đã giải thích trong một buổi thảo luận cách các tổ chức tài chính có thể đưa hoạt động lên sổ cái công khai. Đoạn phát biểu được tài khoản Crypto Eri (@sentosumosaba) chia sẻ trên X ngày 20/12, kèm nhận xét ông đang \"chờ vụ nổ lớn của việc áp dụng\".",
+          "Theo Osborne, các ngân hàng lâu nay chuộng blockchain riêng, có cấp phép, vì kiểm soát được ai tham gia và giữ kín hoạt động trên sổ cái. Nhưng các mạng tách rời trở thành những hệ thống biệt lập, hạn chế sự kết nối giữa các thị trường tài chính.",
+          "Ông mô tả một cấu trúc lai: sổ cái công khai, không cần cấp phép, kết hợp với các vùng cấp phép (permissioned domain) do đơn vị chịu quản lý vận hành. Một sàn giao dịch, một tổ chức lưu ký chứng khoán trung ương hay một đơn vị phát hành token có thể tự đặt điều kiện tham gia trong vùng của mình mà vẫn dùng chung hạ tầng công khai. Osborne cho rằng mô hình này đang được chấp nhận rộng hơn vì giữ được quyền kiểm soát cho tổ chức trong khi vẫn chia sẻ hạ tầng.",
+          "Ông nói muốn thấy nhiều tổ chức hơn dùng sổ cái công khai và vùng cấp phép trong năm tới, đồng thời coi việc stablecoin được chấp nhận rộng hơn là điều quan trọng. Bàn về cách Ủy ban Basel xử lý khoản phơi nhiễm của ngân hàng với tài sản token hóa, Osborne gọi chuẩn hiện hành là \"cực kỳ khắt khe\" và kêu gọi sửa đổi theo cách tiếp cận tương xứng để hỗ trợ đổi mới.",
+          "Crypto Eri nối quan điểm này với bản sửa đổi Confidential Transfers của XRP Ledger, hiện đang mở cho các validator bỏ phiếu. Tính năng áp dụng cho Multi-Purpose Token, dùng mã hóa và bằng chứng không kiến thức (zero-knowledge proof) để che số dư và số tiền chuyển khỏi tầm nhìn công khai, trong khi đơn vị phát hành và kiểm toán viên được ủy quyền vẫn kiểm tra được thông tin cần cho tuân thủ. Số dư công khai và số dư bảo mật có thể cùng tồn tại cho một token."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "XRP Ledger"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/former-bank-of-england-regulator-is-waiting-for-big-bang-xrp-adoption/" }
+  },
+  {
+    "slug": "coinbase-92-phan-tram-bitcoin-luu-ky-da-khang-luong-tu",
+    "image": "/thumbs/coinbase-92-phan-tram-bitcoin-luu-ky-da-khang-luong-tu.jpg",
+    "locale": "vi",
+    "date": "2026-12-22",
+    "kind": "news",
+    "title": "Coinbase: 92% Bitcoin lưu ký đã kháng tấn công lượng tử, đặt mục tiêu 100% trước 19/1",
+    "excerpt": "Tính trên toàn bộ tài sản trên nền tảng, tỷ lệ là 76%. Coinbase muốn nâng lên 85% vào cuối tháng 2 và 100% vào cuối năm sau.",
+    "summary": ["CISO Coinbase Jeff Lunglhofer cho biết 92% lượng Bitcoin và 76% tổng tài sản lưu ký trên sàn đã kháng được các kiểu tấn công phá mã đã biết, kể cả máy tính lượng tử.", "Từ ngày 4/12, Coinbase chuyển từ tái sử dụng địa chỉ ví Bitcoin sang địa chỉ dùng một lần để hạn chế lộ khóa công khai.", "Mục tiêu: toàn bộ Bitcoin lưu ký trước 19/1, 85% tổng tài sản vào cuối tháng 2, và 100% vào cuối năm sau."],
+    "body": [
+      {
+        "p": [
+          "Sàn Coinbase cho biết 92% lượng Bitcoin đang lưu ký trên nền tảng đã được bảo vệ trước nguy cơ phá mã lượng tử.",
+          "Một bản tin ngày 21/12 (giờ Mỹ) dẫn lời Jeff Lunglhofer, giám đốc an ninh thông tin (CISO) của Coinbase, giải thích 92% số Bitcoin và 76% tổng tài sản lưu ký trên nền tảng đã kháng được các kiểu tấn công phá mã được biết tới cho đến nay, trong đó có máy tính lượng tử.",
+          "Coinbase đang đẩy nhanh việc gia cố hệ thống lưu ký khi NSA cùng một số cơ quan Mỹ khác gần đây thúc giục chuyển sang hệ mật mã kháng lượng tử. Từ ngày 4/12, sàn bắt đầu chuyển từ cách tái sử dụng địa chỉ ví Bitcoin sang dùng địa chỉ một lần, nhằm giảm tối đa việc khóa công khai bị lộ và hạ rủi ro bị máy tính lượng tử khai thác trong tương lai.",
+          "Theo kế hoạch, Coinbase muốn toàn bộ Bitcoin lưu ký kháng được tấn công lượng tử trước ngày 19/1 năm sau, và nâng tỷ lệ bảo vệ trên tổng tài sản lên 85% vào cuối tháng 2. Về dài hạn, sàn hợp tác với đội ngũ phát triển các blockchain lớn để đưa tỷ lệ này lên 100% cho mọi tài sản trên nền tảng trước cuối năm sau.",
+          "Coinbase hiện lưu ký khoảng 12% tổng lượng Bitcoin đã phát hành trên thế giới. Tính đến cuối quý 3 năm nay, tổng tài sản trên nền tảng đạt 377 tỷ USD."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Coinbase", "Lưu ký"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127041" }
+  },
+  {
     "slug": "rlusd-vuot-3-ty-usd-nhung-polymarket-chi-cho-xrp-15-phan-tram-ve-2-usd",
     "image": "/thumbs/rlusd-vuot-3-ty-usd-nhung-polymarket-chi-cho-xrp-15-phan-tram-ve-2-usd.jpg",
     "locale": "vi",
