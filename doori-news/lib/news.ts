@@ -121,6 +121,83 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "bitwise-dua-etp-xrp-gxrp-len-san-borsa-italiana-11-1",
+    "image": "/thumbs/bitwise-dua-etp-xrp-gxrp-len-san-borsa-italiana-11-1.jpg",
+    "locale": "vi",
+    "date": "2026-12-23",
+    "kind": "news",
+    "title": "Bitwise chuẩn bị niêm yết ETP bảo chứng XRP thật GXRP trên Borsa Italiana, dự kiến giao dịch từ 11/1/2027",
+    "excerpt": "Nếu được Borsa Italiana chấp thuận, nhà đầu tư cá nhân Ý sẽ mua được sản phẩm qua tài khoản chứng khoán thông thường, không cần ví hay tự quản lý khóa riêng. Phí quản lý năm 1,95%.",
+    "summary": ["Bitwise chuẩn bị niêm yết Bitwise Physical XRP ETP (mã GXRP) trên Borsa Italiana, sàn chứng khoán lớn nhất nước Ý.", "Giao dịch dự kiến bắt đầu ngày 11/1/2027, với điều kiện Borsa Italiana chấp thuận cho giao dịch; GXRP vốn đã có mặt ở các sàn châu Âu khác.", "Cùng đợt, Bitwise đưa thêm 9 sản phẩm tài sản số khác như Bitcoin, Ethereum, Solana; GXRP có phí quản lý năm 1,95%."],
+    "body": [
+      {
+        "p": [
+          "Bitwise đang chuẩn bị niêm yết sản phẩm Bitwise Physical XRP ETP lên Borsa Italiana, sàn chứng khoán lớn nhất nước Ý. Thông tin được tài khoản tin tức tài sản số BSCN đăng trên X ngày 20/12.",
+          "Theo thông báo, GXRP dự kiến bắt đầu giao dịch ngày 11/1/2027, với điều kiện được Borsa Italiana chấp thuận đưa vào giao dịch. Khi đó, nhà đầu tư cá nhân Ý có thể tiếp cận biến động giá XRP qua tài khoản môi giới chứng khoán quen thuộc.",
+          "GXRP là sản phẩm giao dịch trên sàn được bảo chứng bằng XRP thật. Người mua sở hữu vị thế XRP mà không cần mở tài khoản trên sàn tiền mã hóa, không phải tự quản lý khóa riêng hay ví cá nhân. Sản phẩm này hiện đã được giao dịch trên một số sàn châu Âu khác, và việc lên sàn Ý giúp mở rộng kênh phân phối sang thêm một thị trường.",
+          "Cùng với GXRP, Bitwise cũng đưa thêm 9 sản phẩm đầu tư tài sản số khác, gồm các tài sản như Bitcoin, Ethereum và Solana. Theo thông tin công bố, sản phẩm XRP có mức phí quản lý 1,95% mỗi năm.",
+          "Sau khi niêm yết, giới quan sát sẽ theo dõi khối lượng giao dịch, dòng tiền ròng và tài sản quản lý của sản phẩm để đánh giá kênh phân phối mới này có hút được vốn hay không."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Bitwise", "ETP"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/bitwise-is-putting-xrp-in-front-of-millions-of-italians-heres-what-happened/" }
+  },
+  {
+    "slug": "ceo-fireblocks-bitcoin-co-the-tach-chuoi-vi-tranh-cai-dong-bang-dia-chi-luong-tu",
+    "image": "/thumbs/ceo-fireblocks-bitcoin-co-the-tach-chuoi-vi-tranh-cai-dong-bang-dia-chi-luong-tu.jpg",
+    "locale": "vi",
+    "date": "2026-12-23",
+    "kind": "news",
+    "title": "CEO Fireblocks Michael Shaulov: \"Rốt cuộc sẽ có fork\"… tranh cãi đóng băng địa chỉ có nguy cơ trước điện toán lượng tử có thể khiến Bitcoin chia tách",
+    "excerpt": "Shaulov so sánh với vụ Ethereum tách thành Ethereum Classic năm 2016 và cho rằng nếu chia tách xảy ra, nhà đầu tư sẽ chọn chuỗi đóng băng coin dễ tổn thương. Ông gọi việc vội nâng cấp chống lượng tử là \"gần nhất với phẫu thuật não\".",
+    "summary": ["Đồng sáng lập kiêm CEO Fireblocks Michael Shaulov cho rằng tranh cãi về việc đóng băng địa chỉ Bitcoin lộ khóa công khai rốt cuộc sẽ dẫn đến một dạng fork.", "Theo Galaxy Research, khoảng 6,88 triệu BTC nằm ở địa chỉ đã lộ khóa công khai, trong đó Satoshi Nakamoto ước tính nắm khoảng 1,1 triệu BTC.", "Shaulov dự đoán nếu chia tách xảy ra, nhà đầu tư sẽ chọn chuỗi đóng băng coin dễ tổn thương vì động cơ kinh tế; Michael Saylor phản đối việc ép chuyển coin khi chưa ai chứng minh được mã hóa đường cong elliptic đã bị bẻ."],
+    "body": [
+      {
+        "p": [
+          "Mâu thuẫn trong cộng đồng xoay quanh việc có nên đóng băng các địa chỉ Bitcoin có nguy cơ trước điện toán lượng tử hay không có thể dẫn tới chia tách blockchain, theo đồng sáng lập kiêm CEO hãng hạ tầng tài sản số Fireblocks, Michael Shaulov.",
+          "\"Rốt cuộc sẽ có fork dưới một hình thức nào đó\", Shaulov nói, được truyền thông chuyên ngành dẫn ngày 22/12. Ông lấy ví dụ năm 2016, khi Ethereum tách thành hai chuỗi Ethereum và Ethereum Classic.",
+          "Điểm mấu chốt của tranh cãi là có cưỡng chế đóng băng các địa chỉ BTC đã lộ khóa công khai hay không. Theo Galaxy Research, lượng Bitcoin đang nằm trong các địa chỉ này khoảng 6,88 triệu BTC, trong số này có chừng 1,1 triệu BTC mà theo ước đoán là của Satoshi Nakamoto. Phe ủng hộ đóng băng lo rằng một khi xuất hiện cỗ máy lượng tử đủ sức phá khóa, số coin này có thể bị đánh cắp rồi xả ồ ạt ra thị trường. Phe phản đối cho rằng đóng băng làm tổn hại khả năng chống kiểm duyệt, nguyên tắc cốt lõi của Bitcoin.",
+          "Giới phát triển cũng đã đưa ra phương án cụ thể. Đề xuất cải tiến Bitcoin BIP 361 do đồng sáng lập Casa Jameson Lopp cùng một số người khác soạn, đề xuất hạn chế rút tiền từ địa chỉ dễ tổn thương sau 5 năm kể từ khi kích hoạt. Một đề xuất riêng mang tên Hourglass thì giới hạn mỗi ngày chỉ được rút tối đa 144 BTC từ các địa chỉ này.",
+          "Shaulov dự đoán nếu chia tách xảy ra, nhà đầu tư sẽ chọn chuỗi đóng băng coin dễ tổn thương. \"Chọn chuỗi đóng băng thì coin mình đang giữ có giá trị cao hơn, nên động cơ kinh tế sẽ nghiêng về phía đó\", ông giải thích.",
+          "Không ít người phản bác. Chủ tịch Strategy Michael Saylor cho rằng \"khi không có bằng chứng nào cho thấy mã hóa đường cong elliptic đã bị bẻ, không có căn cứ để loại bỏ nó hay ép chuyển coin\", và chủ trương chỉ đưa chữ ký chống lượng tử vào như một lựa chọn.",
+          "Shaulov còn cảnh báo bản thân việc vội vàng nâng cấp chống lượng tử cũng tiềm ẩn rủi ro. \"Một sai sót nhỏ hay một lỗi duy nhất có thể vô hiệu hóa toàn bộ lớp mật mã và mở toang cả ví\", ông nói, gọi đây là \"công việc gần nhất với phẫu thuật não\". Đầu tháng này, Fireblocks đã công bố định dạng giao dịch Bitcoin chống lượng tử dùng được mà không cần đổi quy tắc mạng, và dự kiến thay toàn bộ hạ tầng mật mã theo từng giai đoạn đến cuối năm 2027."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Fireblocks", "Fork"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127126" }
+  },
+  {
+    "slug": "peter-schiff-strategy-nen-ban-bitcoin-chuyen-thanh-etf-de-tranh-pha-san",
+    "image": "/thumbs/peter-schiff-strategy-nen-ban-bitcoin-chuyen-thanh-etf-de-tranh-pha-san.jpg",
+    "locale": "vi",
+    "date": "2026-12-23",
+    "kind": "news",
+    "title": "Peter Schiff: Strategy nên bán bớt Bitcoin khi giá còn cao, trả hết cổ phiếu ưu đãi và trái phiếu chuyển đổi rồi chuyển thành dạng ETF Bitcoin",
+    "excerpt": "Người hoài nghi Bitcoin Peter Schiff cho rằng mô hình kinh doanh của Strategy đã thất bại và nghi ngờ lập luận của Saylor về khả năng trả cổ tức STRC lâu dài.",
+    "summary": ["Ngày 22/12, Peter Schiff viết trên X rằng cách tốt nhất để Strategy tránh phá sản là thừa nhận mô hình kinh doanh thất bại và bán đủ Bitcoin khi giá còn cao.", "Ông đề xuất dùng tiền bán để trả hết cổ phiếu ưu đãi và trái phiếu chuyển đổi, tách hoặc bán mảng phần mềm, rồi biến công ty thành một dạng ETF Bitcoin.", "Schiff cho rằng lập luận của Michael Saylor, Bitcoin tăng 2% mỗi năm là đủ trả cổ tức STRC lâu dài, khó bền vì rốt cuộc phải liên tục bán Bitcoin."],
+    "body": [
+      {
+        "p": [
+          "Peter Schiff, một trong những người hoài nghi Bitcoin nổi tiếng nhất, cho rằng chiến lược ngân quỹ lấy Bitcoin làm trung tâm của Strategy đã thất bại và công ty nên bán một phần Bitcoin đang nắm giữ để giảm gánh nặng tài chính về sau.",
+          "\"Cách tốt nhất để Strategy tránh phá sản trong tương lai là thừa nhận mô hình kinh doanh đã thất bại và bán đủ lượng Bitcoin ngay bây giờ, khi giá vẫn còn cao\", Schiff viết trên X ngày 22/12.",
+          "Theo ông, Strategy nên dùng tiền bán để hoàn trả toàn bộ cổ phiếu ưu đãi và trái phiếu chuyển đổi đã phát hành, sau đó tách hoặc bán mảng phần mềm, rồi chuyển công ty về thực chất thành một quỹ ETF Bitcoin.",
+          "Schiff cũng đặt dấu hỏi với chiến lược tài chính dài hạn mà Chủ tịch Michael Saylor đưa ra. Ông chỉ ra rằng nếu giá Bitcoin giảm kéo dài, Strategy sẽ phải liên tục bán Bitcoin để trả cổ tức và trả các khoản trái phiếu chuyển đổi đến hạn, khiến lượng nắm giữ có thể giảm mạnh.",
+          "Với lập luận của Saylor rằng chỉ cần Bitcoin tăng 2% mỗi năm là có thể trả cổ tức STRC trong thời gian dài, Schiff phản bác: \"Để làm được điều đó, rốt cuộc vẫn phải liên tục bán Bitcoin đang nắm giữ\", và cho rằng tính bền vững của phương án này thấp."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Peter Schiff", "STRC"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127121" }
+  },
+  {
     "slug": "wintermute-bitcoin-cuoi-nam-di-ngang-42500-48000-usd",
     "image": "/thumbs/wintermute-bitcoin-cuoi-nam-di-ngang-42500-48000-usd.jpg",
     "locale": "vi",
