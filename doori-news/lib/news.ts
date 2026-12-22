@@ -121,6 +121,81 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "michael-saylor-bitcoin-xuong-8-usd-strategy-cung-khong-bi-thanh-ly",
+    "image": "/thumbs/michael-saylor-bitcoin-xuong-8-usd-strategy-cung-khong-bi-thanh-ly.jpg",
+    "locale": "vi",
+    "date": "2026-12-22",
+    "kind": "news",
+    "title": "Michael Saylor: Bitcoin có rơi xuống 8 USD thì Strategy cũng không bị thanh lý bắt buộc",
+    "excerpt": "Saylor nói Strategy không có khoản vay thế chấp nào có thể bị gọi ký quỹ, cũng không có mức giá thanh lý; dù Bitcoin không tăng năm nào, công ty vẫn còn khoảng 40 năm để tìm lối khác.",
+    "summary": ["Michael Saylor khẳng định số Bitcoin của Strategy sẽ không bị thanh lý bắt buộc, kể cả khi giá rơi xuống 8 USD ngay ngày mai.", "Ông cho biết công ty không có khoản vay thế chấp có thể phát sinh lệnh gọi ký quỹ và cũng không tồn tại mức giá thanh lý.", "Theo Saylor, dù Bitcoin tăng 0% mỗi năm, Strategy vẫn có khoảng 40 năm để tìm phương án khác."],
+    "body": [
+      {
+        "p": [
+          "Michael Saylor, nhà sáng lập kiêm chủ tịch Strategy, nhấn mạnh lượng Bitcoin công ty nắm giữ không có nguy cơ bị thanh lý bắt buộc, kể cả khi giá lao dốc.",
+          "Theo thông tin một nền tảng chuyên theo dõi các công ty nắm giữ Bitcoin đăng ngày 22/12 (giờ địa phương), Saylor nói rằng nếu ngày mai giá Bitcoin rơi xuống 8 USD thì Strategy cũng không phải chịu cảnh thanh lý bắt buộc.",
+          "\"Chúng tôi không có khoản vay thế chấp nào có thể dẫn tới lệnh gọi ký quỹ, và cũng không có giá thanh lý\", Saylor giải thích.",
+          "Ông nói thêm: \"Ngay cả khi tỷ suất tăng giá hằng năm của Bitcoin chỉ là 0%, chúng tôi vẫn có khoảng 40 năm để tìm những phương án khác.\""
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strategy", "Thanh lý"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127092" }
+  },
+  {
+    "slug": "bitmax-ban-toan-bo-551-btc-doi-sang-usdt-co-phieu-tang-tran",
+    "image": "/thumbs/bitmax-ban-toan-bo-551-btc-doi-sang-usdt-co-phieu-tang-tran.jpg",
+    "locale": "vi",
+    "date": "2026-12-22",
+    "kind": "news",
+    "title": "Công ty Hàn Quốc Bitmax quyết định bán toàn bộ 551,5 BTC đổi sang USDT, cổ phiếu tăng kịch trần",
+    "excerpt": "Khoản bán khoảng 34,96 tỷ won, bằng 32,62% tổng tài sản; công ty đồng thời gọi vốn 46 tỷ won, gấp khoảng 3,5 lần vốn hóa, phần lớn dành cho mảng năng lượng tái tạo.",
+    "summary": ["Bitmax, công ty Hàn Quốc tích trữ Bitcoin, công bố bán toàn bộ 551,5 BTC trong tháng này và giữ tiền bán dưới dạng USDT.", "Công ty viện dẫn rủi ro với hệ mật mã khi trí tuệ nhân tạo và điện toán lượng tử phát triển, cùng chính sách thắt chặt của Fed làm nền cho đà giảm của Bitcoin.", "Sáng 22/12, cổ phiếu Bitmax tăng 29,98% lên 1.214 won, chạm biên độ trần; công ty còn gọi vốn 46 tỷ won, trong đó 31,7 tỷ won để mua 75,02% cổ phần doanh nghiệp năng lượng tái tạo Apton."],
+    "body": [
+      {
+        "p": [
+          "Cổ phiếu Bitmax, doanh nghiệp Hàn Quốc chuyên tích trữ Bitcoin, đã tăng kịch trần sau tin công ty sẽ bán toàn bộ Bitcoin đang nắm giữ và huy động một khoản vốn lớn.",
+          "Theo Sở Giao dịch Hàn Quốc, lúc 9 giờ 33 sáng 22/12, cổ phiếu Bitmax giao dịch ở 1.214 won, tăng 29,98% so với phiên trước. Mở cửa ở 1.000 won, mã này nới rộng đà tăng ngay sau giờ mở cửa và chạm biên độ trần vào khoảng 9 giờ 2 phút.",
+          "Một ngày trước đó, Bitmax công bố sẽ bán toàn bộ 551,5 BTC đang nắm giữ. Khoản bán trị giá khoảng 34,96 tỷ won, tương đương 32,62% tổng tài sản hợp nhất tính đến cuối năm ngoái. Công ty dự kiến hoàn tất trong tháng này và giữ tiền bán dưới dạng USDT, stablecoin neo theo đô la, nhằm giảm gánh nặng tài chính do giá Bitcoin biến động.",
+          "Bitmax chỉ ra mối đe dọa với hệ mật mã do trí tuệ nhân tạo cùng điện toán lượng tử phát triển, cộng thêm lập trường thắt chặt của Fed, là những yếu tố đứng sau đà giảm của Bitcoin. \"Khó dự đoán một nhịp hồi ngắn hạn của Bitcoin trong thời gian tới\", công ty viết. \"Để bảo đảm ổn định tài chính, chúng tôi kỳ vọng việc chuyển Bitcoin đang giữ sang Tether có thể giảm rủi ro phát sinh thêm lỗ đánh giá lại.\"",
+          "Song song, Bitmax gọi vốn để bước vào mảng kinh doanh mới. Công ty sẽ phát hành cổ phiếu mới cho quỹ đầu tư Taurus số 1 để huy động 46 tỷ won, gấp khoảng 3,5 lần mức vốn hóa 13,3 tỷ won tính theo giá đóng cửa phiên trước. Phần lớn số tiền dành cho năng lượng tái tạo: 31,7 tỷ won để mua 75,02% cổ phần doanh nghiệp Apton, 14,3 tỷ won còn lại dùng làm vốn lưu động và trả nợ cũ.",
+          "Việc vừa giảm gánh nặng lỗ đánh giá lại khi Bitcoin đi xuống, vừa có nguồn vốn cho mảng mới được cho là đã tác động tích cực lên giá cổ phiếu."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Bitmax", "Hàn Quốc"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127076" }
+  },
+  {
+    "slug": "casa-ro-ri-email-khach-hang-canh-bao-lua-dao-nham-muc-tieu",
+    "image": "/thumbs/casa-ro-ri-email-khach-hang-canh-bao-lua-dao-nham-muc-tieu.jpg",
+    "locale": "vi",
+    "date": "2026-12-22",
+    "kind": "news",
+    "title": "Ví tự lưu ký Casa bị lộ email khách hàng, cảnh báo lừa đảo nhắm mục tiêu",
+    "excerpt": "Kẻ gian truy cập trái phép hệ thống quản lý gói thuê bao ngày 13/12; theo công ty, khóa riêng, số dư ví và lịch sử giao dịch không bị lộ.",
+    "summary": ["Đồng sáng lập kiêm CEO Casa Nick Neuman cho biết ngày 13/12 có người ngoài truy cập trái phép hệ thống quản lý thuê bao và lấy một phần thông tin khách hàng.", "Dữ liệu bị lộ gồm email, hạng thuê bao, ngày tạo tài khoản, ngày hết hạn và tên một số người dùng tự cung cấp; khóa riêng, số dư, lịch sử giao dịch, địa chỉ, số điện thoại không bị lộ.", "Casa cảnh báo kẻ gian có thể liên hệ khách hàng để dụ họ trao quyền truy cập ví hoặc chuyển Bitcoin."],
+    "body": [
+      {
+        "p": [
+          "Casa, nhà cung cấp dịch vụ tự lưu ký Bitcoin, cảnh báo khách hàng về nguy cơ bị lừa đảo sau một sự cố rò rỉ dữ liệu.",
+          "Trên blog chính thức, đồng sáng lập kiêm CEO Casa Nick Neuman cho biết ngày 13/12, một người bên ngoài đã truy cập trái phép vào hệ thống quản lý gói thuê bao và lấy đi một phần thông tin khách hàng.",
+          "Dữ liệu bị lộ gồm địa chỉ email, hạng thuê bao, ngày tạo tài khoản, ngày hết hạn thuê bao và tên mà một số người dùng tự nguyện cung cấp. Theo công ty, số dư ví, khóa riêng, lịch sử giao dịch, cũng như tên pháp lý, địa chỉ nhà và số điện thoại không bị lộ.",
+          "\"Trong sự cố này, kẻ tấn công không truy cập được khóa riêng hay thông tin ví của khách hàng\", Neuman viết. Tuy vậy, ông cảnh báo kẻ gian \"có thể tiếp cận khách hàng để dụ họ giao quyền truy cập ví hoặc chuyển Bitcoin\".",
+          "Thời gian gần đây, các vụ lộ dữ liệu khách hàng liên tiếp xảy ra trong ngành tài sản số. Tuần trước, nhà sản xuất ví cứng Trezor cũng cho biết thông tin cá nhân của hơn 114.000 khách hàng bị lộ do sự cố bảo mật tại một đối tác giao hàng."
+        ]
+      }
+    ],
+    "tags": ["Casa", "Rò rỉ dữ liệu", "Lừa đảo"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127074" }
+  },
+  {
     "slug": "anchorage-digital-thu-nghiem-giao-dich-khang-luong-tu-tren-mainnet-bitcoin",
     "image": "/thumbs/anchorage-digital-thu-nghiem-giao-dich-khang-luong-tu-tren-mainnet-bitcoin.jpg",
     "locale": "vi",
