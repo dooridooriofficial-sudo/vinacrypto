@@ -1,0 +1,28 @@
+D="2026-12-23"
+L=[]
+L.append(dict(slug="coinbase-wallet-them-tinh-nang-chuyen-bitcoin-khoi-dia-chi-lo-khoa-cong-khai",
+src=("Bloomingbit","https://bloomingbit.io/feed/news/127167"),
+title="Coinbase Wallet thêm tính năng tự phát hiện địa chỉ Bitcoin lộ khóa công khai, hướng dẫn chuyển sang địa chỉ mới",
+excerpt="Ví sẽ gợi ý người dùng dời BTC từ những địa chỉ từng gửi tiền đi sang địa chỉ Native SegWit mới. Người dùng tự kiểm tra và duyệt lệnh chuyển trong ứng dụng.",
+summary=["Ngày 22/12 (giờ Mỹ), Coinbase thông báo trên blog chính thức rằng Coinbase Wallet đã có tính năng tự nhận diện địa chỉ Bitcoin bị lộ khóa công khai.",
+"Ví khuyến nghị chuyển tài sản sang địa chỉ Native SegWit mới; khóa công khai của địa chỉ mới chỉ lộ trên blockchain khi người dùng gửi BTC ra khỏi địa chỉ đó lần đầu.",
+"Coinbase nói tới nay không thấy dấu hiệu công khai nào cho thấy lớp mã hóa đang bảo vệ ví đã bị phá, và bước này không thay thế việc nâng cấp kháng lượng tử của chính mạng Bitcoin."],
+p=["Coinbase vừa nâng cấp bảo mật Bitcoin trên Coinbase Wallet để chuẩn bị trước rủi ro từ điện toán lượng tử. Theo bài đăng trên blog chính thức của công ty ngày 22/12 (giờ Mỹ), ví giờ có thể tự phát hiện những địa chỉ Bitcoin đã lộ khóa công khai và hướng dẫn người dùng dời tài sản sang địa chỉ mới.",
+"Theo đó, ví nhận diện các địa chỉ từng có lịch sử gửi Bitcoin đi, rồi khuyến nghị chuyển số BTC đó sang một địa chỉ Native SegWit mới. Với địa chỉ mới, khóa công khai sẽ không xuất hiện trên blockchain cho đến khi người dùng gửi Bitcoin ra khỏi địa chỉ đó lần đầu tiên.",
+"Trong suốt quá trình chuyển, người dùng vẫn giữ quyền kiểm soát tài sản. Họ có thể tự kiểm tra địa chỉ nhận và phí mạng ngay trong ứng dụng Coinbase Wallet trước khi bấm duyệt lệnh.",
+"Coinbase cho biết cũng đang đưa công nghệ mật mã kháng lượng tử vào hệ thống nội bộ của ví, gồm liên lạc với máy chủ và mã hóa bản sao lưu. Công ty dự định phối hợp với Ethereum Foundation, Solana Foundation và các tổ chức khác để theo kịp những đợt nâng cấp kháng lượng tử của từng blockchain về sau.",
+"Dù vậy, Coinbase nhấn mạnh tới giờ chưa ai công bố bằng chứng rằng lớp mã hóa đang bảo vệ ví đã bị vô hiệu hóa, và bước đi này không thay thế được việc chính mạng Bitcoin chuyển đổi để kháng lượng tử. Công ty cũng lưu ý thủ tục dời địa chỉ chỉ diễn ra trong ứng dụng ví chính thức, đồng thời cảnh báo người dùng cẩn thận với các chiêu phishing và lừa đảo mạo danh bản cập nhật này."],
+tags=["Bitcoin","Coinbase Wallet","Bảo mật ví"],coins=["BTC"]))
+L.append(dict(slug="chainalysis-tin-tac-lien-quan-trieu-tien-chiem-86-gia-tri-bi-hack-nam-nay",
+src=("Bloomingbit","https://bloomingbit.io/feed/news/127181"),
+title="Chainalysis: Tin tặc liên quan Triều Tiên chiếm 86% thiệt hại từ các vụ hack dịch vụ tiền mã hóa năm nay",
+excerpt="Các tin tặc này được ước tính đã lấy đi khoảng 8 tỷ USD qua 41 vụ tấn công; tỷ trọng 86% cao hơn 71 điểm phần trăm so với năm 2021.",
+summary=["Chainalysis cho biết trên X rằng tính đến đầu tháng 12, tin tặc liên quan Triều Tiên chiếm 86% giá trị bị đánh cắp từ các dịch vụ tiền mã hóa trong năm nay, so với 15% vào năm 2021.",
+"Theo báo cáo thường niên công bố ngày 17/12, nhóm này được ước tính đã lấy khoảng 8 tỷ USD qua 41 vụ tấn công; tổng thiệt hại toàn ngành, tính cả ví cá nhân, vượt 10 tỷ USD.",
+"Riêng vụ hack Binance gây thiệt hại 6,4 tỷ USD, khoảng 65% tổng số; FBI quy trách nhiệm cho nhóm TraderTraitor, còn Triều Tiên phủ nhận."],
+p=["86% giá trị bị đánh cắp từ các vụ hack dịch vụ tiền mã hóa năm nay được cho là do tin tặc có liên hệ với Triều Tiên thực hiện. Công ty phân tích blockchain Chainalysis cho biết trên X rằng tính đến đầu tháng 12, nhóm hacker này chiếm tỷ trọng đó trong tổng thiệt hại, tăng 71 điểm phần trăm so với mức 15% của năm 2021.",
+"Theo báo cáo thường niên Chainalysis công bố ngày 17/12, tin tặc liên quan Triều Tiên ước tính đã chiếm đoạt khoảng 8 tỷ USD tiền mã hóa qua tổng cộng 41 vụ tấn công trong năm. Nếu tính cả thiệt hại ở ví cá nhân, tổng giá trị bị đánh cắp trên toàn ngành đã vượt 10 tỷ USD. Trong đó, riêng vụ hack Binance gây thiệt hại 6,4 tỷ USD, tương đương khoảng 65% tổng số.",
+"Ngoài khai thác lỗ hổng kỹ thuật, nhóm hacker này còn tích cực dùng thủ đoạn tấn công phi kỹ thuật, lợi dụng lòng tin của chính nhân viên bên trong doanh nghiệp. Chainalysis nêu vụ Binance và vụ hack sàn phi tập trung Drift Protocol là những ví dụ tiêu biểu. Cục Điều tra Liên bang Mỹ (FBI) đã chỉ đích danh nhóm TraderTraitor của Triều Tiên đứng sau vụ tấn công Binance hồi tháng 10, nhưng Triều Tiên phủ nhận liên quan.",
+"Công ty bảo mật blockchain CertiK cũng ước tính khoảng 73% trong 9,62 tỷ USD thiệt hại từ các sự cố bảo mật tiền mã hóa tính đến 14/12 là do tin tặc liên quan Triều Tiên. Số liệu của CertiK gộp cả thiệt hại từ hack lẫn lừa đảo.",
+"FBI gần đây khuyến nghị các doanh nghiệp tiền mã hóa siết khâu xác minh danh tính khi tuyển dụng và mở rộng quản lý bảo mật với những thiết bị có thể truy cập mạng nội bộ. Chainalysis đánh giá việc đánh cắp tiền mã hóa đang là một kênh huy động tiền bất hợp pháp chủ yếu của chính quyền Triều Tiên."],
+tags=["Tin tặc","Triều Tiên","Chainalysis"],coins=[]))
