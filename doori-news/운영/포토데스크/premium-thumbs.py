@@ -49,9 +49,9 @@ COINS = {
     "xlm": {"file": "xlm-white-1200.png", "tint": (140, 96, 255), "recolor": None},
     "xrp": {"file": "xrp-white-1200.png", "tint": (40, 170, 220), "recolor": None},
     "btc": {"file": "btc-1200.png", "tint": (247, 147, 26), "recolor": None},
-    "eth": {"file": "eth-1200.png", "tint": (120, 140, 255), "recolor": None},
-    "bnb": {"file": "bnb-1200.png", "tint": (240, 185, 11), "recolor": None},
-    "trx": {"file": "trx-1200.png", "tint": (230, 60, 60), "recolor": None},
+    "eth": {"file": "eth-white-1200.png", "tint": (120, 140, 255), "recolor": None},
+    "bnb": {"file": "bnb-white-1200.png", "tint": (240, 185, 11), "recolor": None},
+    "trx": {"file": "trx-white-1200.png", "tint": (230, 60, 60), "recolor": None},
 }
 
 # 기사별 구도. emblem = (중심 x 비율, 중심 y 비율, 지름 px)
