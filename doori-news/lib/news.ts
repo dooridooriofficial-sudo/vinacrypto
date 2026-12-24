@@ -121,6 +121,79 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "ripple-vao-nhom-nganh-tai-san-so-cua-ireland-cung-blackrock-bny-barclays",
+    "image": "/thumbs/ripple-vao-nhom-nganh-tai-san-so-cua-ireland-cung-blackrock-bny-barclays.jpg",
+    "locale": "vi",
+    "date": "2026-12-25",
+    "kind": "news",
+    "title": "Ripple được chọn vào Nhóm ngành Tài sản số mới của Ireland, ngồi cùng BlackRock, BNY, Barclays và Kraken",
+    "excerpt": "Matt Osborne, giám đốc chính sách châu Âu của Ripple, là một trong 15 chuyên gia được Bộ Tài chính Ireland bổ nhiệm.",
+    "summary": ["Ngày 23/12, Bộ Tài chính Ireland công bố danh sách 15 chuyên gia của Nhóm ngành Tài sản số (DAIG) do Quốc vụ khanh phụ trách dịch vụ tài chính Robert Troy lựa chọn.", "Đại diện Ripple là Matt Osborne, giám đốc chính sách khu vực châu Âu; nhóm còn có đại diện BlackRock Ireland, BNY, Barclays, Payward (công ty mẹ Kraken), Invesco, Consensys, PwC Ireland, EY Ireland và U.S. Bank Europe.", "Lãnh đạo ngành dịch vụ tài chính Alan Duffy được bổ nhiệm làm chủ tịch; nhóm là kênh để giới chuyên môn góp ý vào cách Ireland tiếp cận tài sản số."],
+    "body": [
+      {
+        "p": [
+          "Ireland vừa tiến thêm một bước trong việc đưa tài sản số vào ngành dịch vụ tài chính, và Ripple có mặt trong bước đi này. Ngày 23/12, Bộ Tài chính Ireland công bố thành viên Nhóm ngành Tài sản số (Digital Assets Industry Group, DAIG) mới thành lập, trong đó Ripple ngồi cùng đại diện của BlackRock, BNY, Barclays và Kraken.",
+          "Quốc vụ khanh phụ trách dịch vụ tài chính Robert Troy đã chọn 15 chuyên gia sau một vòng mời bày tỏ quan tâm, đồng thời bổ nhiệm Alan Duffy, một lãnh đạo trong ngành dịch vụ tài chính, làm chủ tịch nhóm.",
+          "Đại diện cho Ripple là Matt Osborne, giám đốc chính sách khu vực châu Âu. Phía BlackRock Ireland là giám đốc vận hành Tom McGrath; BNY cử Adrian White, trưởng bộ phận đại lý chuyển nhượng tài sản số toàn cầu; Barclays cử Gulru Atak Gundem, trưởng mảng ngân hàng giao dịch châu Âu. Payward, công ty mẹ của Kraken, tham gia qua Andrew Mulvenny, CEO sàn giao dịch kiêm trưởng mảng giao dịch giao ngay.",
+          "Nhóm còn có đại diện của Invesco, Consensys, PwC Ireland, EY Ireland và U.S. Bank Europe, trải rộng từ quản lý tài sản, ngân hàng, token hóa, giao dịch đến công nghệ blockchain. DAIG là kênh để giới chuyên môn đóng góp ý kiến vào cách Ireland tiếp cận tài sản số, đồng thời tạo cơ hội đối thoại giữa định chế tài chính truyền thống và các công ty blockchain.",
+          "Với Ripple, đây là cơ hội mang kinh nghiệm về hạ tầng blockchain và thanh toán xuyên biên giới vào các cuộc thảo luận chính sách. Các khuyến nghị và hoạt động tiếp theo của nhóm sẽ là điều đáng theo dõi."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "Ireland"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/ripple-xrp-selected-beside-blackrock-in-ireland-heres-what-happening/" }
+  },
+  {
+    "slug": "zerps-cho-doi-xrp-lay-47-co-phieu-token-hoa-apple-nvidia-tesla-tren-xrpl",
+    "image": "/thumbs/zerps-cho-doi-xrp-lay-47-co-phieu-token-hoa-apple-nvidia-tesla-tren-xrpl.jpg",
+    "locale": "vi",
+    "date": "2026-12-25",
+    "kind": "news",
+    "title": "Zerps ra mắt tính năng đổi XRP lấy 47 cổ phiếu và quỹ token hóa như Apple, Nvidia, Tesla ngay trên XRP Ledger",
+    "excerpt": "Token do SODAX phát hành trên XRPL, mỗi token được bảo chứng bằng token cổ phiếu Robinhood phát hành trên Robinhood Chain.",
+    "summary": ["Ngày 23/12, Zerps ra mắt tính năng hoán đổi cho phép người dùng đổi XRP lấy bản token hóa của Apple, Nvidia, Tesla và 44 cổ phiếu, quỹ khác.", "SODAX cung cấp hạ tầng khớp lệnh và phát hành token trên XRP Ledger; mỗi token được bảo chứng bằng token cổ phiếu do Robinhood phát hành trên Robinhood Chain.", "Các token này chỉ mang lại khả năng tiếp xúc với biến động giá, không mang quyền sở hữu công ty, quyền biểu quyết hay quyền đòi tài sản của cổ đông."],
+    "body": [
+      {
+        "p": [
+          "Người nắm XRP giờ có thể đổi trực tiếp sang bản token hóa của Apple, Nvidia, Tesla và 44 cổ phiếu, quỹ khác ngay trên XRP Ledger. Zerps đã ra mắt tính năng hoán đổi cổ phiếu ngày 23/12, theo thông tin được tài khoản BSCN (@BSCNews) đăng trên X.",
+          "Danh sách 47 tài sản gồm cả Microsoft, Amazon, Netflix, Coinbase, cùng quỹ SPY theo chỉ số S&P 500 và quỹ GLD theo giá vàng. Người dùng chọn tài sản, thanh toán bằng XRP, và token sẽ về ví XRPL của họ, không cần đổi sang tiền pháp định.",
+          "SODAX cung cấp hạ tầng khớp lệnh và phát hành các token này trên sổ cái. Mỗi token được bảo chứng bằng một token cổ phiếu do Robinhood phát hành trên Robinhood Chain. SODAX đã tích hợp XRP Ledger vào ngày 8/12, giúp cả 47 tài sản sẵn sàng để hoán đổi; Zerps giờ đưa chức năng đó vào giao diện giao dịch của mình.",
+          "Cần lưu ý, các token này chỉ mang lại khả năng tiếp xúc với biến động giá chứ không phải quyền sở hữu công ty. Người nắm token không có quyền biểu quyết của cổ đông hay quyền đòi tài sản đối với các công ty đó. Một thành viên cộng đồng nhấn mạnh tầm quan trọng của cơ chế quy đổi rõ ràng và biện pháp bảo vệ trước rủi ro đối tác, trong khi một người khác lưu ý số XRP nhận về khi đổi ngược có thể thay đổi theo giá thị trường.",
+          "Tác động tới nhu cầu XRP, nếu có, sẽ phụ thuộc vào mức độ sử dụng và khối lượng giao dịch thực tế."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Zerps", "Cổ phiếu token hóa"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/xrp-holders-can-now-buy-tokenized-apple-nvidia-and-tesla-heres-how/" }
+  },
+  {
+    "slug": "sberbank-mo-giao-dich-bitcoin-ethereum-cho-toan-bo-khach-hang",
+    "image": "/thumbs/sberbank-mo-giao-dich-bitcoin-ethereum-cho-toan-bo-khach-hang.jpg",
+    "locale": "vi",
+    "date": "2026-12-25",
+    "kind": "news",
+    "title": "Ngân hàng lớn nhất Nga Sberbank mở giao dịch Bitcoin, Ethereum cho mọi khách hàng, hơn 40.000 đơn mở ví",
+    "excerpt": "Việc ngân hàng thương mại lớn nhất Nga cung cấp dịch vụ cho khách hàng phổ thông được kỳ vọng mở rộng kênh tiếp cận tiền mã hóa qua ngân hàng.",
+    "summary": ["Theo tin đưa hôm 24/12, Sberbank đã bắt đầu cho toàn bộ khách hàng giao dịch Bitcoin và Ethereum.", "Số đơn đăng ký mở ví tài sản số gửi tới Sberbank đã vượt 40.000.", "Động thái được kỳ vọng mở rộng khả năng tiếp cận đầu tư tiền mã hóa qua hệ thống ngân hàng truyền thống ở Nga."],
+    "body": [
+      {
+        "p": [
+          "Sberbank, ngân hàng lớn nhất nước Nga, đã ra mắt dịch vụ giao dịch Bitcoin và Ethereum dành cho toàn bộ khách hàng. Theo thông tin ngày 24/12 (giờ địa phương), ngân hàng này bắt đầu hỗ trợ mọi khách hàng mua bán Bitcoin và Ethereum.",
+          "Số đơn đăng ký mở ví tài sản số gửi tới Sberbank đã vượt mốc 40.000.",
+          "Khi ngân hàng thương mại lớn nhất Nga cung cấp dịch vụ giao dịch tiền mã hóa cho khách hàng phổ thông, khả năng tiếp cận đầu tư tài sản số thông qua hệ thống tài chính truyền thống được dự báo sẽ mở rộng."
+        ]
+      }
+    ],
+    "tags": ["Nga", "Sberbank", "Ngân hàng"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127310" }
+  },
+  {
     "slug": "validator-vet-xrp-se-khang-luong-tu-truoc-cac-dinh-che-tai-chinh",
     "image": "/thumbs/validator-vet-xrp-se-khang-luong-tu-truoc-cac-dinh-che-tai-chinh.jpg",
     "locale": "vi",
