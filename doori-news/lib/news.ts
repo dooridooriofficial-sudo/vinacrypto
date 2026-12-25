@@ -121,6 +121,79 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "ripple-cong-bo-don-sang-che-cau-noi-xrp-usd-sang-peso-mexico-ai-chia-nho-lenh",
+    "image": "/thumbs/ripple-cong-bo-don-sang-che-cau-noi-xrp-usd-sang-peso-mexico-ai-chia-nho-lenh.jpg",
+    "locale": "vi",
+    "date": "2026-12-25",
+    "kind": "news",
+    "title": "Đơn sáng chế mới của Ripple nêu ví dụ chuyển USD sang peso Mexico qua XRP, kèm hệ thống chia nhỏ lệnh lớn có thể dùng AI",
+    "excerpt": "Đây là đơn nối tiếp của bằng sáng chế đã được cấp; tài liệu không chỉ định XRP là tài sản thanh toán duy nhất.",
+    "summary": ["Ngày 24/12, Cơ quan Sáng chế và Nhãn hiệu Mỹ (USPTO) công bố đơn US 2026/0414835 A1 của Ripple Labs, tên \"Optimizing Ledger Usage and Liquidation Operations Thereon\".", "Tài liệu nêu ví dụ thanh toán xuyên biên giới USD → XRP → MXN, với XRP làm tài sản cầu nối; Bitcoin và stablecoin cũng được nhắc là tài sản có thể được ưu tiên.", "Hệ thống dùng mô hình thanh khoản thông minh chia lệnh lớn thành các phần nhỏ (\"clip\") và lên lịch thực hiện để giảm rủi ro thất bại; việc triển khai thực tế chưa được xác nhận."],
+    "body": [
+      {
+        "p": [
+          "Một đơn xin cấp bằng sáng chế mới của Ripple Labs mô tả hệ thống thanh toán dùng tài sản số để quản lý thanh khoản trong chuyển tiền quốc tế, với ví dụ cụ thể đổi đô la Mỹ sang peso Mexico thông qua XRP. Cơ quan Sáng chế và Nhãn hiệu Mỹ (USPTO) công bố tài liệu này ngày 24/12, và tài liệu này đã được cộng đồng XRP chia sẻ trên X.",
+          "Đơn mang số US 2026/0414835 A1, tên \"Optimizing Ledger Usage and Liquidation Operations Thereon\" (Tối ưu hóa việc sử dụng sổ cái và các hoạt động thanh lý trên đó). Người nộp là Ripple Labs Inc., các nhà sáng chế gồm Chuan Sun, Hope Chapman, Pilali Das, Jon Wedrogowski, Laurel Ruhlen và Bradley Chase. Đây là đơn nối tiếp của đơn 18/480,468 nộp ngày 3/10/2023, nay đã thành bằng sáng chế Mỹ số 12,619,960; hồ sơ còn dẫn một đơn tạm thời nộp ngày 3/10/2022.",
+          "Đoạn 33 của tài liệu nêu ví dụ một khoản thanh toán xuyên biên giới từ USD sang MXN, trong đó XRP đóng vai trò tài sản cầu nối. Hệ thống trước hết nạp vào ví của bên giao dịch một lượng XRP tương đương, tính theo tỷ giá USD/XRP. XRP sau đó được chuyển tới ví bên nhận, nơi một sàn đổi nó sang peso theo tỷ giá XRP/MXN. Bên nhận nhận peso, còn bên gửi trả bằng USD. Quy trình có tính đến phí dịch vụ, chi phí và biến động thị trường.",
+          "Phần tóm tắt mô tả hệ thống theo dõi ví của khách hàng và duy trì mức thanh khoản được phân bổ. Mô hình thanh khoản thông minh chia một giao dịch lớn thành nhiều phần nhỏ gọi là \"clip\" và lên lịch các khoảng thời gian thực hiện để giảm rủi ro giao dịch thất bại; quá trình quyết định quy mô và nhịp thực hiện có thể dùng học máy và AI.",
+          "Tài liệu cũng nêu việc xếp hạng ưu tiên tài sản số theo tốc độ và chi phí khi quy đổi sang USD. Ngoài XRP, Bitcoin và stablecoin cũng được nhắc tới như những tài sản có thể được ưu tiên cao, tức XRP không phải tài sản thanh toán độc quyền. Ví dụ USD → XRP → MXN cũng đã có trong bản công bố năm 2024. Đơn sáng chế cho thấy XRP có thể được dùng làm tài sản cầu nối trong công nghệ của Ripple, nhưng việc đưa vào hệ thống thanh toán thực tế hay mở rộng sử dụng XRP vẫn chưa được xác nhận."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "Sáng chế"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/ripple-just-dropped-a-new-patent-on-using-xrp-for-global-liquidity/" }
+  },
+  {
+    "slug": "bitcoin-vuot-50000-usd-dem-giang-sinh-sau-dao-han-quyen-chon-9-5-ty-usd",
+    "image": "/thumbs/bitcoin-vuot-50000-usd-dem-giang-sinh-sau-dao-han-quyen-chon-9-5-ty-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-25",
+    "kind": "news",
+    "title": "Bitcoin vượt 50.000 USD đúng dịp Giáng sinh sau khi hơn 9,5 tỷ USD quyền chọn đáo hạn êm",
+    "excerpt": "ETF Bitcoin giao ngay hút ròng 68,85 triệu USD ngày 24/12, nhưng 7 ngày gần nhất vẫn rút ròng 449,91 triệu USD.",
+    "summary": ["Chiều 25/12, giá Bitcoin chạm 50.036 USD, tăng 4% trong 24 giờ, sau khi rơi về gần 41.000 USD hồi đầu tháng.", "Hơn 9,5 tỷ USD quyền chọn Bitcoin đáo hạn lúc 17h được giải quyết suôn sẻ; giá dầu giảm, cổ phiếu công nghệ AI tăng và nỗi lo lượng tử dịu bớt cùng hỗ trợ.", "ETF giao ngay hút ròng 68,85 triệu USD (1.419 BTC) ngày 24/12, nhưng 7 ngày qua vẫn rút ròng 449,91 triệu USD; Bitcoin vẫn giảm hơn 40% từ đầu năm."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin đã vượt mốc 50.000 USD đúng dịp Giáng sinh. Tính đến 18h15 chiều 25/12 theo giờ Seoul, giá đứng ở 50.036 USD, cao hơn 4% so với một ngày trước. Đồng tiền này từng rơi về gần 41.000 USD hồi đầu tháng và nay đang nới rộng đà hồi phục. Hơn 9,5 tỷ USD quyền chọn Bitcoin đáo hạn lúc 17h được giải quyết suôn sẻ, giúp giá có thêm lực đẩy.",
+          "Nhịp hồi đến từ nhiều yếu tố cùng lúc: giá dầu quốc tế giảm, cổ phiếu công nghệ liên quan AI đi lên và nỗi lo về điện toán lượng tử dịu bớt. Nghiên cứu về mật mã chống lượng tử do công ty AI Anthropic công bố được cho là đã góp phần cải thiện tâm lý, khi xuất hiện kỳ vọng AI vừa có thể đe dọa hệ thống mật mã của Bitcoin vừa có thể được dùng để phát triển công nghệ phòng vệ.",
+          "Cá voi cũng có dấu hiệu gom hàng. Thông tin các nhà đầu tư lớn đã mua thêm hàng chục nghìn BTC trong vài ngày gần đây kích thích tâm lý thị trường, và nhà phân tích Ted cho biết trên X rằng lực mua đang đổ vào thị trường giao ngay trên Binance và Coinbase.",
+          "Phía quỹ đầu tư cũng có tín hiệu tích cực: ngày 24/12, nhóm ETF giao ngay theo dõi Bitcoin hút ròng 68,85 triệu USD, tương đương 1.419 BTC. Tuy vậy, lũy kế 7 ngày gần nhất vẫn rút ròng 449,91 triệu USD, nên còn sớm để nói tâm lý nhà đầu tư tổ chức đã thực sự hồi phục.",
+          "Về kỹ thuật, nhà phân tích Ali Martinez cho rằng Bitcoin đã bứt lên trên 48.000 USD sau khi hình thành mô hình tam giác cân. Giới phân tích coi 47.500 USD là hỗ trợ chính; nếu giữ được, giá có thể lên tới 56.000 USD. Dù vậy, Bitcoin vẫn giảm hơn 40% từ đầu năm, và thanh khoản mỏng dịp cuối năm có thể khiến biến động lớn hơn."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Giáng sinh", "Quyền chọn"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1183718" }
+  },
+  {
+    "slug": "strive-tang-luong-bitcoin-nam-giu-490-phan-tram-len-vi-tri-thu-2",
+    "image": "/thumbs/strive-tang-luong-bitcoin-nam-giu-490-phan-tram-len-vi-tri-thu-2.jpg",
+    "locale": "vi",
+    "date": "2026-12-25",
+    "kind": "news",
+    "title": "Strive tăng lượng Bitcoin nắm giữ 490% trong một năm, vươn lên doanh nghiệp giữ BTC lớn thứ 2 thế giới",
+    "excerpt": "Từ 7.525 BTC vào Giáng sinh năm ngoái lên 44.350 BTC hiện nay.",
+    "summary": ["Theo dữ liệu ngày 25/12, công ty niêm yết Nasdaq Strive nắm giữ 44.350 BTC, tăng khoảng 490% so với 7.525 BTC vào dịp Giáng sinh năm ngoái.", "Năm ngoái Strive mới ở nhóm khoảng top 20 doanh nghiệp giữ Bitcoin; năm nay công ty đã lên vị trí thứ 2."],
+    "body": [
+      {
+        "p": [
+          "Strive, công ty niêm yết trên sàn Nasdaq của Mỹ, đã tăng mạnh lượng Bitcoin nắm giữ trong năm qua và vươn lên vị trí doanh nghiệp tích trữ Bitcoin lớn thứ 2 thế giới.",
+          "Theo dữ liệu ngày 25/12, lượng Bitcoin của Strive đã tăng từ 7.525 BTC vào dịp Giáng sinh năm ngoái lên 44.350 BTC hiện nay, tức tăng khoảng 490%.",
+          "Năm ngoái, Strive mới có tên trong nhóm khoảng 20 doanh nghiệp giữ nhiều Bitcoin nhất thế giới. Năm nay, công ty đã leo lên vị trí thứ 2."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strive", "Doanh nghiệp"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127347" }
+  },
+  {
     "slug": "arthur-hayes-podcast-bitcoin-co-the-hoi-70000-90000-usd-quy-1",
     "image": "/thumbs/arthur-hayes-podcast-bitcoin-co-the-hoi-70000-90000-usd-quy-1.jpg",
     "locale": "vi",
