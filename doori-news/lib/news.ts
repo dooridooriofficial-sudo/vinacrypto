@@ -121,6 +121,84 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "de-xuat-escrowburn-dot-30-8-ty-xrp-ky-quy-cua-ripple-bang-bo-phieu-validator",
+    "image": "/thumbs/de-xuat-escrowburn-dot-30-8-ty-xrp-ky-quy-cua-ripple-bang-bo-phieu-validator.jpg",
+    "locale": "vi",
+    "date": "2026-12-26",
+    "kind": "news",
+    "title": "Đề xuất \"EscrowBurn\" muốn đốt 30,8 tỷ XRP Ripple đang ký quỹ bằng bỏ phiếu của validator, không cần Ripple đồng ý",
+    "excerpt": "Người đề xuất tự thừa nhận phản biện mạnh nhất: \"Đây là phá hủy tài sản của một bên bằng đa số phiếu\"; David Schwartz từng nói không có cơ chế ép các node.",
+    "summary": ["Một nhà phát triển trong cộng đồng XRP (XRP-Member) đăng lên GitHub bản sửa đổi giao thức \"EscrowBurn\", đề xuất đốt vĩnh viễn 30,8 tỷ XRP Ripple đang ký quỹ, tương đương 30,8% tổng cung, khoảng 25,3 tỷ USD theo giá 0,82 USD.", "Nếu được kích hoạt, lệnh EscrowFinish sẽ đốt XRP thay vì trả về Ripple, bỏ qua điều kiện đáo hạn và không cần chữ ký của Ripple; để có hiệu lực, đề xuất cần hơn 80% số validator đáng tin cậy bỏ phiếu thuận và giữ mức đó suốt 2 tuần.", "Người đề xuất dùng Claude của Anthropic để viết, kiểm thử mã, có mô hình của OpenAI và Google rà soát, nhưng mã chưa được kỹ sư giao thức thẩm định; Ripple được cho là chưa lên tiếng chính thức."],
+    "body": [
+      {
+        "p": [
+          "Trong cộng đồng XRP vừa xuất hiện một đề xuất buộc đốt 30,8 tỷ XRP mà Ripple Labs đang nắm giữ, bằng cách để các validator bỏ phiếu thay đổi quy tắc của blockchain mà không cần Ripple đồng ý. Mục tiêu là loại bỏ nguồn cung có thể bị bán ra trong tương lai và giảm sự phụ thuộc vào một công ty, nhưng đề xuất được dự báo sẽ gây tranh cãi về việc có thể nhân danh phi tập trung để xâm phạm quyền tài sản của một doanh nghiệp hay không.",
+          "Bản sửa đổi giao thức mang tên \"EscrowBurn\" được nhà phát triển cộng đồng XRP-Member đăng trên GitHub với tiêu đề \"Amendment Proposal: Burn Ripple's escrowed XRP\", kèm phương án kỹ thuật cụ thể. Mục tiêu đốt là 30,8 tỷ XRP Ripple đang ký quỹ (escrow), tương đương 30,8% tổng cung XRP, khoảng 25,3 tỷ USD theo giá hiện tại 0,82 USD.",
+          "Tháng 12/2017, Ripple đưa 55 tỷ XRP vào ký quỹ, mỗi tháng mở khóa 1 tỷ và ký quỹ lại phần không dùng tới, nhằm tránh việc XRP bị xả ra cùng lúc và giúp nguồn cung dễ dự đoán. Sau 9 năm, vẫn còn lượng lớn nằm trong ký quỹ; lịch mở khóa hiện kéo dài tới tháng 7/2029 và sẽ còn dài hơn nếu Ripple tiếp tục ký quỹ lại. Năm nay Ripple mở khóa 12 tỷ XRP và ký quỹ lại 8,4 tỷ, tức mở khóa ròng 3,6 tỷ, dù điều đó không có nghĩa toàn bộ đã được bán ra thị trường. Giá XRP đã giảm khoảng 66%, từ đỉnh 2,41 USD hồi tháng 1 xuống 0,82 USD ngày 25/12, và một số nhà đầu tư trên X đã chạy chiến dịch với hashtag #BurnTheEscrow.",
+          "Người đề xuất cho rằng chừng nào lượng ký quỹ còn tồn tại, nó vẫn có thể chảy ra thị trường; việc bán, dùng hay ký quỹ lại XRP mở khóa đều do Ripple quyết định, các bên tham gia mạng lưới không can thiệp được. Tuy vậy, người này không khẳng định việc đốt sẽ làm giá tăng.",
+          "Khác với các chiến dịch kêu gọi đơn thuần, đề xuất có kèm mã sửa đổi giao thức và kết quả kiểm thử. Mục tiêu là 20 ví ký quỹ Ripple đã công khai, trong đó 8 ví còn tổng cộng 97 hợp đồng ký quỹ. Nếu được kích hoạt, lệnh mở khóa \"EscrowFinish\" sẽ đốt vĩnh viễn số XRP thay vì trả về Ripple khi hợp đồng đáo hạn, đồng thời bỏ qua điều kiện đáo hạn của các hợp đồng hiện có; bất kỳ ai cũng có thể gửi giao dịch đốt mà không cần chữ ký hay sự đồng ý của Ripple. Để áp dụng trên sổ cái thật, mã phải được đưa vào phần mềm chính thức và đi qua quy trình sửa đổi, trong đó tỷ lệ ủng hộ trong danh sách validator đáng tin cậy phải vượt 80% và duy trì 2 tuần liền.",
+          "Người đề xuất đã thử chương trình trên một mạng riêng gồm 35 validator, và dùng AI rất nhiều: Claude của Anthropic đảm nhận việc viết mã, kiểm thử và soạn tài liệu, còn mô hình của OpenAI và Google tham gia rà soát mã. Người này cũng cho biết mã chưa được kỹ sư giao thức blockchain thực thụ thẩm định.",
+          "Điểm gây tranh cãi lớn nhất là quyền tài sản. Chính người đề xuất thừa nhận đây là lập luận phản đối mạnh nhất: \"Đây là phá hủy tài sản của một bên bằng đa số phiếu. Đó là tiền lệ không người nắm giữ tài sản nào muốn có.\" Đề xuất chỉ nhắm vào lượng ký quỹ, không đụng tới XRP Ripple giữ trong ví thường hay tài sản của người dùng khác, nhưng giới hạn kỹ thuật này không giải quyết được tranh cãi, vì việc Ripple tự nguyện ký quỹ không có nghĩa là từ bỏ quyền sở hữu. Nếu được thông qua, đề xuất có thể tạo tiền lệ để validator bỏ phiếu đốt tài sản của công ty hay cá nhân khác; trách nhiệm pháp lý của các validator ủng hộ cũng là một vấn đề, người đề xuất có nhắc tới khả năng này nhưng không đưa ra đánh giá pháp lý cụ thể.",
+          "Ripple được cho là chưa đưa ra lập trường chính thức. Tuy nhiên, hồi tháng 11, CTO danh dự của Ripple David Schwartz đã chỉ ra giới hạn của bỏ phiếu validator khi cộng đồng bàn chuyện đốt cưỡng bức: \"Nếu đa số node muốn điều gì đó, không gì ngăn được họ. Chỉ là họ không thể ép những người không đồng ý đi theo. Điều đó cũng đúng với nhóm node thiểu số. Hoàn toàn không có cơ chế cưỡng chế nào.\" Nghĩa là nếu ý kiến chia rẽ, mạng lưới có thể bị phân tách. Tháng 12/2020, Schwartz cũng từng trả lời rằng nếu validator thông qua bản sửa đổi để đốt, Ripple không thể ngăn cản, và đề xuất lần này dẫn lại phát biểu đó làm một căn cứ.",
+          "Tính đến thời điểm viết bài, chưa có validator nào công khai ủng hộ bản sửa đổi, và đề xuất trên GitHub cũng chưa có bình luận nào."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Ripple", "Ký quỹ"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1183831" }
+  },
+  {
+    "slug": "matt-cole-strive-schwab-network-co-the-la-co-hoi-mua-bitcoin-tot-nhat-lich-su",
+    "image": "/thumbs/matt-cole-strive-schwab-network-co-the-la-co-hoi-mua-bitcoin-tot-nhat-lich-su.jpg",
+    "locale": "vi",
+    "date": "2026-12-26",
+    "kind": "news",
+    "title": "CEO Strive Matt Cole trên Schwab Network: Đây có thể là cơ hội mua Bitcoin tốt nhất trong lịch sử",
+    "excerpt": "Ông chỉ ra Bitcoin đang thấp hơn đường trung bình động 200 tuần khoảng 40%.",
+    "summary": ["Trả lời phỏng vấn Schwab Network ngày 18/12, Matt Cole nói hiện tại \"có khả năng là cơ hội mua Bitcoin tốt nhất trong lịch sử\".", "Theo ông, thanh khoản co lại và nỗi sợ mật mã đường cong elliptic có nguy cơ bị công nghệ lượng tử bẻ gãy đã kéo giá xuống, khiến Bitcoin thấp hơn MA 200 tuần khoảng 40%.", "Cole cho rằng mạng Bitcoin có thể khắc phục điểm yếu mật mã bằng nâng cấp và chu kỳ tăng lãi suất của Fed nhiều khả năng đã gần kết thúc."],
+    "body": [
+      {
+        "p": [
+          "Matt Cole, CEO của công ty tích trữ Bitcoin Strive, cho rằng mức giá hiện tại có thể là cơ hội mua tốt nhất từ trước tới nay. \"Bây giờ có khả năng là cơ hội mua tốt nhất trong lịch sử Bitcoin\", ông nói trong cuộc phỏng vấn với Schwab Network ngày 18/12 (giờ Mỹ).",
+          "\"Thanh khoản thị trường co lại trong vài tháng gần đây, cộng với lo ngại lan rộng rằng tiến bộ của điện toán lượng tử có khả năng vô hiệu hóa hệ mật mã đường cong elliptic của Bitcoin, đã khiến giá giảm\", Cole giải thích. \"Giá Bitcoin hiện thấp hơn đường trung bình động 200 tuần khoảng 40%.\"",
+          "Tuy vậy, ông dự báo: \"Mạng lưới Bitcoin sẽ có thể khắc phục điểm yếu mật mã thông qua các bản nâng cấp trong tương lai\", và \"nhiều khả năng chu kỳ tăng lãi suất của Fed cũng đã bước vào giai đoạn cuối.\"",
+          "Theo nhận định của Cole, nếu các yếu tố kỹ thuật và vĩ mô từng kéo giá Bitcoin xuống được giải tỏa, đợt giảm giá hiện tại có thể trở thành cơ hội mua hấp dẫn cho nhà đầu tư dài hạn."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strive", "Matt Cole"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127392" }
+  },
+  {
+    "slug": "tepco-ban-cong-ty-con-dao-bitcoin-agile-energy-x-sau-4-nam",
+    "image": "/thumbs/tepco-ban-cong-ty-con-dao-bitcoin-agile-energy-x-sau-4-nam.jpg",
+    "locale": "vi",
+    "date": "2026-12-26",
+    "kind": "news",
+    "title": "Điện lực Tokyo (TEPCO) bán toàn bộ công ty con đào Bitcoin Agile Energy X sau 4 năm thành lập",
+    "excerpt": "Công ty con giờ tập trung vào đào Bitcoin bằng khí thiên nhiên phun lên cùng nước suối nóng ở Hokkaido, nhưng vẫn ở giai đoạn thử nghiệm nhỏ.",
+    "summary": ["TEPCO Power Grid đã chuyển 100% cổ phần Agile Energy X cho XEA Solutions, công ty của CEO Kenji Tateiwa, vào ngày 18/8; thông tin được Agile Energy X công bố ngày 25/12.", "TEPCO lập công ty con năm 2022 với vốn 350 triệu yên để dùng điện mặt trời dư thừa đào Bitcoin.", "Agile Energy X giờ dồn sức vào dự án đào bằng khí thiên nhiên ở Toyotomi (Hokkaido), nhưng vẫn ở mức thử nghiệm nhỏ; chỉ khoảng 30% lượng khí sản xuất được bán ra trong một năm tới tháng 3."],
+    "body": [
+      {
+        "p": [
+          "Tokyo Electric Power Company (TEPCO), công ty điện lớn nhất Nhật Bản, đã bán toàn bộ cổ phần của Agile Energy X, công ty con được lập ra để đào Bitcoin bằng điện dư thừa, chỉ 4 năm sau khi thành lập.",
+          "Theo thông báo chính thức của Agile Energy X ngày 25/12, TEPCO Power Grid, công ty con phụ trách truyền tải và phân phối điện của TEPCO, đã chuyển 100% cổ phần Agile Energy X cho XEA Solutions, công ty thuộc sở hữu của CEO Agile Energy X Kenji Tateiwa, vào ngày 18/8.",
+          "TEPCO lập Agile Energy X năm 2022 với vốn 350 triệu yên. Ý tưởng là khi sản lượng điện mặt trời vượt nhu cầu, phần điện dư sẽ được dùng để đào Bitcoin và tạo ra doanh thu.",
+          "Trùng hợp là đúng năm TEPCO bán công ty con, vấn đề điện dư cũng bùng lên ở vùng thủ đô. Tháng 3, TEPCO Power Grid lần đầu tiên phải hạn chế công suất các nhà máy điện mặt trời trong khu vực mình quản lý, đưa cả 10 lưới điện khu vực của Nhật Bản vào tình trạng hạn chế phát điện tái tạo.",
+          "Sau khi tách ra, Agile Energy X tập trung vào dự án đào Bitcoin dùng khí thiên nhiên ở Toyotomi, Hokkaido: khí phun lên cùng nước suối nóng được dùng để phát điện đào coin, còn nhiệt thải từ máy đào sẽ phục vụ nuôi trồng thủy sản trên cạn và trồng rau thủy canh. Dự án đặt mục tiêu vận hành chính thức từ tháng 4 năm nay nhưng vẫn dừng ở mức thử nghiệm nhỏ trong khu nhà dành cho khách tắm suối nóng. Trong một năm tính đến tháng 3, chỉ khoảng 30% lượng khí sản xuất ở Toyotomi thực sự được bán ra."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "TEPCO", "Đào coin"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127389" }
+  },
+  {
     "slug": "coinbase-bi-khai-thac-lo-hong-rut-khoang-80-trieu-usd-bitcoin-lui-ve-49000",
     "image": "/thumbs/coinbase-bi-khai-thac-lo-hong-rut-khoang-80-trieu-usd-bitcoin-lui-ve-49000.jpg",
     "locale": "vi",
