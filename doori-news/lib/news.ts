@@ -121,6 +121,55 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "cz-podcast-bitcoin-ngung-nang-cap-se-bi-ai-va-may-tinh-luong-tu-giet",
+    "image": "/thumbs/cz-podcast-bitcoin-ngung-nang-cap-se-bi-ai-va-may-tinh-luong-tu-giet.jpg",
+    "locale": "vi",
+    "date": "2026-12-27",
+    "kind": "news",
+    "title": "CZ trên podcast: Nếu Bitcoin nói sẽ không thay đổi nữa, AI cùng máy tính lượng tử rốt cuộc sẽ giết nó",
+    "excerpt": "Nhà đồng sáng lập Binance ví von: \"Internet không giết hiệu sách. Hiệu sách không dùng internet mới tự giết mình.\"",
+    "summary": ["Trên podcast New Era Finance phát hành ngày 22/12, nhà đồng sáng lập Binance Changpeng Zhao (CZ) cảnh báo Bitcoin có thể biến mất trước AI cùng máy tính lượng tử nếu không tiếp tục nâng cấp.", "Ông thừa nhận hai công nghệ này có thể vô hiệu hóa hệ mật mã hiện có, nhưng cho rằng chúng cũng có thể thúc đẩy các hệ mật mã và giao thức bảo mật mạnh hơn.", "Theo CZ, nếu cộng đồng Bitcoin liên tục nâng cấp mạng lưới thông qua đồng thuận, độ an toàn của blockchain còn có thể được củng cố thêm."],
+    "body": [
+      {
+        "p": [
+          "Changpeng Zhao (CZ), nhà đồng sáng lập sàn Binance, cảnh báo Bitcoin rốt cuộc có thể biến mất trước mối đe dọa từ trí tuệ nhân tạo (AI) cũng như máy tính lượng tử nếu không tiếp tục nâng cấp theo đà phát triển công nghệ.",
+          "\"Nếu Bitcoin nói rằng nó sẽ không thay đổi nữa, thì AI với máy tính lượng tử cuối cùng sẽ giết chết Bitcoin\", CZ nói trên podcast New Era Finance phát hành ngày 22/12.",
+          "Ông thừa nhận AI lẫn máy tính lượng tử đều có thể vô hiệu hóa hệ mật mã hiện nay, nhưng cho rằng sự phát triển của hai công nghệ này cũng có thể trở thành động lực nâng mức bảo mật của ngành tài sản số, vì nó có thể dẫn tới việc phát triển những hệ mật mã và giao thức bảo mật mạnh hơn. Theo ông, nếu cộng đồng Bitcoin liên tục nâng cấp mạng lưới thông qua đồng thuận, độ an toàn của blockchain còn có thể được củng cố thêm.",
+          "CZ so sánh tình huống này với các hiệu sách truyền thống từng lao đao khi internet xuất hiện. \"Internet không giết các hiệu sách. Chính những hiệu sách không tận dụng internet đã tự giết mình\", ông nói.",
+          "Nỗi lo hệ mật mã hiện tại sụp đổ bùng lên trên thị trường từ cuối tháng trước, khi công ty AI Anthropic công bố kết quả nghiên cứu liên quan đến mật mã dựa trên lưới, rồi Nhà Trắng ra báo cáo kêu gọi ngành tài chính chuyển đổi sang chuẩn mật mã chống lượng tử. Khi đó, giá Bitcoin rơi khoảng 20.000 USD chỉ trong vài ngày. Gần đây, các nhà phát triển Bitcoin đã đưa ra bản sửa đổi đề xuất nâng cấp mạng có tên Waystone để đối phó với nguy cơ từ máy tính lượng tử, còn BNB Chain áp dụng hard fork Hooke hỗ trợ xác thực chữ ký số chống tấn công lượng tử trên testnet ngày 21/12 và nhắm tới mainnet vào tháng 1 năm sau."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Changpeng Zhao", "Podcast"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1183982" }
+  },
+  {
+    "slug": "vi-duoc-cho-la-cua-metaplanet-nhan-2272-btc-1972-btc-tu-qcp-capital",
+    "image": "/thumbs/vi-duoc-cho-la-cua-metaplanet-nhan-2272-btc-1972-btc-tu-qcp-capital.jpg",
+    "locale": "vi",
+    "date": "2026-12-27",
+    "kind": "news",
+    "title": "Ví được cho là của Metaplanet nhận 2.272 BTC trị giá khoảng 112 triệu USD, phần lớn chuyển đến từ QCP Capital",
+    "excerpt": "Các ví Onchain Lens đang theo dõi hiện giữ khoảng 25.837 BTC, thấp hơn lượng nắm giữ chính thức khoảng 44.000 BTC; công ty đã ngừng công khai địa chỉ ví nên khó xác định lượng nắm giữ thực tế.",
+    "summary": ["Theo nền tảng theo dõi blockchain Onchain Lens, ngày 27/12 có 2.272 Bitcoin, trị giá khoảng 112 triệu USD, được chuyển vào ví được cho là của Metaplanet.", "Trong đó 1.972 BTC (khoảng 97,34 triệu USD) đến từ công ty giao dịch tiền mã hóa QCP Capital.", "Metaplanet đã ngừng công khai địa chỉ và số dư từng ví từ đầu tháng này vì lý do bảo mật, nên khó xác định lượng nắm giữ thực tế chỉ dựa vào số dư mà Onchain Lens thấy."],
+    "body": [
+      {
+        "p": [
+          "Một lượng Bitcoin trị giá hơn 110 triệu USD đã được chuyển vào ví được cho là của Metaplanet, công ty thường được gọi là \"Strategy của Nhật Bản\".",
+          "Theo nền tảng theo dõi blockchain Onchain Lens, ngày 27/12 có 2.272 BTC được chuyển vào ví được cho là thuộc sở hữu của Metaplanet, trị giá khoảng 112 triệu USD. Trong số này, 1.972 BTC (khoảng 97,34 triệu USD) đến từ công ty giao dịch tiền mã hóa QCP Capital.",
+          "Các ví Metaplanet mà Onchain Lens đang theo dõi hiện giữ khoảng 25.837 BTC, thấp hơn lượng Bitcoin nắm giữ chính thức của công ty (khoảng 44.000 BTC). Từ đầu tháng này, Metaplanet đã ngừng công khai địa chỉ và số dư của từng ví Bitcoin vì lý do bảo mật, nên khó xác định lượng nắm giữ thực tế chỉ dựa vào số dư Onchain Lens ghi nhận được.",
+          "Gần đây Metaplanet cho biết có thể bán khoảng 15% lượng Bitcoin đang nắm giữ để bảo đảm thanh khoản, cùng một số mục đích khác. Việc có bán hay không và thời điểm cụ thể sẽ được quyết định tùy điều kiện thị trường."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Metaplanet", "QCP Capital"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127421" }
+  },
+  {
     "slug": "conor-grogan-coinbase-giai-ma-dau-van-tay-so-sach-trang-bitcoin-khong-thay-ten-satoshi",
     "image": "/thumbs/conor-grogan-coinbase-giai-ma-dau-van-tay-so-sach-trang-bitcoin-khong-thay-ten-satoshi.jpg",
     "locale": "vi",
