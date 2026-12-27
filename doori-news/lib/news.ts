@@ -121,6 +121,32 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "escrowburn-khao-sat-69-ung-ho-dot-30-8-ty-xrp-bill-morgan-hoai-nghi-garlinghouse-2021",
+    "image": "/thumbs/escrowburn-khao-sat-69-ung-ho-dot-30-8-ty-xrp-bill-morgan-hoai-nghi-garlinghouse-2021.jpg",
+    "locale": "vi",
+    "date": "2026-12-27",
+    "kind": "news",
+    "title": "69,3% người tham gia khảo sát ủng hộ đốt 30,8 tỷ XRP ký quỹ… luật sư Bill Morgan hoài nghi, phát biểu năm 2021 của Garlinghouse được nhắc lại",
+    "excerpt": "\"Đến lúc bỏ phiếu thì trong ký quỹ sẽ không còn 30,8 tỷ XRP nữa\", Bill Morgan viết; năm 2021, CEO Ripple từng nói không loại trừ khả năng nào về việc đốt XRP.",
+    "summary": ["Trong cuộc khảo sát của tài khoản cộng đồng RippleXity về đề xuất EscrowBurn, 69,3% người trả lời chọn \"có\" khi được hỏi nếu là validator thì sẽ bỏ phiếu thế nào.", "Luật sư Bill Morgan tỏ ra hoài nghi, cho rằng đến lúc bỏ phiếu trong ký quỹ sẽ không còn 30,8 tỷ XRP. Nguy cơ xâm phạm quyền tài sản của một công ty cụ thể cũng được xem là trở ngại lớn nhất.", "Cuộc phỏng vấn năm 2021, khi CEO Brad Garlinghouse nói \"không loại trừ bất cứ điều gì\" về việc đốt XRP ký quỹ, được nhắc lại, dù khó coi đó là sự ủng hộ với đề xuất đốt cưỡng chế lần này."],
+    "body": [
+      {
+        "p": [
+          "Đề xuất đốt cưỡng chế 30,8 tỷ XRP do Ripple quản lý trong ký quỹ đang gây tranh cãi ngày càng lớn trong cộng đồng XRP. Gần 70% người trả lời một cuộc khảo sát cộng đồng ủng hộ, nhưng cũng có phản ứng hoài nghi: cuộc bỏ phiếu thực sự của validator còn lâu mới diễn ra, và việc có thể xâm phạm quyền tài sản của một công ty cụ thể được xem là trở ngại lớn nhất.",
+          "Tài khoản cộng đồng RippleXity mở khảo sát trên X ngày 26/12, cho biết lượng XRP bị nhắm tới trị giá khoảng 25 tỷ USD và đề xuất cần hơn 80% validator ủng hộ để được thông qua. Trước câu hỏi \"Nếu bạn là validator, bạn sẽ bỏ phiếu thế nào?\", 69,3% người trả lời chọn \"có\".",
+          "Ngày 27/12, luật sư Bill Morgan, người hoạt động trong cộng đồng XRP, phản hồi cuộc khảo sát với thái độ hoài nghi. \"Đến lúc cuộc bỏ phiếu diễn ra, trong ký quỹ sẽ không còn 30,8 tỷ XRP nữa\", ông viết. Ripple mở khóa 1 tỷ XRP từ ký quỹ mỗi tháng và gửi lại phần không dùng tới; trong lúc đề xuất được rà soát kỹ thuật, đưa vào phần mềm và bỏ phiếu, lịch mở khóa hiện có vẫn tiếp tục.",
+          "Tranh cãi cũng khiến cuộc phỏng vấn năm 2021 của CEO Ripple Brad Garlinghouse được chú ý trở lại. Khi đó, được hỏi về khả năng đốt số XRP Ripple giữ trong ký quỹ, ông nói: \"Tôi không loại trừ bất cứ điều gì\" (I don't rule anything out). Tuy vậy, khó diễn giải phát biểu này là sự ủng hộ với đề xuất đốt cưỡng chế lần này, bởi việc Ripple tự nguyện đốt XRP theo quyết định kinh doanh hoàn toàn khác với việc validator đốt tài sản bất kể ý muốn của Ripple.",
+          "David Schwartz, người từng giữ ghế CTO ở Ripple, từng nói vào tháng 12/2020 rằng nếu validator thông qua bản sửa đổi giao thức để đốt XRP thì Ripple không thể ngăn cản. Nhưng tháng 11 năm nay, trong một cuộc tranh luận về đốt cưỡng chế, ông giải thích rằng dù đa số validator tán thành quy tắc mới, cũng không thể ép mọi node áp dụng. Khả năng bất đồng quanh việc đốt dẫn tới chia tách mạng lưới cũng không thể loại trừ.",
+          "Bản sửa đổi EscrowBurn được đăng lên kho GitHub về chuẩn của XRP Ledger ngày 24/12, nhắm vào 30,8 tỷ XRP nằm trong 97 hợp đồng ký quỹ theo dữ liệu sổ cái ngày 1/12, tương đương 30,8% lượng phát hành ban đầu. Người đề xuất, dùng tên XRP-Member, cho biết đã dùng AI để phát triển chương trình, khẳng định không thuộc Ripple hay Quỹ XRP Ledger, và cũng không tuyên bố rằng việc đốt sẽ đẩy giá XRP tăng. Chính người này cũng thừa nhận lập luận phản đối rằng dùng biểu quyết số đông để phá hủy tài sản của một bên cụ thể là tiền lệ mà không người nắm giữ tài sản nào mong muốn."
+        ]
+      }
+    ],
+    "tags": ["XRP", "EscrowBurn", "Brad Garlinghouse"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184011" }
+  },
+  {
     "slug": "cz-podcast-bitcoin-ngung-nang-cap-se-bi-ai-va-may-tinh-luong-tu-giet",
     "image": "/thumbs/cz-podcast-bitcoin-ngung-nang-cap-se-bi-ai-va-may-tinh-luong-tu-giet.jpg",
     "locale": "vi",
