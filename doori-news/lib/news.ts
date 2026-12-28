@@ -121,6 +121,81 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "strategy-khong-mua-bitcoin-tuan-qua-mua-lai-243-trieu-usd-co-phieu-uu-dai-strc",
+    "image": "/thumbs/strategy-khong-mua-bitcoin-tuan-qua-mua-lai-243-trieu-usd-co-phieu-uu-dai-strc.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Strategy không mua Bitcoin tuần qua, chi khoảng 243 triệu USD mua về cổ phiếu STRC",
+    "excerpt": "Lượng nắm giữ đứng ở 855.000 BTC; tài sản bằng USD của công ty đạt khoảng 4,78 tỷ USD.",
+    "summary": ["Theo hồ sơ 8-K nộp SEC ngày 28/12, Strategy không mua cũng không bán Bitcoin từ 21 đến 27/12, giữ nguyên 855.000 BTC với giá mua bình quân 75.340 USD.", "Công ty bán 4.870.765 cổ phiếu phổ thông qua chương trình ATM thu về 300 triệu USD, dùng 242,6 triệu USD mua lại 2.477.886 cổ phiếu ưu đãi lãi suất thả nổi STRC.", "Dự trữ USD đạt 3,64 tỷ USD và tiền mặt USD 1,14 tỷ USD, tổng cộng 4,78 tỷ USD."],
+    "body": [
+      {
+        "p": [
+          "Strategy (MSTR), công ty niêm yết nắm nhiều Bitcoin nhất thế giới, tuần qua không mua thêm Bitcoin mà chi khoảng 243 triệu USD mua về STRC, loại cổ phiếu ưu đãi không kỳ hạn có lãi suất thả nổi. Tài sản bằng USD của công ty đạt khoảng 4,8 tỷ USD.",
+          "Theo báo cáo 8-K nộp lên SEC ngày 28/12, từ 21 đến 27/12 Strategy không mua và cũng không bán Bitcoin. Lượng nắm giữ tính đến 27/12 giữ ở mức 855.000 BTC, tổng chi phí mua lũy kế 64,42 tỷ USD (gồm phí và chi phí), giá bình quân 75.340 USD mỗi đồng.",
+          "Trong tuần, công ty bán 4.870.765 cổ phiếu phổ thông qua chương trình phát hành theo giá thị trường (ATM), thu về 300 triệu USD sau phí. Trong đó 242,6 triệu USD được dùng để mua lại 2.477.886 cổ phiếu STRC, còn 57,4 triệu USD đưa vào tiền mặt USD. Công ty không mua lại các loại cổ phiếu ưu đãi khác như STRF, STRK, STRD hay cổ phiếu phổ thông, và cũng không phát hành cổ phiếu ưu đãi mới. Chương trình mua lại chứng khoán tín dụng số còn có thể dùng thêm 722,5 triệu USD cho cổ phiếu ưu đãi, còn chương trình mua lại cổ phiếu phổ thông vẫn còn hạn mức 1 tỷ USD.",
+          "Strategy đã dùng 13,6 triệu USD từ quỹ dự trữ USD để trả cổ tức cổ phiếu ưu đãi trong tuần. Tính đến 27/12, dự trữ USD (dùng trả cổ tức ưu đãi và lãi nợ) là 3,64 tỷ USD, tiền mặt USD (có thể dùng mua thêm Bitcoin, bổ sung dự trữ hay quản lý vốn) là 1,14 tỷ USD, tổng cộng 4,78 tỷ USD.",
+          "Trên tài khoản X chính thức, Strategy cho biết các giao dịch này giúp dự trữ ròng (trước khi trả cổ tức ưu đãi) tăng 305 triệu USD, và lượng Bitcoin ròng trên mỗi cổ phiếu tăng 77 satoshi, tính theo giá bình quân gia quyền theo khối lượng (VWAP) của Bitcoin trong phiên là 46.969 USD."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strategy", "STRC"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184307" }
+  },
+  {
+    "slug": "xrp-giam-5-xuong-0-763-usd-ca-voi-nap-binance-giam-73",
+    "image": "/thumbs/xrp-giam-5-xuong-0-763-usd-ca-voi-nap-binance-giam-73.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "XRP giảm hơn 5% xuống 0,763 USD sau tin Mỹ không kích Cuba, số lần cá voi nạp lên Binance giảm 73% trong tháng",
+    "excerpt": "Nhà phân tích Arab Chain của CryptoQuant cho rằng hoạt động nạp sàn chậm lại có thể làm giảm áp lực bán tiềm tàng.",
+    "summary": ["Theo CoinMarketCap, ngày 28/12 XRP giảm 5,09% xuống 0,7630 USD, trong khi khối lượng giao dịch 24 giờ tăng 66,01% lên 1,07 tỷ USD.", "Theo dữ liệu CryptoQuant, số lần cá voi XRP nạp lên Binance giảm từ 48.953 ngày 5/12 xuống 13.124 ngày 25/12, tức khoảng 73%.", "Nhà phân tích Arab Chain cho rằng điều đó có thể làm giảm áp lực bán; theo phân tích kỹ thuật được dẫn lại, nếu thủng hỗ trợ, XRP có thể lùi về 0,71 USD."],
+    "body": [
+      {
+        "p": [
+          "XRP giảm hơn 5%, xuống vùng 0,76 USD khi căng thẳng địa chính trị tăng sau đợt không kích của Mỹ vào Cuba. Khối lượng giao dịch tăng 66%, trong khi số lần cá voi nạp XRP lên sàn giảm 73% kể từ đầu tháng.",
+          "Theo CoinMarketCap, ngày 28/12 XRP giao dịch ở 0,7630 USD, giảm 5,09% so với hôm trước. Hôm 27/12, XRP có lúc lên gần 0,808 USD rồi quay đầu giảm, mất mốc 0,80 USD; đến rạng sáng 28/12, giá rơi xuống vùng 0,77 USD. Vốn hóa giảm 5,1% còn 48,64 tỷ USD, đứng thứ 6 thị trường tài sản số, còn khối lượng giao dịch 24 giờ tăng 66,01% lên 1,07 tỷ USD.",
+          "Theo dữ liệu CryptoQuant, số lần cá voi XRP nạp lên Binance giảm từ 48.953 lần ngày 5/12 xuống 13.124 lần ngày 25/12, tức khoảng 73%. Nhà phân tích Arab Chain của CryptoQuant cho rằng, khi so với các đợt cá voi nạp sàn tăng vọt hồi tháng 8 và tháng 10, mức giảm lần này phản ánh thay đổi đáng kể trong hành vi của nhóm nắm giữ lớn. \"Hoạt động chuyển lên sàn của những người nắm giữ XRP lớn đang chậm lại\", ông viết. \"Việc họ nạp ít đi có thể làm giảm áp lực bán tiềm tàng.\" Tuy vậy, theo một số phân tích, để chuyển sang xu hướng tăng thực sự, lực mua từ cả nhà đầu tư cá nhân lẫn cá voi cần hồi phục.",
+          "Tin Mỹ không kích Cuba làm tâm lý với tài sản rủi ro chùng xuống, Bitcoin có lúc lùi về vùng 47.000 USD và XRP cũng giảm theo. Trên biểu đồ 4 giờ, XRP đã lùi về đường xu hướng dưới của mô hình tam giác tăng, còn MACD đi vào vùng âm. Theo phân tích kỹ thuật được dẫn lại, nếu nến 4 giờ đóng cửa dưới hỗ trợ, kịch bản tăng sẽ bị vô hiệu và XRP có thể giảm thêm về 0,71 USD; ngược lại, để mô hình tăng thành hiện thực, giá cần đóng cửa vượt kháng cự 0,82 USD.",
+          "Theo CoinGlass, khối lượng hợp đồng mở (OI) của XRP tăng từ giữa tháng và đạt 1,98 tỷ XRP, cao nhất trong tháng, nhưng tỷ lệ OI trên vốn hóa chỉ 2,98%, cho thấy đòn bẩy chưa tập trung quá mức. Funding rate khung 4 giờ vẫn dương, nghĩa là bên mua đang trả phí cho bên bán và kỳ vọng tăng vẫn chiếm ưu thế trên thị trường phái sinh."
+        ]
+      }
+    ],
+    "tags": ["XRP", "CryptoQuant", "Cá voi"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184345" }
+  },
+  {
+    "slug": "trump-goi-fed-la-ke-thu-nguy-hiem-nhat-cua-my-giuc-ha-lai-suat",
+    "image": "/thumbs/trump-goi-fed-la-ke-thu-nguy-hiem-nhat-cua-my-giuc-ha-lai-suat.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Trump gọi Fed là \"kẻ thù lớn nhất và nguy hiểm nhất\" của Mỹ, tiếp tục đòi hạ lãi suất",
+    "excerpt": "Lần thứ hai trong chưa đầy một tuần ông công khai chỉ trích Fed; trong khi đó biểu đồ dot plot dự báo ít nhất hai lần tăng lãi suất nữa vào năm sau.",
+    "summary": ["Ngày 28/12, Tổng thống Donald Trump viết trên Truth Social rằng Cục Dự trữ Liên bang là \"kẻ thù lớn nhất và nguy hiểm nhất\" của Mỹ, và kêu gọi hạ lãi suất.", "Ông so sánh mức trần lãi suất 4,25% của Mỹ với lãi suất bằng 0 ở Thụy Sĩ và gần 0 ở một số nước khác, cho rằng Mỹ phải được hưởng lãi suất thấp nhất thế giới.", "Fed vẫn để ngỏ khả năng thắt chặt: dot plot sau đợt tăng 0,25 điểm phần trăm tháng này dự báo ít nhất hai lần tăng cùng biên độ vào năm sau."],
+    "body": [
+      {
+        "p": [
+          "Tổng thống Mỹ Donald Trump chỉ đích danh Cục Dự trữ Liên bang (Fed) là kẻ thù lớn nhất của Mỹ, nguy hiểm hơn cả Trung Quốc và Nga, và một lần nữa giục hạ lãi suất cơ bản. Ông cho rằng khi nợ công Mỹ tiến sát mức kỷ lục 41.000 tỷ USD, chi phí lãi vay do lãi suất cao đã vượt cả ngân sách quốc phòng.",
+          "Ngày 28/12, trên mạng xã hội Truth Social, ông Trump gọi Fed là \"kẻ thù lớn nhất và nguy hiểm nhất\" của Mỹ. Chỉ trích chính sách tiền tệ diều hâu của Fed, ông so sánh mức trần lãi suất cơ bản 4,25% hiện nay của Mỹ với lãi suất của những nước mà ông cho là có tín nhiệm thấp hơn Mỹ.",
+          "\"Thụy Sĩ có lãi suất bằng 0 chỉ vì chúng ta mua rất nhiều hàng của họ, và các nước khác cũng gần mức 0\", ông viết. \"Mỹ phải xem xét lại nghiêm túc cơ cấu chi phí trong tương lai.\" Ông cho rằng các nước duy trì được lãi suất thấp hơn Mỹ là nhờ hỗ trợ kinh tế từ Mỹ: \"Vì hầu như mọi nước trả lãi suất thấp hơn chúng ta đều đang nhận trợ cấp đáng kể từ Mỹ, chúng ta phải trả mức lãi suất thấp nhất thế giới.\"",
+          "\"Nếu Fed phá hủy tài sản của chúng ta và khiến cỗ máy kinh tế vĩ đại mà chúng ta xây dựng trong hai năm qua không vận hành được, những điều rất tồi tệ sẽ xảy ra rất nhanh\", ông cảnh báo. Ông cũng khẳng định chi phí lãi nợ của chính phủ liên bang đã lên mức cao kỷ lục, vượt toàn bộ ngân sách quốc phòng và trở thành khoản chi lớn nhất của Mỹ. Đây là lần thứ hai trong chưa đầy một tuần ông công khai chỉ trích Fed; hôm 23/12, ông cũng nói Fed và những \"đợt tăng lãi suất vô lý\" là vấn đề lớn với Mỹ hơn cả Trung Quốc.",
+          "Dù vậy, Fed vẫn để ngỏ khả năng thắt chặt thêm. Sau đợt nâng lãi suất thêm 0,25 điểm phần trăm trong tháng này, biểu đồ dot plot của Fed dự báo năm sau sẽ có ít nhất hai lần tăng cùng biên độ, và một số chủ tịch Fed khu vực cũng nêu nhu cầu tăng tiếp. Chủ tịch Fed Kevin Warsh nhận định kinh tế Mỹ vẫn tăng trưởng vững sau đợt tăng lãi suất nhưng lạm phát còn cao. \"Ủy ban Thị trường Mở Liên bang (FOMC) sẽ đạt được ổn định giá cả\", ông nói, nhấn mạnh lạm phát là một trong những gánh nặng mang tính lũy thoái và bất công nhất với người Mỹ."
+        ]
+      }
+    ],
+    "tags": ["Fed", "Donald Trump", "Lãi suất"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184310" }
+  },
+  {
     "slug": "trump-tuyen-bo-khong-kich-cuba-bitcoin-duoi-48500-usd-rui-ro-leo-thang",
     "image": "/thumbs/trump-tuyen-bo-khong-kich-cuba-bitcoin-duoi-48500-usd-rui-ro-leo-thang.jpg",
     "locale": "vi",
