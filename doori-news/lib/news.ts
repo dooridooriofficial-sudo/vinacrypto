@@ -121,6 +121,83 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "validator-vet-escrowburn-khong-ai-ep-duoc-ai-ung-ho-co-the-tach-mang-rieng",
+    "image": "/thumbs/validator-vet-escrowburn-khong-ai-ep-duoc-ai-ung-ho-co-the-tach-mang-rieng.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "Validator XRPL Vet về EscrowBurn: XRP ký quỹ vẫn do Ripple kiểm soát trừ khi chính Ripple yêu cầu thay đổi, ai muốn đốt thì có thể tách ra mạng riêng",
+    "excerpt": "Vet cho rằng validator không thể tự đốt XRP của người khác và không ai ép được node, sàn hay Ripple chạy một bản sửa đổi giao thức.",
+    "summary": ["Validator XRP Ledger Vet cho rằng số XRP trong ký quỹ vẫn do Ripple kiểm soát trừ khi chính Ripple yêu cầu thay đổi, và ông tin Quỹ XRP Ledger sẽ không áp dụng đề xuất EscrowBurn.", "Theo Vet, không ai có thể ép validator, nhà vận hành node, sàn giao dịch, Ripple hay người dùng áp dụng một thay đổi giao thức; mỗi bên tự chọn phần mềm mình chạy.", "Người ủng hộ đốt ký quỹ có thể sửa mã, tập hợp người cùng chí hướng và lập mạng riêng, nhưng ông cảnh báo tiền lệ đó có thể dẫn tới những lần tách mạng tiếp theo."],
+    "body": [
+      {
+        "p": [
+          "Giữa lúc việc đốt XRP ký quỹ của Ripple được quan tâm trở lại sau khi đề xuất mới EscrowBurn trên GitHub muốn đốt vĩnh viễn khoảng 30,8 tỷ XRP trong ký quỹ, validator XRP Ledger Vet (@Vet_X0) đã lên tiếng giải thích cấu trúc phi tập trung của mạng trao cho người tham gia quyền kiểm soát các thay đổi giao thức ra sao.",
+          "Vet cho biết số XRP ký quỹ vẫn nằm dưới quyền kiểm soát của Ripple trừ khi chính công ty yêu cầu thay đổi. Ông lưu ý những đề xuất đốt XRP ký quỹ tương tự từng xuất hiện trước đây, và bày tỏ niềm tin rằng Quỹ XRP Ledger sẽ không áp dụng đề xuất mới nhất.",
+          "Theo Vet, không ai có thể buộc validator, nhà vận hành node, sàn giao dịch, Ripple hay từng người dùng áp dụng một thay đổi giao thức cụ thể; mỗi bên tự quyết định phần mềm mình chạy. Những người ủng hộ đốt ký quỹ có thể sửa mã XRP Ledger, thu hút người cùng quan điểm và lập một mạng riêng, còn những ai muốn giữ quy tắc hiện tại có thể tiếp tục dùng XRP Ledger gốc, nơi Ripple vẫn giữ số XRP ký quỹ.",
+          "Ông cũng giải thích validator không thể tự đốt XRP của người khác. Nhà vận hành node trước hết chọn cài phiên bản phần mềm nào, và lựa chọn đó quyết định họ có ủng hộ bản sửa đổi hay không. Họ cũng chọn danh sách validator tin cậy để phối hợp các chức năng như thứ tự giao dịch, ngày kích hoạt bản sửa đổi, phí và mức dự trữ, và có thể đổi danh sách bất cứ lúc nào. Việc validator bỏ phiếu là để phối hợp kích hoạt đồng loạt; nếu các node kích hoạt bản sửa đổi vào những thời điểm khác nhau, XRP Ledger có thể bị tách nhánh tạm thời.",
+          "Vet còn nêu một điểm khác: nhóm lập mạng riêng để đốt ký quỹ của Ripple sẽ tạo ra tiền lệ trong chính cộng đồng mới đó. Ông đặt câu hỏi liệu sau này có người trong nhóm đề xuất đốt tài sản của một thành viên khác hay không, và cho rằng những bất đồng như vậy có thể kéo theo các lần tách mạng tiếp theo. Rốt cuộc, quyết định đi theo mạng nào là của những người tham gia."
+        ]
+      }
+    ],
+    "tags": ["XRP", "EscrowBurn", "Vet"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/xrpl-validator-says-xrp-in-ripple-escrow-stays-unless-this-happens/" }
+  },
+  {
+    "slug": "do-kho-dao-bitcoin-giam-5-94-lan-dau-giam-ca-nam-tu-2009",
+    "image": "/thumbs/do-kho-dao-bitcoin-giam-5-94-lan-dau-giam-ca-nam-tu-2009.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "Độ khó đào Bitcoin giảm 5,94%, nhiều khả năng lần đầu giảm cả năm kể từ khi mạng ra đời năm 2009",
+    "excerpt": "Năm nay có 14 trong 26 lần điều chỉnh là giảm, nhiều nhất từ trước tới nay; 10 công ty đào lớn ước tính đã bán khoảng 17.021 BTC từ 1 đến 22/12.",
+    "summary": ["Theo dữ liệu Mempool, ngày 27/12 độ khó đào Bitcoin được điều chỉnh từ 134,68 nghìn tỷ xuống 126,67 nghìn tỷ ở block 981.792, giảm 5,94% và thấp hơn 14,6% so với mức đầu năm.", "Ngay cả năm 2021, khi lệnh cấm đào của Trung Quốc khiến độ khó có lúc rơi 28%, cả năm vẫn tăng khoảng 30%; năm nay 14 trong 26 lần điều chỉnh là giảm, nhiều nhất từ trước tới nay.", "Gaah, một nhà phân tích dữ liệu chuỗi khối, ước tính 10 công ty đào lớn đã bán khoảng 17.021 BTC từ 1 đến 22/12, mức theo tháng lớn nhất kể từ khi dữ liệu bắt đầu được thu thập năm 2018."],
+    "body": [
+      {
+        "p": [
+          "Độ khó đào Bitcoin vừa giảm gần 6%, khiến chỉ số này nhiều khả năng ghi nhận năm giảm đầu tiên kể từ khi mạng lưới ra đời.",
+          "Theo nền tảng dữ liệu mạng Bitcoin Mempool, ngày 27/12 độ khó đào được điều chỉnh từ 134,68 nghìn tỷ xuống 126,67 nghìn tỷ tại độ cao block 981.792, tức giảm 5,94%. Mức này thấp hơn 14,6% so với 148,26 nghìn tỷ đầu năm. Lần điều chỉnh tiếp theo dự kiến vào khoảng ngày 10/1 năm sau.",
+          "Vì vậy, khả năng độ khó đào giảm tính theo cả năm, lần đầu tiên kể từ khi mạng ra đời năm 2009, đã tăng lên. Năm 2021, khi lệnh cấm đào của Trung Quốc khiến độ khó có lúc lao dốc 28%, cả năm vẫn tăng khoảng 30%. Trong 26 lần điều chỉnh năm nay có 14 lần giảm, nhiều nhất từ trước tới nay. Hashrate bình quân 7 ngày gần nhất là 859 EH/s, giảm khoảng 20% so với cùng kỳ năm trước.",
+          "Nguyên nhân được chỉ ra là lợi nhuận của thợ đào xấu đi khi giá Bitcoin giảm khoảng 43% trong một năm qua. Tháng trước, JPMorgan ước tính chi phí sản xuất mỗi Bitcoin vào khoảng 86.000 USD và cho rằng việc các công ty đào kém lãi rút lui có thể kéo hashrate và độ khó đi xuống. Hashprice, chỉ số doanh thu trên mỗi đơn vị sức tính, chạm đáy lịch sử 18,27 USD mỗi PH/s một ngày vào ngày 5/12, sau đó hồi lên khoảng 25 USD nhưng vẫn thấp xa mức trung bình 37,97 USD của tháng 10.",
+          "Lực bán từ thợ đào cũng tăng. Nhà phân tích dữ liệu chuỗi khối Gaah ước tính 10 công ty đào lớn gồm MARA Holdings, Riot Platforms và CleanSpark đã bán khoảng 17.021 BTC từ ngày 1 đến 22/12, mức theo tháng lớn nhất kể từ khi dữ liệu bắt đầu được thu thập năm 2018.",
+          "Dù vậy, đợt giảm độ khó lần này được dự báo sẽ cải thiện phần nào lợi nhuận cho các thợ đào còn trụ lại: với cùng sức tính, họ có thể thu về nhiều hơn khoảng 6,3% Bitcoin so với trước."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Độ khó đào", "Thợ đào"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127448" }
+  },
+  {
+    "slug": "etf-bitcoin-spot-hut-rong-tuan-giang-sinh-dau-tien-7-4-trieu-usd",
+    "image": "/thumbs/etf-bitcoin-spot-hut-rong-tuan-giang-sinh-dau-tien-7-4-trieu-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "ETF Bitcoin spot ở Mỹ hút ròng 7,4 triệu USD tuần qua, lần đầu có dòng tiền vào trong tuần Giáng sinh kể từ khi ra mắt",
+    "excerpt": "Riêng ngày 24/12 hút ròng 281,7 triệu USD, nhiều nhất kể từ 8/12; tuy vậy lũy kế năm nay vẫn bị rút ròng khoảng 7,54 tỷ USD.",
+    "summary": ["Theo dữ liệu SoSoValue, nhóm ETF Bitcoin spot tại Mỹ hút ròng 7,4 triệu USD tuần qua, sau khi bị rút ròng 902,3 triệu USD tuần trước đó.", "Đây là lần đầu nhóm quỹ này có dòng tiền vào trong một tuần có Giáng sinh kể từ khi ra mắt tháng 1/2024; riêng ngày 24/12 hút ròng 281,7 triệu USD.", "Lũy kế năm nay vẫn bị rút ròng khoảng 7,54 tỷ USD; nếu cuối năm không có dòng tiền lớn quay lại, nhiều khả năng đây sẽ là năm rút ròng đầu tiên kể từ khi ra mắt."],
+    "body": [
+      {
+        "p": [
+          "Nhóm quỹ ETF Bitcoin spot niêm yết tại Mỹ đã đảo chiều sang hút ròng trong tuần qua nhờ lượng vốn lớn đổ vào trước kỳ nghỉ Giáng sinh.",
+          "Theo dữ liệu SoSoValue, tuần trước nhóm quỹ này hút ròng tổng cộng 7,4 triệu USD, trái ngược với mức rút ròng 902,3 triệu USD của tuần liền trước. Đây là lần đầu tiên các quỹ ghi nhận dòng tiền vào trong một tuần có Giáng sinh kể từ khi sản phẩm ra mắt tháng 1/2024.",
+          "Ngày 21 và 22/12, các quỹ lần lượt bị rút ròng 216,7 triệu USD và 77,4 triệu USD, nhưng ngày 23/12 hút ròng 19,8 triệu USD và đảo chiều. Đến 24/12, ngày trước Giáng sinh, dòng tiền vào đạt 281,7 triệu USD, mức một ngày lớn nhất kể từ 8/12.",
+          "Theo từng quỹ, IBIT của BlackRock hút ròng 100,6 triệu USD và FBTC của Fidelity 41,1 triệu USD trong tuần. Ngược lại, TBIT của 21Shares bị rút 62,7 triệu USD, GBTC của Grayscale 39,2 triệu USD và BITB của Bitwise 35,5 triệu USD.",
+          "Tuy vậy, lũy kế năm nay nhóm quỹ này vẫn bị rút ròng khoảng 7,54 tỷ USD. Sau mức rút kỷ lục 6,2 tỷ USD trong tháng 11, riêng tháng này đã có thêm khoảng 1,7 tỷ USD chảy ra. Nếu không có dòng tiền lớn quay lại trước cuối năm, nhiều khả năng đây sẽ là năm đầu tiên nhóm quỹ bị rút ròng kể từ khi ra mắt.",
+          "Ở các nhóm khác, ETF Ethereum spot hút ròng 16,8 triệu USD, tuần thứ hai liên tiếp có dòng tiền vào. ETF Zcash (ZEC) spot hút 20,5 triệu USD, nhiều nhất trong 15 nhóm ETF tài sản số spot mà SoSoValue theo dõi, còn ETF Hyperliquid (HYPE) và XRP lần lượt hút 8,4 triệu USD và 4,4 triệu USD. ETF Solana (SOL) bị rút 2,3 triệu USD. Toàn thị trường ETF tài sản số spot ở Mỹ hút ròng khoảng 54,7 triệu USD trong tuần, sau khi bị rút 846,3 triệu USD tuần trước đó."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "ETF", "SoSoValue"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127442" }
+  },
+  {
     "slug": "escrowburn-khao-sat-69-ung-ho-dot-30-8-ty-xrp-bill-morgan-hoai-nghi-garlinghouse-2021",
     "image": "/thumbs/escrowburn-khao-sat-69-ung-ho-dot-30-8-ty-xrp-bill-morgan-hoai-nghi-garlinghouse-2021.jpg",
     "locale": "vi",
