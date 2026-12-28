@@ -121,6 +121,106 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "mt-gox-chuyen-34358-btc-sau-6-thang-1-66-ty-usd",
+    "image": "/thumbs/mt-gox-chuyen-34358-btc-sau-6-thang-1-66-ty-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "Mt. Gox chuyển 34.358 BTC trị giá khoảng 1,66 tỷ USD ra ngoài sau khoảng 6 tháng im ắng",
+    "excerpt": "Mục đích cụ thể của đợt chuyển và việc có liên quan đến trả nợ chủ nợ hay không vẫn chưa được xác nhận; hạn trả nợ đã được lùi tới 31/10/2027.",
+    "summary": ["Theo nền tảng phân tích dữ liệu chuỗi khối Lookonchain, sàn Mt. Gox đã phá sản vừa chuyển tổng cộng 34.358 BTC, trị giá khoảng 1,66 tỷ USD, trong vòng một giờ.", "Đây là đợt chuyển Bitcoin quy mô lớn đầu tiên của Mt. Gox sau khoảng 6 tháng.", "Các đợt di chuyển tài sản của Mt. Gox thường gắn với quy trình trả nợ chủ nợ dưới sự giám sát của tòa án, nhưng mục đích lần này chưa được xác nhận."],
+    "body": [
+      {
+        "p": [
+          "Mt. Gox, sàn giao dịch tài sản số đã phá sản, vừa chuyển một lượng lớn Bitcoin ra bên ngoài sau khoảng 6 tháng.",
+          "Theo nền tảng phân tích dữ liệu chuỗi khối Lookonchain, ngày 28/12 Mt. Gox đã di chuyển tổng cộng 34.358 BTC trong vòng một giờ, trị giá khoảng 1,66 tỷ USD.",
+          "Việc di chuyển tài sản của Mt. Gox thường liên quan đến quy trình hoàn trả cho chủ nợ được tiến hành dưới sự giám sát của tòa án. Hạn chót trả nợ cho chủ nợ hiện đã được gia hạn đến ngày 31/10/2027.",
+          "Tuy nhiên, mục đích cụ thể của đợt chuyển tiền lần này và việc có phải để trả nợ chủ nợ hay không vẫn chưa được xác nhận."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Mt. Gox", "Lookonchain"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127469" }
+  },
+  {
+    "slug": "haseeb-qureshi-dragonfly-thua-nhan-du-bao-bitcoin-150000-usd-sai",
+    "image": "/thumbs/haseeb-qureshi-dragonfly-thua-nhan-du-bao-bitcoin-150000-usd-sai.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "Haseeb Qureshi của Dragonfly tự chấm dự báo 2026: đúng 21/32 nhưng sai hoàn toàn giá Bitcoin 150.000 USD và thiệt hại do hack",
+    "excerpt": "\"Con số này đánh giá quá cao kết quả thực tế\", ông viết; nguồn cung stablecoin giảm khoảng 8% thay vì tăng 60% như dự báo.",
+    "summary": ["Ngày 27/12, đối tác điều hành quỹ đầu tư mạo hiểm Dragonfly Haseeb Qureshi viết trên X rằng trong 32 dự báo về thị trường năm nay, 21 đúng, 7 sai và 4 chưa phân định.", "Ông thừa nhận đã đoán sai hoàn toàn hai vấn đề quan trọng nhất là giá Bitcoin và thiệt hại do hack; giá thực tế thấp hơn khoảng 67% so với dự báo Bitcoin vượt 150.000 USD cuối năm.", "Nguồn cung stablecoin giảm khoảng 8% thay vì tăng 60%, nhưng khối lượng thanh toán bằng stablecoin tăng khoảng 50%."],
+    "body": [
+      {
+        "p": [
+          "Haseeb Qureshi, đối tác điều hành của quỹ đầu tư mạo hiểm chuyên về tài sản số Dragonfly, nhìn lại các dự báo thị trường năm nay và thừa nhận những dự đoán chính như giá Bitcoin đã sai. Ông đoán khá đúng các thay đổi chi tiết trong ngành nhưng lạc quan quá mức về toàn thị trường.",
+          "Trên X ngày 27/12, Qureshi cho biết trong 32 dự báo về năm nay mà ông đưa ra hồi cuối năm ngoái, 21 dự báo đúng, 7 sai và 4 chưa thể phân định. Chỉ tính các mục đã rõ thì tỷ lệ đúng là 75%. Nhưng ông tự nhận xét: \"Con số này đánh giá quá cao kết quả thực tế, vì tôi đã đoán sai hoàn toàn những vấn đề quan trọng nhất là giá Bitcoin và thiệt hại do hack.\"",
+          "Cuối năm ngoái, Qureshi dự báo Bitcoin sẽ vượt 150.000 USD vào cuối năm nay. Ngày 25/12, giá Bitcoin là 49.875 USD, thấp hơn dự báo khoảng 67%. Dự báo Đạo luật CLARITY về cấu trúc thị trường tài sản số của Mỹ được ban hành trong năm cũng chưa thành hiện thực.",
+          "Với stablecoin, ông dự báo nguồn cung tăng khoảng 60% nhưng thực tế giảm khoảng 8%. Dù vậy, khối lượng thanh toán bằng stablecoin tăng khoảng 50%, và giá trị thanh toán thẻ gắn với stablecoin tăng 200–300%, thấp xa mức dự báo 1.000%. Thị phần USDT của Tether được ông dự báo giảm về khoảng 55% nhưng vẫn ở mức 61%.",
+          "Các dự báo về DeFi khá chính xác: giao dịch perpetual dựa trên cổ phiếu, gần như chưa có hồi đầu năm, nay chiếm hơn 20% khối lượng perpetual trên DeFi; thị phần sàn DEX cho perpetual tập trung vào vài nền tảng, và thị trường dự đoán như Polymarket, Kalshi tăng mạnh. Với AI, ông vẫn thận trọng: AI chủ yếu dùng trong phát triển phần mềm và bảo mật, còn thanh toán và thương mại giữa các AI agent chưa đạt quy mô đáng kể.",
+          "Theo Qureshi, số vụ hack năm nay tăng lên khoảng gấp ba so với năm ngoái. Trung vị thiệt hại mỗi vụ giảm hơn 50%, nhưng tổng thiệt hại vẫn cao hơn năm trước."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Dragonfly", "Haseeb Qureshi"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184096" }
+  },
+  {
+    "slug": "xrp-gan-10-nam-chua-tru-vung-2-usd-schwab-flare-nhu-cau-thuc",
+    "image": "/thumbs/xrp-gan-10-nam-chua-tru-vung-2-usd-schwab-flare-nhu-cau-thuc.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "XRP gần 10 năm chưa trụ vững trên 2 USD… chuyên gia Charles Schwab và CEO Flare: cần nhu cầu sử dụng thực",
+    "excerpt": "Từ lần đầu vượt 2 USD năm 2017, XRP chưa lần nào đóng cửa năm trên mốc này; năm nay giảm khoảng 58%, xuống dưới 0,78 USD.",
+    "summary": ["Kể từ lần đầu vượt 2 USD năm 2017, XRP chưa từng có giá đóng cửa năm trên mốc này; năm nay giảm khoảng 58%, xuống dưới 0,78 USD.", "Jim Ferraioli của Charles Schwab cho rằng stablecoin đang thách thức mô hình thanh toán truyền thống của XRP và ông sẽ giữ góc nhìn thận trọng cho tới khi có bằng chứng hướng đi mới của Ripple dẫn tới việc tổ chức áp dụng rộng rãi.", "CEO Flare Network Hugo Philion nói nếu không có cơ chế rộng khiến nguồn cung khan hiếm so với nhu cầu, XRP khó đạt kết quả nhà đầu tư kỳ vọng, và DeFi là phương án thực tế nhất và duy nhất."],
+    "body": [
+      {
+        "p": [
+          "Dù liên tiếp có tin tốt như việc bất định pháp lý được tháo gỡ, XRP gần 10 năm vẫn chưa trụ vững trên mốc 2 USD, khiến nhiều ý kiến cho rằng đồng tiền này cần có nhu cầu sử dụng thực chất.",
+          "Kể từ lần đầu vượt 2 USD năm 2017, XRP chưa từng có giá đóng cửa năm nào cao hơn mức này. Riêng năm nay, XRP giảm khoảng 58% và đang ở dưới 0,78 USD. Diễn biến này trái ngược với xu hướng dài hạn của Bitcoin, Ethereum hay Dogecoin: Bitcoin đã giảm mạnh từ đỉnh lịch sử khoảng 126.000 USD nhưng vẫn cao gấp hơn hai lần đỉnh 20.000 USD năm 2017, trong khi những ai mua XRP quanh 2 USD thời đó vẫn đang lỗ đáng kể.",
+          "Một luồng phân tích trên thị trường cho rằng sự trỗi dậy của stablecoin đã làm yếu sức cạnh tranh của XRP với vai trò phương tiện thanh toán. \"Sự xuất hiện của stablecoin đang thách thức mô hình ứng dụng thanh toán truyền thống của XRP\", Jim Ferraioli, phụ trách nghiên cứu và chiến lược tài sản số tại Trung tâm Nghiên cứu Tài chính của Charles Schwab, nói. \"Ripple đang tái định hướng XRP Ledger theo hướng tập trung vào stablecoin và hợp đồng thông minh.\" Ông nói thêm sẽ duy trì quan điểm thận trọng so với các blockchain cạnh tranh cho tới khi có bằng chứng rằng hướng đi mới này dẫn tới việc các tổ chức áp dụng rộng rãi.",
+          "Hugo Philion, CEO Flare Network, cũng nhấn mạnh tầm quan trọng của nhu cầu sử dụng thực. \"XRP có thể lên xuống theo thị trường, hoặc đạt lợi suất tương đối cao nhờ các thông báo mới và việc mở rộng ứng dụng từng bước\", ông nói, \"nhưng nếu không có cơ chế rộng khiến nguồn cung trở nên khan hiếm so với nhu cầu thì khó mang lại kết quả mà nhà đầu tư kỳ vọng.\" Theo ông, \"phương án thực tế nhất và duy nhất cho việc này là DeFi\".",
+          "Ripple đã khép lại tranh chấp pháp lý với SEC vào tháng 8 năm ngoái và tháng 10 vừa qua được Văn phòng Kiểm soát Tiền tệ Mỹ (OCC) cấp phê duyệt cuối cùng để lập ngân hàng ủy thác chịu giám sát liên bang. Dù vậy, từ năm 2024 đến nay, XRP ba năm liền không tạo được đà tăng bền vững trên 2 USD. Theo phân tích được dẫn lại, xét diễn biến giá lặp lại trong thời gian dài, vùng trên 2 USD đã trở thành vùng kháng cự nơi bên bán áp đảo bên mua, và để vượt qua ổn định, XRP cần nhu cầu sử dụng thực tăng lên chứ không chỉ việc gỡ bỏ bất định pháp lý."
+        ]
+      }
+    ],
+    "tags": ["XRP", "Charles Schwab", "Flare"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127470" }
+  },
+  {
+    "slug": "ban-sua-doi-confidentialtransfer-xrpl-22-tren-35-validator-can-29",
+    "image": "/thumbs/ban-sua-doi-confidentialtransfer-xrpl-22-tren-35-validator-can-29.jpg",
+    "locale": "vi",
+    "date": "2026-12-28",
+    "kind": "news",
+    "title": "Bản sửa đổi ConfidentialTransfer trên XRP Ledger được 22/35 validator ủng hộ, còn thiếu 7 phiếu để đạt ngưỡng 29",
+    "excerpt": "Tính năng giữ kín số lượng và số dư khi chuyển token đa năng (MPT); cần duy trì trên ngưỡng 80% trong hai tuần liên tiếp mới được kích hoạt.",
+    "summary": ["Theo ảnh chụp số liệu bỏ phiếu do tài khoản Xaif Crypto chia sẻ trên X ngày 26/12, bản sửa đổi ConfidentialTransfer đang được 22 trong 35 validator tin cậy của XRP Ledger ủng hộ.", "Ngưỡng kích hoạt là 80%, tức ít nhất 29 validator, nên cần thêm 7 phiếu; sau đó mức ủng hộ phải giữ trên ngưỡng trong hai tuần liên tiếp.", "Bản sửa đổi bổ sung tính năng riêng tư cho việc chuyển token đa năng (MPT), giữ kín số lượng và số dư nhưng vẫn cho bên được phép xác minh khi cần; nó không áp dụng cho các giao dịch XRP thông thường."],
+    "body": [
+      {
+        "p": [
+          "Một quyết định quản trị có thể ảnh hưởng tới sức hút của XRP Ledger với các tổ chức tài chính đang chờ thêm phiếu của validator. Theo ảnh chụp số liệu do tài khoản bình luận XRP Xaif Crypto chia sẻ trên X ngày 26/12, bản sửa đổi ConfidentialTransfer hiện được 22 trong 35 validator tin cậy của mạng ủng hộ.",
+          "\"Ngân hàng muốn quyền riêng tư. XRPL xây dựng ConfidentialTransfer cho điều đó. Nhưng validator đang kẹt ở 22/35, cần 29\", Xaif viết. \"Không có quyền riêng tư thì không có tiền thật từ ngân hàng.\"",
+          "Bản sửa đổi bổ sung tính năng riêng tư cho việc chuyển các token đa năng (Multi-Purpose Token, MPT), được thiết kế để giữ kín số lượng token và số dư nhưng vẫn cho phép các bên được ủy quyền xác minh thông tin khi cần. Tính năng này liên quan tới MPT được hỗ trợ chứ không áp dụng cho các giao dịch XRP thông thường; giá trị của nó với XRP đến từ hạ tầng token hóa của sổ cái và khả năng thu hút hoạt động của tổ chức.",
+          "Ngưỡng kích hoạt là 80%, nghĩa là cần ít nhất 29 validator ủng hộ, tức thêm 7 phiếu trong số 13 validator chưa chấp thuận. Sau khi đạt ngưỡng, mức ủng hộ còn phải duy trì trên 80% trong hai tuần liên tiếp.",
+          "Trong phần phản hồi, một thành viên cộng đồng gắn tính năng này với kế hoạch cho vay trên XRPL và cho rằng chuyển khoản bảo mật là điều cần có trước khi được áp dụng ở quy mô lớn. Một người khác lại đặt câu hỏi liệu riêng ConfidentialTransfer có đẩy nhanh việc tổ chức áp dụng XRP và XRPL hay không, khi Ethereum, Solana và Canton đều đã có tổ chức sử dụng."
+        ]
+      }
+    ],
+    "tags": ["XRP", "ConfidentialTransfer", "Validator"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/13-validators-are-deciding-xrps-future-right-now-heres-what-happened/" }
+  },
+  {
     "slug": "validator-vet-escrowburn-khong-ai-ep-duoc-ai-ung-ho-co-the-tach-mang-rieng",
     "image": "/thumbs/validator-vet-escrowburn-khong-ai-ep-duoc-ai-ung-ho-co-the-tach-mang-rieng.jpg",
     "locale": "vi",
