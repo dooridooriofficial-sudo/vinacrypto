@@ -121,6 +121,57 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "putin-ky-luat-phat-tu-den-5-nam-dao-bitcoin-trai-phep-nga",
+    "image": "/thumbs/putin-ky-luat-phat-tu-den-5-nam-dao-bitcoin-trai-phep-nga.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Putin ký luật phạt tù tới 5 năm với đào coin trái phép… Nga đang là nước đào Bitcoin lớn thứ hai thế giới",
+    "excerpt": "Khoảng 50.000 cá nhân và doanh nghiệp được ước tính đang đào coin ở Nga, nhưng chỉ 1.489 đơn vị đã đăng ký chính thức.",
+    "summary": ["Tổng thống Nga Vladimir Putin đã ký sửa đổi Bộ luật Hình sự, bổ sung chế tài với hoạt động đào tài sản số trái phép và vận hành hạ tầng đào chưa đăng ký; luật có hiệu lực 10 ngày sau khi công bố.", "Đơn vị vi phạm nghĩa vụ đăng ký có thu nhập hoặc gây thiệt hại trên 3,5 triệu rúp có thể bị phạt tới 1,5 triệu rúp hoặc 2 năm lao động cưỡng bức; phạm tội có tổ chức hoặc quy mô trên 13 triệu rúp có thể lĩnh tới 5 năm tù.", "Theo Hashrate Index, đến cuối quý 3, Nga chiếm 18,1% hashrate Bitcoin toàn cầu, đứng thứ hai sau Mỹ (35,6%) và cao hơn Trung Quốc (11,7%)."],
+    "body": [
+      {
+        "p": [
+          "Tổng thống Nga Vladimir Putin đã ký luật áp mức án tối đa 5 năm tù với hoạt động đào tài sản số trái phép. Từng hợp pháp hóa việc đào Bitcoin để đối phó lệnh trừng phạt tài chính của phương Tây, Nga nay siết mạnh tay hơn với các đơn vị đào chưa đăng ký.",
+          "Theo thông tin công bố ngày 28/12, ông Putin đã ký sửa đổi Bộ luật Hình sự, bổ sung điều khoản xử lý hình sự với việc đào tài sản số trái phép và vận hành hạ tầng đào chưa đăng ký. Luật có hiệu lực 10 ngày sau khi được công bố chính thức.",
+          "Theo luật mới, đơn vị đào vi phạm nghĩa vụ đăng ký mà có thu nhập hoặc gây thiệt hại vượt 3,5 triệu rúp có thể bị phạt tới 1,5 triệu rúp hoặc chịu 2 năm lao động cưỡng bức. Trường hợp phạm tội có tổ chức, hoặc thu nhập, thiệt hại vượt 13 triệu rúp, mức án có thể lên tới 5 năm tù. Tài sản có được từ đào trái phép cũng có thể bị tịch thu.",
+          "Nga vốn giữ thái độ tiêu cực với tài sản số. Năm 2020, nước này công nhận địa vị pháp lý của tài sản số nhưng cấm dùng để thanh toán hàng hóa, dịch vụ; tháng 1/2022, ngân hàng trung ương Nga còn đề xuất cấm hoàn toàn giao dịch và đào coin. Chính sách đổi hướng khi phương Tây tăng trừng phạt tài chính sau cuộc xâm lược Ukraine: tháng 11/2024, Nga hợp pháp hóa đào coin và cho phép dùng tài sản số trong thanh toán ngoại thương, từ tháng 9 năm nay cho phép nhà đầu tư cá nhân đáp ứng điều kiện được đầu tư tài sản số. Việc dùng tài sản số làm phương tiện thanh toán trong nước vẫn bị cấm.",
+          "Vấn đề là sau khi hợp pháp hóa, phần lớn hoạt động đào vẫn nằm ngoài tầm quản lý. Cơ quan Thuế Liên bang Nga ước tính, tính đến tháng 3 năm nay, khoảng 50.000 cá nhân và doanh nghiệp đang đào coin trong nước, nhưng chỉ 1.489 đơn vị đăng ký chính thức. Mức tiêu thụ điện cũng là gánh nặng: để giải quyết thiếu điện, từ tháng 1 năm ngoái chính phủ đã cấm đào coin ở 10 vùng, gồm Dagestan và Chechnya, cho tới năm 2031.",
+          "Theo công ty dữ liệu đào coin Hashrate Index, đến cuối quý 3 năm nay, Nga chiếm 18,1% hashrate Bitcoin toàn cầu, đứng thứ hai sau Mỹ (35,6%) và cao hơn Trung Quốc (11,7%)."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Nga", "Khai thác"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184550" }
+  },
+  {
+    "slug": "glassnode-phi-giao-dich-bitcoin-thap-nhat-7-nam-dia-chi-hoat-dong-thap-nhat-tu-2020",
+    "image": "/thumbs/glassnode-phi-giao-dich-bitcoin-thap-nhat-7-nam-dia-chi-hoat-dong-thap-nhat-tu-2020.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Glassnode: Bitcoin tăng khoảng 6% tuần qua nhưng thu nhập phí của thợ đào thấp nhất khoảng 7 năm, địa chỉ hoạt động thấp nhất từ 2020",
+    "excerpt": "Lực mua trên thị trường giao ngay và phái sinh mạnh lên, nhưng nhu cầu giao dịch thực trên mạng lưới chưa hồi phục rõ.",
+    "summary": ["Theo báo cáo tuần của Glassnode, Bitcoin tăng khoảng 6% tuần qua nhưng thu nhập từ phí giao dịch của thợ đào xuống mức thấp nhất khoảng 7 năm.", "Số địa chỉ hoạt động trên mạng Bitcoin giảm về mức thấp nhất kể từ năm 2020, khi Glassnode bắt đầu thu thập dữ liệu này.", "Glassnode cho rằng lực mua trên thị trường giao ngay và phái sinh đã mạnh lên, nhưng nhu cầu giao dịch thực trên mạng lưới chưa hồi phục rõ rệt."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin bật tăng quanh kỳ nghỉ Giáng sinh, nhưng phí giao dịch trên mạng lưới và số địa chỉ hoạt động lại rơi về mức thấp nhất trong nhiều năm.",
+          "Trong báo cáo thị trường hằng tuần, công ty dữ liệu on-chain Glassnode cho biết Bitcoin tăng khoảng 6% tuần qua, trong khi thu nhập thợ đào nhận được từ phí giao dịch xuống mức thấp nhất khoảng 7 năm. Bitcoin có lúc vượt 50.000 USD hôm 25/12, hiện giao dịch quanh 49.000 USD.",
+          "Số địa chỉ hoạt động trên mạng Bitcoin cũng giảm về mức thấp nhất kể từ năm 2020, thời điểm Glassnode bắt đầu tổng hợp dữ liệu này. Theo Glassnode, lực mua trên cả thị trường giao ngay lẫn phái sinh đã mạnh lên trong nhịp hồi vừa qua, nhưng nhu cầu giao dịch thực trên mạng lưới chưa phục hồi rõ rệt.",
+          "Trên thị trường giao ngay, dòng tiền mua chủ động chấp nhận giá chào bán đã xuất hiện; trên thị trường hợp đồng tương lai không kỳ hạn, dòng lệnh của bên khớp giá thị trường (taker) cũng chuyển sang mua ròng từ ngày 22/12. Tuy nhiên, nhu cầu mua tăng trên sàn chưa chuyển thành hoạt động on-chain nhiều hơn. Thu nhập của thợ đào gồm phần thưởng khối mới và phí giao dịch, nhưng dù giá hồi phục, thu nhập từ phí lại giảm.",
+          "Theo một phân tích về báo cáo này, nếu phí giao dịch và số địa chỉ hoạt động cùng tăng sau kỳ nghỉ Giáng sinh, đó có thể là bằng chứng cho thấy nhu cầu Bitcoin đang hồi phục lan rộng ra toàn mạng lưới chứ không chỉ trên sàn. Tuy vậy, hiện vẫn khó đánh giá tình trạng hoạt động on-chain trầm lắng sẽ kéo dài bao lâu."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Glassnode", "Phí giao dịch"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127562" }
+  },
+  {
     "slug": "peter-schiff-strategy-mua-lai-strc-co-the-mat-37-bitcoin-moi-co-phieu",
     "image": "/thumbs/peter-schiff-strategy-mua-lai-strc-co-the-mat-37-bitcoin-moi-co-phieu.jpg",
     "locale": "vi",
