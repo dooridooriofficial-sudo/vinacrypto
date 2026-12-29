@@ -121,6 +121,80 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "peter-schiff-strategy-mua-lai-strc-co-the-mat-37-bitcoin-moi-co-phieu",
+    "image": "/thumbs/peter-schiff-strategy-mua-lai-strc-co-the-mat-37-bitcoin-moi-co-phieu.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Peter Schiff: Việc Strategy mua lại STRC có thể khiến cổ đông mất khoảng 37% lượng Bitcoin trên mỗi cổ phiếu",
+    "excerpt": "Schiff khẳng định cổ đông MSTR sẽ mất khoảng 37% lượng Bitcoin trên mỗi cổ phiếu; tuy vậy, phân tích đi kèm cho rằng dự báo này dựa trên giả định cực đoan.",
+    "summary": ["Peter Schiff viết trên X rằng \"quyết định sai lầm\" mua lại STRC sẽ khiến cổ đông MSTR mất khoảng 37% lượng Bitcoin trên mỗi cổ phiếu.", "Ông dự báo nếu xu hướng giảm của quý 4 kéo dài tới tháng 5 năm sau, cổ phiếu MSTR có thể rơi từ khoảng 63 USD xuống dưới 16 USD, còn Bitcoin có thể về quanh 20.000 USD.", "Theo phân tích được trích dẫn, kịch bản 37% đòi hỏi MSTR tiếp tục giảm khoảng 59% và Strategy mua lại toàn bộ khoảng 6,1 tỷ USD STRC còn lại; còn nếu lượng STRC giữ quanh 5 tỷ USD và MSTR trụ ở 63 USD, mức giảm có thể chỉ khoảng 3%."],
+    "body": [
+      {
+        "p": [
+          "Peter Schiff, người hoài nghi Bitcoin nổi tiếng và là người ủng hộ đầu tư vàng, cảnh báo chiến lược thu hồi cổ phiếu ưu đãi của Strategy (trước đây là MicroStrategy) có thể gây thiệt hại lớn cho cổ đông hiện hữu.",
+          "Tuần trước, Strategy bán 300 triệu USD cổ phiếu phổ thông (MSTR) nhưng không mua thêm Bitcoin. Thay vào đó, công ty dùng 242,6 triệu USD trong số tiền thu được để mua về STRC - cổ phần ưu đãi lãi suất thả nổi với cổ tức 12% mỗi năm.",
+          "\"Vì quyết định sai lầm là mua lại STRC, cổ đông MSTR sẽ mất khoảng 37% lượng Bitcoin trên mỗi cổ phiếu\", Schiff viết trên X. Ông dự báo nếu đà giảm của quý 4 năm nay kéo dài đến tháng 5 năm sau, giá cổ phiếu MSTR có thể rơi từ khoảng 63 USD hiện nay xuống dưới 16 USD, còn Bitcoin có thể giảm từ 48.600 USD về quanh 20.000 USD. Theo một thống kê, lượng Bitcoin trên mỗi cổ phiếu của Strategy đã giảm 9,6% từ đầu năm.",
+          "Strategy hiện nắm 855.000 BTC. Việc tạm dừng mua lần này cũng chấm dứt chuỗi 8 tuần mua liên tiếp, trong đó công ty đã chi khoảng 398 triệu USD để mua 6.480 BTC. Hồi tháng 11, Chủ tịch hội đồng quản trị Michael Saylor nói \"ưu tiên hàng đầu lúc này là hỗ trợ tín dụng số và củng cố STRC\". Saylor từng đặt tiêu chí chỉ bán cổ phiếu phổ thông để mua Bitcoin khi giá MSTR cao hơn ít nhất 1,3 lần giá trị tài sản ròng Bitcoin trên mỗi cổ phiếu, nhưng hiện tỷ lệ này chỉ khoảng 1,03 lần.",
+          "Dù vậy, phân tích đi kèm cho rằng dự báo giảm 37% của Schiff dựa trên giả định cực đoan. Để kịch bản đó thành hiện thực, MSTR phải tiếp tục giảm khoảng 59% với tốc độ như quý 4, và Strategy phải mua lại toàn bộ lượng STRC còn lại có mệnh giá khoảng 6,1 tỷ USD. Ngược lại, nếu lượng STRC đang lưu hành giữ quanh 5 tỷ USD và MSTR trụ được ở 63 USD, lượng Bitcoin trên mỗi cổ phiếu có thể chỉ giảm khoảng 3%."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Strategy", "Peter Schiff"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127537" }
+  },
+  {
+    "slug": "metaplanet-chuyen-2810-btc-tu-vi-lanh-lo-them-2-vi-moi",
+    "image": "/thumbs/metaplanet-chuyen-2810-btc-tu-vi-lanh-lo-them-2-vi-moi.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Metaplanet chuyển 2.810 BTC khỏi ví lạnh, lộ thêm 2 ví mới thuộc sở hữu công ty",
+    "excerpt": "Khoản chuyển trị giá khoảng 136,5 triệu USD; hiện chưa rõ mục đích cụ thể và liệu đây có phải đợt mua mới.",
+    "summary": ["Theo Onchain Lens, ngày 28/12 Metaplanet chuyển tổng cộng 2.810 BTC, khoảng 136,5 triệu USD, từ ví lạnh.", "Trong đó 790 BTC (38,38 triệu USD) đi vào 2 ví mới được xác định là của Metaplanet; 260 BTC (12,62 triệu USD) trong tổng số có nguồn gốc từ QCP Capital.", "Metaplanet đã ngừng công khai địa chỉ ví Bitcoin từ ngày 1/12; mục đích đợt chuyển và chuyện có mua thêm hay không vẫn còn bỏ ngỏ."],
+    "body": [
+      {
+        "p": [
+          "Metaplanet, công ty Nhật Bản tích trữ Bitcoin, vừa di chuyển một lượng lớn Bitcoin, đồng thời giới quan sát xác định thêm 2 địa chỉ ví thuộc sở hữu của công ty.",
+          "Theo công ty dữ liệu on-chain Onchain Lens, ngày 28/12 Metaplanet đã chuyển tổng cộng 2.810 BTC từ ví lạnh, trị giá khoảng 136,5 triệu USD. Trong số này, 790 BTC (khoảng 38,38 triệu USD) được chuyển vào 2 ví mới được xác định là của Metaplanet.",
+          "Cũng theo dữ liệu này, 260 BTC (khoảng 12,62 triệu USD) trong tổng lượng được chuyển có nguồn gốc từ QCP Capital, công ty giao dịch tài sản số.",
+          "Từ ngày 1/12, Metaplanet đã ngừng công khai địa chỉ ví Bitcoin của mình. Hiện chưa rõ công ty chuyển số Bitcoin này để làm gì, cũng như có mua thêm hay không."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Metaplanet", "Ví lạnh"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127541" }
+  },
+  {
+    "slug": "sec-sua-quy-dinh-von-cong-ty-chung-khoan-tai-san-so-chiet-khau-20-stablecoin-2",
+    "image": "/thumbs/sec-sua-quy-dinh-von-cong-ty-chung-khoan-tai-san-so-chiet-khau-20-stablecoin-2.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "SEC đề xuất sửa quy định vốn cho công ty chứng khoán: tài sản số chiết khấu 20%, stablecoin 2%… Bitcoin có thể vào tài khoản chứng khoán thông thường",
+    "excerpt": "Nếu được thông qua, công ty chứng khoán có thể cung cấp tài sản số và chứng khoán token hóa mà không cần lập pháp nhân riêng.",
+    "summary": ["Ngày 8/12, SEC công bố dự thảo sửa quy tắc an toàn tài chính cho công ty chứng khoán, gồm tiêu chuẩn lưu ký tài sản số và tính vốn tự có; dự thảo lấy ý kiến 60 ngày.", "Dự thảo đề xuất mức chiết khấu (haircut) 20% cho tài sản số đủ điều kiện, 2% cho stablecoin thanh toán tuân thủ Đạo luật GENIUS, và 15% cho cổ phiếu token hóa do chính doanh nghiệp phát hành.", "Giới trong ngành dự báo mô hình giao dịch Bitcoin, cổ phiếu token hóa và cổ phiếu niêm yết trong cùng một tài khoản chứng khoán có thể lan rộng, kéo theo cạnh tranh giữa Phố Wall và các sàn tài sản số."],
+    "body": [
+      {
+        "p": [
+          "SEC, cơ quan giám sát thị trường vốn Mỹ, đang thúc đẩy sửa quy định về lưu ký tài sản số và vốn tự có của công ty chứng khoán. Theo dự báo, cách giao dịch Bitcoin, cổ phiếu token hóa và cổ phiếu niêm yết truyền thống trong cùng một tài khoản chứng khoán thông thường có thể sẽ lan rộng, và cạnh tranh trực tiếp giữa các công ty chứng khoán Phố Wall với sàn tài sản số cũng có thể nóng lên.",
+          "Ngày 8/12, SEC công bố dự thảo sửa đổi quy tắc an toàn tài chính, trong đó có tiêu chuẩn lưu ký tài sản số và cách tính vốn tự có của công ty chứng khoán. Dự thảo sẽ trải qua 60 ngày lấy ý kiến. Nếu được thông qua, các công ty chứng khoán hiện hữu có thể cung cấp tài sản số và chứng khoán token hóa cùng các sản phẩm đầu tư truyền thống mà không cần thành lập pháp nhân riêng.",
+          "\"Có hàng triệu khách hàng muốn đầu tư vào tài sản số mà không phải tự dùng ví tài sản số\", Aaron Kaplan, đồng sáng lập kiêm đồng CEO công ty hạ tầng tài sản số Prometheum, nói. Tuy vậy, công ty chứng khoán muốn tự lưu ký tài sản số phải có hệ thống bảo vệ khóa riêng, đối chiếu lịch sử giao dịch trên blockchain và báo cáo cho cơ quan quản lý. Edward Nasty, phó chủ tịch cấp cao phụ trách pháp lý của Alpaca, cho biết tài sản số không được xếp là chứng khoán vẫn nằm ngoài phạm vi bảo vệ của Tập đoàn Bảo vệ Nhà đầu tư Chứng khoán Mỹ (SIPC).",
+          "Một điểm cốt lõi của dự thảo là mức chiết khấu giá trị (haircut) mà công ty chứng khoán phải trừ khỏi tài sản số nắm giữ khi tính vốn tự có. SEC đề xuất áp mức 20% cho tài sản số đủ điều kiện, ngang với hàng hóa giao ngay có thanh khoản cao, và 2% cho stablecoin thanh toán tuân thủ Đạo luật GENIUS. Như vậy, với tài sản trị giá 1 triệu USD, tài sản số đủ điều kiện thông thường bị trừ 200.000 USD, còn stablecoin đủ điều kiện chỉ bị trừ 20.000 USD. Cổ phiếu token hóa do chính doanh nghiệp chủ động phát hành chịu mức 15% như cổ phiếu niêm yết, còn loại do bên thứ ba phát hành sẽ được đánh giá riêng theo thanh khoản và rủi ro đối tác. \"Tiêu chuẩn vốn theo quy định phải phản ánh rủi ro kinh tế, chứ không phải độ mới lạ của công nghệ\", Chủ tịch SEC Paul Atkins nhấn mạnh.",
+          "Olivia Vanderwoude, phụ trách mảng token hóa của Ava Labs, dự báo mô hình công ty chứng khoán truyền thống giữ quan hệ khách hàng còn blockchain đảm nhận thanh toán giao dịch sẽ lan rộng. Dù vậy, thanh khoản phân tán giữa các sàn và mạng blockchain cùng khó khăn khi chuyển tài sản vẫn là bài toán phải giải. \"Dự thảo lần này mở ra kênh phân phối mới, nhưng khối lượng giao dịch thực tế sẽ phụ thuộc vào việc hệ thống thanh toán, thanh khoản và khả năng tương tác phát triển nhanh đến đâu\", bà nói."
+        ]
+      }
+    ],
+    "tags": ["SEC", "Token hóa", "Stablecoin"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184430" }
+  },
+  {
     "slug": "strategy-khong-mua-bitcoin-tuan-qua-mua-lai-243-trieu-usd-co-phieu-uu-dai-strc",
     "image": "/thumbs/strategy-khong-mua-bitcoin-tuan-qua-mua-lai-243-trieu-usd-co-phieu-uu-dai-strc.jpg",
     "locale": "vi",
