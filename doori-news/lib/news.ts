@@ -121,6 +121,105 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "etf-bitcoin-spot-my-lan-dau-rut-rong-ca-nam-7-45-ty-usd",
+    "image": "/thumbs/etf-bitcoin-spot-my-lan-dau-rut-rong-ca-nam-7-45-ty-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "ETF Bitcoin spot ở Mỹ sắp ghi nhận năm rút ròng đầu tiên kể từ khi ra mắt, lũy kế khoảng 7,45 tỷ USD",
+    "excerpt": "Năm 2024 hút ròng khoảng 35,2 tỷ USD, năm 2025 khoảng 21,3 tỷ USD; riêng tháng 11 năm nay mất khoảng 6,2 tỷ USD, mức rút theo tháng lớn nhất kể từ khi ra mắt.",
+    "summary": ["Theo Farside Investors, tính đến 24/12, nhóm ETF Bitcoin giao ngay của Mỹ bị rút ròng lũy kế khoảng 7,4487 tỷ USD trong năm, lần đầu rút ròng theo năm kể từ khi ra mắt năm 2024.", "Tháng 11 bị rút khoảng 6,2 tỷ USD, lớn nhất theo tháng từ khi ra mắt; tháng 6 mất khoảng 4,5 tỷ USD và tháng 12 tính đến 24/12 mất khoảng 1,7 tỷ USD.", "Rick Maeda của Levitas cho rằng nhà đầu tư đang chấp nhận lỗ để giảm vị thế tài sản số, vì giá mua bình quân của nhà đầu tư ETF cao hơn giá hiện tại."],
+    "body": [
+      {
+        "p": [
+          "Nhóm ETF Bitcoin giao ngay niêm yết tại Mỹ nhiều khả năng sẽ khép lại năm nay với dòng tiền rút ròng, lần đầu tiên kể từ khi ra mắt năm 2024. Giá Bitcoin điều chỉnh cộng với bất ổn vĩ mô được cho là đã khiến tâm lý của nhà đầu tư tổ chức chùng xuống rõ rệt.",
+          "Theo nền tảng dữ liệu ETF Farside Investors, tính đến ngày 24/12, tổng dòng tiền rút ròng lũy kế từ đầu năm của nhóm ETF này vào khoảng 7,4487 tỷ USD. Năm 2024, các quỹ hút ròng khoảng 35,2 tỷ USD, năm 2025 khoảng 21,3 tỷ USD.",
+          "Dòng tiền rời đi mạnh từ nửa cuối năm. Riêng tháng 11, khoảng 6,2 tỷ USD bị rút ra, mức lớn nhất theo tháng kể từ khi ra mắt; trước đó tháng 6 cũng mất khoảng 4,5 tỷ USD, còn tháng 12 tính đến ngày 24 bị rút thêm khoảng 1,7 tỷ USD.",
+          "Không phải chỉ toàn rút. Tháng 8 và tháng 9, các quỹ lần lượt hút ròng khoảng 3,5 tỷ USD và 2,6 tỷ USD, và tới cuối tháng 10 vẫn giữ trạng thái hút ròng lũy kế cả năm, trước khi đợt rút lớn tháng 11 kéo cán cân về âm. Ngày 24/12 vừa qua, nhóm quỹ đón khoảng 281,7 triệu USD, dẫn đầu là IBIT của BlackRock và FBTC của Fidelity, nhưng chưa đủ bù cho lượng rút trong tháng.",
+          "Dòng tiền rút ròng kéo dài có thể được hiểu là tín hiệu nhu cầu đầu tư của tổ chức qua thị trường tài chính truyền thống đã yếu đi. Dù vậy, cũng có ý kiến cho rằng không nên đồng nhất dòng tiền rút khỏi ETF với việc tổ chức từ bỏ Bitcoin. \"Các đợt rút vốn lớn hằng tuần diễn ra trong lúc giá mua bình quân của nhà đầu tư ETF cao hơn giá hiện tại\", Rick Maeda, trưởng bộ phận thị trường của Levitas, nói. \"Nhà đầu tư đang giảm vị thế tài sản số ngay cả khi phải chịu lỗ.\""
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "ETF", "Farside"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1184489" }
+  },
+  {
+    "slug": "kazakhstan-khoi-dong-du-an-dao-bitcoin-chien-luoc-dua-vao-du-tru-quoc-gia",
+    "image": "/thumbs/kazakhstan-khoi-dong-du-an-dao-bitcoin-chien-luoc-dua-vao-du-tru-quoc-gia.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Kazakhstan khởi động dự án đào tiền mã hóa chiến lược đầu tiên, một phần Bitcoin đào được sẽ vào quỹ dự trữ quốc gia",
+    "excerpt": "Người dân Kazakhstan hiện đã có thể thanh toán bằng tài sản số qua thiết bị thanh toán của Alatau City Bank.",
+    "summary": ["Ngày 29/12, Phó Thủ tướng kiêm Bộ trưởng Trí tuệ nhân tạo và Phát triển số Kazakhstan Zhaslan Madiyev cho biết nước này đã bắt đầu dự án đào coin chiến lược đầu tiên.", "Một phần Bitcoin đào được sẽ được đưa vào quỹ dự trữ tài sản số quốc gia.", "Kazakhstan cũng mở rộng hạ tầng thanh toán: người dân đã có thể thanh toán bằng tài sản số qua thiết bị của Alatau City Bank."],
+    "body": [
+      {
+        "p": [
+          "Kazakhstan bắt tay vào dự án khai thác tài sản số chiến lược ở cấp quốc gia và sẽ tích trữ một phần Bitcoin khai thác được làm tài sản dự trữ của nhà nước.",
+          "Theo hãng thông tấn nhà nước Kazinform, tại cuộc họp chính phủ ngày 29/12, Phó Thủ tướng kiêm Bộ trưởng Trí tuệ nhân tạo và Phát triển số Zhaslan Madiyev cho biết: \"Chúng tôi đã khởi động dự án đào coin chiến lược đầu tiên, và một phần Bitcoin đào được sẽ được đưa vào quỹ dự trữ tài sản số quốc gia.\"",
+          "Kazakhstan cũng đang mở rộng hạ tầng thanh toán bằng tài sản số. Hiện người dân nước này đã có thể thanh toán bằng tài sản số qua thiết bị thanh toán của Alatau City Bank.",
+          "\"Dựa trên môi trường pháp lý có hệ thống và dễ dự đoán, chúng tôi đang thu hút các doanh nghiệp tài sản số lớn trên thế giới đến Kazakhstan\", ông Madiyev nhấn mạnh."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Kazakhstan", "Dự trữ quốc gia"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127584" }
+  },
+  {
+    "slug": "xrpl-fixcleanup3-5-0-34-tren-35-validator-co-the-kich-hoat-31-12",
+    "image": "/thumbs/xrpl-fixcleanup3-5-0-34-tren-35-validator-co-the-kich-hoat-31-12.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Bản sửa đổi fixCleanup3_5_0 của XRP Ledger được 34/35 validator ủng hộ, có thể kích hoạt ngày 31/12… người giữ XRP không cần làm gì",
+    "excerpt": "Nếu mức ủng hộ giữ nguyên, bản sửa đổi có thể kích hoạt vào khoảng 20:28 UTC ngày 31/12; nhà vận hành máy chủ được khuyên nâng cấp lên bản 3.5.0.",
+    "summary": ["Theo bài viết đi kèm bài đăng trên X của James Rule XRP, tính đến 27/12, fixCleanup3_5_0 được 34 trên 35 validator tin cậy ủng hộ, khoảng 97,1%.", "Bản sửa đổi vượt ngưỡng đa số từ 17/12 và nếu giữ trên 80% suốt hai tuần chờ, có thể kích hoạt vào khoảng 20:28 UTC ngày 31/12; mốc này chưa được bảo đảm.", "Bản nâng cấp siết kiểm tra chữ ký, chống tràn số khi thanh toán XRP và MPT, cải thiện AMM và giao dịch batch; số dư, địa chỉ ví và khóa riêng hiện có vẫn giữ nguyên."],
+    "body": [
+      {
+        "p": [
+          "James Rule XRP, người làm nội dung giáo dục về tiền mã hóa, đã thu hút sự chú ý tới một bản nâng cấp XRP Ledger có thể được kích hoạt trước khi năm 2026 kết thúc. Theo bài đăng trên X của ông, bản sửa đổi fixCleanup3_5_0 đã nhận khoảng 97% ủng hộ từ các validator tin cậy và đang tiến gần tới mốc kích hoạt ngày 31/12.",
+          "Theo bài viết đi kèm, tính đến 27/12, fixCleanup3_5_0 được 34 trên 35 validator tin cậy của XRP Ledger ủng hộ, tương đương khoảng 97,1%, vượt xa ngưỡng yêu cầu. Bản sửa đổi lần đầu đạt đa số cần thiết vào ngày 17/12, mở ra giai đoạn chờ bắt buộc hai tuần; trong suốt giai đoạn này, đề xuất phải duy trì sự ủng hộ của hơn 80% validator tin cậy mới được kích hoạt vĩnh viễn. Nếu các validator giữ nguyên lập trường, bản sửa đổi có thể kích hoạt vào khoảng 20:28 UTC ngày 31/12, dù thời điểm này vẫn có thể thay đổi.",
+          "Bản nâng cấp nhằm tăng độ tin cậy cho các hoạt động hiện có của XRP Ledger. Cụ thể, các quy tắc mới áp dụng kiểm tra chặt hơn với một số khóa công khai Ed25519 và cải thiện việc xác thực thông tin đa chữ ký dùng trong giao dịch được tài trợ và giao dịch batch. Bản sửa đổi cũng bổ sung cơ chế chống tràn số khi xử lý thanh toán XRP và Multi-Purpose Token (MPT), đồng thời cải thiện cách tính thanh toán MPT để giao dịch tuân thủ hạn mức chi tiêu do người gửi đặt.",
+          "Các nhà tạo lập thị trường tự động (AMM) cũng được nâng cấp kỹ thuật: yêu cầu ủy quyền chặt hơn với tài khoản tham gia một số thao tác AMM, và một số giao dịch đấu giá sẽ không thành công khi phép làm tròn cho ra số tiền thanh toán không đủ. Ngoài ra, mạng lưới có thể phát hiện sớm hơn một số giao dịch không hợp lệ trong giao dịch batch, giúp các batch kiểu \"tất cả hoặc không\" đã xác định trước là sẽ thất bại có thể tránh phải trả phí giao dịch bên ngoài. Một số điều chỉnh khác liên quan đến escrow, kho tài sản (vault), quy tắc cho vay và các tài khoản sổ cái chuyên dụng.",
+          "Với người giữ XRP, bản nâng cấp không tạo ra token thay thế và không yêu cầu thay đổi ví. Số dư, địa chỉ ví và khóa riêng hiện có vẫn hợp lệ sau khi kích hoạt; người dùng không cần chuyển token, kết nối ví với trang web bên ngoài hay làm bất kỳ thủ tục chuyển đổi nào. Tuy nhiên, các doanh nghiệp vận hành hạ tầng XRP Ledger cần bảo đảm hệ thống hỗ trợ quy tắc mới; nhà vận hành máy chủ được khuyên nâng cấp lên phiên bản 3.5.0 để tránh bị chặn sau khi bản sửa đổi kích hoạt. Nếu mức ủng hộ rơi xuống dưới ngưỡng, giai đoạn chờ có thể bắt đầu lại và việc kích hoạt bị lùi."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRP Ledger", "Amendment"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/heres-what-this-december-31-major-changes-for-xrp-holders/" }
+  },
+  {
+    "slug": "metaplanet-chuan-bi-ra-mat-the-tin-dung-hoan-tien-bang-bitcoin",
+    "image": "/thumbs/metaplanet-chuan-bi-ra-mat-the-tin-dung-hoan-tien-bang-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-29",
+    "kind": "news",
+    "title": "Metaplanet chuẩn bị ra mắt thẻ tín dụng Visa hoàn một phần chi tiêu bằng Bitcoin, mở đăng ký trước",
+    "excerpt": "Tỷ lệ tích lũy Bitcoin, phí thường niên và ngày nhận hồ sơ chính thức chưa được công bố; dư nợ thẻ dự kiến còn có thể trả bằng stablecoin JPYC.",
+    "summary": ["Metaplanet hợp tác với đơn vị phát hành thẻ Nhật Bản Nudge để ra mắt \"Metaplanet Card\" thương hiệu Visa, hoàn một phần chi tiêu bằng Bitcoin; ngày 29/12 bắt đầu nhận đăng ký trước.", "Tỷ lệ tích lũy Bitcoin, phí thường niên và ngày nhận hồ sơ chính thức chưa được công bố; Metaplanet cũng đầu tư vào Nudge qua công ty con Metaplanet Ventures.", "Metaplanet chịu chi phí bằng yen, còn Bitcoin được trao cho người dùng qua một sàn giao dịch đã đăng ký với cơ quan tài chính Nhật Bản."],
+    "body": [
+      {
+        "p": [
+          "Metaplanet, công ty Nhật Bản tích trữ Bitcoin, đang chuẩn bị ra mắt thẻ tín dụng hoàn lại một phần số tiền thanh toán bằng Bitcoin.",
+          "Metaplanet sẽ hợp tác với Nudge, đơn vị phát hành thẻ tín dụng Nhật Bản, để giới thiệu \"Metaplanet Card\" mang thương hiệu Visa. Công ty bắt đầu nhận đăng ký trước từ ngày 29/12, còn ngày mở nhận hồ sơ chính thức, tỷ lệ tích lũy Bitcoin và phí thường niên vẫn chưa được công bố.",
+          "Metaplanet quyết định đầu tư vào Nudge thông qua công ty con sở hữu toàn phần Metaplanet Ventures, và hai bên đã ký thỏa thuận cơ bản về hợp tác vốn và kinh doanh nhằm xây dựng quan hệ lâu dài. Số tiền đầu tư và tỷ lệ sở hữu cụ thể không được công bố.",
+          "Theo mô hình này, Metaplanet chịu phần chi phí tích lũy Bitcoin bằng yen, còn một đơn vị kinh doanh tài sản số đã đăng ký với cơ quan tài chính Nhật Bản sẽ trao Bitcoin cho người dùng. Ngoài ghi nợ tự động từ tài khoản ngân hàng, ATM và chuyển khoản, chủ thẻ dự kiến còn có thể trả dư nợ bằng stablecoin yen JPYC.",
+          "Hồi tháng 3, Metaplanet từng công bố kế hoạch ra mắt thẻ tín dụng dành riêng cho cổ đông, tích lũy 1,6% số tiền thanh toán dưới dạng Bitcoin, nhưng lần công bố này không nêu cụ thể tỷ lệ tích lũy hay điều kiện chỉ phát hành cho cổ đông. Dự án nằm trong \"Project Nova\", kế hoạch xây dựng nền tảng tài chính dựa trên Bitcoin của Metaplanet, và công ty cũng dự kiến xem xét việc kết nối mảng thẻ tín dụng với các dịch vụ tài chính khác trong tập đoàn như chứng khoán và quản lý tài sản."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Metaplanet", "Thẻ tín dụng"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127586" }
+  },
+  {
     "slug": "putin-ky-luat-phat-tu-den-5-nam-dao-bitcoin-trai-phep-nga",
     "image": "/thumbs/putin-ky-luat-phat-tu-den-5-nam-dao-bitcoin-trai-phep-nga.jpg",
     "locale": "vi",
