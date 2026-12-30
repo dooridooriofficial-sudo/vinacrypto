@@ -121,6 +121,107 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "trump-putin-muon-ket-thuc-chien-tranh-bitcoin-lay-lai-49000-usd",
+    "image": "/thumbs/trump-putin-muon-ket-thuc-chien-tranh-bitcoin-lay-lai-49000-usd.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Trump nói \"có cảm giác mạnh mẽ\" Putin muốn kết thúc chiến tranh, Bitcoin lấy lại mốc 49.000 USD",
+    "excerpt": "Điện Kremlin xác nhận cuộc điện đàm; giá dầu giảm 5 phiên liên tiếp, nhưng thị trường vẫn thận trọng vì phát ngôn tương tự năm ngoái không dẫn tới tiến triển thực chất.",
+    "summary": ["Sau cuộc trao đổi với Tổng thống Nga Vladimir Putin về cách chấm dứt chiến tranh Ukraine, Donald Trump đăng bài cho biết ông \"có cảm giác mạnh mẽ\" Putin muốn kết thúc chiến tranh và muốn hòa bình.", "Bitcoin tiếp nối đà hồi đã có từ trước phát ngôn này và lấy lại mốc 49.000 USD, làm tăng kỳ vọng vượt lại ngưỡng tâm lý 50.000 USD.", "Giá dầu giảm 5 phiên liên tiếp, tổng cộng khoảng 9%; tuy vậy, liệu đàm phán chấm dứt chiến tranh có đi tới kết quả hay không vẫn chưa rõ."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin đã quay lại vùng 49.000 USD sau khi Tổng thống Mỹ Donald Trump cho biết ông đã bàn với Tổng thống Nga Vladimir Putin về cách chấm dứt chiến tranh Ukraine.",
+          "Trump đăng trên nền tảng Truth Social của mình: \"Tôi có cảm giác mạnh mẽ rằng Tổng thống Putin muốn kết thúc chiến tranh và muốn hòa bình.\" Điện Kremlin cũng xác nhận cuộc điện đàm giữa hai nhà lãnh đạo và cho biết Nga muốn ký một thỏa thuận hòa bình toàn diện. Ngày 30/12, Nga và Ukraine trao đổi tổng cộng 700 tù binh, mỗi bên 350 người.",
+          "Bitcoin giữ đà hồi đã có từ trước phát ngôn của Trump và lấy lại mốc 49.000 USD, khiến kỳ vọng vượt lại ngưỡng tâm lý 50.000 USD tăng lên.",
+          "Trên thị trường chứng khoán Mỹ, cổ phiếu hàng không tăng nhờ kỳ vọng tiết kiệm chi phí nhiên liệu khi giá dầu đi xuống. American Airlines và Delta Air Lines lần lượt tăng 2,5% và 2,4% chỉ 25 phút sau giờ mở cửa. Trong quý 3, chi phí nhiên liệu của Delta đã tăng vọt 69% so với cùng kỳ, lên 4,35 tỷ USD. Ngược lại, nhóm cổ phiếu năng lượng giảm 0,55%.",
+          "Giá dầu thế giới giảm 5 phiên liên tiếp, cộng dồn khoảng 9%. Tồn kho dầu thô Mỹ tuần trước tăng 5 triệu thùng, cao hơn dự báo, cũng gây áp lực lên giá. S&P Global phân tích rằng nếu Nga và Ukraine ký thỏa thuận hòa bình, các nhà máy lọc dầu của Nga có thể hoạt động trở lại và sản lượng dầu có thể tăng nhờ phương Tây nới trừng phạt.",
+          "Tuy nhiên, việc đàm phán kết thúc chiến tranh có thành công hay không vẫn chưa chắc chắn. Có nhận định chỉ ra rằng năm ngoái Trump cũng từng có phát ngôn tương tự nhưng không dẫn tới tiến triển thực chất, và thị trường vẫn thận trọng về khả năng có một thỏa thuận hòa bình bền vững."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Donald Trump", "Nga", "Ukraine"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127703" }
+  },
+  {
+    "slug": "coinbase-doi-mat-nguy-co-hop-dong-vinh-cuu-bitcoin-bi-xep-lai-thanh-swap",
+    "image": "/thumbs/coinbase-doi-mat-nguy-co-hop-dong-vinh-cuu-bitcoin-bi-xep-lai-thanh-swap.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Coinbase đối mặt nguy cơ hợp đồng vĩnh cửu Bitcoin bị xếp lại thành \"swap\"… thiếu nhà thanh toán bù trừ phù hợp, gánh nặng ký quỹ có thể tăng",
+    "excerpt": "CME kiện đòi xếp hợp đồng vĩnh cửu Bitcoin vào loại swap; thời gian thanh lý tối thiểu để tính ký quỹ với swap Bitcoin về nguyên tắc là 5 ngày, so với 1 ngày ở hợp đồng tương lai thông thường.",
+    "summary": ["CME đã kiện ra tòa liên bang Mỹ, đòi xếp hợp đồng vĩnh cửu Bitcoin vào loại swap thay vì hợp đồng tương lai; theo phân tích, mảng phái sinh đòn bẩy của Coinbase có thể bị ảnh hưởng.", "Nhà thanh toán bù trừ Nodal Clear mà Coinbase đang dùng chỉ được cấp phép cho hợp đồng tương lai và quyền chọn trên hợp đồng tương lai, không hỗ trợ swap.", "Theo quy định của CFTC, thời gian thanh lý tối thiểu để tính ký quỹ là 1 ngày với hợp đồng tương lai thông thường nhưng về nguyên tắc là 5 ngày với swap Bitcoin, nên có thể cần nhiều tài sản thế chấp hơn."],
+    "body": [
+      {
+        "p": [
+          "Có phân tích cho rằng mảng phái sinh đòn bẩy của Coinbase có thể gặp trục trặc, sau khi Sàn giao dịch hàng hóa Chicago (CME) khởi kiện đòi xếp lại hợp đồng vĩnh cửu Bitcoin thành swap.",
+          "CME đã nộp đơn lên tòa án liên bang Mỹ, lập luận rằng hợp đồng vĩnh cửu Bitcoin phải được xếp vào loại swap chứ không phải hợp đồng tương lai. Ủy ban Giao dịch Hàng hóa Tương lai Mỹ (CFTC) cho rằng kể cả khi phải xếp lại thành swap, các sàn tài sản số vẫn có thể niêm yết lại sản phẩm gần như ngay lập tức.",
+          "Với Coinbase, trở ngại chính là tìm được nhà thanh toán bù trừ đủ điều kiện để duy trì giao dịch. Nodal Clear, đơn vị Coinbase đang dùng, chỉ được cấp phép cho hợp đồng tương lai và quyền chọn trên hợp đồng tương lai, không hỗ trợ swap. Coinbase đã được cấp phép cho nhà thanh toán bù trừ riêng là Coinbase Clearing hồi tháng 9, nhưng giấy phép này chỉ áp dụng cho phái sinh ký quỹ toàn phần, nên khó xử lý các sản phẩm đòn bẩy hiện có.",
+          "Bất định pháp lý còn tăng thêm khi tòa án liên bang chặn giao dịch hợp đồng vĩnh cửu cổ phiếu. Ngày 29/12, thẩm phán Lorna Schofield của Tòa án Quận Nam New York ra lệnh tạm đình chỉ hiệu lực phê duyệt của CFTC đối với giao dịch hợp đồng vĩnh cửu trên từng cổ phiếu riêng lẻ của Coinbase Derivatives, Kalshi và Bitnomial. Quyết định này không áp dụng trực tiếp cho hợp đồng vĩnh cửu tài sản số, nhưng vì tòa đặt dấu hỏi về cách diễn giải và căn cứ phê duyệt của CFTC, nó có thể ảnh hưởng tới vụ kiện của CME.",
+          "Gánh nặng ký quỹ của nhà đầu tư tổ chức cũng có thể tăng. Theo quy định của CFTC, thời gian thanh lý tối thiểu dùng để tính ký quỹ là 1 ngày với hợp đồng tương lai thông thường, nhưng về nguyên tắc là 5 ngày với swap Bitcoin, nên để giữ cùng một quy mô vị thế có thể cần nhiều tài sản thế chấp hơn. Đáng lưu tâm, 48,8% vị thế bán khống mở trên hợp đồng vĩnh cửu nano Bitcoin của Coinbase nằm trong tay chỉ 12 nhà giao dịch quỹ đòn bẩy, nên tác động của thay đổi quy định có thể lớn.",
+          "Coinbase được cho là đang tìm cách giữ tối đa mảng phái sinh hiện có trong khi đối phó với vụ kiện của CME. Một phương án được nhắc tới là khôi phục ngày đáo hạn tháng 12/2030, điều mà trước đây Coinbase từng mô tả là \"vô nghĩa về mặt kinh tế\", để thay đổi cấu trúc sản phẩm vĩnh cửu hiện tại."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Coinbase", "CME", "CFTC"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127699" }
+  },
+  {
+    "slug": "tho-dao-ca-nhan-2026-tim-duoc-32-khoi-bitcoin-may-150-usd-trung-sau-8-gio",
+    "image": "/thumbs/tho-dao-ca-nhan-2026-tim-duoc-32-khoi-bitcoin-may-150-usd-trung-sau-8-gio.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Thợ đào Bitcoin cá nhân năm 2026 vẫn tìm được 32 khối… máy đào 150 USD trúng khối sau 8 giờ dù ước tính trung bình phải mất 18.000 năm",
+    "excerpt": "Bốn pool đào cá nhân lớn chỉ chiếm 0,077% hashrate toàn mạng; với giá điện 0,10 USD/kWh, không có mẫu máy ASIC nào trong 35 loại được phân tích có lãi kỳ vọng dương.",
+    "summary": ["Theo trang thống kê Soloblocks.io, từ đầu năm đến 21/12 có 44 khối được xếp vào loại đào cá nhân, tổng phần thưởng 138,366 BTC; nhưng sau khi lọc theo tiêu chí độc lập nghiêm ngặt, một phân tích khác chỉ ghi nhận 32 ca thành công.", "Ngày 10/7, máy đào mini Bitaxe Gamma giá khoảng 150 USD với sức mạnh khoảng 995 GH/s đã tìm ra khối 957.382 sau khoảng 8 giờ chạy, dù theo ước tính trung bình phải mất 18.000 năm.", "Tuy vậy, với giá điện 0,10 USD/kWh, không mẫu máy nào trong 35 loại ASIC được phân tích có lãi kỳ vọng dương; phần lớn thợ đào cá nhân nhiều khả năng chỉ gánh tiền điện mà chưa từng nhận phần thưởng khối."],
+    "body": [
+      {
+        "p": [
+          "Dù giá Bitcoin giảm và lợi nhuận đào đi xuống, năm nay các thợ đào cá nhân vẫn nhiều lần giành được khối trong cuộc cạnh tranh với những doanh nghiệp đào quy mô công nghiệp. Thậm chí có trường hợp một máy đào mini giá 150 USD tìm được khối chỉ sau 8 giờ, trong khi theo ước tính trung bình phải mất 18.000 năm.",
+          "Trang thống kê đào cá nhân Soloblocks.io ghi nhận 44 khối được xếp vào loại đào cá nhân từ đầu năm đến ngày 21/12. Tổng phần thưởng là 138,366 BTC, khoảng 6,23 triệu USD theo giá lúc phân tích; phần thưởng trung bình mỗi khối là 3,1447 BTC, khoảng 141.500 USD. Tuy nhiên, theo một phân tích độc lập khác, khi loại trừ các trường hợp gắn với pool đào lớn, cơ chế chia thưởng hay sức mạnh tính toán thuê và bổ sung các ca bị sót, số lần đào độc lập thành công theo tiêu chí nghiêm ngặt là 32.",
+          "Trường hợp gây chú ý nhất diễn ra ngày 10/7, khi máy đào mini Bitaxe Gamma giá khoảng 150 USD tìm ra khối Bitcoin thứ 957.382. Sức mạnh tính toán của máy chỉ khoảng 995 gigahash/giây (GH/s). Theo độ khó lúc đó, ước tính trung bình phải mất 18.000 năm mới tìm được khối, nhưng thời gian chạy thực tế chỉ khoảng 8 giờ. Trước đó, ngày 3/4, một máy đào nhỏ 9,6 terahash/giây (TH/s) cũng tạo được khối, và ngày 31/5 máy đào gia đình Avalon Nano 3S tìm thấy một khối.",
+          "Các ca đào cá nhân thành công liên tiếp là nhờ cơ chế bằng chứng công việc (PoW) dựa trên xác suất của Bitcoin. Tính đến ngày 13/12, tổng sức mạnh tính toán của 4 pool đào cá nhân lớn là khoảng 756 petahash/giây (PH/s), chiếm 0,077% sức mạnh toàn mạng. Nếu điều kiện giữ nguyên, về lý thuyết quy mô này có thể tìm được khoảng 40 khối mỗi năm, vì hàng nghìn máy nhỏ cùng lúc tính toán sẽ bù cho xác suất thành công thấp của từng máy.",
+          "Dẫu vậy, khả năng sinh lời của đào cá nhân vẫn mong manh. Phân tích 35 mẫu máy đào chuyên dụng (ASIC) cho thấy với giá điện 0,10 USD/kWh, không mẫu nào có lãi kỳ vọng dương; khi giá điện giảm xuống 0,05 USD, 21 mẫu chuyển sang có lãi. Phép tính này chưa gồm chi phí mua máy, làm mát, bảo trì và thuế, và phần lớn thợ đào cá nhân trên thực tế nhiều khả năng chỉ gánh tiền điện mà chưa từng nhận được phần thưởng khối nào."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Đào Bitcoin", "Bitaxe"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1185283" }
+  },
+  {
+    "slug": "james-talarico-ung-ho-du-tru-bitcoin-texas-vao-uy-ban-ngan-hang-thuong-vien",
+    "image": "/thumbs/james-talarico-ung-ho-du-tru-bitcoin-texas-vao-uy-ban-ngan-hang-thuong-vien.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "James Talarico, người ủng hộ dự trữ Bitcoin của Texas, gia nhập Ủy ban Ngân hàng Thượng viện Mỹ",
+    "excerpt": "Trong khi đó, Thượng nghị sĩ Cynthia Lummis mãn nhiệm vào tháng 1, và Đạo luật BITCOIN do bà đề xuất sẽ tự động bị hủy bỏ khi nhiệm kỳ Quốc hội hiện tại kết thúc.",
+    "summary": ["Thượng nghị sĩ đắc cử James Talarico (Đảng Dân chủ, Texas), người từng ủng hộ dự trữ chiến lược Bitcoin cấp bang, được xếp vào Ủy ban Ngân hàng Thượng viện.", "Khi còn là hạ nghị sĩ bang Texas, tháng 5 năm ngoái ông bỏ phiếu thuận cho dự luật SB21 lập quỹ dự trữ chiến lược Bitcoin của bang.", "Thượng nghị sĩ Cynthia Lummis kết thúc nhiệm kỳ vào tháng 1, và Đạo luật BITCOIN yêu cầu Bộ Tài chính mua 1 triệu Bitcoin sẽ tự động bị hủy bỏ khi nhiệm kỳ Quốc hội hiện tại khép lại."],
+    "body": [
+      {
+        "p": [
+          "James Talarico, thượng nghị sĩ đắc cử thuộc Đảng Dân chủ từ bang Texas và là người từng ủng hộ dự trữ chiến lược Bitcoin của bang, sẽ gia nhập Ủy ban Ngân hàng Thượng viện Mỹ.",
+          "Ngày 29/12, Chuck Schumer, lãnh đạo phe đa số sắp tới tại Thượng viện, đã xếp Talarico vào Ủy ban Ngân hàng. Talarico sẽ bắt đầu làm thành viên ủy ban khi nhậm chức vào tháng 1 tới. Ủy ban Ngân hàng Thượng viện phụ trách chính sách tài chính, giám sát Fed và chính sách nhà ở của Mỹ.",
+          "Khi còn là hạ nghị sĩ bang Texas, tháng 5 năm ngoái Talarico đã bỏ phiếu thuận cho dự luật SB21, lập quỹ dự trữ chiến lược Bitcoin ở cấp chính quyền bang.",
+          "Trong khi đó, Thượng nghị sĩ Cộng hòa Cynthia Lummis, người dẫn dắt nỗ lực xây dựng dự trữ chiến lược Bitcoin ở cấp liên bang, sẽ kết thúc nhiệm kỳ vào tháng 1. Đạo luật BITCOIN (BITCOIN Act) do bà đề xuất, yêu cầu Bộ Tài chính Mỹ bắt buộc mua 1 triệu Bitcoin, cũng sẽ tự động bị hủy bỏ khi nhiệm kỳ Quốc hội hiện tại kết thúc."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Thượng viện Mỹ", "Dự trữ Bitcoin"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127691" }
+  },
+  {
     "slug": "validator-vet-bao-mat-xrpl-khong-phu-thuoc-gia-xrp-do-kho-bitcoin-lan-dau-giam-theo-nam",
     "image": "/thumbs/validator-vet-bao-mat-xrpl-khong-phu-thuoc-gia-xrp-do-kho-bitcoin-lan-dau-giam-theo-nam.jpg",
     "locale": "vi",
