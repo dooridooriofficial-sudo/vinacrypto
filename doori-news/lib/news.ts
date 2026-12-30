@@ -121,6 +121,59 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "validator-vet-bao-mat-xrpl-khong-phu-thuoc-gia-xrp-do-kho-bitcoin-lan-dau-giam-theo-nam",
+    "image": "/thumbs/validator-vet-bao-mat-xrpl-khong-phu-thuoc-gia-xrp-do-kho-bitcoin-lan-dau-giam-theo-nam.jpg",
+    "locale": "vi",
+    "date": "2026-12-30",
+    "kind": "news",
+    "title": "Validator Vet: bảo mật XRP Ledger không phụ thuộc giá XRP, trong khi độ khó đào Bitcoin lần đầu giảm theo năm",
+    "excerpt": "Vet dẫn biểu đồ cho thấy độ khó đào Bitcoin năm 2026 giảm 14,6%; ông cũng cho biết phần thưởng thợ đào mỗi ngày giảm từ khoảng 40,3 triệu USD xuống 21,9 triệu USD.",
+    "summary": ["Validator XRP Ledger Vet viết trên X ngày 28/12 rằng cơ chế đồng thuận của XRPL giữ được bảo mật bất kể giá trị của đồng coin, khác với Bitcoin vốn dựa vào lợi nhuận của thợ đào.", "Theo biểu đồ Vet đăng kèm, độ khó đào Bitcoin tăng liên tục từ 2009 đến 2025 nhưng năm 2026 lần đầu giảm, với mức giảm 14,6%; Vet cũng cho biết phần thưởng thợ đào mỗi ngày từ khoảng 40,3 triệu USD một năm trước còn khoảng 21,9 triệu USD.", "Vet cho rằng để giữ mức bảo mật hiện nay sau đợt halving dự kiến vào năm 2028, giá Bitcoin sẽ phải tăng gấp đôi; một người bình luận phản bác rằng cơ chế điều chỉnh độ khó giúp Bitcoin thích nghi."],
+    "body": [
+      {
+        "p": [
+          "Vet, một validator lâu năm của XRP Ledger (XRPL), giải thích vì sao ông cho rằng cơ chế đồng thuận của XRPL có lợi thế về bảo mật so với Bitcoin, nhất là khi giá tiền mã hóa đi xuống.",
+          "Ngày 28/12, Vet viết trên X: \"Đó là lý do tôi yêu cơ chế đồng thuận của XRP Ledger. Bảo mật không phụ thuộc vào giá trị đồng coin. Bảo mật của Bitcoin đang giảm khi thợ đào tắt máy vì vấn đề lợi nhuận, thời gian tạo khối vượt quá 10 phút và độ khó đang điều chỉnh xuống.\"",
+          "Vet đăng kèm biểu đồ thay đổi độ khó đào Bitcoin từ 2018 đến 2026. Theo số liệu này, độ khó đào tăng mỗi năm từ 2009 đến 2025, có năm tăng tới 200% (2018) và 104% (2023). Tuy nhiên, năm 2026 là lần đầu tiên độ khó giảm theo năm, với mức giảm 14,6%.",
+          "Ông cũng so sánh phần thưởng thợ đào nhận được mỗi ngày: khoảng 40,3 triệu USD một năm trước, so với khoảng 21,9 triệu USD hiện nay. Theo Vet, đây là sự sụt giảm lớn về nguồn lực dùng để bù đắp cho thợ đào duy trì bảo mật mạng lưới và tạo khối.",
+          "Nhắc tới đợt halving tiếp theo của Bitcoin, dự kiến vào năm 2028, Vet lập luận rằng sau khi phần thưởng khối bị cắt thêm một lần nữa, giá Bitcoin sẽ phải tăng gấp đôi thì mạng lưới mới giữ được mức bảo mật hiện tại. Ngược lại, ông nhấn mạnh XRPL không dựa vào phần thưởng đào để duy trì đồng thuận, nên bảo mật vẫn nguyên vẹn dù XRP giao dịch ở 0,10 USD hay 589 USD.",
+          "Không phải ai cũng đồng tình. Một người dùng có tên FortunaShield cho rằng cơ chế điều chỉnh độ khó giúp Bitcoin hấp thụ các thay đổi trong hoạt động đào theo thời gian. Một người bình luận khác thì đặt câu hỏi về phép so sánh của Vet, chỉ ra cách phân bổ nguồn cung XRP và cáo buộc các nhà sáng lập Ripple cùng công ty đã bán XRP."
+        ]
+      }
+    ],
+    "tags": ["XRP", "XRP Ledger", "Bitcoin"],
+    "coins": ["XRP", "BTC"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/xrp-validator-vet-states-why-xrpl-security-does-not-depend-on-xrp-price/" }
+  },
+  {
+    "slug": "glassnode-quyen-chon-ibit-ngang-4-san-lon-hoi-nua-thi-truong-bitcoin",
+    "image": "/thumbs/glassnode-quyen-chon-ibit-ngang-4-san-lon-hoi-nua-thi-truong-bitcoin.jpg",
+    "locale": "vi",
+    "date": "2026-12-30",
+    "kind": "news",
+    "title": "Glassnode: hợp đồng mở quyền chọn ETF IBIT của BlackRock gần bằng tổng 4 sàn lớn, chiếm khoảng một nửa thị trường quyền chọn Bitcoin",
+    "excerpt": "Trung vị biến động hàm ý kỳ hạn 3 tháng giảm từ khoảng 55% xuống 44%, nhưng Glassnode lưu ý rủi ro từ các cú sốc giá cực đoan vẫn còn.",
+    "summary": ["Trong báo cáo tuần công bố ngày 29/12, Glassnode cho biết hợp đồng mở quyền chọn của IBIT, quỹ ETF Bitcoin do BlackRock phát hành, đã gần bằng tổng của Deribit, OKX, Bybit và Binance cộng lại.", "Theo Glassnode, thị trường quyền chọn lớn lên có thể làm giảm biến động giá thường ngày của Bitcoin; trung vị biến động hàm ý 3 tháng đã giảm từ khoảng 55% giai đoạn 2023–2024 xuống 44%.", "Glassnode nhận định Bitcoin cần đóng cửa vững trên 51.000 USD, kèm lực mua giao ngay và dòng tiền vào ETF, để cấu trúc thị trường được xem là cải thiện, còn nếu thủng 41.000 USD thì giá có thể thử lại vùng mua quanh 40.000 USD."],
+    "body": [
+      {
+        "p": [
+          "Thị trường quyền chọn của quỹ ETF Bitcoin giao ngay do BlackRock quản lý đang lớn nhanh và nổi lên như một trụ đỡ mới giúp làm dịu biến động giá Bitcoin.",
+          "Trong báo cáo tuần công bố ngày 29/12, Glassnode cho biết hợp đồng mở (open interest) quyền chọn của iShares Bitcoin Trust (IBIT) đã tiến sát tổng quy mô của 4 sàn tài sản số lớn là Deribit, OKX, Bybit và Binance cộng lại, tương đương khoảng một nửa tổng hợp đồng mở quyền chọn Bitcoin.",
+          "Quyền chọn IBIT bắt đầu giao dịch từ tháng 11/2024. Từ đó, đây trở thành kênh để nhà đầu tư tổ chức đầu tư theo giá Bitcoin hoặc quản lý rủi ro ngay qua tài khoản chứng khoán sẵn có. Thị trường quyền chọn vốn xoay quanh các sàn tài sản số chuyên biệt nay chịu ảnh hưởng ngày càng lớn từ giới tài chính truyền thống.",
+          "Glassnode phân tích rằng việc thị trường quyền chọn mở rộng có thể là yếu tố làm giảm biến động giá thường ngày của Bitcoin. Chiến lược tiêu biểu là bán quyền chọn mua có bảo đảm (covered call): nhà đầu tư nắm Bitcoin hoặc ETF bán quyền chọn mua để thu phí. Nhà tạo lập thị trường nhận các hợp đồng này sẽ phòng hộ bằng cách mua bán tài sản cơ sở và sản phẩm liên quan, qua đó có thể hấp thụ những đợt giá chạy một chiều. Ở một số vị thế, giao dịch phòng hộ diễn ra theo kiểu bán khi giá lên và mua khi giá xuống, có thể giúp thu hẹp biên độ dao động lúc bình thường, dù hướng phòng hộ thực tế còn tùy cấu trúc vị thế của nhà tạo lập thị trường.",
+          "Các chỉ số biến động cũng đi xuống. Theo Glassnode, trung vị biến động hàm ý kỳ hạn 3 tháng, vốn khoảng 55% trong giai đoạn 2023–2024 trước khi có quyền chọn IBIT, nay đã giảm còn 44%. Biến động thực tế 90 ngày gần nhất cũng có diễn biến tương tự.",
+          "Dẫu vậy, thị trường quyền chọn lớn hơn không chặn được mọi cú biến động mạnh. Giao dịch phòng hộ có thể làm dịu biến động thường ngày, nhưng không đỡ được khi thanh khoản cạn nhanh hoặc khi xuất hiện làn sóng bán tháo lớn. Lấy cú sập tháng 12 làm ví dụ, Glassnode nhận xét: \"Dù thị trường quyền chọn tăng trưởng, rủi ro từ các cú sốc giá cực đoan vẫn còn.\" Sau cú sập, Bitcoin đang dao động trong vùng 41.000–51.000 USD.",
+          "\"Chỉ khi Bitcoin đóng cửa vững trên 51.000 USD, cùng với lực mua giao ngay và dòng tiền vào ETF hỗ trợ, mới có thể đánh giá rằng cấu trúc thị trường đã cải thiện\", Glassnode viết. \"Ngược lại, nếu xuống dưới 41.000 USD, giá có thể thử lại lượng lệnh mua chờ quanh 40.000 USD.\""
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Glassnode", "IBIT", "Quyền chọn"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1185061" }
+  },
+  {
     "slug": "arthur-hayes-scott-melker-openai-anthropic-kinh-doanh-te-uu-tien-bitcoin-va-vang",
     "image": "/thumbs/arthur-hayes-scott-melker-openai-anthropic-kinh-doanh-te-uu-tien-bitcoin-va-vang.jpg",
     "locale": "vi",
