@@ -121,6 +121,86 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "google-ibm-nomura-cung-6-to-chuc-roi-hoi-dong-quan-tri-hedera",
+    "image": "/thumbs/google-ibm-nomura-cung-6-to-chuc-roi-hoi-dong-quan-tri-hedera.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Google, IBM, Nomura và 3 tổ chức khác rời Hội đồng Hedera… số thành viên giảm từ 34 xuống 28",
+    "excerpt": "5 trong 6 tổ chức được biết là kết thúc đúng nhiệm kỳ, riêng Australian Payments Plus rút sớm một năm; LG Electronics và Ngân hàng Shinhan vẫn ở lại.",
+    "summary": ["Hedera thông báo trên X rằng Google, IBM, Nomura, Deutsche Telekom, Wipro và Australian Payments Plus sẽ kết thúc hoạt động trong Hội đồng Hedera từ ngày 31/12.", "Sau đợt thay đổi này, số tổ chức trong hội đồng giảm từ 34 xuống 28; LG Electronics và Ngân hàng Shinhan của Hàn Quốc vẫn giữ vị trí.", "Hedera cho biết các node do thành viên rời đi vận hành sẽ ngừng qua bản cập nhật phần mềm đã lên lịch và mạng lưới sẽ không bị gián đoạn."],
+    "body": [
+      {
+        "p": [
+          "Sáu tập đoàn toàn cầu, trong đó có Google, IBM và Nomura, sẽ rời Hội đồng Hedera (Hedera Council), cơ quan ra quyết định quản trị của mạng Hedera (HBAR).",
+          "Ngày 29/12, Hedera thông báo qua tài khoản X chính thức rằng 6 tổ chức gồm Google, IBM, Nomura, Deutsche Telekom, Wipro và Australian Payments Plus sẽ kết thúc hoạt động trong hội đồng từ ngày 31/12.",
+          "Hội đồng Hedera là ủy ban vận hành mạng lưới gồm các doanh nghiệp, tổ chức tài chính và trường đại học trên thế giới. Các thành viên có quyền biểu quyết ngang nhau và tham gia những quyết định quan trọng như định mức phí mạng lưới và nâng cấp phần mềm.",
+          "Với đợt thay đổi này, số tổ chức trong hội đồng giảm từ 34 xuống 28. Hai doanh nghiệp Hàn Quốc là LG Electronics và Ngân hàng Shinhan vẫn giữ vị trí của mình.",
+          "Theo thông tin được biết, 5 trong 6 tổ chức rời đi là do kết thúc nhiệm kỳ như dự kiến. Riêng Australian Payments Plus kết thúc sớm một năm so với nhiệm kỳ vốn kéo dài tới cuối năm sau; lý do cụ thể không được công bố.",
+          "\"Các node do những thành viên kết thúc hoạt động vận hành sẽ ngừng hoạt động thông qua bản cập nhật phần mềm đã lên lịch\", Hedera cho biết, đồng thời khẳng định \"hoạt động của mạng lưới sẽ không bị gián đoạn\".",
+          "Gần đây, Hội đồng Hedera cũng tiến hành cải tổ quản trị, chẳng hạn bãi bỏ quy định giới hạn số lần tái nhiệm của thành viên. Ngày 23/12, Chủ tịch hội đồng Tom Sylvester nói rằng \"các dự án của doanh nghiệp có thể mất nhiều năm để xây dựng\", và cho biết đơn xin tái nhiệm của thành viên hiện tại sẽ được xét cùng với đơn đăng ký gia nhập mới."
+        ]
+      }
+    ],
+    "tags": ["Hedera", "HBAR", "Google", "IBM"],
+    "coins": ["HBAR"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127716" }
+  },
+  {
+    "slug": "bitcoin-vuot-50000-usd-du-fed-phat-tin-hieu-tang-lai-vi-the-ban-khong-bi-thanh-ly",
+    "image": "/thumbs/bitcoin-vuot-50000-usd-du-fed-phat-tin-hieu-tang-lai-vi-the-ban-khong-bi-thanh-ly.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Bitcoin vượt 50.000 USD dù Fed phát tín hiệu tăng lãi suất thêm… vị thế bán khống bị thanh lý gấp hơn 20 lần vị thế mua",
+    "excerpt": "Lệnh bán khống Bitcoin trị giá khoảng 49,79 triệu USD bị thanh lý trong 4 giờ; Glassnode ghi nhận lực mua giao ngay đổ vào, chủ yếu trên Coinbase.",
+    "summary": ["Theo CoinMarketCap, ngày 31/12 Bitcoin có lúc lên 50.090 USD, sau đó giao dịch quanh 49.900 USD, tăng khoảng 3,8% trong 24 giờ; khối lượng giao dịch tăng khoảng 15% lên 22 tỷ USD.", "Bitcoin nới rộng đà tăng sau giờ đóng cửa chứng khoán Mỹ, dù biên bản FOMC công bố ngày 30/12 hé lộ Fed có thể còn nâng lãi suất.", "Theo CoinGlass, lượng bán khống Bitcoin bị thanh lý trong 4 giờ đạt khoảng 49,79 triệu USD, gấp hơn 20 lần mức 2,46 triệu USD của vị thế mua."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin đã vượt mốc 50.000 USD trong phiên nhờ lực mua tăng lên, bất chấp lo ngại Fed sẽ tăng lãi suất thêm.",
+          "Theo CoinMarketCap, ngày 31/12 Bitcoin có lúc lên tới 50.090 USD, sau đó giao dịch quanh 49.900 USD, tăng khoảng 3,8% so với 24 giờ trước. Khối lượng giao dịch cùng kỳ tăng khoảng 15%, đạt 22 tỷ USD.",
+          "Bitcoin đi lên dù Fed giữ lập trường diều hâu. Trước đó, trong biên bản cuộc họp chính sách tiền tệ (FOMC) công bố ngày 30/12, Fed đã ám chỉ khả năng tiếp tục nâng lãi suất cơ bản. Ba chỉ số chính của chứng khoán New York đồng loạt giảm, nhưng Bitcoin lại nới rộng đà tăng sau khi thị trường Mỹ đóng cửa.",
+          "Giá tăng kéo theo hàng loạt vị thế bán khống bị thanh lý trên thị trường phái sinh. Theo CoinGlass, trong 4 giờ gần nhất, khoảng 49,79 triệu USD vị thế short Bitcoin đã bị thanh lý, gấp hơn 20 lần mức 2,46 triệu USD của vị thế mua.",
+          "Các altcoin lớn cũng đồng loạt tăng. Ethereum (ETH) tăng gần 3%, Solana (SOL) và XRP cũng đi lên, còn đồng riêng tư Zcash (ZEC) tiếp tục tăng ở mức hai chữ số.",
+          "Trên thị trường giao ngay, cung cầu cũng có dấu hiệu cải thiện. Trong báo cáo ngày 29/12, Glassnode cho rằng lực mua giao ngay gần đây đang đổ vào, chủ yếu trên Coinbase. Lượng lệnh mua chờ ở vùng 40.000–42.000 USD trên các sàn lớn cũng nhiều hơn lượng lệnh bán chờ ở vùng 50.000–52.000 USD.",
+          "Thị trường giờ dõi theo việc Bitcoin có trụ vững ở 50.000 USD và tiếp tục đi lên hay không. Glassnode dự báo việc vượt 51.000 USD đi kèm nhu cầu mua giao ngay mới có thể là tín hiệu cho thấy cấu trúc thị trường thay đổi rõ rệt."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Fed", "Phái sinh"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127723" }
+  },
+  {
+    "slug": "bien-ban-fomc-thang-12-gan-nhu-toan-bo-thanh-vien-ung-ho-tang-lai-suat-them",
+    "image": "/thumbs/bien-ban-fomc-thang-12-gan-nhu-toan-bo-thanh-vien-ung-ho-tang-lai-suat-them.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Biên bản FOMC tháng 12: gần như toàn bộ người tham dự thấy tăng lãi suất thêm là phù hợp, hai người từng cân nhắc mức 50 điểm cơ bản",
+    "excerpt": "Lạm phát PCE tháng 10 ở mức 3,8%; chỉ số Dow Jones có lúc thủng 50.000 điểm, lợi suất trái phiếu 10 năm có lúc vượt 5,09%.",
+    "summary": ["Biên bản cuộc họp FOMC ngày 8–9/12 cho thấy gần như toàn bộ người tham dự cho rằng tăng lãi suất thêm là phù hợp nếu kinh tế diễn biến như dự báo cơ sở.", "Hai người tham dự thấy có cơ sở cho mức tăng 50 điểm cơ bản nhưng cuối cùng ủng hộ 25 điểm; hai người khác cho rằng có thể cần tăng hơn 25 điểm nếu lạm phát không giảm rõ về 2%.", "Chỉ số Dow Jones có lúc thủng mốc 50.000 điểm; Bitcoin dao động quanh 48.000 USD."],
+    "body": [
+      {
+        "p": [
+          "Biên bản cho thấy Fed đã hình thành đồng thuận mạnh về việc tiếp tục nâng lãi suất cơ bản trong năm tới. Khi đà giảm lạm phát chững lại, một số thành viên còn để ngỏ khả năng tăng mạnh 0,5 điểm phần trăm.",
+          "Theo biên bản cuộc họp FOMC ngày 8–9/12 do Fed công bố hôm 30/12, gần như toàn bộ người tham dự đánh giá rằng tăng lãi suất thêm là phù hợp nếu kinh tế diễn biến như dự báo cơ sở. Tại cuộc họp đó, Fed đã nâng lãi suất thêm 25 điểm cơ bản lên 4,00–4,25%/năm, với kết quả biểu quyết 12 phiếu thuận, 0 phiếu chống.",
+          "Phần lớn người tham dự nhận định quá trình đưa lạm phát về mục tiêu 2% đang chững lại. Một số người đã nâng dự báo lãi suất phù hợp so với bản Tóm tắt dự báo kinh tế (SEP) tháng 9, do hoạt động kinh tế mạnh hơn dự kiến và áp lực giá kéo dài. Hai người tham dự cho rằng mức tăng 50 điểm cơ bản cũng có cơ sở nhưng cuối cùng ủng hộ 25 điểm. Hai người khác cho biết nếu lạm phát không giảm rõ rệt về 2%, việc tăng lãi suất hơn 25 điểm cơ bản trong thời gian tới có thể trở nên phù hợp.",
+          "Chỉ số giá chi tiêu tiêu dùng cá nhân (PCE) tháng 10 tăng 3,8% so với cùng kỳ, PCE lõi (loại trừ thực phẩm và năng lượng) tăng 3,3%. Đội ngũ nhân viên của Fed chỉ ra các nguyên nhân chính gồm thuế quan đã tăng, giá năng lượng tăng do xung đột địa chính trị và giá sản phẩm công nghệ tăng do việc xây dựng trung tâm dữ liệu AI được mở rộng. Nhiều người tham dự lo ngại lạm phát cao có thể bám rễ khi doanh nghiệp tăng giá để bảo vệ lợi nhuận. Tỷ lệ thất nghiệp tháng 11 của Mỹ giảm xuống 4,0%, nhưng một số người cảnh giác rằng thị trường lao động có thể yếu đi trong quá trình thắt chặt.",
+          "Cùng ngày, ba chỉ số chính của chứng khoán New York nới rộng đà giảm. Khoảng 2 giờ chiều, chỉ số Dow Jones giảm 488,30 điểm (0,97%) xuống 49.967,60, đánh mất mốc 50.000 điểm. S&P 500 giảm 73,38 điểm (0,99%) còn 7.320,02, Nasdaq giảm 288,93 điểm (1,16%) còn 24.647,40. Lợi suất trái phiếu Mỹ kỳ hạn 10 năm có lúc vượt 5,09% trước khi hạ nhiệt về 5,058%.",
+          "Theo CoinMarketCap, vào thời điểm đó Bitcoin giao dịch ở 48.236,51 USD, tăng 0,70% so với hôm trước."
+        ]
+      }
+    ],
+    "tags": ["Fed", "FOMC", "Lãi suất"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Blockmedia", "url": "https://www.blockmedia.co.kr/archives/1185397" }
+  },
+  {
     "slug": "trump-putin-muon-ket-thuc-chien-tranh-bitcoin-lay-lai-49000-usd",
     "image": "/thumbs/trump-putin-muon-ket-thuc-chien-tranh-bitcoin-lay-lai-49000-usd.jpg",
     "locale": "vi",
