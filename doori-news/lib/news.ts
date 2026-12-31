@@ -121,6 +121,84 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "hop-dong-mo-xrp-con-397-trieu-usd-giam-89-thap-nhat-tu-thang-12-2024",
+    "image": "/thumbs/hop-dong-mo-xrp-con-397-trieu-usd-giam-89-thap-nhat-tu-thang-12-2024.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Hợp đồng mở XRP trên 5 sàn lớn còn khoảng 397 triệu USD, giảm khoảng 89% so với tháng 7 năm ngoái",
+    "excerpt": "Mức thấp nhất kể từ tháng 12/2024; Binance chiếm khoảng một nửa. Amr Taha lưu ý con số tính bằng USD nên không có nghĩa lượng XRP bị khóa giảm cùng tỷ lệ.",
+    "summary": ["Theo Amr Taha, cây bút đóng góp cho CryptoQuant, hợp đồng mở (OI) XRP trên 5 sàn tiền mã hóa lớn ở mức khoảng 397 triệu USD, thấp nhất kể từ tháng 12/2024.", "Con số này giảm khoảng 89% so với 3,59 tỷ USD ngày 22/7 năm ngoái và giảm 56% so với 908 triệu USD cuối năm ngoái.", "Giá XRP giảm khoảng 79%, từ 3,51 USD xuống quanh 0,75 USD, được phân tích là cũng đã tác động đáng kể tới mức giảm của OI tính bằng USD."],
+    "body": [
+      {
+        "p": [
+          "Hợp đồng mở (open interest, OI) trên thị trường phái sinh XRP đã rơi xuống mức thấp nhất khoảng hai năm. Cùng với đà giảm giá XRP, quy mô vị thế trên thị trường phái sinh cũng co lại mạnh.",
+          "Ngày 30/12, Amr Taha, cây bút đóng góp cho CryptoQuant, cho biết qua mục Quicktake rằng OI XRP trên 5 sàn tiền mã hóa lớn ở mức khoảng 397 triệu USD, thấp nhất kể từ tháng 12/2024. So với 3,59 tỷ USD ghi nhận ngày 22/7 năm ngoái, con số này giảm khoảng 89%; so với 908 triệu USD vào cuối năm ngoái, mức giảm là 56%.",
+          "Xét theo sàn, Binance chiếm khoảng một nửa tổng OI với 200,8 triệu USD, tiếp theo là Bybit (128,9 triệu USD) và OKX (67,3 triệu USD). So với tháng 7 năm ngoái, OI trên Binance và OKX cùng giảm 88%, còn Bybit giảm 90%.",
+          "Tuy nhiên, đà giảm giá XRP cũng được phân tích là đã tác động đáng kể tới mức giảm OI. Giá XRP đã giảm khoảng 79%, từ 3,51 USD ngày 22/7 năm ngoái xuống quanh 0,75 USD hiện nay.",
+          "\"Vì OI được tính bằng USD, không nên hiểu rằng lượng XRP nằm trong các vị thế mở cũng giảm theo cùng tỷ lệ\", Taha giải thích. \"Dẫu vậy, giá trị danh nghĩa của các vị thế phái sinh XRP trên những sàn lớn đã chỉ còn bằng một phần nhỏ so với năm ngoái.\""
+        ]
+      }
+    ],
+    "tags": ["XRP", "Hợp đồng mở", "CryptoQuant"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127732" }
+  },
+  {
+    "slug": "bnb-chain-lo-trinh-2027-nang-gas-limit-len-100-trieu-l1-moi-lui-sang-nua-cuoi-nam",
+    "image": "/thumbs/bnb-chain-lo-trinh-2027-nang-gas-limit-len-100-trieu-l1-moi-lui-sang-nua-cuoi-nam.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "BNB Chain công bố lộ trình kỹ thuật 2027: nâng giới hạn gas mỗi khối lên trên 100 triệu, mainnet L1 mới lùi sang nửa cuối năm",
+    "excerpt": "Blockchain L1 mới nhắm tới 100.000 giao dịch mỗi giây, phục vụ giao dịch tần suất cao, tác nhân AI và thanh toán; mật mã kháng lượng tử sẽ được áp dụng từng bước.",
+    "summary": ["BNB Chain công bố lộ trình kỹ thuật 2027 trên blog chính thức, trong đó có kế hoạch nâng giới hạn gas mỗi khối của BNB Smart Chain từ 80 triệu lên trên 100 triệu.", "Mục tiêu ra mainnet của blockchain lớp 1 (L1) mới bị lùi từ đầu năm sang nửa cuối năm; testnet công khai dự kiến chạy trong quý 1.", "L1 mới nhắm tới 100.000 giao dịch mỗi giây (TPS); BNB Chain cũng dự kiến công bố các biện pháp bảo vệ tài sản trong quý 1 và áp dụng dần mật mã hậu lượng tử (PQC)."],
+    "body": [
+      {
+        "p": [
+          "BNB Chain đang chuẩn bị mở rộng năng lực xử lý của mạng lưới và ra mắt một blockchain lớp 1 (L1) mới trong năm tới, đồng thời siết chặt bảo mật để đối phó với rủi ro mà máy lượng tử có thể gây ra.",
+          "Ngày 30/12, BNB Chain công bố \"Lộ trình kỹ thuật 2027\" trên blog chính thức. Trước hết, giới hạn gas mỗi khối của BNB Smart Chain (BSC) sẽ được nâng từ 80 triệu lên trên 100 triệu. Giới hạn gas là mức trần khối lượng tính toán một khối có thể xử lý; nâng giới hạn này giúp mạng xử lý được nhiều giao dịch và phép tính hợp đồng thông minh hơn.",
+          "Trước đó, từ tháng 9 đến tháng 11, BSC đã nâng giới hạn gas mỗi khối từ 55 triệu lên 80 triệu, tức khoảng 45%. Với thời gian tạo khối hiện tại là 0,45 giây, về lý thuyết mạng có thể xử lý khoảng 8.460 giao dịch chuyển BNB đơn giản mỗi giây.",
+          "Mục tiêu ra mainnet của blockchain L1 mới đã bị lùi từ đầu năm sang nửa cuối năm tới. Testnet công khai dự kiến chạy trong quý 1, rồi trong nửa đầu năm sẽ có quy trình kiểm chứng với sự tham gia của các nhà vận hành mạng và nhà cung cấp ví bên ngoài. Thời điểm ra mainnet sẽ được quyết định dựa trên kết quả rà soát bảo mật và độ ổn định của mạng. Blockchain mới đang được phát triển với mục tiêu 100.000 giao dịch mỗi giây (TPS); mạng này dự kiến cung cấp các tính năng chuyên biệt cho giao dịch tần suất cao, tác nhân trí tuệ nhân tạo (AI) và thanh toán.",
+          "\"Các ứng dụng hiện có vẫn có thể tiếp tục chạy trên BNB Smart Chain, mạng đa dụng\", BNB Chain giải thích, \"còn các đội phát triển ứng dụng cần tốc độ phản hồi nhanh hơn và năng lực xử lý riêng có thể dùng L1 mới.\"",
+          "Về bảo mật, trong quý 1 năm tới BNB Chain sẽ công bố các biện pháp bảo vệ tài sản như giới hạn quyền truy cập ví, đặt hạn mức chi tiêu tài sản và cảnh báo trước giao dịch rủi ro. Mật mã hậu lượng tử (PQC) cũng sẽ được đưa vào từng bước, khởi đầu bằng việc cho tài khoản thông minh dùng loại chữ ký PQC, sau đó mở rộng sang truyền thông mạng, xác thực tài khoản và thuật toán đồng thuận."
+        ]
+      }
+    ],
+    "tags": ["BNB Chain", "BNB", "Lộ trình"],
+    "coins": ["BNB"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127731" }
+  },
+  {
+    "slug": "bitcoin-giam-khoang-45-nam-2026-sap-lan-dau-giam-hai-nam-lien-tiep",
+    "image": "/thumbs/bitcoin-giam-khoang-45-nam-2026-sap-lan-dau-giam-hai-nam-lien-tiep.jpg",
+    "locale": "vi",
+    "date": "2026-12-31",
+    "kind": "news",
+    "title": "Bitcoin giảm khoảng 45% trong năm 2026, nhiều khả năng lần đầu tiên giảm hai năm liên tiếp",
+    "excerpt": "Lo ngại thắt chặt, vụ hack Binance 6,3 tỷ USD và nỗi sợ điện toán lượng tử nối tiếp nhau; để lấy lại giá đầu năm, Bitcoin cần tăng 80%.",
+    "summary": ["Theo Yahoo Finance, sau khi giảm 6% năm ngoái, Bitcoin đang giảm khoảng 45% trong năm nay, nhiều khả năng lần đầu tiên giảm hai năm liên tiếp; vốn hóa toàn thị trường tiền mã hóa mất 1.200 tỷ USD.", "Năm nay thị trường chịu loạt cú sốc: lo ngại thắt chặt tiền tệ hồi tháng 2, Strategy bán 32 BTC hồi tháng 6, vụ hack Binance 6,3 tỷ USD ngày 29/10 và tin đồn về điện toán lượng tử trong tháng 12.", "Trong quá khứ, sau mỗi năm giảm (2014, 2018, 2022), Bitcoin đều hồi phục vào năm kế tiếp với mức tăng 34–156%."],
+    "body": [
+      {
+        "p": [
+          "Bitcoin đã giảm khoảng 45% trong năm nay và nhiều khả năng lần đầu tiên trong lịch sử ghi nhận hai năm giảm liên tiếp.",
+          "Theo Yahoo Finance, sau khi giảm 6% năm ngoái, Bitcoin năm nay tiếp tục mất khoảng 45%. Từ đầu năm, tổng vốn hóa thị trường tiền mã hóa đã giảm 1.200 tỷ USD.",
+          "Đè nặng lên thị trường từ đầu năm là lo ngại thắt chặt tiền tệ. Ngày 5/2, Bitcoin có phiên giảm mạnh nhất trong một ngày kể từ vụ FTX phá sản, khi lo ngại về chính sách tiền tệ cứng rắn của Kevin Warsh, người được đề cử làm Chủ tịch Fed, khiến cổ phiếu công nghệ, vàng và bạc cùng giảm.",
+          "Tháng 6, tin Strategy bán Bitcoin làm tâm lý nhà đầu tư chùng xuống. Khi đó Strategy công bố đã bán 32 BTC, lần bán đầu tiên kể từ năm 2022. Cộng thêm dòng tiền rút khỏi các quỹ ETF Bitcoin, riêng tháng 6 Bitcoin giảm khoảng 20%.",
+          "Sang nửa cuối năm, Bitcoin hồi phục với mức tăng 25% trong tháng 8. Ngày 21/9, giá đã bật 50% so với đáy mùa hè, tiến sát mức đầu năm. Nhưng ngày 29/10, vụ hack lớn nhất lịch sử tiền mã hóa, gây thiệt hại 6,3 tỷ USD tại Binance, đã bẻ gãy đà tăng. Tháng 11 sau đó là tháng có mức sinh lời tệ nhất kể từ mùa hè năm 2022.",
+          "Tháng 12, lo ngại về bảo mật của Bitcoin trước tiến bộ của điện toán lượng tử ập tới, sau khi Martin Shkreli lan truyền tin đồn liên quan đến đột phá lượng tử của OpenAI. Dù OpenAI phủ nhận, Bitcoin vẫn giảm khoảng 30% trong ba ngày sau khi tin đồn lan rộng, xuống dưới 41.000 USD.",
+          "Tuy vậy, trong quá khứ, năm nào Bitcoin ghi lỗ thì năm kế tiếp đều hồi phục. Sau các năm giảm 2014, 2018 và 2022, Bitcoin đều tăng trong khoảng 34–156% vào năm kế tiếp. Mark Palmer, chuyên gia phân tích của StoneX, đánh giá năm nay là giai đoạn tái cấu trúc của thị trường Bitcoin và cho rằng giá có thể hồi phục nếu có tiến triển trong phát triển công nghệ mật mã ứng phó mối đe dọa lượng tử. \"Thị trường hiện đã chạm mức tuyệt vọng sâu nhất về ngành này\", Palmer nói."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Tổng kết năm", "StoneX"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127725" }
+  },
+  {
     "slug": "google-ibm-nomura-cung-6-to-chuc-roi-hoi-dong-quan-tri-hedera",
     "image": "/thumbs/google-ibm-nomura-cung-6-to-chuc-roi-hoi-dong-quan-tri-hedera.jpg",
     "locale": "vi",
