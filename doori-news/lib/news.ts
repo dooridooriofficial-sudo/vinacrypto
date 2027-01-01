@@ -121,6 +121,84 @@ export const KINDS: Kind[] = ["news", "guide"];
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "sbi-tang-xrp-cho-nguoi-nam-trai-phieu-token-chung-khoan-10-ty-yen",
+    "image": "/thumbs/sbi-tang-xrp-cho-nguoi-nam-trai-phieu-token-chung-khoan-10-ty-yen.jpg",
+    "locale": "vi",
+    "date": "2027-01-01",
+    "kind": "news",
+    "title": "SBI sẽ tặng XRP cho nhà đầu tư nắm trái phiếu token chứng khoán 10 tỷ yên, mức quà 200–2.000 yên",
+    "excerpt": "XRP sẽ được mua qua SBI VC Trade theo giá ngày 12/5/2027 và phân phối trước ngày 14/5; trái phiếu có lãi suất 2,15%/năm.",
+    "summary": ["Theo thông báo của SBI Holdings đề ngày 29/12, nhà đầu tư đủ điều kiện nắm trái phiếu token chứng khoán trị giá 10 tỷ yên của tập đoàn sẽ được tặng XRP.", "Mức quà tùy lượng nắm giữ: từ 100.000 đến dưới 500.000 yên nhận XRP trị giá 200 yên; từ 500.000 đến dưới 1 triệu yên nhận 1.000 yên; từ 1 triệu yên trở lên nhận 2.000 yên.", "SBI sẽ mua XRP qua công ty con SBI VC Trade, tính số lượng theo giá mua ngày 12/5/2027 và phân phối trước ngày 14/5; một người bình luận nghi ngờ tính xác thực của tài liệu."],
+    "body": [
+      {
+        "p": [
+          "SBI Holdings lại có thêm một động thái gắn XRP với ngành tài chính Nhật Bản: tập đoàn này sẽ tặng XRP cho nhà đầu tư đủ điều kiện đang nắm trái phiếu token chứng khoán (security token) trị giá 10 tỷ yên của mình.",
+          "Tin này được người bình luận tiền mã hóa Xaif chia sẻ trên X ngày 30/12, kèm thông báo chính thức của SBI Holdings đề ngày 29/12/2026. \"Đây không phải trò chơi meme coin. Đây là một tập đoàn tài chính lớn thật sự của Nhật đưa XRP vào một sản phẩm trái phiếu thật\", Xaif viết.",
+          "Theo thông báo, quyền lợi dành cho nhà đầu tư gắn với mốc ngày 24/3/2027 và phụ thuộc lượng trái phiếu nắm giữ. Nhà đầu tư nắm từ 100.000 yên đến dưới 500.000 yên sẽ nhận XRP trị giá 200 yên; từ 500.000 yên đến dưới 1 triệu yên nhận 1.000 yên; từ 1 triệu yên trở lên nhận 2.000 yên.",
+          "SBI sẽ mua XRP qua công ty con vận hành sàn tiền mã hóa là SBI VC Trade, tính số lượng theo giá mua ngày 12/5/2027 và phân phối trước ngày 14/5. Đợt trái phiếu có tổng trị giá 10 tỷ yên, lãi suất 2,15%/năm.",
+          "Quan hệ giữa Ripple và SBI kéo dài từ năm 2016, khi hai bên lập SBI Ripple Asia để thúc đẩy dịch vụ tài chính dựa trên blockchain. Năm 2018, sàn tiền mã hóa của SBI ra mắt với XRP trong danh sách tài sản hỗ trợ; năm 2021, SBI Remit mở dịch vụ chuyển tiền quốc tế dùng XRP làm đồng tiền cầu nối qua công nghệ On-Demand Liquidity của Ripple.",
+          "Phản ứng của cộng đồng không đồng nhất. Một người bình luận chỉ ra XRP đã chật vật trong năm 2026 và giá vẫn không nhúc nhích dù có thông báo. Một người khác thì cho rằng tài liệu là giả và đã bị chỉnh sửa, còn có người nhận xét mức quà thấp nhất khá khiêm tốn."
+        ]
+      }
+    ],
+    "tags": ["XRP", "SBI", "Nhật Bản", "Trái phiếu token"],
+    "coins": ["XRP"],
+    "author": "market",
+    "source": { "name": "Times Tabloid", "url": "https://timestabloid.com/big-news-from-sbi-to-xrp-holders-in-japan/" }
+  },
+  {
+    "slug": "waystone-3-ban-thao-bip-nang-cap-khang-luong-tu-bitcoin-bo-dieu-khoan-bat-buoc-ngung-secp256k1",
+    "image": "/thumbs/waystone-3-ban-thao-bip-nang-cap-khang-luong-tu-bitcoin-bo-dieu-khoan-bat-buoc-ngung-secp256k1.jpg",
+    "locale": "vi",
+    "date": "2027-01-01",
+    "kind": "news",
+    "title": "Nhà phát triển Bitcoin công bố 3 bản thảo BIP nâng cấp kháng lượng tử \"Waystone\"… bỏ điều khoản bắt buộc ngừng dùng secp256k1",
+    "excerpt": "Kể cả khi Waystone được kích hoạt, Bitcoin ở địa chỉ cũ không tự động được bảo vệ; người dùng sẽ phải tự chuyển sang địa chỉ mới.",
+    "summary": ["Ngày 31/12, các nhà phát triển Bitcoin công bố 3 bản thảo BIP (đề xuất nâng cấp giao thức) mang tên Waystone, với trọng tâm là cách khóa Bitcoin mới, quy tắc xác minh giao dịch và hệ chữ ký bổ sung.", "Trong lần sửa gần đây, điều khoản buộc ngừng dùng chuẩn mật mã đường cong elliptic secp256k1 đã bị bỏ; Matt Corallo cho biết quy tắc ép mọi người rời chữ ký cũ khó đạt đồng thuận tương đương.", "Vì vậy người dùng ví cá nhân sẽ phải cập nhật ví và tự chuyển Bitcoin sang địa chỉ mới; Coinbase đã bắt đầu chuyển Bitcoin đang lưu ký từ ngày 4/12 và dự kiến xong khoảng ngày 19/1/2027."],
+    "body": [
+      {
+        "p": [
+          "Các nhà phát triển Bitcoin đã công bố bản thảo nâng cấp nhằm ứng phó rủi ro từ máy tính lượng tử. Tuy nhiên, kể cả khi nâng cấp được kích hoạt, hệ bảo mật mới sẽ không tự động áp dụng cho số Bitcoin đang nắm giữ, nên người dùng nhiều khả năng phải tự chuyển tài sản.",
+          "Ngày 31/12, các nhà phát triển Bitcoin công bố 3 bản thảo BIP, tức đề xuất nâng cấp giao thức Bitcoin, xoay quanh việc đưa vào hệ chữ ký chống lượng tử. Bản nâng cấp mang tên \"Waystone\" có trọng tâm là cách khóa Bitcoin mới, quy tắc xác minh giao dịch và hệ chữ ký bổ sung. Hiện đây mới là bản thảo; để áp dụng lên mainnet cần qua xem xét công khai, triển khai phần mềm và sự đồng thuận rộng rãi của những người tham gia mạng Bitcoin.",
+          "Đáng lưu tâm, trong lần sửa bản thảo gần đây, điều khoản buộc ngừng dùng \"secp256k1\", chuẩn mật mã đường cong elliptic hiện tại, đã bị xóa. \"Chúng tôi đánh giá phương án cung cấp công nghệ mật mã mạnh hơn như một lựa chọn có thể nhận được sự ủng hộ rộng rãi\", Matt Corallo, người tham gia phát triển Waystone, giải thích. \"Nhưng quy tắc ép mọi người dùng rời bỏ phương thức chữ ký hiện tại thì khó đạt được mức đồng thuận tương đương.\"",
+          "Do đó, kể cả khi Waystone được kích hoạt, Bitcoin lưu ở địa chỉ cũ sẽ không tự động được áp quy tắc bảo mật mới. Người dùng ví cá nhân phải cập nhật lên ví hỗ trợ tính năng chống lượng tử rồi tự chuyển Bitcoin sang địa chỉ mới. Nhà đầu tư dùng sàn hoặc dịch vụ lưu ký sẽ phụ thuộc vào việc đơn vị đó có hỗ trợ nâng cấp hay không và lịch chuyển tài sản của họ.",
+          "Cách ứng phó của các đơn vị lưu ký và ví cũng khác nhau. Coinbase đã bắt đầu chuyển Bitcoin đang lưu ký sang ví dùng khóa một lần từ ngày 4/12 và dự kiến hoàn tất khoảng ngày 19/1/2027; theo ước tính của Coinbase, lượng Bitcoin họ lưu ký chiếm khoảng 12% tổng cung. Ngược lại, đến nay nhà sản xuất ví cứng Trezor vẫn chưa công bố kế hoạch cập nhật cụ thể.",
+          "Trong khi đó, Matthew Sigel, người phụ trách mảng nghiên cứu tài sản số tại VanEck, cho biết trên X rằng thị trường dự đoán Polymarket đã có sản phẩm đặt cược về việc nâng cấp chống lượng tử của Bitcoin có được kích hoạt muộn nhất vào ngày 30/6/2027 hay không."
+        ]
+      }
+    ],
+    "tags": ["Bitcoin", "Waystone", "BIP", "Matt Corallo"],
+    "coins": ["BTC"],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127791" }
+  },
+  {
+    "slug": "thuong-nghi-si-blumenthal-gui-thu-polymarket-ve-nghi-van-giao-dich-noi-gian-truoc-khong-kich-cuba",
+    "image": "/thumbs/thuong-nghi-si-blumenthal-gui-thu-polymarket-ve-nghi-van-giao-dich-noi-gian-truoc-khong-kich-cuba.jpg",
+    "locale": "vi",
+    "date": "2027-01-01",
+    "kind": "news",
+    "title": "Thượng nghị sĩ Blumenthal gửi thư chất vấn Polymarket về nghi vấn giao dịch nội gián trước cuộc không kích Cuba",
+    "excerpt": "61 tài khoản Polymarket mới đã đặt cược vào sự kiện trước cuộc không kích, biến 17.000 USD thành 143.000 USD, theo công ty phân tích Betting Intelligence.",
+    "summary": ["Thượng nghị sĩ Mỹ Richard Blumenthal gửi thư cho CEO Polymarket Shayne Coplan, chất vấn biện pháp của nền tảng trước các khoản cược nghi là giao dịch nội gián trước cuộc không kích Cuba của quân đội Mỹ.", "Theo Betting Intelligence, 61 tài khoản Polymarket mới đã đặt cược vào sự kiện trước cuộc không kích ngày 28/12, trong đó 43 tài khoản đặt cược đầu tiên chỉ trong vòng 1 giờ sau khi mở; nhóm này biến 17.000 USD thành 143.000 USD.", "Đạo luật DEATH BETS vừa ký nhắm vào loại cược này nhưng chỉ áp dụng cho nền tảng trong nước chịu quản lý của CFTC, không áp dụng cho nền tảng quốc tế."],
+    "body": [
+      {
+        "p": [
+          "Một thượng nghị sĩ Mỹ đã gửi thư tới thị trường dự đoán Polymarket, yêu cầu làm rõ nghi vấn giao dịch nội gián liên quan đến cuộc không kích Cuba.",
+          "Thượng nghị sĩ Richard Blumenthal đã gửi thư cho CEO Polymarket Shayne Coplan, chất vấn nền tảng đã làm gì trước những khoản cược nghi là giao dịch nội gián, được đặt trước khi quân đội Mỹ không kích Cuba. Ngày 28/12, quân đội Mỹ đã không kích một cơ sở sản xuất drone tại cảng Havana.",
+          "Công ty phân tích cá cược Betting Intelligence cho biết: \"Trước cuộc không kích, 61 tài khoản Polymarket mới đã đặt cược vào việc sự kiện này xảy ra.\" Theo đơn vị này, 43 trong số đó đặt cược đầu tiên trong vòng 1 giờ sau khi mở tài khoản, và nhiều tài khoản không đặt thêm cược nào sau đó. 61 tài khoản này đã biến 17.000 USD thành 143.000 USD.",
+          "Trong thư, Blumenthal chỉ trích nền tảng quốc tế của Polymarket \"dung túng và khuyến khích việc đặt cược về chiến tranh, hòa bình và xung đột vũ trang\". \"Đặt cược vào việc Đại sứ quán Mỹ tại Havana rút đi không phải là phòng ngừa rủi ro kinh tế hay giao dịch hàng hóa, mà là cờ bạc trên sinh mạng và sinh kế của công dân Mỹ\", ông viết, gọi Polymarket là \"vùng vô luật của những khoản cược phi đạo đức và có thể bất hợp pháp\".",
+          "Blumenthal hỏi Polymarket đã đóng băng và thu hồi tiền thắng từ các khoản cược liên quan hay chưa, có lưu giữ nhật ký hợp đồng để cung cấp cho cơ quan điều tra hay không, đồng thời yêu cầu xác nhận nền tảng đã tự điều tra nghi vấn giao dịch nội gián liên quan đến các can thiệp quân sự của Mỹ ở Venezuela, Iran và Cuba hay chưa.",
+          "Nền tảng quốc tế của Polymarket hoạt động không có thủ tục xác minh danh tính khách hàng (KYC), nên người dùng có thể đặt cược mà không cần cung cấp thông tin cá nhân. Đạo luật DEATH BETS vừa được ký nhắm vào loại cược này, nhưng chỉ áp dụng cho các nền tảng trong nước do cơ quan quản lý phái sinh CFTC giám sát, nên nền tảng quốc tế nằm ngoài phạm vi."
+        ]
+      }
+    ],
+    "tags": ["Polymarket", "Thị trường dự đoán", "Cuba"],
+    "coins": [],
+    "author": "market",
+    "source": { "name": "Bloomingbit", "url": "https://bloomingbit.io/feed/news/127793" }
+  },
+  {
     "slug": "bill-miller-iv-cnbc-bitcoin-se-lap-dinh-moi-neu-cong-dong-dong-thuan-nang-cap-luong-tu",
     "image": "/thumbs/bill-miller-iv-cnbc-bitcoin-se-lap-dinh-moi-neu-cong-dong-dong-thuan-nang-cap-luong-tu.jpg",
     "locale": "vi",
