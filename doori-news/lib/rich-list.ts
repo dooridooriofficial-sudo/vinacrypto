@@ -1,5 +1,5 @@
 // ────────────────────────────────────────────────────────────────────────────
-// DooriAnalyst — Rich List (2026-12-15)
+// DooriAnalyst — Rich List (2026-12-15 최초 작성 · 2027-01-01 월간 갱신)
 //
 // 카드 한 장 = "이 코인을 얼마나 가져야 전체 지갑의 상위 몇 %인가".
 // 표의 각 줄은 **퍼센타일 구간**이고, 마지막 골드 줄은 **라운드 금액 기준**
@@ -9,21 +9,22 @@
 //    채운 값은 없다. 출처가 없는 코인(SHIB)은 비워 두고 화면에서 "준비 중"으로
 //    표시한다. 새 달에 갱신할 때는 각 coin 의 asOf 와 rows 를 함께 갈아 끼우면 된다.
 //
-//  · XLM — amiawhale.com/xlm (2026-12-15 05:25 갱신 발표). 원자료: Stellar Hubble
-//          (BigQuery) + Stellar Dashboard API. 총 계정 11,342,305.
-//          골드 줄(1,000 XLM 이상 533,630)은 같은 페이지의 밸런스 밴드
-//          (1K–5K 302,629 + 5K–50K 199,151 + 50K–500K 29,686 + 500K–5M 1,827
-//           + 5M–50M 230 + 50M–500M 94 + 500M+ 13)을 더한 값. 533,630 ÷ 11,342,305 = 4.70%.
-//  · BTC — amiawhale.com/btc (2026-12-15 02:23 갱신). 원자료: 비트코인 전체 원장
-//          (Google BigQuery, UTXO) 월간 재계산. 총 주소 57,193,593.
+//  · XLM — amiawhale.com/xlm (Updated Dec 31, 2026 4:37 PM, 2027-01-01 09:06 KST 조회).
+//          원자료: Stellar Hubble (BigQuery) + Stellar Dashboard API. 총 계정 11,357,656.
+//          골드 줄(1,000 XLM 이상 536,481)은 같은 페이지의 밸런스 밴드
+//          (1K–5K 303,762 + 5K–50K 200,596 + 50K–500K 29,949 + 500K–5M 1,835
+//           + 5M–50M 235 + 50M–500M 92 + 500M+ 12)을 더한 값. 536,481 ÷ 11,357,656 = 4.72%.
+//  · BTC — amiawhale.com/btc (Updated Dec 15, 2026 2:23 AM, 2027-01-01 09:06 KST 조회).
+//          원자료: 비트코인 전체 원장 (Google BigQuery, UTXO) 월간 재계산. 총 주소 57,193,593.
+//          2027-01-01 기준 새 월간 스냅샷이 아직 없어 12-15 값을 그대로 둔다.
 //          골드 줄 1 BTC = 857,904 주소 = 상위 1.5%.
-//  · XRP — rich-list.info/api/stats/percentiles (렛저 108,988,805, 2026-12-14 19:00 UTC,
-//          총 계정 8,434,472). 골드 줄(1,000 XRP 이상 1,189,843)은 XRPLWin
-//          (xrplwin.com/accounts, 2026-12-15, 총 계정 8,436,161)의 밸런스 밴드
-//          1k–10k 842,327 + 10k–100k 314,836 + 100k–1M 30,543 + 1M–10M 1,616
-//           + 10M–100M 424 + 100M–1B 92 + 1B+ 5 를 더한 값. 1,189,843 ÷ 8,436,161 = 14.10%.
+//  · XRP — rich-list.info/api/stats/percentiles (렛저 109,368,143, 2026-12-31 19:00 UTC,
+//          총 계정 8,483,754; 2027-01-01 09:06 KST 조회). 골드 줄(1,000 XRP 이상 1,195,098)은 XRPLWin
+//          (xrplwin.com/accounts, 렛저 109,372,903, 총 계정 8,484,574)의 밸런스 밴드
+//          1k–10k 846,173 + 10k–100k 316,208 + 100k–1M 30,587 + 1M–10M 1,612
+//           + 10M–100M 422 + 100M–1B 91 + 1B+ 5 를 더한 값. 1,195,098 ÷ 8,484,574 = 14.09%.
 //  · SHIB — 주소별 잔액 전수 분포를 공개하는 출처를 찾지 못해 표를 만들지 않았다.
-//          (Etherscan/CryptoRank 는 상위 홀더와 USD 구간만 공개 → 퍼센타일 표 불가)
+//          (Etherscan/CryptoRank/CoinLore 는 상위 홀더와 USD 구간만 공개 → 퍼센타일 표 불가)
 //
 // 카드에 찍히는 문구는 전부 브랜드 고정값이다: @DooriDoorix · DooriAnalyst ·
 // doorinews.com. 반드시 "Doori"(D-o-o-r-i) 표기를 유지한다.
@@ -57,23 +58,23 @@ const xlm: RichCoin = {
   symbol: "XLM",
   name: "Stellar",
   logo: "xlm",
-  totalAccounts: 11_342_305,
-  asOf: "2026-12-15",
+  totalAccounts: 11_357_656,
+  asOf: "2026-12-31",
   source: "Stellar Hubble (BigQuery) · Stellar Dashboard — amiawhale.com/xlm",
   rows: [
-    { pct: 0.01, min: 944_508, label: "944,508", accounts: 1_134 },
-    { pct: 0.02, min: 472_050, label: "472,050", accounts: 2_268 },
-    { pct: 0.05, min: 204_724, label: "204,724", accounts: 5_671 },
-    { pct: 0.1, min: 114_176, label: "114,176", accounts: 11_342 },
-    { pct: 0.2, min: 65_440, label: "65,440", accounts: 22_685 },
-    { pct: 0.5, min: 27_452, label: "27,452", accounts: 56_712 },
-    { pct: 1, min: 12_483, label: "12,483", accounts: 113_423 },
-    { pct: 1.5, min: 7_884, label: "7,884", accounts: 170_135 },
-    { pct: 2, min: 5_007, label: "5,007", accounts: 226_846 },
-    { pct: 3, min: 2_304, label: "2,304", accounts: 340_269 },
-    { pct: 4, min: 1_365, label: "1,365", accounts: 453_692 },
+    { pct: 0.01, min: 953_309, label: "953,309", accounts: 1_136 },
+    { pct: 0.02, min: 472_955, label: "472,955", accounts: 2_272 },
+    { pct: 0.05, min: 205_200, label: "205,200", accounts: 5_679 },
+    { pct: 0.1, min: 114_824, label: "114,824", accounts: 11_358 },
+    { pct: 0.2, min: 65_865, label: "65,865", accounts: 22_715 },
+    { pct: 0.5, min: 27_725, label: "27,725", accounts: 56_788 },
+    { pct: 1, min: 12_574, label: "12,574", accounts: 113_577 },
+    { pct: 1.5, min: 7_985, label: "7,985", accounts: 170_365 },
+    { pct: 2, min: 5_021, label: "5,021", accounts: 227_153 },
+    { pct: 3, min: 2_338, label: "2,338", accounts: 340_730 },
+    { pct: 4, min: 1_383, label: "1,383", accounts: 454_306 },
   ],
-  gold: { min: 1_000, label: "1,000", accounts: 533_630, pct: 4.7 },
+  gold: { min: 1_000, label: "1,000", accounts: 536_481, pct: 4.7 },
 };
 
 const btc: RichCoin = {
@@ -103,22 +104,22 @@ const xrp: RichCoin = {
   symbol: "XRP",
   name: "XRP Ledger",
   logo: "xrp",
-  totalAccounts: 8_434_472,
-  asOf: "2026-12-14",
-  source: "XRP Ledger full-account scan — rich-list.info (ledger 108,988,805) · 1,000 XRP row: XRPLWin balance bands",
+  totalAccounts: 8_483_754,
+  asOf: "2026-12-31",
+  source: "XRP Ledger full-account scan — rich-list.info (ledger 109,368,143) · 1,000 XRP row: XRPLWin balance bands",
   rows: [
-    { pct: 0.01, min: 3_500_005, label: "3,500,005", accounts: 844 },
-    { pct: 0.1, min: 266_809, label: "266,809", accounts: 8_435 },
-    { pct: 0.2, min: 152_929, label: "152,929", accounts: 16_869 },
-    { pct: 0.5, min: 77_953, label: "77,953", accounts: 42_173 },
-    { pct: 1, min: 43_002, label: "43,002", accounts: 84_345 },
-    { pct: 2, min: 21_148, label: "21,148", accounts: 168_690 },
-    { pct: 3, min: 13_545, label: "13,545", accounts: 253_035 },
-    { pct: 4, min: 10_003, label: "10,003", accounts: 337_379 },
-    { pct: 5, min: 7_206, label: "7,206", accounts: 421_724 },
-    { pct: 10, min: 2_055, label: "2,055", accounts: 843_448 },
+    { pct: 0.01, min: 3_500_000, label: "3,500,000", accounts: 849 },
+    { pct: 0.1, min: 264_762, label: "264,762", accounts: 8_484 },
+    { pct: 0.2, min: 152_073, label: "152,073", accounts: 16_968 },
+    { pct: 0.5, min: 77_550, label: "77,550", accounts: 42_419 },
+    { pct: 1, min: 42_860, label: "42,860", accounts: 84_838 },
+    { pct: 2, min: 21_093, label: "21,093", accounts: 169_676 },
+    { pct: 3, min: 13_508, label: "13,508", accounts: 254_513 },
+    { pct: 4, min: 10_002, label: "10,002", accounts: 339_351 },
+    { pct: 5, min: 7_188, label: "7,188", accounts: 424_188 },
+    { pct: 10, min: 2_050, label: "2,050", accounts: 848_376 },
   ],
-  gold: { min: 1_000, label: "1,000", accounts: 1_189_843, pct: 14.1 },
+  gold: { min: 1_000, label: "1,000", accounts: 1_195_098, pct: 14.1 },
 };
 
 // SHIB — 검증된 분포표가 없어 rows 를 비운다. 화면에는 '준비 중' 안내만 나간다.
@@ -142,7 +143,7 @@ export const RICH_BRAND = {
   handle: "@DooriDoorix",
   analyst: "DooriAnalyst",
   site: "doorinews.com",
-  updated: "DECEMBER 2026",
+  updated: "JANUARY 2027",
 } as const;
 
 export const isRichReady = (c: RichCoin) => c.rows.length > 0 && c.totalAccounts > 0;
