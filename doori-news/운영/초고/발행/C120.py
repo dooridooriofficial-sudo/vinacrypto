@@ -1,0 +1,28 @@
+D="2027-01-01"
+L=[]
+L.append(dict(slug="michael-terpin-bitcoin-co-the-hoi-phuc-ve-90000-usd-cuoi-nam-2027",
+src=("Bloomingbit","https://bloomingbit.io/feed/news/127817"),
+title="Michael Terpin: Bitcoin hồi phục nhẹ trong quý 1 rồi tăng dần, có thể về 90.000 USD vào cuối năm",
+excerpt="Nhà đầu tư tiền mã hóa đời đầu cho rằng chu kỳ bốn năm vẫn là chỉ báo quan trọng nhất, và khó có chuyện giá thủng đáy 40.800 USD nếu không có tin xấu mới.",
+summary=["Trả lời phỏng vấn International Business Times, Michael Terpin dự báo Bitcoin sẽ hồi phục nhẹ trong quý 1 rồi tăng đều trong năm, lên khoảng 90.000 USD vào cuối năm.",
+"Ông cho rằng nếu không bất ngờ xuất hiện tin xấu mới, khả năng Bitcoin xuống dưới 40.800 USD, đáy của chu kỳ này, là thấp.",
+"Về dài hạn, Terpin nói Bitcoin có thể lên 280.000–350.000 USD năm 2029, 500.000–700.000 USD năm 2033 và 950.000–1,2 triệu USD năm 2037."],
+p=["Michael Terpin, một trong những nhà đầu tư tài sản số đời đầu tiêu biểu của Mỹ, bày tỏ quan điểm lạc quan về Bitcoin. Trả lời phỏng vấn International Business Times, ông nói: \"Bitcoin sẽ hồi phục nhẹ trong quý 1 năm nay, sau đó tăng đều trong năm và đạt mức khoảng 90.000 USD vào cuối năm.\"",
+"\"Trừ khi bất ngờ xuất hiện một tin xấu mới, khả năng giá Bitcoin xuống dưới 40.800 USD, mức đáy của chu kỳ này, là thấp\", Terpin nói thêm.",
+"Về dài hạn, ông cho rằng Bitcoin có thể vượt mốc 1 triệu USD. \"Bitcoin có thể tăng lên 280.000–350.000 USD vào năm 2029, 500.000–700.000 USD vào năm 2033, rồi chạm 950.000–1,2 triệu USD vào năm 2037\", Terpin nói.",
+"Terpin nhấn mạnh rằng dù giới đầu tư tổ chức ngày càng tham gia thị trường nhiều hơn, chu kỳ halving bốn năm vẫn chi phối Bitcoin. \"Sức ảnh hưởng mà giới đầu tư tổ chức tạo ra trên thị trường sẽ ngày càng lớn, nhưng họ cũng không tránh khỏi biến động do yếu tố chính trị\", ông nói. \"Chu kỳ bốn năm vẫn là chỉ báo quan trọng nhất để dự đoán diễn biến giá Bitcoin.\"",
+"Ông cũng lạc quan về các doanh nghiệp tích trữ Bitcoin một cách chiến lược. \"Những công ty có mô hình kinh doanh yếu đã đóng cửa, hoặc đã bán Bitcoin để chuyển sang mảng trí tuệ nhân tạo (AI)\", Terpin nói. \"Những công ty trụ lại được như Strategy sẽ có giá cổ phiếu lập đỉnh mọi thời đại từ nay đến năm 2029.\""],
+tags=["Bitcoin","Michael Terpin","Dự báo giá"],coins=["BTC"]))
+L.append(dict(slug="visa-thanh-toan-stablecoin-tang-khoang-7-lan-trong-chua-day-mot-nam",
+src=("Bloomingbit","https://bloomingbit.io/feed/news/127818"),
+title="Giá trị thanh toán stablecoin quy năm của Visa tăng khoảng 7 lần trong chưa đầy một năm, vượt 25 tỷ USD",
+excerpt="Đạo luật GENIUS sẽ chính thức có hiệu lực tại Mỹ ngày 18/1; trong ngành có ý kiến cho rằng năm nay là lúc kiểm chứng stablecoin có thực sự dùng được hay không.",
+summary=["Giá trị thanh toán stablecoin quy năm của Visa tăng từ khoảng 3,5 tỷ USD cuối năm 2025 lên 7 tỷ USD vào tháng 4 năm ngoái và vượt 25 tỷ USD vào cuối tháng 10 năm ngoái, tức khoảng 7 lần trong chưa đầy một năm.",
+"Trong báo cáo kết quả kinh doanh tháng 10 năm ngoái, Visa cho biết giá trị thanh toán stablecoin quy năm tăng 10 lần so với cùng kỳ, và số blockchain được hỗ trợ đã lên 10.",
+"Đạo luật quản lý stablecoin GENIUS sẽ chính thức có hiệu lực tại Mỹ ngày 18/1."],
+p=["Quy mô thanh toán bằng stablecoin của Visa đang mở rộng nhanh.",
+"Giá trị thanh toán stablecoin quy năm của Visa (giá trị thanh toán trong một khoảng thời gian được quy đổi ra cả năm) đã tăng từ khoảng 3,5 tỷ USD vào cuối năm 2025 lên 7 tỷ USD vào tháng 4 năm ngoái, rồi vượt 25 tỷ USD vào cuối tháng 10. Như vậy, chỉ trong chưa đầy một năm, con số này đã tăng khoảng 7 lần. Trong báo cáo kết quả kinh doanh hồi tháng 10 năm ngoái, Visa cũng cho biết giá trị thanh toán stablecoin quy năm tăng 10 lần so với một năm trước đó, và số blockchain công ty hỗ trợ đã tăng lên 10.",
+"Trong khi đó, Đạo luật GENIUS, luật quản lý stablecoin của Mỹ, sẽ chính thức có hiệu lực vào ngày 18/1. Vì vậy, trong ngành có ý kiến cho rằng điều quan trọng năm nay là kiểm chứng khả năng sử dụng thực tế của stablecoin.",
+"\"Nếu năm ngoái là năm ai cũng bàn về stablecoin, thì năm nay sẽ là năm xem ai thực sự xây dựng được dịch vụ dùng được\", Ran Grushkovsky, CEO của Mesh Pay, nói. \"Doanh nghiệp sẽ đánh giá tốc độ và chi phí chuyển tiền bằng stablecoin giống như với các phương thức thanh toán hiện có.\"",
+"Kevin Lehtiniitty, CEO của Borderless, dự báo: \"Tiền gửi token hóa sẽ được dùng cho thanh toán liên ngân hàng trong nước Mỹ, còn vai trò của stablecoin trong chuyển tiền xuyên biên giới sẽ ngày càng lớn.\""],
+tags=["Stablecoin","Visa","GENIUS Act"],coins=[]))
